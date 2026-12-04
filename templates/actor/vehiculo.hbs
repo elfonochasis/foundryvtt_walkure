@@ -72,8 +72,10 @@
       <div class="wk-col">
         <h3 class="wk-h3">Integridad <span class="wk-h3-nota">{{system.pi.value}}/{{system.pi.max}} PI</span></h3>
         {{> "systems/walkure/templates/partials/pista.hbs" track=system.pistaIntegridad nombre="integridad" clase="integridad" final="ver reglas"}}
+        <div class="wk-campos-pila">
         <div class="wk-campo"><label>Sistemas / puestos</label><input type="text" name="system.sistemas" value="{{system.sistemas}}"></div>
         <div class="wk-campo"><label>Habilidades propias (drones, robots)</label><input type="text" name="system.habilidadesPropias" value="{{system.habilidadesPropias}}"></div>
+        </div>
       </div>
     </div>
 

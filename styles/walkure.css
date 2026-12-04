@@ -553,3 +553,5 @@ body.walkure-limpio .walkure .wk-papel { background: var(--wk-papel); }
 .walkure .wk-estado.activo { opacity: 1; border: 1px solid var(--wk-rojo); color: var(--wk-rojo); background: rgba(158, 36, 24, 0.08); }
 .walkure .wk-horda { grid-template-columns: repeat(3, 1fr); }
 .walkure-card .wk-total-mini { font-family: var(--wk-f-plantilla); font-size: 20px; text-align: right; }
+.walkure .wk-campos-pila { display: flex; flex-direction: column; gap: 6px; margin-top: 4px; }
+.walkure .wk-campos-pila input[type="text"] { min-height: 22px; }

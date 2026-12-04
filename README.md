@@ -2,12 +2,44 @@
 
 Sistema **no oficial** para jugar a *Walküre* (CdB Engine) en Foundry Virtual Tabletop v13 y v14. Necesitas el manual básico para el texto completo de las reglas: los compendios incluyen resúmenes y la página de referencia de cada elemento.
 
+<p align="center"><img src="docs/img/expediente.webp" alt="Hoja de personaje: expediente" width="720"></p>
+
 ## Instalación
 
-En Foundry: *Instalar sistema* → pega la URL del manifiesto (ver «Desarrollo»).
+En Foundry: *Configuración → Sistemas de juego → Instalar sistema* y pega esta URL de manifiesto:
 
-1. Descomprime `walkure.zip` dentro de la carpeta `Data/systems/` de tu instalación de Foundry (debe quedar `Data/systems/walkure/system.json`).
+```
+https://github.com/elfonochasis/foundryvtt_walkure/releases/latest/download/system.json
+```
+
+Instalación manual:
+
+1. Descarga `walkure.zip` de la [última release](https://github.com/elfonochasis/foundryvtt_walkure/releases/latest) y descomprímelo dentro de la carpeta `Data/systems/` de tu instalación de Foundry (debe quedar `Data/systems/walkure/system.json`).
 2. Reinicia Foundry y crea un mundo con el sistema **Walküre**.
+
+## Capturas
+
+### Hoja de personaje
+
+Diseñada como un expediente militar de la Segunda Guerra Mundial: papel envejecido, máquina de escribir, sellos y fichas grapadas.
+
+| Expediente | Habilidades |
+|:---:|:---:|
+| <img src="docs/img/expediente.webp" alt="Pestaña Expediente" width="420"> | <img src="docs/img/habilidades.webp" alt="Pestaña Habilidades" width="420"> |
+| Atributos de combate derivados, pistas de heridas y fatiga clicables, puntos de destino y contabilidad automática de PD. | Habilidades por categoría con buscador, nivel, NT y tirada; clic en el nombre para tirar 2D6 + habilidad. |
+| **Rasgos** | **Combate** |
+| <img src="docs/img/rasgos.webp" alt="Pestaña Rasgos" width="420"> | <img src="docs/img/combate.webp" alt="Pestaña Combate" width="420"> |
+| Talentos, dones, limitaciones, aspectos e implantes con descripciones desplegables. | Acciones de combate (AC) del turno, estados de postura, armamento con munición y maniobras que gastan AC. |
+| **Psique** | |
+| <img src="docs/img/psique.webp" alt="Pestaña Psique" width="420"> | |
+| Humanidad, estabilidad y tirada de estrés con sus efectos. | |
+
+### Vehículos, objetos y chat
+
+| Vehículo | Objeto | Tarjeta de ataque |
+|:---:|:---:|:---:|
+| <img src="docs/img/vehiculo.webp" alt="Hoja de vehículo" width="300"> | <img src="docs/img/objeto.webp" alt="Hoja de objeto" width="240"> | <img src="docs/img/chat.webp" alt="Tarjeta de ataque en el chat" width="200"> |
+| Ficha técnica con integridad, escala y armamento montado. | Armas, protecciones, equipo y rasgos con sus propios datos y botón de tirada. | Resultado, grado de éxito, daño y botones de defensa, destino y aspectos. |
 
 ## Qué incluye
 
@@ -85,10 +117,5 @@ El código y los estilos de este sistema se distribuyen bajo licencia MIT. Las f
 
 - Los compendios se guardan como JSON en `src/packs` y se compilan con `npm install && npm run build` (genera `packs/`).
 - Si editas un compendio dentro de Foundry, vuélcalo de nuevo a JSON con `npm run extract`.
+- Las capturas de `docs/img` se generan desde las plantillas reales de la hoja.
 - Cada commit en `main` publica automáticamente una release (`v1.1.N`, donde N es el número de ejecución) con `walkure.zip` y `system.json`. Para subir de versión menor o mayor, cambia `version` en `system.json`.
-
-URL del manifiesto para instalar desde Foundry:
-
-```
-https://github.com/elfonochasis/foundryvtt_walkure/releases/latest/download/system.json
-```
