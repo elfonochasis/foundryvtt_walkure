@@ -3,7 +3,7 @@
  "_key": "!actors!j6Dyux4yYKUvdzGn",
  "name": "Navy SEAL",
  "type": "pnj",
- "img": "systems/walkure/assets/icons/soldado.svg",
+ "img": "systems/walkure/assets/retratos/pnj-navy-seal.svg",
  "system": {
   "nivelPoder": "normal",
   "epoca": "2075",
@@ -1647,7 +1647,7 @@
     "rd": 5,
     "rdLaser": 0,
     "ac": -2,
-    "estorbo": 7.0,
+    "estorbo": 7,
     "autonomia": "",
     "cobertura": "cuerpo",
     "nt": "7",
@@ -1732,7 +1732,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "systems/walkure/assets/icons/soldado.svg"
+   "src": "systems/walkure/assets/retratos/pnj-navy-seal.svg"
   },
   "disposition": -1,
   "displayBars": 20,

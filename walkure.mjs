@@ -124,6 +124,15 @@ async function migrar() {
   const previa = game.settings.get("walkure", "versionMigracion");
   if (previa === actual) return;
   // 1.1.0: nuevos campos (horda, estados de turno) se rellenan con sus valores por defecto al cargar.
+  // 1.2: los actores con el icono genérico antiguo pasan a usar los nuevos retratos.
+  const antiguos = { "systems/walkure/assets/icons/soldado.svg": true, "systems/walkure/assets/icons/enemigo.svg": true, "systems/walkure/assets/icons/vehiculo.svg": true };
+  const R = CONFIG.Actor.documentClass.RETRATOS;
+  const cambios = game.actors.filter(a => antiguos[a.img] && R[a.type]).map(a => {
+    const upd = { _id: a.id, img: R[a.type] };
+    if (antiguos[a.prototypeToken.texture.src]) upd["prototypeToken.texture.src"] = R[a.type];
+    return upd;
+  });
+  if (cambios.length) await Actor.updateDocuments(cambios);
   if (previa) ui.notifications.info(`Walküre actualizado de ${previa} a ${actual}.`);
   await game.settings.set("walkure", "versionMigracion", actual);
 }

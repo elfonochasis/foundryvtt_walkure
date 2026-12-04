@@ -3,7 +3,7 @@
  "_key": "!actors!iT3Izq2ErVQlAl6B",
  "name": "Agente de la KGB",
  "type": "pnj",
- "img": "systems/walkure/assets/icons/soldado.svg",
+ "img": "systems/walkure/assets/retratos/pnj-agente-de-la-kgb.svg",
  "system": {
   "nivelPoder": "normal",
   "epoca": "guerraFria",
@@ -1444,7 +1444,7 @@
     "vigorMin": 0,
     "penalizadorAC": 0,
     "costeAC": 0,
-    "estorbo": 1.0,
+    "estorbo": 1,
     "nacionalidad": "nión Soviética",
     "nt": "6",
     "coste": "45",
@@ -1619,7 +1619,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "systems/walkure/assets/icons/soldado.svg"
+   "src": "systems/walkure/assets/retratos/pnj-agente-de-la-kgb.svg"
   },
   "disposition": -1,
   "displayBars": 20,

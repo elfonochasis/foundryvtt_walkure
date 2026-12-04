@@ -3,7 +3,7 @@
  "_key": "!actors!HCvSjQto9pidiRnU",
  "name": "Stuka (Junkers Ju 87)",
  "type": "vehiculo",
- "img": "systems/walkure/assets/icons/avion.svg",
+ "img": "systems/walkure/assets/retratos/vehiculo-airplane.svg",
  "system": {
   "tipo": "aeronave",
   "subtipo": "",
@@ -238,7 +238,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "systems/walkure/assets/icons/avion.svg"
+   "src": "systems/walkure/assets/retratos/vehiculo-airplane.svg"
   },
   "disposition": 0,
   "displayBars": 20,

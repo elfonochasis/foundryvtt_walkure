@@ -3,7 +3,7 @@
  "_key": "!actors!no8C55wh1Pqv9fO8",
  "name": "Destructor orbital Ryū / Drachen",
  "type": "vehiculo",
- "img": "systems/walkure/assets/icons/nave.svg",
+ "img": "systems/walkure/assets/retratos/vehiculo-spaceship.svg",
  "system": {
   "tipo": "astronave",
   "subtipo": "",
@@ -298,7 +298,7 @@
   "width": 3,
   "height": 3,
   "texture": {
-   "src": "systems/walkure/assets/icons/nave.svg"
+   "src": "systems/walkure/assets/retratos/vehiculo-spaceship.svg"
   },
   "disposition": 0,
   "displayBars": 20,

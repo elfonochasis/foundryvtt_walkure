@@ -3,7 +3,7 @@
  "_key": "!actors!yYmx9dabdgPsiRhe",
  "name": "Tanque pesado Feuer-Riese / Foiyā Rīze",
  "type": "vehiculo",
- "img": "systems/walkure/assets/icons/vehiculo.svg",
+ "img": "systems/walkure/assets/retratos/vehiculo-battle-tank.svg",
  "system": {
   "tipo": "pesado",
   "subtipo": "",
@@ -238,7 +238,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "systems/walkure/assets/icons/vehiculo.svg"
+   "src": "systems/walkure/assets/retratos/vehiculo-battle-tank.svg"
   },
   "disposition": 0,
   "displayBars": 20,

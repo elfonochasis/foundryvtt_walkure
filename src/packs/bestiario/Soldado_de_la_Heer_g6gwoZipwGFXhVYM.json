@@ -3,7 +3,7 @@
  "_key": "!actors!g6gwoZipwGFXhVYM",
  "name": "Soldado de la Heer",
  "type": "pnj",
- "img": "systems/walkure/assets/icons/enemigo.svg",
+ "img": "systems/walkure/assets/retratos/pnj-soldado-de-la-heer.svg",
  "system": {
   "nivelPoder": "normal",
   "epoca": "2gm",
@@ -1687,7 +1687,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "systems/walkure/assets/icons/enemigo.svg"
+   "src": "systems/walkure/assets/retratos/pnj-soldado-de-la-heer.svg"
   },
   "disposition": -1,
   "displayBars": 20,

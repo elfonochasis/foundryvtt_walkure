@@ -3,7 +3,7 @@
  "_key": "!actors!dtZXaB6Rq3oMFt3L",
  "name": "Soldado de las Waffen-SS (2075)",
  "type": "pnj",
- "img": "systems/walkure/assets/icons/enemigo.svg",
+ "img": "systems/walkure/assets/retratos/pnj-soldado-de-las-waffen-ss-2075.svg",
  "system": {
   "nivelPoder": "normal",
   "epoca": "2075",
@@ -1539,7 +1539,7 @@
     "vigorMin": 0,
     "penalizadorAC": 0,
     "costeAC": 0,
-    "estorbo": 1.0,
+    "estorbo": 1,
     "nacionalidad": "",
     "nt": "7",
     "coste": "1.000",
@@ -1647,7 +1647,7 @@
     "rd": 4,
     "rdLaser": 0,
     "ac": 0,
-    "estorbo": 4.0,
+    "estorbo": 4,
     "autonomia": "",
     "cobertura": "torso",
     "nt": "7",
@@ -1778,7 +1778,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "systems/walkure/assets/icons/enemigo.svg"
+   "src": "systems/walkure/assets/retratos/pnj-soldado-de-las-waffen-ss-2075.svg"
   },
   "disposition": -1,
   "displayBars": 20,

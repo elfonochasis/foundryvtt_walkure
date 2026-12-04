@@ -41,6 +41,12 @@ Diseñada como un expediente militar de la Segunda Guerra Mundial: papel envejec
 | <img src="docs/img/vehiculo.webp" alt="Hoja de vehículo" width="300"> | <img src="docs/img/objeto.webp" alt="Hoja de objeto" width="240"> | <img src="docs/img/chat.webp" alt="Tarjeta de ataque en el chat" width="200"> |
 | Ficha técnica con integridad, escala y armamento montado. | Armas, protecciones, equipo y rasgos con sus propios datos y botón de tirada. | Resultado, grado de éxito, daño y botones de defensa, destino y aspectos. |
 
+### Retratos de actores
+
+Todos los PNJ del bestiario, los personajes relevantes y los vehículos tienen un retrato propio con estilo de foto de expediente, compuesto con iconos de [game-icons.net](https://game-icons.net): el icono principal en tinta y una insignia en sello rojo que indica bando, especialidad o arma. Los actores nuevos reciben el retrato genérico de su tipo (personaje, PNJ o vehículo) y también se usa como imagen del token.
+
+<p align="center"><img src="docs/img/retratos.webp" alt="Retratos de actores" width="840"></p>
+
 ## Qué incluye
 
 **Tipos de actor:** Personaje, PNJ (con opción de *secundario*: pista de heridas reducida y sin destino) y Vehículo.
@@ -111,11 +117,12 @@ Diseñada como un expediente militar de la Segunda Guerra Mundial: papel envejec
 
 ## Licencia
 
-El código y los estilos de este sistema se distribuyen bajo licencia MIT. Las fuentes incluidas conservan sus licencias (ver `fonts/`). *Walküre* y sus contenidos pertenecen a sus autores y editores; los datos de los compendios se incluyen para uso personal con el manual.
+El código y los estilos de este sistema se distribuyen bajo licencia MIT. Las fuentes incluidas conservan sus licencias (ver `fonts/`). Los retratos de `assets/retratos` usan iconos de [game-icons.net](https://game-icons.net) bajo [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), recoloreados y compuestos; los autores de cada icono figuran en `assets/retratos/CREDITOS.md`. *Walküre* y sus contenidos pertenecen a sus autores y editores; los datos de los compendios se incluyen para uso personal con el manual.
 
 ## Desarrollo
 
 - Los compendios se guardan como JSON en `src/packs` y se compilan con `npm install && npm run build` (genera `packs/`).
 - Si editas un compendio dentro de Foundry, vuélcalo de nuevo a JSON con `npm run extract`.
+- Los retratos se generan con `npm run retratos` a partir de `tools/retratos.config.mjs` (qué iconos usa cada actor) y actualizan los compendios.
 - Las capturas de `docs/img` se generan desde las plantillas reales de la hoja.
 - Cada commit en `main` publica automáticamente una release (`v1.1.N`, donde N es el número de ejecución) con `walkure.zip` y `system.json`. Para subir de versión menor o mayor, cambia `version` en `system.json`.

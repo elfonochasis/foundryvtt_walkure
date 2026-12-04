@@ -3,7 +3,7 @@
  "_key": "!actors!oSIhPX0lpPC6Mv5J",
  "name": "Piloto de caza",
  "type": "pnj",
- "img": "systems/walkure/assets/icons/soldado.svg",
+ "img": "systems/walkure/assets/retratos/pnj-piloto-de-caza.svg",
  "system": {
   "nivelPoder": "normal",
   "epoca": "2gm",
@@ -1409,7 +1409,7 @@
     "vigorMin": 0,
     "penalizadorAC": 0,
     "costeAC": 0,
-    "estorbo": 1.0,
+    "estorbo": 1,
     "nacionalidad": "EE.UU.",
     "nt": "6",
     "coste": "500",
@@ -1457,7 +1457,7 @@
     "rd": 1,
     "rdLaser": 0,
     "ac": 0,
-    "estorbo": 1.0,
+    "estorbo": 1,
     "autonomia": "",
     "cobertura": "torso-brazos",
     "nt": "6",
@@ -1542,7 +1542,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "systems/walkure/assets/icons/soldado.svg"
+   "src": "systems/walkure/assets/retratos/pnj-piloto-de-caza.svg"
   },
   "disposition": -1,
   "displayBars": 20,

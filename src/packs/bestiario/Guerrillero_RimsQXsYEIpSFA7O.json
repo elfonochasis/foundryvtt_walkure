@@ -3,7 +3,7 @@
  "_key": "!actors!RimsQXsYEIpSFA7O",
  "name": "Guerrillero",
  "type": "pnj",
- "img": "systems/walkure/assets/icons/soldado.svg",
+ "img": "systems/walkure/assets/retratos/pnj-guerrillero.svg",
  "system": {
   "nivelPoder": "normal",
   "epoca": "2075",
@@ -1581,7 +1581,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "systems/walkure/assets/icons/soldado.svg"
+   "src": "systems/walkure/assets/retratos/pnj-guerrillero.svg"
   },
   "disposition": -1,
   "displayBars": 20,

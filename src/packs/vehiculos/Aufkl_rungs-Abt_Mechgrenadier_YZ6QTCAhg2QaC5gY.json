@@ -3,7 +3,7 @@
  "_key": "!actors!YZ6QTCAhg2QaC5gY",
  "name": "Aufklärungs-Abt Mechgrenadier",
  "type": "vehiculo",
- "img": "systems/walkure/assets/icons/mech.svg",
+ "img": "systems/walkure/assets/retratos/vehiculo-walking-scout.svg",
  "system": {
   "tipo": "andador",
   "subtipo": "",
@@ -238,7 +238,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "systems/walkure/assets/icons/mech.svg"
+   "src": "systems/walkure/assets/retratos/vehiculo-walking-scout.svg"
   },
   "disposition": 0,
   "displayBars": 20,

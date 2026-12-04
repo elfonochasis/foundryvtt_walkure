@@ -3,7 +3,7 @@
  "_key": "!actors!uF61cDb2wEkgDH7q",
  "name": "Furgoneta Pasajeros",
  "type": "vehiculo",
- "img": "systems/walkure/assets/icons/coche.svg",
+ "img": "systems/walkure/assets/retratos/vehiculo-surfer-van.svg",
  "system": {
   "tipo": "ligero",
   "subtipo": "",
@@ -57,7 +57,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "systems/walkure/assets/icons/coche.svg"
+   "src": "systems/walkure/assets/retratos/vehiculo-surfer-van.svg"
   },
   "disposition": 0,
   "displayBars": 20,

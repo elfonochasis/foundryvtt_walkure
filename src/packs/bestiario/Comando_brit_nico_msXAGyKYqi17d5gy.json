@@ -3,7 +3,7 @@
  "_key": "!actors!msXAGyKYqi17d5gy",
  "name": "Comando británico",
  "type": "pnj",
- "img": "systems/walkure/assets/icons/soldado.svg",
+ "img": "systems/walkure/assets/retratos/pnj-comando-britanico.svg",
  "system": {
   "nivelPoder": "normal",
   "epoca": "2gm",
@@ -1469,7 +1469,7 @@
     "vigorMin": 0,
     "penalizadorAC": 0,
     "costeAC": 0,
-    "estorbo": 1.0,
+    "estorbo": 1,
     "nacionalidad": "EE.UU.",
     "nt": "6",
     "coste": "",
@@ -1722,7 +1722,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "systems/walkure/assets/icons/soldado.svg"
+   "src": "systems/walkure/assets/retratos/pnj-comando-britanico.svg"
   },
   "disposition": -1,
   "displayBars": 20,

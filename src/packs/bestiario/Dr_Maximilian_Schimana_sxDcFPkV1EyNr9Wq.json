@@ -3,7 +3,7 @@
  "_key": "!actors!sxDcFPkV1EyNr9Wq",
  "name": "Dr. Maximilian Schimana",
  "type": "pnj",
- "img": "systems/walkure/assets/icons/soldado.svg",
+ "img": "systems/walkure/assets/retratos/pnj-dr-maximilian-schimana.svg",
  "system": {
   "nivelPoder": "normal",
   "epoca": "2075",
@@ -1409,7 +1409,7 @@
     "vigorMin": 0,
     "penalizadorAC": 0,
     "costeAC": 0,
-    "estorbo": 1.0,
+    "estorbo": 1,
     "nacionalidad": "Tercer Reich",
     "nt": "6",
     "coste": "610",
@@ -1524,7 +1524,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "systems/walkure/assets/icons/soldado.svg"
+   "src": "systems/walkure/assets/retratos/pnj-dr-maximilian-schimana.svg"
   },
   "disposition": -1,
   "displayBars": 20,

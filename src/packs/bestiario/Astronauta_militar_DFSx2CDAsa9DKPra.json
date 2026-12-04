@@ -3,7 +3,7 @@
  "_key": "!actors!DFSx2CDAsa9DKPra",
  "name": "Astronauta militar",
  "type": "pnj",
- "img": "systems/walkure/assets/icons/soldado.svg",
+ "img": "systems/walkure/assets/retratos/pnj-astronauta-militar.svg",
  "system": {
   "nivelPoder": "normal",
   "epoca": "guerraFria",
@@ -1444,7 +1444,7 @@
     "vigorMin": 0,
     "penalizadorAC": 0,
     "costeAC": 0,
-    "estorbo": 1.0,
+    "estorbo": 1,
     "nacionalidad": "EE.UU.",
     "nt": "6",
     "coste": "",
@@ -1492,7 +1492,7 @@
     "rd": 3,
     "rdLaser": 0,
     "ac": -2,
-    "estorbo": 5.0,
+    "estorbo": 5,
     "autonomia": "72",
     "cobertura": "completo",
     "nt": "6",
@@ -1577,7 +1577,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "systems/walkure/assets/icons/soldado.svg"
+   "src": "systems/walkure/assets/retratos/pnj-astronauta-militar.svg"
   },
   "disposition": -1,
   "displayBars": 20,

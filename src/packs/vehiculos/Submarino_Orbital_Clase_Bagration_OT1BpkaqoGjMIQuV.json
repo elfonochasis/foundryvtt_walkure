@@ -3,7 +3,7 @@
  "_key": "!actors!OT1BpkaqoGjMIQuV",
  "name": "Submarino Orbital Clase Bagration",
  "type": "vehiculo",
- "img": "systems/walkure/assets/icons/nave.svg",
+ "img": "systems/walkure/assets/retratos/vehiculo-submarine.svg",
  "system": {
   "tipo": "astronave",
   "subtipo": "",
@@ -298,7 +298,7 @@
   "width": 3,
   "height": 3,
   "texture": {
-   "src": "systems/walkure/assets/icons/nave.svg"
+   "src": "systems/walkure/assets/retratos/vehiculo-submarine.svg"
   },
   "disposition": 0,
   "displayBars": 20,

@@ -15,13 +15,24 @@ export class WalkureActor extends Actor {
       updates["prototypeToken.disposition"] = this.type === "personaje" ? CONST.TOKEN_DISPOSITIONS.FRIENDLY : CONST.TOKEN_DISPOSITIONS.HOSTILE;
       updates["prototypeToken.bar1"] = { attribute: "pv" };
       updates["prototypeToken.bar2"] = { attribute: "pf" };
-      if (!data.img) updates.img = this.type === "personaje" ? "systems/walkure/assets/icons/soldado.svg" : "systems/walkure/assets/icons/enemigo.svg";
     } else if (this.type === "vehiculo") {
       updates["prototypeToken.bar1"] = { attribute: "pi" };
-      if (!data.img) updates.img = "systems/walkure/assets/icons/vehiculo.svg";
+    }
+    if (!data.img || data.img === CONST.DEFAULT_TOKEN || data.img === "icons/svg/mystery-man.svg") {
+      const img = WalkureActor.RETRATOS[this.type];
+      updates.img = img;
+      const tex = data.prototypeToken?.texture?.src;
+      if (!tex || tex === CONST.DEFAULT_TOKEN || tex === "icons/svg/mystery-man.svg") updates["prototypeToken.texture.src"] = img;
     }
     this.updateSource(updates);
   }
+
+  /** Retratos por defecto (iconos de game-icons.net, CC BY 3.0). */
+  static RETRATOS = {
+    personaje: "systems/walkure/assets/retratos/personaje.svg",
+    pnj: "systems/walkure/assets/retratos/pnj.svg",
+    vehiculo: "systems/walkure/assets/retratos/vehiculo.svg"
+  };
 
   /** Genera los datos de las habilidades base para una época. */
   static habilidadesIniciales(epoca = "2075") {

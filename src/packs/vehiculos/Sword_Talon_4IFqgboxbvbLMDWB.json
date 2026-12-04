@@ -3,7 +3,7 @@
  "_key": "!actors!4IFqgboxbvbLMDWB",
  "name": "Sword Talon",
  "type": "vehiculo",
- "img": "systems/walkure/assets/icons/coche.svg",
+ "img": "systems/walkure/assets/retratos/vehiculo-race-car.svg",
  "system": {
   "tipo": "ligero",
   "subtipo": "ULV",
@@ -118,7 +118,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "systems/walkure/assets/icons/coche.svg"
+   "src": "systems/walkure/assets/retratos/vehiculo-race-car.svg"
   },
   "disposition": 0,
   "displayBars": 20,

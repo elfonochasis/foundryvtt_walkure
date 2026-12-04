@@ -3,7 +3,7 @@
  "_key": "!actors!GsJYwtLqDXh6fj6g",
  "name": "Raumjäger 113",
  "type": "vehiculo",
- "img": "systems/walkure/assets/icons/nave.svg",
+ "img": "systems/walkure/assets/retratos/vehiculo-starfighter.svg",
  "system": {
   "tipo": "astronave",
   "subtipo": "",
@@ -178,7 +178,7 @@
   "width": 3,
   "height": 3,
   "texture": {
-   "src": "systems/walkure/assets/icons/nave.svg"
+   "src": "systems/walkure/assets/retratos/vehiculo-starfighter.svg"
   },
   "disposition": 0,
   "displayBars": 20,

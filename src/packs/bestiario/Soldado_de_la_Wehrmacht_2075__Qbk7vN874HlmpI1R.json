@@ -3,7 +3,7 @@
  "_key": "!actors!Qbk7vN874HlmpI1R",
  "name": "Soldado de la Wehrmacht (2075)",
  "type": "pnj",
- "img": "systems/walkure/assets/icons/enemigo.svg",
+ "img": "systems/walkure/assets/retratos/pnj-soldado-de-la-wehrmacht-2075.svg",
  "system": {
   "nivelPoder": "normal",
   "epoca": "2075",
@@ -1637,7 +1637,7 @@
     "rd": 5,
     "rdLaser": 0,
     "ac": -2,
-    "estorbo": 7.0,
+    "estorbo": 7,
     "autonomia": "",
     "cobertura": "cuerpo",
     "nt": "7",
@@ -1768,7 +1768,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "systems/walkure/assets/icons/enemigo.svg"
+   "src": "systems/walkure/assets/retratos/pnj-soldado-de-la-wehrmacht-2075.svg"
   },
   "disposition": -1,
   "displayBars": 20,

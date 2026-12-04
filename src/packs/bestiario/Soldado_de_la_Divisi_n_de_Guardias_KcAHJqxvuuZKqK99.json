@@ -3,7 +3,7 @@
  "_key": "!actors!KcAHJqxvuuZKqK99",
  "name": "Soldado de la División de Guardias",
  "type": "pnj",
- "img": "systems/walkure/assets/icons/soldado.svg",
+ "img": "systems/walkure/assets/retratos/pnj-soldado-de-la-division-de-guardias.svg",
  "system": {
   "nivelPoder": "normal",
   "epoca": "2075",
@@ -1577,7 +1577,7 @@
     "rd": 3,
     "rdLaser": 0,
     "ac": -1,
-    "estorbo": 4.0,
+    "estorbo": 4,
     "autonomia": "",
     "cobertura": "torso-brazos",
     "nt": "7",
@@ -1708,7 +1708,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "systems/walkure/assets/icons/soldado.svg"
+   "src": "systems/walkure/assets/retratos/pnj-soldado-de-la-division-de-guardias.svg"
   },
   "disposition": -1,
   "displayBars": 20,

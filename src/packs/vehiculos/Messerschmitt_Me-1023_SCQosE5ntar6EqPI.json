@@ -3,7 +3,7 @@
  "_key": "!actors!SCQosE5ntar6EqPI",
  "name": "Messerschmitt Me-1023",
  "type": "vehiculo",
- "img": "systems/walkure/assets/icons/avion.svg",
+ "img": "systems/walkure/assets/retratos/vehiculo-jet-fighter.svg",
  "system": {
   "tipo": "aeronave",
   "subtipo": "",
@@ -178,7 +178,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "systems/walkure/assets/icons/avion.svg"
+   "src": "systems/walkure/assets/retratos/vehiculo-jet-fighter.svg"
   },
   "disposition": 0,
   "displayBars": 20,

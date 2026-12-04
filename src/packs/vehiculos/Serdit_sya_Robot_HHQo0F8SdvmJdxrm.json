@@ -3,7 +3,7 @@
  "_key": "!actors!HHQo0F8SdvmJdxrm",
  "name": "Serdit’sya Robot",
  "type": "vehiculo",
- "img": "systems/walkure/assets/icons/mech.svg",
+ "img": "systems/walkure/assets/retratos/vehiculo-robot-golem.svg",
  "system": {
   "tipo": "andador",
   "subtipo": "Robot",
@@ -118,7 +118,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "systems/walkure/assets/icons/mech.svg"
+   "src": "systems/walkure/assets/retratos/vehiculo-robot-golem.svg"
   },
   "disposition": 0,
   "displayBars": 20,

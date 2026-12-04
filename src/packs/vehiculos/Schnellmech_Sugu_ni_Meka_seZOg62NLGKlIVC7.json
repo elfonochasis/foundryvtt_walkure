@@ -3,7 +3,7 @@
  "_key": "!actors!seZOg62NLGKlIVC7",
  "name": "Schnellmech / Sugu ni Meka",
  "type": "vehiculo",
- "img": "systems/walkure/assets/icons/mech.svg",
+ "img": "systems/walkure/assets/retratos/vehiculo-walking-scout.svg",
  "system": {
   "tipo": "andador",
   "subtipo": "",
@@ -178,7 +178,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "systems/walkure/assets/icons/mech.svg"
+   "src": "systems/walkure/assets/retratos/vehiculo-walking-scout.svg"
   },
   "disposition": 0,
   "displayBars": 20,

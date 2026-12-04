@@ -3,7 +3,7 @@
  "_key": "!actors!vaWmuow6mDu671nI",
  "name": "Módulo espacial Orión-3",
  "type": "vehiculo",
- "img": "systems/walkure/assets/icons/nave.svg",
+ "img": "systems/walkure/assets/retratos/vehiculo-apollo-capsule.svg",
  "system": {
   "tipo": "astronave",
   "subtipo": "",
@@ -57,7 +57,7 @@
   "width": 3,
   "height": 3,
   "texture": {
-   "src": "systems/walkure/assets/icons/nave.svg"
+   "src": "systems/walkure/assets/retratos/vehiculo-apollo-capsule.svg"
   },
   "disposition": 0,
   "displayBars": 20,

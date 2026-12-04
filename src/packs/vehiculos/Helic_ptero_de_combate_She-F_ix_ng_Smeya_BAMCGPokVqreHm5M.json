@@ -3,7 +3,7 @@
  "_key": "!actors!BAMCGPokVqreHm5M",
  "name": "Helicóptero de combate She-Fēixíng / Smeya",
  "type": "vehiculo",
- "img": "systems/walkure/assets/icons/avion.svg",
+ "img": "systems/walkure/assets/retratos/vehiculo-helicopter.svg",
  "system": {
   "tipo": "aeronave",
   "subtipo": "",
@@ -238,7 +238,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "systems/walkure/assets/icons/avion.svg"
+   "src": "systems/walkure/assets/retratos/vehiculo-helicopter.svg"
   },
   "disposition": 0,
   "displayBars": 20,

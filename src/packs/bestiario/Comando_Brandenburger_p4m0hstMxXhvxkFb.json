@@ -3,7 +3,7 @@
  "_key": "!actors!p4m0hstMxXhvxkFb",
  "name": "Comando Brandenburger",
  "type": "pnj",
- "img": "systems/walkure/assets/icons/soldado.svg",
+ "img": "systems/walkure/assets/retratos/pnj-comando-brandenburger.svg",
  "system": {
   "nivelPoder": "normal",
   "epoca": "2gm",
@@ -1409,7 +1409,7 @@
     "vigorMin": 0,
     "penalizadorAC": 0,
     "costeAC": 0,
-    "estorbo": 2.0,
+    "estorbo": 2,
     "nacionalidad": "Tercer Reich",
     "nt": "6",
     "coste": "950",
@@ -1469,7 +1469,7 @@
     "vigorMin": 0,
     "penalizadorAC": 0,
     "costeAC": 0,
-    "estorbo": 1.0,
+    "estorbo": 1,
     "nacionalidad": "EE.UU.",
     "nt": "6",
     "coste": "500",
@@ -1750,7 +1750,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "systems/walkure/assets/icons/soldado.svg"
+   "src": "systems/walkure/assets/retratos/pnj-comando-brandenburger.svg"
   },
   "disposition": -1,
   "displayBars": 20,

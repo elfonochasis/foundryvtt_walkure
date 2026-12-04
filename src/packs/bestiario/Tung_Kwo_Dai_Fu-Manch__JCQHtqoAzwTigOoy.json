@@ -3,7 +3,7 @@
  "_key": "!actors!JCQHtqoAzwTigOoy",
  "name": "Tung Kwo Dai «Fu-Manchú»",
  "type": "pnj",
- "img": "systems/walkure/assets/icons/soldado.svg",
+ "img": "systems/walkure/assets/retratos/pnj-tung-kwo-dai-fu-manchu.svg",
  "system": {
   "nivelPoder": "normal",
   "epoca": "2075",
@@ -1534,7 +1534,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "systems/walkure/assets/icons/soldado.svg"
+   "src": "systems/walkure/assets/retratos/pnj-tung-kwo-dai-fu-manchu.svg"
   },
   "disposition": 0,
   "displayBars": 20,

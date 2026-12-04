@@ -3,7 +3,7 @@
  "_key": "!actors!D0ExDGJ1driQmCMt",
  "name": "Médico de campaña",
  "type": "pnj",
- "img": "systems/walkure/assets/icons/soldado.svg",
+ "img": "systems/walkure/assets/retratos/pnj-medico-de-campana.svg",
  "system": {
   "nivelPoder": "normal",
   "epoca": "2gm",
@@ -1566,7 +1566,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "systems/walkure/assets/icons/soldado.svg"
+   "src": "systems/walkure/assets/retratos/pnj-medico-de-campana.svg"
   },
   "disposition": -1,
   "displayBars": 20,

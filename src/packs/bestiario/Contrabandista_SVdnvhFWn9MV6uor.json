@@ -3,7 +3,7 @@
  "_key": "!actors!SVdnvhFWn9MV6uor",
  "name": "Contrabandista",
  "type": "pnj",
- "img": "systems/walkure/assets/icons/soldado.svg",
+ "img": "systems/walkure/assets/retratos/pnj-contrabandista.svg",
  "system": {
   "nivelPoder": "normal",
   "epoca": "2075",
@@ -1457,7 +1457,7 @@
     "rd": 1,
     "rdLaser": 0,
     "ac": 0,
-    "estorbo": 1.0,
+    "estorbo": 1,
     "autonomia": "",
     "cobertura": "torso-brazos",
     "nt": "6",
@@ -1542,7 +1542,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "systems/walkure/assets/icons/soldado.svg"
+   "src": "systems/walkure/assets/retratos/pnj-contrabandista.svg"
   },
   "disposition": -1,
   "displayBars": 20,

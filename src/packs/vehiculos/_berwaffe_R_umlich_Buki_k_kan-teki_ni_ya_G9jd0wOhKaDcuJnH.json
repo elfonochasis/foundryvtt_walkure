@@ -3,7 +3,7 @@
  "_key": "!actors!G9jd0wOhKaDcuJnH",
  "name": "Überwaffe Räumlich / Buki kūkan-teki ni yaku",
  "type": "vehiculo",
- "img": "systems/walkure/assets/icons/mech.svg",
+ "img": "systems/walkure/assets/retratos/vehiculo-walking-turret.svg",
  "system": {
   "tipo": "andador",
   "subtipo": "",
@@ -298,7 +298,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "systems/walkure/assets/icons/mech.svg"
+   "src": "systems/walkure/assets/retratos/vehiculo-walking-turret.svg"
   },
   "disposition": 0,
   "displayBars": 20,

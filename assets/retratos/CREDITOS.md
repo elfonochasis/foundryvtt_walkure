@@ -1,0 +1,76 @@
+# Créditos de los retratos
+
+Los retratos combinan iconos de [game-icons.net](https://game-icons.net) con un marco de expediente propio.
+Iconos bajo licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); se han recoloreado y compuesto.
+
+- `airplane` — Skoll
+- `allied-star` — Skoll
+- `apc` — Skoll
+- `apollo-capsule` — Delapouite
+- `astronaut-helmet` — Delapouite
+- `balaclava` — Skoll
+- `battle-mech` — Delapouite
+- `battle-tank` — Lorc
+- `bayonet` — Skoll
+- `bowie-knife` — Lorc / Skoll
+- `brain` — Lorc
+- `brodie-helmet` — Skoll
+- `bundle-grenade` — Skoll
+- `butterfly-knife` — Delapouite / Skoll
+- `cargo-crate` — Delapouite
+- `city-car` — Delapouite
+- `crosshair` — badges / Delapouite
+- `cyber-eye` — Delapouite
+- `cyborg-face` — Delapouite
+- `diving-helmet` — Delapouite
+- `dna2` — Lorc
+- `doctor-face` — Lorc
+- `dragon-head` — Faithtoken / Lorc
+- `fedora` — Lorc
+- `fist` — Lorc / Skoll
+- `flying-flag` — Lorc
+- `gas-mask` — Lorc / Skoll
+- `grenade` — Lorc / Sbed
+- `hammer-sickle` — Delapouite
+- `handcuffs` — Lorc
+- `helicopter` — Delapouite
+- `jeep` — Delapouite / Skoll
+- `jet-fighter` — Delapouite
+- `katana` — Delapouite
+- `laptop` — Delapouite
+- `lock-spy` — Delapouite
+- `mad-scientist` — Lorc
+- `magnifying-glass` — Lorc
+- `medal` — Lorc
+- `medical-pack` — Sbed
+- `money-stack` — Delapouite
+- `ninja-mask` — Lorc
+- `parachute` — Lorc
+- `pistol-gun` — John Colburn
+- `plague-doctor-profile` — Delapouite
+- `plane-pilot` — Delapouite
+- `police-badge` — Andy Meneely
+- `police-officer-head` — Delapouite
+- `race-car` — Skoll
+- `rifle` — Sbed
+- `robber` — Delapouite
+- `robot-golem` — Lorc
+- `samurai-helmet` — Delapouite
+- `scales` — Lorc
+- `space-shuttle` — Delapouite
+- `space-suit` — Lorc
+- `spaceship` — Delapouite
+- `spy` — Delapouite
+- `stahlhelm` — Skoll
+- `starfighter` — Delapouite
+- `stealth-bomber` — Delapouite
+- `stick-grenade` — Skoll
+- `submarine` — Delapouite
+- `surfer-van` — Delapouite
+- `test-tubes` — Lorc
+- `trench-knife` — Skoll
+- `ushanka` — Delapouite
+- `visored-helm` — Lorc
+- `walking-scout` — Delapouite
+- `walking-turret` — Delapouite
+- `wolf-head` — Lorc

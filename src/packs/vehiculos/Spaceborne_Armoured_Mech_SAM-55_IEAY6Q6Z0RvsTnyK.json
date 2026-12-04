@@ -3,7 +3,7 @@
  "_key": "!actors!IEAY6Q6Z0RvsTnyK",
  "name": "Spaceborne Armoured Mech SAM-55",
  "type": "vehiculo",
- "img": "systems/walkure/assets/icons/mech.svg",
+ "img": "systems/walkure/assets/retratos/vehiculo-battle-mech.svg",
  "system": {
   "tipo": "andador",
   "subtipo": "",
@@ -178,7 +178,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "systems/walkure/assets/icons/mech.svg"
+   "src": "systems/walkure/assets/retratos/vehiculo-battle-mech.svg"
   },
   "disposition": 0,
   "displayBars": 20,

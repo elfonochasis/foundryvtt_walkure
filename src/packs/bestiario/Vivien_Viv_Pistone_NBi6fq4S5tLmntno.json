@@ -3,7 +3,7 @@
  "_key": "!actors!NBi6fq4S5tLmntno",
  "name": "Vivien «Viv» Pistone",
  "type": "pnj",
- "img": "systems/walkure/assets/icons/soldado.svg",
+ "img": "systems/walkure/assets/retratos/pnj-vivien-viv-pistone.svg",
  "system": {
   "nivelPoder": "normal",
   "epoca": "2075",
@@ -1527,7 +1527,7 @@
     "rd": 2,
     "rdLaser": 0,
     "ac": 0,
-    "estorbo": 2.0,
+    "estorbo": 2,
     "autonomia": "",
     "cobertura": "torso",
     "nt": "6",
@@ -1640,7 +1640,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "systems/walkure/assets/icons/soldado.svg"
+   "src": "systems/walkure/assets/retratos/pnj-vivien-viv-pistone.svg"
   },
   "disposition": 1,
   "displayBars": 20,

@@ -3,7 +3,7 @@
  "_key": "!actors!eUIjjdHK3sAZKGG8",
  "name": "Marine espacial",
  "type": "pnj",
- "img": "systems/walkure/assets/icons/soldado.svg",
+ "img": "systems/walkure/assets/retratos/pnj-marine-espacial.svg",
  "system": {
   "nivelPoder": "normal",
   "epoca": "2075",
@@ -1612,7 +1612,7 @@
     "rd": 4,
     "rdLaser": 0,
     "ac": 0,
-    "estorbo": 3.0,
+    "estorbo": 3,
     "autonomia": "150",
     "cobertura": "completo",
     "nt": "7",
@@ -1743,7 +1743,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "systems/walkure/assets/icons/soldado.svg"
+   "src": "systems/walkure/assets/retratos/pnj-marine-espacial.svg"
   },
   "disposition": -1,
   "displayBars": 20,

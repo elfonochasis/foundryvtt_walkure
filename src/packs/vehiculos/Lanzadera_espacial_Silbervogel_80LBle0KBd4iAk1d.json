@@ -3,7 +3,7 @@
  "_key": "!actors!80LBle0KBd4iAk1d",
  "name": "Lanzadera espacial Silbervogel",
  "type": "vehiculo",
- "img": "systems/walkure/assets/icons/nave.svg",
+ "img": "systems/walkure/assets/retratos/vehiculo-space-shuttle.svg",
  "system": {
   "tipo": "astronave",
   "subtipo": "",
@@ -57,7 +57,7 @@
   "width": 3,
   "height": 3,
   "texture": {
-   "src": "systems/walkure/assets/icons/nave.svg"
+   "src": "systems/walkure/assets/retratos/vehiculo-space-shuttle.svg"
   },
   "disposition": 0,
   "displayBars": 20,

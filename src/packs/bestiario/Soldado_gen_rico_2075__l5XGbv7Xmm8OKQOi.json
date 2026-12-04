@@ -3,7 +3,7 @@
  "_key": "!actors!l5XGbv7Xmm8OKQOi",
  "name": "Soldado genérico (2075)",
  "type": "pnj",
- "img": "systems/walkure/assets/icons/soldado.svg",
+ "img": "systems/walkure/assets/retratos/pnj-soldado-generico-2075.svg",
  "system": {
   "nivelPoder": "normal",
   "epoca": "2075",
@@ -1577,7 +1577,7 @@
     "rd": 3,
     "rdLaser": 0,
     "ac": -1,
-    "estorbo": 4.0,
+    "estorbo": 4,
     "autonomia": "",
     "cobertura": "torso",
     "nt": "6",
@@ -1708,7 +1708,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "systems/walkure/assets/icons/soldado.svg"
+   "src": "systems/walkure/assets/retratos/pnj-soldado-generico-2075.svg"
   },
   "disposition": -1,
   "displayBars": 20,

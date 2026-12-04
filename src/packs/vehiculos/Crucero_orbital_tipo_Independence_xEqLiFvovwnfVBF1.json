@@ -3,7 +3,7 @@
  "_key": "!actors!xEqLiFvovwnfVBF1",
  "name": "Crucero orbital tipo Independence",
  "type": "vehiculo",
- "img": "systems/walkure/assets/icons/nave.svg",
+ "img": "systems/walkure/assets/retratos/vehiculo-spaceship.svg",
  "system": {
   "tipo": "astronave",
   "subtipo": "",
@@ -358,7 +358,7 @@
   "width": 3,
   "height": 3,
   "texture": {
-   "src": "systems/walkure/assets/icons/nave.svg"
+   "src": "systems/walkure/assets/retratos/vehiculo-spaceship.svg"
   },
   "disposition": 0,
   "displayBars": 20,
