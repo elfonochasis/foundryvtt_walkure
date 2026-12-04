@@ -1,0 +1,31 @@
+{
+ "_id": "efBX7BZEJqQfv0G9",
+ "_key": "!items!efBX7BZEJqQfv0G9",
+ "name": "Reconocimiento del terreno",
+ "type": "maniobra",
+ "img": "systems/walkure/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Vistazo rápido con Atención: indica si algo no cuadra.</p>",
+  "referencia": "Manual básico de Walküre, pág. 226-240",
+  "tipo": "mov",
+  "ac": "1 ",
+  "clase": "",
+  "requisito": "",
+  "efecto": "Vistazo rápido con Atención: indica si algo no cuadra."
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "JQtHhqIYkmNkk72O",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

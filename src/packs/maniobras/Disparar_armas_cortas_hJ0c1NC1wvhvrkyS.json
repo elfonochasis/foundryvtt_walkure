@@ -1,0 +1,31 @@
+{
+ "_id": "hJ0c1NC1wvhvrkyS",
+ "_key": "!items!hJ0c1NC1wvhvrkyS",
+ "name": "Disparar armas cortas",
+ "type": "maniobra",
+ "img": "systems/walkure/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Armas cortas contra Esquivar; dificultad según la distancia y el alcance.</p>",
+  "referencia": "Manual básico de Walküre, pág. 226-240",
+  "tipo": "dist",
+  "ac": "3",
+  "clase": "ataque",
+  "requisito": "",
+  "efecto": "Armas cortas contra Esquivar; dificultad según la distancia y el alcance."
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "z0rGRJ6luHeJZ6lh",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

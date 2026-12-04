@@ -1,0 +1,1595 @@
+{
+ "_id": "aWBO6ROu5iMM12tf",
+ "_key": "!actors!aWBO6ROu5iMM12tf",
+ "name": "Terrorista",
+ "type": "pnj",
+ "img": "systems/walkure/assets/icons/soldado.svg",
+ "system": {
+  "nivelPoder": "normal",
+  "epoca": "2075",
+  "nacionalidad": "Cualquiera",
+  "rango": "",
+  "ocupacion": "Terrorista",
+  "edad": "",
+  "sexo": "",
+  "altura": "",
+  "peso": "",
+  "expediente": "PNJ-AWBO",
+  "secundario": true,
+  "pd": {
+   "recibidos": 100,
+   "experiencia": 0
+  },
+  "destino": {
+   "value": 0
+  },
+  "humanidad": {
+   "comprada": 0,
+   "perdida": 0
+  },
+  "estres": 0,
+  "heridas": {
+   "marcadas": 0
+  },
+  "fatiga": {
+   "marcadas": 0
+  },
+  "combate": {
+   "acGastadas": 0,
+   "ataques": 0,
+   "defensas": 0,
+   "apuntado": 0
+  },
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  },
+  "dinero": 0,
+  "biografia": "<p>PNJ construido con la plantilla <b>Terrorista</b> (82 PD) del manual básico.</p><p><b>Talentos de la plantilla:</b> Contactos.  5º Paso: Habilidades, Talentos, Dones y Limitaciones  see niveles en una habilidad, decimos que dicha habilidad está no entrenada, y todas las tiradas que se hagan con una habilidad no entrenada se realizará con un penalizador -4. Para entrenar una habilidad habrá que gastar 3 PD.  Este es un paso importante en el proceso de creación de nuestro personaje. Una vez se ha escogido la plantilla (o plantillas), es el momento de usar los puntos de desarrollo restantes para mejorar las habilidades del personaje, así como adquirir algún talento especial, e incluso, dependiendo de la partida, algún don que represente implantes tecnológicos o similares.  Las habilidades entrenadas son aquellas de las que disponemos a nivel 0. Todo personaje empieza con 10 habilidades entrenadas sin ningún coste para el personaje. Aparte de esto, al escoger la plantilla, todas aquellas habilidades que no teníamos entrenadas y que la plantilla proporciona se considerarán entrenadas también (el coste de la plantilla incluye los 3 PD de entrenarlas).  Las distintas habilidades, talentos y dones se encuentran descritos en detalle más adelante.  Un personaje no podrá adquirir talentos o dones que afecten a habilidades no entrenadas. Asimismo, será imposible aprovechar los bonos por usar tecnología que bonifique una tirada de habilidad tratándose de una habilidad no entrenada.  Asimismo, si faltaran puntos de desarrollo para diseñar el personaje que tenemos en mente, o si lo consideramos necesario para aportar carácter a nuestro aventurero, podremos escoger una limitación. Las limitaciones funcionan a la inversa que talentos y dones, pues proporcionan puntos de desarrollo adicionales, pero imponen limitaciones al personaje, como veremos llegado el caso. 0101101 11010 100101 11001 0011101 00110001011  Habilidades Las habilidades son una pieza primordial dentro del sistema de juego. Cuando un personaje no po-   Para entrenar una habilidad, aparte de las plantillas (que usan estos mismos costes), los personajes tendrán que gastar PD para adquirir la habilidad al nivel deseado. Aumentar una habilidad no entrenada a nivel 0 cuesta 3 PD. A partir de nivel 0, el coste en PD de subir de nivel es el doble del nivel al que se quiere subir, siendo el máximo nivel de habilidad 8. Así por ejemplo, pasar de nivel 2 a 3 costará 6 PD (3x2=6).</p><p>Personaje secundario: sin destino y con la pista de heridas simplificada (Rasguño 6, Herido 1, Fuera de combate 1). El DJ puede reducir a 7 la dificultad para impactarle (pág. 247).</p>",
+  "notas": ""
+ },
+ "items": [
+  {
+   "_id": "Bxjl94vZioARWWzl",
+   "_key": "!actors.items!aWBO6ROu5iMM12tf.Bxjl94vZioARWWzl",
+   "name": "Agilidad",
+   "type": "habilidad",
+   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "agilidad",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 1,
+    "entrenadaGratis": true,
+    "nivelGratis": 1,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "OVIO4YNx1tQkCRk5",
+   "_key": "!actors.items!aWBO6ROu5iMM12tf.OVIO4YNx1tQkCRk5",
+   "name": "Arcos",
+   "type": "habilidad",
+   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "arcos",
+    "especialidad": "",
+    "categoria": "combate",
+    "entrenada": false,
+    "nivel": 0,
+    "entrenadaGratis": false,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "86EcPwmRV51XAFCf",
+   "_key": "!actors.items!aWBO6ROu5iMM12tf.86EcPwmRV51XAFCf",
+   "name": "Armas Cortas",
+   "type": "habilidad",
+   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "armasCortas",
+    "especialidad": "",
+    "categoria": "combate",
+    "entrenada": true,
+    "nivel": 1,
+    "entrenadaGratis": true,
+    "nivelGratis": 1,
+    "usaNT": true,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "qpTpvHlRK6cvNdtC",
+   "_key": "!actors.items!aWBO6ROu5iMM12tf.qpTpvHlRK6cvNdtC",
+   "name": "Armas Largas",
+   "type": "habilidad",
+   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "armasLargas",
+    "especialidad": "",
+    "categoria": "combate",
+    "entrenada": false,
+    "nivel": 0,
+    "entrenadaGratis": false,
+    "nivelGratis": 0,
+    "usaNT": true,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "B6lx4movQDhwjGx0",
+   "_key": "!actors.items!aWBO6ROu5iMM12tf.B6lx4movQDhwjGx0",
+   "name": "Armas Arrojadizas",
+   "type": "habilidad",
+   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "armasArrojadizas",
+    "especialidad": "",
+    "categoria": "combate",
+    "entrenada": false,
+    "nivel": 0,
+    "entrenadaGratis": false,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "bKOjeoQEuce4CuSq",
+   "_key": "!actors.items!aWBO6ROu5iMM12tf.bKOjeoQEuce4CuSq",
+   "name": "Armas Cuerpo a Cuerpo",
+   "type": "habilidad",
+   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "armasCaC",
+    "especialidad": "",
+    "categoria": "combate",
+    "entrenada": false,
+    "nivel": 0,
+    "entrenadaGratis": false,
+    "nivelGratis": 0,
+    "usaNT": true,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "hvTWFa0qfOxOhmZf",
+   "_key": "!actors.items!aWBO6ROu5iMM12tf.hvTWFa0qfOxOhmZf",
+   "name": "Armas Montadas",
+   "type": "habilidad",
+   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "armasMontadas",
+    "especialidad": "",
+    "categoria": "combate",
+    "entrenada": false,
+    "nivel": 0,
+    "entrenadaGratis": false,
+    "nivelGratis": 0,
+    "usaNT": true,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "774TV9U4tqigWeGv",
+   "_key": "!actors.items!aWBO6ROu5iMM12tf.774TV9U4tqigWeGv",
+   "name": "Armas Pesadas",
+   "type": "habilidad",
+   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "armasPesadas",
+    "especialidad": "",
+    "categoria": "combate",
+    "entrenada": false,
+    "nivel": 0,
+    "entrenadaGratis": false,
+    "nivelGratis": 0,
+    "usaNT": true,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "ka4LrU8Fjs764ZPJ",
+   "_key": "!actors.items!aWBO6ROu5iMM12tf.ka4LrU8Fjs764ZPJ",
+   "name": "Atención",
+   "type": "habilidad",
+   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "atencion",
+    "especialidad": "",
+    "categoria": "percepcion",
+    "entrenada": true,
+    "nivel": 2,
+    "entrenadaGratis": true,
+    "nivelGratis": 2,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "AIPBe0WbIsyDGhIH",
+   "_key": "!actors.items!aWBO6ROu5iMM12tf.AIPBe0WbIsyDGhIH",
+   "name": "Averiguar Intenciones",
+   "type": "habilidad",
+   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "averiguarIntenciones",
+    "especialidad": "",
+    "categoria": "social",
+    "entrenada": true,
+    "nivel": 1,
+    "entrenadaGratis": true,
+    "nivelGratis": 1,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "ZuCIutnc8PUYXtcG",
+   "_key": "!actors.items!aWBO6ROu5iMM12tf.ZuCIutnc8PUYXtcG",
+   "name": "Computadora",
+   "type": "habilidad",
+   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "computadora",
+    "especialidad": "",
+    "categoria": "tecnica",
+    "entrenada": true,
+    "nivel": 0,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": true,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "mrZfzsjkeviJKzeF",
+   "_key": "!actors.items!aWBO6ROu5iMM12tf.mrZfzsjkeviJKzeF",
+   "name": "Comunicaciones",
+   "type": "habilidad",
+   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "comunicaciones",
+    "especialidad": "",
+    "categoria": "tecnica",
+    "entrenada": true,
+    "nivel": 0,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": true,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "jN8Gr8UWtL2UqLCq",
+   "_key": "!actors.items!aWBO6ROu5iMM12tf.jN8Gr8UWtL2UqLCq",
+   "name": "Delito",
+   "type": "habilidad",
+   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "delito",
+    "especialidad": "",
+    "categoria": "social",
+    "entrenada": true,
+    "nivel": 2,
+    "entrenadaGratis": true,
+    "nivelGratis": 2,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "knSHv8juQCK705fU",
+   "_key": "!actors.items!aWBO6ROu5iMM12tf.knSHv8juQCK705fU",
+   "name": "Demoliciones",
+   "type": "habilidad",
+   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "demoliciones",
+    "especialidad": "",
+    "categoria": "tecnica",
+    "entrenada": true,
+    "nivel": 1,
+    "entrenadaGratis": true,
+    "nivelGratis": 1,
+    "usaNT": true,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "JOZkC5iYmGWyzHQb",
+   "_key": "!actors.items!aWBO6ROu5iMM12tf.JOZkC5iYmGWyzHQb",
+   "name": "Disfraz",
+   "type": "habilidad",
+   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "disfraz",
+    "especialidad": "",
+    "categoria": "social",
+    "entrenada": false,
+    "nivel": 0,
+    "entrenadaGratis": false,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "oDWM99tkGUNQrS6l",
+   "_key": "!actors.items!aWBO6ROu5iMM12tf.oDWM99tkGUNQrS6l",
+   "name": "Electrónica",
+   "type": "habilidad",
+   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "electronica",
+    "especialidad": "",
+    "categoria": "tecnica",
+    "entrenada": true,
+    "nivel": 0,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": true,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "SGzpw3ozyA8IfPUu",
+   "_key": "!actors.items!aWBO6ROu5iMM12tf.SGzpw3ozyA8IfPUu",
+   "name": "Engañar",
+   "type": "habilidad",
+   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "enganar",
+    "especialidad": "",
+    "categoria": "social",
+    "entrenada": true,
+    "nivel": 2,
+    "entrenadaGratis": true,
+    "nivelGratis": 2,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "byl4hPvII6DQdV1D",
+   "_key": "!actors.items!aWBO6ROu5iMM12tf.byl4hPvII6DQdV1D",
+   "name": "Escalar",
+   "type": "habilidad",
+   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "escalar",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": false,
+    "nivel": 0,
+    "entrenadaGratis": false,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "BwOxLcvbjF2tIn4K",
+   "_key": "!actors.items!aWBO6ROu5iMM12tf.BwOxLcvbjF2tIn4K",
+   "name": "Esquivar",
+   "type": "habilidad",
+   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "esquivar",
+    "especialidad": "",
+    "categoria": "combate",
+    "entrenada": true,
+    "nivel": 1,
+    "entrenadaGratis": true,
+    "nivelGratis": 1,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "GDyvrFhIwFuIMG2R",
+   "_key": "!actors.items!aWBO6ROu5iMM12tf.GDyvrFhIwFuIMG2R",
+   "name": "Etiqueta",
+   "type": "habilidad",
+   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "etiqueta",
+    "especialidad": "",
+    "categoria": "social",
+    "entrenada": true,
+    "nivel": 1,
+    "entrenadaGratis": true,
+    "nivelGratis": 1,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "Ewhz6mQKLPIerNP1",
+   "_key": "!actors.items!aWBO6ROu5iMM12tf.Ewhz6mQKLPIerNP1",
+   "name": "Instrucción",
+   "type": "habilidad",
+   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "instruccion",
+    "especialidad": "",
+    "categoria": "social",
+    "entrenada": false,
+    "nivel": 0,
+    "entrenadaGratis": false,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "M08rFymfg3LtsT37",
+   "_key": "!actors.items!aWBO6ROu5iMM12tf.M08rFymfg3LtsT37",
+   "name": "Intimidar",
+   "type": "habilidad",
+   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "intimidar",
+    "especialidad": "",
+    "categoria": "social",
+    "entrenada": false,
+    "nivel": 0,
+    "entrenadaGratis": false,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "rNuejWfKy5YTrtdu",
+   "_key": "!actors.items!aWBO6ROu5iMM12tf.rNuejWfKy5YTrtdu",
+   "name": "Liderazgo",
+   "type": "habilidad",
+   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "liderazgo",
+    "especialidad": "",
+    "categoria": "social",
+    "entrenada": false,
+    "nivel": 0,
+    "entrenadaGratis": false,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "tAg3mEHZ9esErkM6",
+   "_key": "!actors.items!aWBO6ROu5iMM12tf.tAg3mEHZ9esErkM6",
+   "name": "Mecánica",
+   "type": "habilidad",
+   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "mecanica",
+    "especialidad": "",
+    "categoria": "tecnica",
+    "entrenada": true,
+    "nivel": 0,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": true,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "SOw4QXzLHzRL1S2o",
+   "_key": "!actors.items!aWBO6ROu5iMM12tf.SOw4QXzLHzRL1S2o",
+   "name": "Nadar",
+   "type": "habilidad",
+   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "nadar",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": false,
+    "nivel": 0,
+    "entrenadaGratis": false,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "Oq93yn3wGqVr9EJ3",
+   "_key": "!actors.items!aWBO6ROu5iMM12tf.Oq93yn3wGqVr9EJ3",
+   "name": "Navegación",
+   "type": "habilidad",
+   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "navegacion",
+    "especialidad": "",
+    "categoria": "tecnica",
+    "entrenada": false,
+    "nivel": 0,
+    "entrenadaGratis": false,
+    "nivelGratis": 0,
+    "usaNT": true,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "jHCgxhenm2gsUYnA",
+   "_key": "!actors.items!aWBO6ROu5iMM12tf.jHCgxhenm2gsUYnA",
+   "name": "Observador",
+   "type": "habilidad",
+   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "observador",
+    "especialidad": "",
+    "categoria": "combate",
+    "entrenada": false,
+    "nivel": 0,
+    "entrenadaGratis": false,
+    "nivelGratis": 0,
+    "usaNT": true,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "qMf8aRvgGkPwQQK0",
+   "_key": "!actors.items!aWBO6ROu5iMM12tf.qMf8aRvgGkPwQQK0",
+   "name": "Pelea",
+   "type": "habilidad",
+   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "pelea",
+    "especialidad": "",
+    "categoria": "combate",
+    "entrenada": true,
+    "nivel": 1,
+    "entrenadaGratis": true,
+    "nivelGratis": 1,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "mjV6HgdK9E2U6vH1",
+   "_key": "!actors.items!aWBO6ROu5iMM12tf.mjV6HgdK9E2U6vH1",
+   "name": "Persuadir",
+   "type": "habilidad",
+   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "persuadir",
+    "especialidad": "",
+    "categoria": "social",
+    "entrenada": true,
+    "nivel": 1,
+    "entrenadaGratis": true,
+    "nivelGratis": 1,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "IVvAqQlez1KdyPpP",
+   "_key": "!actors.items!aWBO6ROu5iMM12tf.IVvAqQlez1KdyPpP",
+   "name": "Primeros Auxilios",
+   "type": "habilidad",
+   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "primerosAuxilios",
+    "especialidad": "",
+    "categoria": "tecnica",
+    "entrenada": false,
+    "nivel": 0,
+    "entrenadaGratis": false,
+    "nivelGratis": 0,
+    "usaNT": true,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "VNWo5LRtPd2tAEtK",
+   "_key": "!actors.items!aWBO6ROu5iMM12tf.VNWo5LRtPd2tAEtK",
+   "name": "Sensores",
+   "type": "habilidad",
+   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "sensores",
+    "especialidad": "",
+    "categoria": "tecnica",
+    "entrenada": false,
+    "nivel": 0,
+    "entrenadaGratis": false,
+    "nivelGratis": 0,
+    "usaNT": true,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "bp62JG5MqholgfTN",
+   "_key": "!actors.items!aWBO6ROu5iMM12tf.bp62JG5MqholgfTN",
+   "name": "Sigilo",
+   "type": "habilidad",
+   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "sigilo",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 1,
+    "entrenadaGratis": true,
+    "nivelGratis": 1,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "qjdSRyvpI5VmwDpl",
+   "_key": "!actors.items!aWBO6ROu5iMM12tf.qjdSRyvpI5VmwDpl",
+   "name": "Supervivencia",
+   "type": "habilidad",
+   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "supervivencia",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 1,
+    "entrenadaGratis": true,
+    "nivelGratis": 1,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "6Hxm8ws0WjnB76Ak",
+   "_key": "!actors.items!aWBO6ROu5iMM12tf.6Hxm8ws0WjnB76Ak",
+   "name": "Vigor",
+   "type": "habilidad",
+   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "vigor",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 1,
+    "entrenadaGratis": true,
+    "nivelGratis": 1,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "xIPmr1dw76BMR7lR",
+   "_key": "!actors.items!aWBO6ROu5iMM12tf.xIPmr1dw76BMR7lR",
+   "name": "Voluntad",
+   "type": "habilidad",
+   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "voluntad",
+    "especialidad": "",
+    "categoria": "mental",
+    "entrenada": true,
+    "nivel": 1,
+    "entrenadaGratis": true,
+    "nivelGratis": 1,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "Zh638ph8Mge6c4WF",
+   "_key": "!actors.items!aWBO6ROu5iMM12tf.Zh638ph8Mge6c4WF",
+   "name": "Conducir Vehículos (Ligeros)",
+   "type": "habilidad",
+   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "conducir",
+    "especialidad": "Ligeros",
+    "categoria": "vehiculos",
+    "entrenada": true,
+    "nivel": 1,
+    "entrenadaGratis": true,
+    "nivelGratis": 1,
+    "usaNT": true,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "SzPdU13BQtzkQba9",
+   "_key": "!actors.items!aWBO6ROu5iMM12tf.SzPdU13BQtzkQba9",
+   "name": "Lenguaje (Inglés, materna)",
+   "type": "habilidad",
+   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "lenguaje",
+    "especialidad": "Inglés",
+    "categoria": "conocimiento",
+    "entrenada": true,
+    "nivel": 2,
+    "entrenadaGratis": true,
+    "nivelGratis": 2,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "K1OoBmrvJoi63CNv",
+   "_key": "!actors.items!aWBO6ROu5iMM12tf.K1OoBmrvJoi63CNv",
+   "name": "AK 47/104, 7,62 x 39 mm",
+   "type": "arma",
+   "img": "systems/walkure/assets/icons/fusil.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "Manual básico de Walküre, pág. 261-321",
+    "categoria": "larga",
+    "habilidad": "",
+    "dano": "4",
+    "alcance": "3/500/1.000",
+    "cdf": "10A, 3R",
+    "cargador": "30",
+    "municion": {
+     "value": 30,
+     "max": 30
+    },
+    "energia": "",
+    "area": 0,
+    "vigorMin": 0,
+    "penalizadorAC": 0,
+    "costeAC": 0,
+    "estorbo": 2.3,
+    "nacionalidad": "Unión Soviética",
+    "nt": "6",
+    "coste": "450",
+    "notas": "",
+    "danoFatiga": false,
+    "dosManos": false,
+    "montada": false,
+    "equipada": true,
+    "mods": {
+     "ac": 0,
+     "ini": 0,
+     "mov": 0,
+     "rd": 0,
+     "rdFatiga": 0,
+     "dano": 0,
+     "danoPelea": 0,
+     "escala": 0
+    }
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "zB1Xc4VXHNWjk2Qm",
+   "_key": "!actors.items!aWBO6ROu5iMM12tf.zB1Xc4VXHNWjk2Qm",
+   "name": "Tokarev Стриж (Strizh)",
+   "type": "arma",
+   "img": "systems/walkure/assets/icons/arma.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "Manual básico de Walküre, pág. 261-321",
+    "categoria": "corta",
+    "habilidad": "",
+    "dano": "3",
+    "alcance": "2/160/800",
+    "cdf": "3S, DT",
+    "cargador": "15",
+    "municion": {
+     "value": 15,
+     "max": 15
+    },
+    "energia": "",
+    "area": 0,
+    "vigorMin": 0,
+    "penalizadorAC": 0,
+    "costeAC": 0,
+    "estorbo": 1.0,
+    "nacionalidad": "nión Soviética",
+    "nt": "6",
+    "coste": "45",
+    "notas": "",
+    "danoFatiga": false,
+    "dosManos": false,
+    "montada": false,
+    "equipada": true,
+    "mods": {
+     "ac": 0,
+     "ini": 0,
+     "mov": 0,
+     "rd": 0,
+     "rdFatiga": 0,
+     "dano": 0,
+     "danoPelea": 0,
+     "escala": 0
+    }
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "HSbvejf5yjMnOCQc",
+   "_key": "!actors.items!aWBO6ROu5iMM12tf.HSbvejf5yjMnOCQc",
+   "name": "AMC M67",
+   "type": "arma",
+   "img": "systems/walkure/assets/icons/granada.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "Manual básico de Walküre, pág. 261-321",
+    "categoria": "arrojadiza",
+    "habilidad": "",
+    "dano": "5",
+    "alcance": "2/x1/x3",
+    "cdf": "1",
+    "cargador": "",
+    "municion": {
+     "value": 0,
+     "max": 0
+    },
+    "energia": "",
+    "area": 2,
+    "vigorMin": 0,
+    "penalizadorAC": 0,
+    "costeAC": 0,
+    "estorbo": 0.6,
+    "nacionalidad": "Reino Unido, EE.UU.",
+    "nt": "6",
+    "coste": "30",
+    "notas": "",
+    "danoFatiga": false,
+    "dosManos": false,
+    "montada": false,
+    "equipada": true,
+    "mods": {
+     "ac": 0,
+     "ini": 0,
+     "mov": 0,
+     "rd": 0,
+     "rdFatiga": 0,
+     "dano": 0,
+     "danoPelea": 0,
+     "escala": 0
+    }
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "xhluc5R9BRuAFvre",
+   "_key": "!actors.items!aWBO6ROu5iMM12tf.xhluc5R9BRuAFvre",
+   "name": "Patriota Fanático",
+   "type": "aspecto",
+   "img": "systems/walkure/assets/icons/aspecto.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "aplicacion": "",
+    "invocacion": ""
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  }
+ ],
+ "effects": [],
+ "folder": "uvnz152shnR9HMdd",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Terrorista",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/walkure/assets/icons/soldado.svg"
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pv"
+  },
+  "bar2": {
+   "attribute": "pf"
+  }
+ }
+}

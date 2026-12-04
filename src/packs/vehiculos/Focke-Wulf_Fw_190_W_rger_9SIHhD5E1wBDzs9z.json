@@ -1,0 +1,192 @@
+{
+ "_id": "9SIHhD5E1wBDzs9z",
+ "_key": "!actors!9SIHhD5E1wBDzs9z",
+ "name": "Focke-Wulf Fw 190 Würger",
+ "type": "vehiculo",
+ "img": "systems/walkure/assets/icons/avion.svg",
+ "system": {
+  "tipo": "aeronave",
+  "subtipo": "",
+  "nt": 6,
+  "nacionalidad": "Tercer Reich",
+  "autonomia": "800 km",
+  "carga": "100",
+  "coste": "84.500",
+  "blindaje": 1,
+  "maniobrabilidad": 3,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 100,
+  "velMax": 400,
+  "mov": 0,
+  "tripulantes": "1",
+  "pasajeros": "0",
+  "escala": 7,
+  "modDano": 7,
+  "rd": 7,
+  "multAlcance": "x2",
+  "modDificultad": -3,
+  "sistemas": "Piloto/Artillero",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Puede llevar hasta Estorbo 20 en bombas (que restan Estorbo a la Carga). Lleva una Radio Militar.</p>",
+  "descripcion": "<p>Ficha técnica del manual básico de Walküre, pág. 366.</p>"
+ },
+ "items": [
+  {
+   "_id": "SCuk521c4TQQXGvI",
+   "_key": "!actors.items!9SIHhD5E1wBDzs9z.SCuk521c4TQQXGvI",
+   "name": "Motorkanone151, 20 x 82 mm",
+   "type": "arma",
+   "img": "systems/walkure/assets/icons/arma.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "Manual básico de Walküre, pág. 366",
+    "categoria": "montada",
+    "habilidad": "",
+    "dano": "12",
+    "alcance": "100/2km/6km",
+    "cdf": "3S , 3R",
+    "cargador": "",
+    "municion": {
+     "value": 0,
+     "max": 0
+    },
+    "energia": "",
+    "area": 1,
+    "vigorMin": 0,
+    "penalizadorAC": 0,
+    "costeAC": 0,
+    "estorbo": 0,
+    "nacionalidad": "",
+    "nt": "6",
+    "coste": "",
+    "notas": "",
+    "danoFatiga": false,
+    "dosManos": false,
+    "montada": true,
+    "equipada": true,
+    "mods": {
+     "ac": 0,
+     "ini": 0,
+     "mov": 0,
+     "rd": 0,
+     "rdFatiga": 0,
+     "dano": 0,
+     "danoPelea": 0,
+     "escala": 0
+    }
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "dRCRY0adcKxZth2i",
+   "_key": "!actors.items!9SIHhD5E1wBDzs9z.dRCRY0adcKxZth2i",
+   "name": "MG131 (x2), 13mm",
+   "type": "arma",
+   "img": "systems/walkure/assets/icons/ametralladora.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "Manual básico de Walküre, pág. 366",
+    "categoria": "pesada",
+    "habilidad": "",
+    "dano": "5",
+    "alcance": "3/250/1.000",
+    "cdf": "20A",
+    "cargador": "",
+    "municion": {
+     "value": 0,
+     "max": 0
+    },
+    "energia": "",
+    "area": 0,
+    "vigorMin": 0,
+    "penalizadorAC": 0,
+    "costeAC": 0,
+    "estorbo": 0,
+    "nacionalidad": "",
+    "nt": "6",
+    "coste": "",
+    "notas": "",
+    "danoFatiga": false,
+    "dosManos": false,
+    "montada": true,
+    "equipada": true,
+    "mods": {
+     "ac": 0,
+     "ini": 0,
+     "mov": 0,
+     "rd": 0,
+     "rdFatiga": 0,
+     "dano": 0,
+     "danoPelea": 0,
+     "escala": 0
+    }
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  }
+ ],
+ "effects": [],
+ "folder": "8RB4toFQG1PQ4CLY",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Focke-Wulf Fw 190 Würger",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "systems/walkure/assets/icons/avion.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

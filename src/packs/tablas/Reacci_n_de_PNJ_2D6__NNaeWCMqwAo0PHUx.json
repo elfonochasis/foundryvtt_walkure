@@ -1,0 +1,194 @@
+{
+ "_id": "NNaeWCMqwAo0PHUx",
+ "_key": "!tables!NNaeWCMqwAo0PHUx",
+ "name": "Reacción de PNJ (2D6)",
+ "img": "systems/walkure/assets/icons/tabla.svg",
+ "description": "Pág. 213. Aplica +1/−1 por rasgos, sobornos o circunstancias.",
+ "results": [
+  {
+   "_id": "ebFGiMLkYQ9gG2RK",
+   "_key": "!tables.results!NNaeWCMqwAo0PHUx.ebFGiMLkYQ9gG2RK",
+   "type": "text",
+   "name": "Claramente hostil",
+   "description": "Claramente hostil",
+   "text": "Claramente hostil",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "EBwoGwge4wW19oxv",
+   "_key": "!tables.results!NNaeWCMqwAo0PHUx.EBwoGwge4wW19oxv",
+   "type": "text",
+   "name": "Posiblemente hostil",
+   "description": "Posiblemente hostil",
+   "text": "Posiblemente hostil",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    3,
+    3
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "zJbwyee4v2WUkznK",
+   "_key": "!tables.results!NNaeWCMqwAo0PHUx.zJbwyee4v2WUkznK",
+   "type": "text",
+   "name": "Indiferente, no ayudará",
+   "description": "Indiferente, no ayudará",
+   "text": "Indiferente, no ayudará",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    4,
+    5
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "Kj0SNBZLs9nNTUON",
+   "_key": "!tables.results!NNaeWCMqwAo0PHUx.Kj0SNBZLs9nNTUON",
+   "type": "text",
+   "name": "Neutral: ayudará si no le cuesta nada",
+   "description": "Neutral: ayudará si no le cuesta nada",
+   "text": "Neutral: ayudará si no le cuesta nada",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    6,
+    8
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "66g1us41KljoETib",
+   "_key": "!tables.results!NNaeWCMqwAo0PHUx.66g1us41KljoETib",
+   "type": "text",
+   "name": "Sociable: ayudará si puede",
+   "description": "Sociable: ayudará si puede",
+   "text": "Sociable: ayudará si puede",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    9,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "7iV6NOWF65DTVpKh",
+   "_key": "!tables.results!NNaeWCMqwAo0PHUx.7iV6NOWF65DTVpKh",
+   "type": "text",
+   "name": "Amistoso: ayudará siempre que no sea peligroso",
+   "description": "Amistoso: ayudará siempre que no sea peligroso",
+   "text": "Amistoso: ayudará siempre que no sea peligroso",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "0R5myN0cvpDNZses",
+   "_key": "!tables.results!NNaeWCMqwAo0PHUx.0R5myN0cvpDNZses",
+   "type": "text",
+   "name": "Devoto: ayudará aunque le resulte peligroso",
+   "description": "Devoto: ayudará aunque le resulte peligroso",
+   "text": "Devoto: ayudará aunque le resulte peligroso",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  }
+ ],
+ "formula": "2d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

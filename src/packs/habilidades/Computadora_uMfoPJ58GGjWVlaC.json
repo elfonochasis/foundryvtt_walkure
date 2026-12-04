@@ -1,0 +1,35 @@
+{
+ "_id": "uMfoPJ58GGjWVlaC",
+ "_key": "!items!uMfoPJ58GGjWVlaC",
+ "name": "Computadora",
+ "type": "habilidad",
+ "img": "systems/walkure/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Uso de ordenadores y redes, búsqueda de información y burla de sistemas de seguridad. Si la tirada queda en la mitad o menos de la dificultad, la intrusión se detecta.</p><p><b>Dificultades orientativas:</b> Dif. 17+: información altamente secreta.</p>",
+  "referencia": "Manual básico de Walküre, pág. 160",
+  "clave": "computadora",
+  "especialidad": "",
+  "categoria": "tecnica",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": true,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "HWzbADKozJFtl2fh",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

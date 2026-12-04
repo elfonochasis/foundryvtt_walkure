@@ -1,0 +1,60 @@
+{
+ "_id": "UjbQYH7ShWYV9Pr7",
+ "_key": "!items!UjbQYH7ShWYV9Pr7",
+ "name": "Quiang Lazer 2",
+ "type": "arma",
+ "img": "systems/walkure/assets/icons/arma.svg",
+ "system": {
+  "descripcion": "",
+  "referencia": "Manual básico de Walküre, pág. 261-321",
+  "categoria": "corta",
+  "habilidad": "",
+  "dano": "5",
+  "alcance": "2/300/900",
+  "cdf": "10A, 3R",
+  "cargador": "-",
+  "municion": {
+   "value": 0,
+   "max": 0
+  },
+  "energia": "Normal / 30 disparos",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 1.5,
+  "nacionalidad": "China, Unión Soviética",
+  "nt": "8",
+  "coste": "3.600",
+  "notas": "Proporciona un -2 cuando se intenta esconder.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "MSzsWpURn82Hd1Op",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

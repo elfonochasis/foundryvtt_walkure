@@ -1,0 +1,60 @@
+{
+ "_id": "8DWhROI2klk0hhHC",
+ "_key": "!items!8DWhROI2klk0hhHC",
+ "name": "Snay-3, 6mmBK",
+ "type": "arma",
+ "img": "systems/walkure/assets/icons/fusil.svg",
+ "system": {
+  "descripcion": "",
+  "referencia": "Manual básico de Walküre, pág. 261-321",
+  "categoria": "larga",
+  "habilidad": "",
+  "dano": "5",
+  "alcance": "5/900/2.800",
+  "cdf": "3S",
+  "cargador": "21",
+  "municion": {
+   "value": 21,
+   "max": 21
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 1.7,
+  "nacionalidad": "Unión Soviética",
+  "nt": "7",
+  "coste": "2.800",
+  "notas": "Utiliza munición sin casquillo. Si se realiza una maniobra de Apuntar con el se obtiene un +2 en lugar de un +1.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Q5HbxjCUfiwcOT56",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

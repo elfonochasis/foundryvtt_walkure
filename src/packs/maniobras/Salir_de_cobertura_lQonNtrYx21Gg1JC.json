@@ -1,0 +1,31 @@
+{
+ "_id": "lQonNtrYx21Gg1JC",
+ "_key": "!items!lQonNtrYx21Gg1JC",
+ "name": "Salir de cobertura",
+ "type": "maniobra",
+ "img": "systems/walkure/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Asomarse o salir de la cobertura.</p>",
+  "referencia": "Manual básico de Walküre, pág. 226-240",
+  "tipo": "mov",
+  "ac": "1 ",
+  "clase": "",
+  "requisito": "",
+  "efecto": "Asomarse o salir de la cobertura."
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "JQtHhqIYkmNkk72O",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

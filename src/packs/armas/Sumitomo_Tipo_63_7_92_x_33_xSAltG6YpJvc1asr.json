@@ -1,0 +1,60 @@
+{
+ "_id": "xSAltG6YpJvc1asr",
+ "_key": "!items!xSAltG6YpJvc1asr",
+ "name": "Sumitomo Tipo 63 7,92 x 33",
+ "type": "arma",
+ "img": "systems/walkure/assets/icons/ametralladora.svg",
+ "system": {
+  "descripcion": "",
+  "referencia": "Manual básico de Walküre, pág. 261-321",
+  "categoria": "pesada",
+  "habilidad": "",
+  "dano": "5",
+  "alcance": "5/200/1.000",
+  "cdf": "15A, 3R",
+  "cargador": "30",
+  "municion": {
+   "value": 30,
+   "max": 30
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 3.8,
+  "nacionalidad": "Japón",
+  "nt": "6",
+  "coste": "4.000",
+  "notas": "",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "55OQInz55pxd3tUM",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

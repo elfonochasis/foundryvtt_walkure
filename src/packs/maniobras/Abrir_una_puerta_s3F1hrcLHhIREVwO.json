@@ -1,0 +1,31 @@
+{
+ "_id": "s3F1hrcLHhIREVwO",
+ "_key": "!items!s3F1hrcLHhIREVwO",
+ "name": "Abrir una puerta",
+ "type": "maniobra",
+ "img": "systems/walkure/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Abrir o cerrar una puerta.</p>",
+  "referencia": "Manual básico de Walküre, pág. 226-240",
+  "tipo": "varias",
+  "ac": "2 ",
+  "clase": "",
+  "requisito": "",
+  "efecto": "Abrir o cerrar una puerta."
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "aqissnZ8WyD26qPU",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

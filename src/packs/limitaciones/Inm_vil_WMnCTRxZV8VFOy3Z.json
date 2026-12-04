@@ -1,0 +1,41 @@
+{
+ "_id": "WMnCTRxZV8VFOy3Z",
+ "_key": "!items!WMnCTRxZV8VFOy3Z",
+ "name": "Inmóvil",
+ "type": "limitacion",
+ "img": "systems/walkure/assets/icons/limitacion.svg",
+ "system": {
+  "descripcion": "<p>MOV 0: no puede desplazarse por sí mismo.</p><p>Las limitaciones son defectos físicos o sociales; los rasgos de carácter se reflejan con aspectos, que no dan PD.</p>",
+  "referencia": "Manual básico de Walküre, pág. 203-211",
+  "pd": 10,
+  "nivel": 1,
+  "nivelMax": 1,
+  "efecto": "MOV 0: no puede desplazarse por sí mismo.",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

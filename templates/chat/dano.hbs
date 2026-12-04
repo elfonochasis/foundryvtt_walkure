@@ -1,0 +1,15 @@
+<div class="walkure-card dano">
+  <header class="wk-card-head">
+    <img src="{{actor.img}}" alt="">
+    <div><span class="wk-card-tipo">Parte de bajas</span><h3>{{actor.name}}</h3></div>
+  </header>
+  <table class="wk-desglose">
+    <tr><td>Daño recibido</td><td>{{dano}}</td></tr>
+    <tr><td>Resistencia al daño</td><td>−{{rd}}</td></tr>
+    <tr><td><b>{{tipo}} marcadas</b></td><td><b>{{total}}</b></td></tr>
+  </table>
+  <div class="wk-sello wk-sello-res {{#if total}}fallo{{else}}exito{{/if}}">{{estado}}</div>
+  {{#if fatigaTxt}}<p class="wk-card-nota">Fatiga: {{fatigaTxt}}</p>{{/if}}
+  {{#if nota}}<p class="wk-card-nota rojo">{{nota}}</p>{{/if}}
+  {{#if pen}}<p class="wk-card-nota">Penalizador a todas las acciones: {{pen}}</p>{{/if}}
+</div>

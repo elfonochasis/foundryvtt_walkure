@@ -1,0 +1,71 @@
+{
+ "_id": "MpiPMqRBvZAqeV6B",
+ "_key": "!actors!MpiPMqRBvZAqeV6B",
+ "name": "Douglas C-47 Skytrain",
+ "type": "vehiculo",
+ "img": "systems/walkure/assets/icons/avion.svg",
+ "system": {
+  "tipo": "aeronave",
+  "subtipo": "",
+  "nt": 6,
+  "nacionalidad": "EE.UU y Reino Unido",
+  "autonomia": "1.440 km",
+  "carga": "800",
+  "coste": "266.000",
+  "blindaje": 2,
+  "maniobrabilidad": 2,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 90,
+  "velMax": 360,
+  "mov": 0,
+  "tripulantes": "4",
+  "pasajeros": "28",
+  "escala": 9,
+  "modDano": 9,
+  "rd": 9,
+  "multAlcance": "x2",
+  "modDificultad": -4,
+  "sistemas": "Piloto (x2), Navegador y Operador de Radio",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "",
+  "descripcion": "<p>Ficha técnica del manual básico de Walküre, pág. 366.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "8RB4toFQG1PQ4CLY",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Douglas C-47 Skytrain",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "systems/walkure/assets/icons/avion.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

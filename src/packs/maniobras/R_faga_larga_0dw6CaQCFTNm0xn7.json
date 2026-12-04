@@ -1,0 +1,31 @@
+{
+ "_id": "0dw6CaQCFTNm0xn7",
+ "_key": "!items!0dw6CaQCFTNm0xn7",
+ "name": "Ráfaga larga",
+ "type": "maniobra",
+ "img": "systems/walkure/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>A16-A20 (vaciar el cargador): +1 al ataque, +3 al daño.</p>",
+  "referencia": "Manual básico de Walküre, pág. 226-240",
+  "tipo": "dist",
+  "ac": "AC+2",
+  "clase": "ataque",
+  "requisito": "",
+  "efecto": "A16-A20 (vaciar el cargador): +1 al ataque, +3 al daño."
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "z0rGRJ6luHeJZ6lh",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

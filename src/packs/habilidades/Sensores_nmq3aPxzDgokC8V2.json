@@ -1,0 +1,35 @@
+{
+ "_id": "nmq3aPxzDgokC8V2",
+ "_key": "!items!nmq3aPxzDgokC8V2",
+ "name": "Sensores",
+ "type": "habilidad",
+ "img": "systems/walkure/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Manejo de radares, sonares y sistemas de detección; adquirir blancos con vehículos.</p>",
+  "referencia": "Manual básico de Walküre, pág. 164",
+  "clave": "sensores",
+  "especialidad": "",
+  "categoria": "tecnica",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": true,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "HWzbADKozJFtl2fh",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

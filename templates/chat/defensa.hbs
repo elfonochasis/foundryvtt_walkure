@@ -1,0 +1,22 @@
+<div class="walkure-card defensa">
+  <header class="wk-card-head">
+    <img src="{{defensor.img}}" alt="">
+    <div><span class="wk-card-tipo">Parte de combate · defensa</span><h3>{{conf.label}}</h3><span class="wk-card-sub">{{defensor.name}} contra {{f.arma}} ({{f.total}})</span></div>
+  </header>
+  <div class="wk-card-dados">{{#each dados as |d|}}<span class="wk-dado d{{d}}">{{d}}</span>{{/each}}</div>
+  <div class="wk-card-total"><span class="wk-total">{{total}}</span><span class="wk-vs">ataque {{f.total}}</span></div>
+  <div class="wk-sello wk-sello-res {{#if impacta}}fallo{{else}}exito{{/if}}">{{#if impacta}}IMPACTO{{else}}EVITADO{{/if}}</div>
+  <p class="wk-card-nota">{{motivo}}</p>
+  {{#if bloqueo}}<p class="wk-card-nota">El atacante sufre −2 en su próxima tirada.</p>{{/if}}
+  {{#if impacta}}
+  <table class="wk-desglose">
+    <tr><td>Grado de éxito del ataque</td><td>{{grado}}</td></tr>
+    <tr><td>Daño base</td><td>{{f.danoBase}}</td></tr>
+    <tr><td><b>Daño antes de RD</b></td><td><b>{{dano}}</b>{{#if f.fatiga}} (fatiga){{/if}}</td></tr>
+  </table>
+  <div class="wk-card-botones">
+    <button type="button" data-wk-action="aplicar"><i class="fa-solid fa-droplet"></i> Aplicar daño</button>
+    <button type="button" data-wk-action="ignorarDano"><i class="fa-solid fa-clover"></i> Ignorar daño (2 Destino)</button>
+  </div>
+  {{/if}}
+</div>

@@ -1,0 +1,192 @@
+{
+ "_id": "JufxXEVOoFSRQSPz",
+ "_key": "!actors!JufxXEVOoFSRQSPz",
+ "name": "Zero (Mitsubishi A6M)",
+ "type": "vehiculo",
+ "img": "systems/walkure/assets/icons/avion.svg",
+ "system": {
+  "tipo": "aeronave",
+  "subtipo": "",
+  "nt": 6,
+  "nacionalidad": "Japón",
+  "autonomia": "1.260 km",
+  "carga": "120",
+  "coste": "104.000",
+  "blindaje": 2,
+  "maniobrabilidad": 2,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 105,
+  "velMax": 420,
+  "mov": 0,
+  "tripulantes": "1",
+  "pasajeros": "0",
+  "escala": 7,
+  "modDano": 7,
+  "rd": 7,
+  "multAlcance": "x2",
+  "modDificultad": -3,
+  "sistemas": "Piloto/Artillero",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Puede llevar hasta Estorbo 100 en bombas (que restan Estorbo a la Carga). Lleva una Radio Militar.</p>",
+  "descripcion": "<p>Ficha técnica del manual básico de Walküre, pág. 369.</p>"
+ },
+ "items": [
+  {
+   "_id": "6E9dwhlGVFbXhIDP",
+   "_key": "!actors.items!JufxXEVOoFSRQSPz.6E9dwhlGVFbXhIDP",
+   "name": "Tipo 99-1, 20x72mm",
+   "type": "arma",
+   "img": "systems/walkure/assets/icons/arma.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "Manual básico de Walküre, pág. 369",
+    "categoria": "montada",
+    "habilidad": "",
+    "dano": "12",
+    "alcance": "100/2km/6km",
+    "cdf": "3S , 3R",
+    "cargador": "",
+    "municion": {
+     "value": 0,
+     "max": 0
+    },
+    "energia": "",
+    "area": 1,
+    "vigorMin": 0,
+    "penalizadorAC": 0,
+    "costeAC": 0,
+    "estorbo": 0,
+    "nacionalidad": "",
+    "nt": "6",
+    "coste": "",
+    "notas": "",
+    "danoFatiga": false,
+    "dosManos": false,
+    "montada": true,
+    "equipada": true,
+    "mods": {
+     "ac": 0,
+     "ini": 0,
+     "mov": 0,
+     "rd": 0,
+     "rdFatiga": 0,
+     "dano": 0,
+     "danoPelea": 0,
+     "escala": 0
+    }
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "oG9VIva04KkHejSB",
+   "_key": "!actors.items!JufxXEVOoFSRQSPz.oG9VIva04KkHejSB",
+   "name": "Tipo 97 (x2), 7,92 x 33",
+   "type": "arma",
+   "img": "systems/walkure/assets/icons/ametralladora.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "Manual básico de Walküre, pág. 369",
+    "categoria": "pesada",
+    "habilidad": "",
+    "dano": "5",
+    "alcance": "5/800/1.800",
+    "cdf": "20A",
+    "cargador": "",
+    "municion": {
+     "value": 0,
+     "max": 0
+    },
+    "energia": "",
+    "area": 0,
+    "vigorMin": 0,
+    "penalizadorAC": 0,
+    "costeAC": 0,
+    "estorbo": 0,
+    "nacionalidad": "",
+    "nt": "6",
+    "coste": "",
+    "notas": "",
+    "danoFatiga": false,
+    "dosManos": false,
+    "montada": true,
+    "equipada": true,
+    "mods": {
+     "ac": 0,
+     "ini": 0,
+     "mov": 0,
+     "rd": 0,
+     "rdFatiga": 0,
+     "dano": 0,
+     "danoPelea": 0,
+     "escala": 0
+    }
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  }
+ ],
+ "effects": [],
+ "folder": "8RB4toFQG1PQ4CLY",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Zero (Mitsubishi A6M)",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "systems/walkure/assets/icons/avion.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

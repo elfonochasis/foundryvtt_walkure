@@ -1,0 +1,35 @@
+{
+ "_id": "Is1IjOxKkjrClQuN",
+ "_key": "!items!Is1IjOxKkjrClQuN",
+ "name": "Instrucción",
+ "type": "habilidad",
+ "img": "systems/walkure/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Enseñar conocimientos o habilidades. Determina el modificador a Voluntad del alumno al entrenar. Especialidad única: Instrucción (animales).</p>",
+  "referencia": "Manual básico de Walküre, pág. 162",
+  "clave": "instruccion",
+  "especialidad": "",
+  "categoria": "social",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": false,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "HWzbADKozJFtl2fh",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

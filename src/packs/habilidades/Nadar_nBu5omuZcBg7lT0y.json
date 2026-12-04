@@ -1,0 +1,35 @@
+{
+ "_id": "nBu5omuZcBg7lT0y",
+ "_key": "!items!nBu5omuZcBg7lT0y",
+ "name": "Nadar",
+ "type": "habilidad",
+ "img": "systems/walkure/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Desplazarse y mantenerse a flote en el agua.</p>",
+  "referencia": "Manual básico de Walküre, pág. 163",
+  "clave": "nadar",
+  "especialidad": "",
+  "categoria": "fisica",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": false,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "HWzbADKozJFtl2fh",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

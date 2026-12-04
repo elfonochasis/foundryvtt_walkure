@@ -1,0 +1,114 @@
+<div class="wk-sheet wk-papel wk-vehiculo">
+  <div class="wk-mancha"></div>
+  <div class="wk-sello wk-sello-esquina">MATERIAL</div>
+  <header class="wk-membrete">
+    <div class="wk-membrete-izq">
+      <span class="wk-mini-lbl">Parque móvil · Ficha técnica</span>
+      <span class="wk-linea">Tipo <select name="system.tipo">{{wkOptions tipos system.tipo}}</select></span>
+    </div>
+    <div class="wk-titulo">
+      <h1>WALKÜRE</h1>
+      <span class="wk-subtitulo">Hoja de vehículo, nave o mech</span>
+    </div>
+    <div class="wk-membrete-der">
+      <label>NT <input type="number" name="system.nt" value="{{system.nt}}" class="wk-mini"></label>
+      <label>EV <input type="number" name="system.escala" value="{{system.escala}}" class="wk-mini"></label>
+    </div>
+  </header>
+
+  <section class="wk-identidad">
+    <figure class="wk-foto">
+      <span class="wk-clip"></span>
+      <img src="{{actor.img}}" alt="{{actor.name}}" {{#if editable}}data-action="editImage" data-edit="img"{{/if}}>
+      <figcaption>Fotografía</figcaption>
+    </figure>
+    <div class="wk-datos">
+      <div class="wk-campo wk-campo-nombre"><label>Designación</label><input type="text" name="name" value="{{actor.name}}"></div>
+      <div class="wk-campo"><label>Nacionalidad</label><input type="text" name="system.nacionalidad" value="{{system.nacionalidad}}"></div>
+      <div class="wk-campo"><label>Autonomía</label><input type="text" name="system.autonomia" value="{{system.autonomia}}"></div>
+      <div class="wk-campo"><label>Carga (estorbo)</label><input type="text" name="system.carga" value="{{system.carga}}"></div>
+      <div class="wk-campo"><label>Coste (cr.)</label><input type="text" name="system.coste" value="{{system.coste}}"></div>
+      <div class="wk-campo"><label>Tripulantes</label><input type="text" name="system.tripulantes" value="{{system.tripulantes}}"></div>
+      <div class="wk-campo"><label>Pasajeros</label><input type="text" name="system.pasajeros" value="{{system.pasajeros}}"></div>
+      <div class="wk-resumen">
+        <div class="wk-chip"><span>Estado</span><b>{{estado}}</b></div>
+        <div class="wk-chip"><span>Penaliz.</span><b>{{wkSigned system.penAveria}}</b></div>
+        <div class="wk-chip"><span>VEL efectiva</span><b>{{system.velEfectiva}}</b></div>
+      </div>
+    </div>
+  </section>
+
+  <nav class="wk-tabs">
+    {{#each tabs as |t|}}<a class="wk-tab-btn" data-action="wkTab" data-tab="{{t.id}}">{{t.label}}</a>{{/each}}
+  </nav>
+
+  <section class="wk-tab" data-tab="ficha">
+    <div class="wk-columnas">
+      <div class="wk-col">
+        <h3 class="wk-h3">Habilidades del vehículo</h3>
+        <div class="wk-atributos">
+          <div class="wk-attr"><span>Blindaje</span><input type="number" name="system.blindaje" value="{{system.blindaje}}"></div>
+          <div class="wk-attr"><span>Maniobrab.</span><input type="number" name="system.maniobrabilidad" value="{{system.maniobrabilidad}}"></div>
+          <div class="wk-attr"><span>Sensores</span><input type="number" name="system.sensores" value="{{system.sensores}}"></div>
+          {{#if esAndador}}
+          <div class="wk-attr"><span>MOV</span><input type="number" name="system.mov" value="{{system.mov}}"></div>
+          {{else}}
+          <div class="wk-attr"><span>VEL</span><input type="number" name="system.vel" value="{{system.vel}}"></div>
+          <div class="wk-attr"><span>VEL máx.</span><input type="number" name="system.velMax" value="{{system.velMax}}"></div>
+          {{/if}}
+        </div>
+        <h3 class="wk-h3">Escala de vehículo</h3>
+        <div class="wk-atributos">
+          <div class="wk-attr"><span>Mod. daño</span><input type="number" name="system.modDano" value="{{system.modDano}}"></div>
+          <div class="wk-attr"><span>RD</span><input type="number" name="system.rd" value="{{system.rd}}"></div>
+          <div class="wk-attr"><span>Mult. alcance</span><input type="text" name="system.multAlcance" value="{{system.multAlcance}}"></div>
+          <div class="wk-attr" data-tooltip="Modificador a la dificultad de impactarle desde escala 0"><span>Dif. impactarle</span><input type="number" name="system.modDificultad" value="{{system.modDificultad}}"></div>
+        </div>
+        <div class="wk-botonera">
+          <a class="wk-btn" data-action="pilotar"><i class="fa-solid fa-car"></i> Conducir / pilotar</a>
+        </div>
+        <p class="wk-pie">La tirada de conducción o pilotaje nunca puede superar la Maniobrabilidad (pág. 347). Selecciona el token del piloto antes de tirar.</p>
+      </div>
+      <div class="wk-col">
+        <h3 class="wk-h3">Integridad <span class="wk-h3-nota">{{system.pi.value}}/{{system.pi.max}} PI</span></h3>
+        {{> "systems/walkure/templates/partials/pista.hbs" track=system.pistaIntegridad nombre="integridad" clase="integridad" final="ver reglas"}}
+        <div class="wk-campo"><label>Sistemas / puestos</label><input type="text" name="system.sistemas" value="{{system.sistemas}}"></div>
+        <div class="wk-campo"><label>Habilidades propias (drones, robots)</label><input type="text" name="system.habilidadesPropias" value="{{system.habilidadesPropias}}"></div>
+      </div>
+    </div>
+
+    <div class="wk-bloque">
+      <h3 class="wk-h3">Armamento {{#if editable}}<a class="wk-add" data-action="itemCreate" data-type="arma" data-categoria="montada"><i class="fa-solid fa-plus"></i></a>{{/if}}</h3>
+      <table class="wk-tabla wk-armas">
+        <thead><tr><th class="wk-c-nombre">Arma</th><th>Daño</th><th>Alcance</th><th>CdF</th><th>Área</th><th>Montada / pesada</th><th></th></tr></thead>
+        <tbody>
+        {{#each armas as |w|}}
+          <tr class="draggable" data-item-id="{{w.id}}">
+            <td class="wk-c-nombre"><a class="wk-tirar" data-action="disparar"><i class="fa-solid fa-crosshairs"></i> {{w.name}}</a></td>
+            <td>{{w.system.dano}}</td><td>{{w.system.alcance}}</td><td>{{w.system.cdf}}</td><td>{{w.system.area}}</td>
+            <td>{{#if (wkEq w.system.categoria "pesada")}}Pesada{{else}}Montada{{/if}}</td>
+            <td class="wk-c-ctrl"><a data-action="itemEdit"><i class="fa-solid fa-pen"></i></a>{{#if @root.editable}}<a data-action="itemDelete"><i class="fa-solid fa-trash"></i></a>{{/if}}</td>
+          </tr>
+        {{else}}<tr class="wk-vacio"><td colspan="7">Sin armamento.</td></tr>{{/each}}
+        </tbody>
+      </table>
+      <p class="wk-pie">Las armas montadas suman el modificador de daño de la EV y multiplican su alcance efectivo y máximo. El tirador usa Armas Montadas (o Armas Pesadas para las pesadas).</p>
+    </div>
+
+    {{#if otros.length}}
+    <div class="wk-bloque">
+      <h3 class="wk-h3">Dones, limitaciones y equipo</h3>
+      <ul class="wk-lista-ref">
+        {{#each otros as |o|}}<li data-item-id="{{o.id}}"><a data-action="itemEdit">{{o.name}}</a>{{#if @root.editable}} <a data-action="itemDelete"><i class="fa-solid fa-trash"></i></a>{{/if}}</li>{{/each}}
+      </ul>
+    </div>
+    {{/if}}
+  </section>
+
+  <section class="wk-tab" data-tab="notas">
+    <h3 class="wk-h3">Notas técnicas</h3>
+    <div class="wk-editor">{{formInput fields.notas name="system.notas" value=source.notas enriched=notasHTML toggled=true}}</div>
+    <h3 class="wk-h3">Historial</h3>
+    <div class="wk-editor">{{formInput fields.descripcion name="system.descripcion" value=source.descripcion enriched=descripcionHTML toggled=true}}</div>
+  </section>
+</div>

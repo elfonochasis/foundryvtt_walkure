@@ -1,0 +1,60 @@
+{
+ "_id": "YHGc2QKs8XDOtTKk",
+ "_key": "!items!YHGc2QKs8XDOtTKk",
+ "name": "M70E6 7,62 x 51 OTAN",
+ "type": "arma",
+ "img": "systems/walkure/assets/icons/fusil.svg",
+ "system": {
+  "descripcion": "",
+  "referencia": "Manual básico de Walküre, pág. 261-321",
+  "categoria": "larga",
+  "habilidad": "",
+  "dano": "4",
+  "alcance": "2/700/1.400",
+  "cdf": "18A, 3R",
+  "cargador": "30",
+  "municion": {
+   "value": 30,
+   "max": 30
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 2.4,
+  "nacionalidad": "Reino Unido, EE.UU.",
+  "nt": "6",
+  "coste": ".",
+  "notas": "",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "n7ZdMYoyFpvmDHsc",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

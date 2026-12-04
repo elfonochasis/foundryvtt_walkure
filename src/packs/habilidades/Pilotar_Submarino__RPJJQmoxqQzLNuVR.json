@@ -1,0 +1,35 @@
+{
+ "_id": "RPJJQmoxqQzLNuVR",
+ "_key": "!items!RPJJQmoxqQzLNuVR",
+ "name": "Pilotar (Submarino)",
+ "type": "habilidad",
+ "img": "systems/walkure/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Pilotaje de vehículos aéreos, espaciales, acuáticos o submarinos. Astronave es inútil sin Navegación.</p>",
+  "referencia": "Manual básico de Walküre, pág. 164",
+  "clave": "pilotar",
+  "especialidad": "Submarino",
+  "categoria": "vehiculos",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": true,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "JlfV9sdy1v1Egc2H",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

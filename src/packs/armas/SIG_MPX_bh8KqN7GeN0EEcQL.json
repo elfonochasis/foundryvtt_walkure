@@ -1,0 +1,60 @@
+{
+ "_id": "bh8KqN7GeN0EEcQL",
+ "_key": "!items!bh8KqN7GeN0EEcQL",
+ "name": "SIG MPX",
+ "type": "arma",
+ "img": "systems/walkure/assets/icons/arma.svg",
+ "system": {
+  "descripcion": "",
+  "referencia": "Manual básico de Walküre, pág. 261-321",
+  "categoria": "corta",
+  "habilidad": "",
+  "dano": "3",
+  "alcance": "3/250/500",
+  "cdf": "9A, 3R",
+  "cargador": "9, 18 o 27",
+  "municion": {
+   "value": 9,
+   "max": 9
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 1.2,
+  "nacionalidad": "EE.UU.",
+  "nt": "6",
+  "coste": "85",
+  "notas": "El Estorbo depende del Cargador que se lleve.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "H3cs16w95oxnuh3B",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

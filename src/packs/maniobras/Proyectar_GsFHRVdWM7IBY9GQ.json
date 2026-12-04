@@ -1,0 +1,31 @@
+{
+ "_id": "GsFHRVdWM7IBY9GQ",
+ "_key": "!items!GsFHRVdWM7IBY9GQ",
+ "name": "Proyectar",
+ "type": "maniobra",
+ "img": "systems/walkure/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Lanzar a un agarrado: Pelea contra Esquivar; recorre metros igual al grado y sufre Vigor + grado.</p>",
+  "referencia": "Manual básico de Walküre, pág. 226-240",
+  "tipo": "marcial",
+  "ac": "4",
+  "clase": "ataque",
+  "requisito": "Talento Artista Marcial",
+  "efecto": "Lanzar a un agarrado: Pelea contra Esquivar; recorre metros igual al grado y sufre Vigor + grado."
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "fMPOhpe5DizXidDS",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "_id": "UtzRUIWG3vRnuMa3",
+ "_key": "!items!UtzRUIWG3vRnuMa3",
+ "name": "Mecánica",
+ "type": "habilidad",
+ "img": "systems/walkure/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Construir, reparar, modificar y desmontar aparatos mecánicos y vehículos.</p>",
+  "referencia": "Manual básico de Walküre, pág. 163",
+  "clave": "mecanica",
+  "especialidad": "",
+  "categoria": "tecnica",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": true,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "HWzbADKozJFtl2fh",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

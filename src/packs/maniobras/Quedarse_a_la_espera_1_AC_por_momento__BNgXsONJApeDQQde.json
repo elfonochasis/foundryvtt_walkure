@@ -1,0 +1,31 @@
+{
+ "_id": "BNgXsONJApeDQQde",
+ "_key": "!items!BNgXsONJApeDQQde",
+ "name": "Quedarse a la espera (1 AC por momento)",
+ "type": "maniobra",
+ "img": "systems/walkure/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Esperar a que ocurra algo: 1 AC por cada momento de iniciativa que pase.</p>",
+  "referencia": "Manual básico de Walküre, pág. 226-240",
+  "tipo": "varias",
+  "ac": "1 ",
+  "clase": "",
+  "requisito": "",
+  "efecto": "Esperar a que ocurra algo: 1 AC por cada momento de iniciativa que pase."
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "aqissnZ8WyD26qPU",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

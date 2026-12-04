@@ -1,0 +1,46 @@
+{
+ "_id": "S00aRYTrux7ZlNsh",
+ "_key": "!items!S00aRYTrux7ZlNsh",
+ "name": "Escudo de Plasma Vehicular",
+ "type": "armadura",
+ "img": "systems/walkure/assets/icons/armadura.svg",
+ "system": {
+  "descripcion": "<p>puede instalar en cualquier vehículo Ligeo Pesado.</p>",
+  "referencia": "Manual básico de Walküre, pág. 261-266",
+  "rd": 14,
+  "rdLaser": 0,
+  "ac": 0,
+  "estorbo": 0,
+  "autonomia": "50",
+  "cobertura": "vehiculo",
+  "nt": "8",
+  "coste": "S 50.000 ro",
+  "notas": "puede instalar en cualquier vehículo Ligeo Pesado.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Ef4cf09IdPbqAFRz",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

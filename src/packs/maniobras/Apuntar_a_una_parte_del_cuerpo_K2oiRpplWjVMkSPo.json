@@ -1,0 +1,31 @@
+{
+ "_id": "K2oiRpplWjVMkSPo",
+ "_key": "!items!K2oiRpplWjVMkSPo",
+ "name": "Apuntar a una parte del cuerpo",
+ "type": "maniobra",
+ "img": "systems/walkure/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Parte general +2 a la dificultad; específica +4. Efectos según la zona.</p>",
+  "referencia": "Manual básico de Walküre, pág. 226-240",
+  "tipo": "dist",
+  "ac": "2 ",
+  "clase": "",
+  "requisito": "",
+  "efecto": "Parte general +2 a la dificultad; específica +4. Efectos según la zona."
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "z0rGRJ6luHeJZ6lh",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

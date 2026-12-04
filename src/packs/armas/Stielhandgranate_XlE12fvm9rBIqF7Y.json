@@ -1,0 +1,60 @@
+{
+ "_id": "XlE12fvm9rBIqF7Y",
+ "_key": "!items!XlE12fvm9rBIqF7Y",
+ "name": "Stielhandgranate",
+ "type": "arma",
+ "img": "systems/walkure/assets/icons/granada.svg",
+ "system": {
+  "descripcion": "",
+  "referencia": "Manual básico de Walküre, pág. 261-321",
+  "categoria": "arrojadiza",
+  "habilidad": "",
+  "dano": "4",
+  "alcance": "2/x1/x2",
+  "cdf": "1",
+  "cargador": "",
+  "municion": {
+   "value": 0,
+   "max": 0
+  },
+  "energia": "",
+  "area": 1,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 3,
+  "estorbo": 1.3,
+  "nacionalidad": "Tercer Reich",
+  "nt": "5",
+  "coste": "20",
+  "notas": "Lanzar esta Granada cuesta 3 AC",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "xkT8VFA3f2k8BWgM",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

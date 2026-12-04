@@ -1,0 +1,355 @@
+<div class="wk-sheet wk-papel {{actor.type}} {{#if system.secundario}}secundario{{/if}}">
+  <div class="wk-mancha"></div>
+  <div class="wk-sello wk-sello-esquina">{{sello}}</div>
+
+  {{!-- ================= MEMBRETE ================= --}}
+  <header class="wk-membrete">
+    <div class="wk-membrete-izq">
+      <span class="wk-mini-lbl">Archivo central · Sección de personal</span>
+      <span class="wk-linea">Expediente Nº <input type="text" name="system.expediente" value="{{system.expediente}}" placeholder="W-0000" class="wk-input-exp"></span>
+    </div>
+    <div class="wk-titulo">
+      <h1>WALKÜRE</h1>
+      <span class="wk-subtitulo">{{#if (wkEq actor.type "pnj")}}Ficha de personal no jugador{{else}}Hoja de servicio y expediente personal{{/if}}</span>
+    </div>
+    <div class="wk-membrete-der">
+      <label>Nivel de poder <select name="system.nivelPoder">{{wkOptions nivelesPoder system.nivelPoder}}</select></label>
+      <label>Época <select name="system.epoca">{{wkOptions epocas system.epoca}}</select></label>
+      {{#if editable}}<a class="wk-btn-mini" data-action="asistente" data-tooltip="Nivel de poder, época, destino y dinero inicial"><i class="fa-solid fa-wand-magic-sparkles"></i> Asistente</a>{{/if}}
+    </div>
+  </header>
+
+  {{!-- ================= IDENTIDAD ================= --}}
+  <section class="wk-identidad">
+    <figure class="wk-foto">
+      <span class="wk-clip"></span>
+      <img src="{{actor.img}}" alt="{{actor.name}}" {{#if editable}}data-action="editImage" data-edit="img"{{/if}}>
+      <figcaption>Fotografía</figcaption>
+    </figure>
+    <div class="wk-datos">
+      <div class="wk-campo wk-campo-nombre"><label>Apellidos y nombre</label><input type="text" name="name" value="{{actor.name}}"></div>
+      <div class="wk-campo"><label>Nacionalidad</label><input type="text" name="system.nacionalidad" value="{{system.nacionalidad}}"></div>
+      <div class="wk-campo"><label>Rango / cargo</label><input type="text" name="system.rango" value="{{system.rango}}"></div>
+      <div class="wk-campo"><label>Profesión / plantilla</label><input type="text" name="system.ocupacion" value="{{system.ocupacion}}"></div>
+      <div class="wk-campo wk-c4"><label>Edad</label><input type="text" name="system.edad" value="{{system.edad}}"></div>
+      <div class="wk-campo wk-c4"><label>Sexo</label><input type="text" name="system.sexo" value="{{system.sexo}}"></div>
+      <div class="wk-campo wk-c4"><label>Altura</label><input type="text" name="system.altura" value="{{system.altura}}"></div>
+      <div class="wk-campo wk-c4"><label>Peso</label><input type="text" name="system.peso" value="{{system.peso}}"></div>
+      <div class="wk-resumen">
+        <div class="wk-chip"><span>Destino</span><b>{{system.destino.value}}</b></div>
+        <div class="wk-chip"><span>Heridas</span><b>{{estadoHeridas}}</b></div>
+        <div class="wk-chip"><span>Fatiga</span><b>{{estadoFatiga}}</b></div>
+        <div class="wk-chip"><span>Penaliz.</span><b>{{wkSigned system.penTotal}}</b></div>
+        {{#if (wkEq actor.type "pnj")}}<label class="wk-chip wk-chip-check"><span>Secundario</span><input type="checkbox" name="system.secundario" {{checked system.secundario}}></label>{{/if}}
+      </div>
+    </div>
+  </section>
+
+  {{!-- ================= PESTAÑAS ================= --}}
+  <nav class="wk-tabs">
+    {{#each tabs as |t|}}<a class="wk-tab-btn" data-action="wkTab" data-tab="{{t.id}}">{{t.label}}</a>{{/each}}
+  </nav>
+
+  {{!-- ================= EXPEDIENTE ================= --}}
+  <section class="wk-tab" data-tab="expediente">
+    <div class="wk-columnas">
+      <div class="wk-col">
+        <h3 class="wk-h3">Atributos de combate</h3>
+        <div class="wk-atributos">
+          <div class="wk-attr" data-tooltip="AC = Agilidad + Atención + 2"><span>AC</span><b>{{system.ac.value}}<small>/{{system.ac.max}}</small></b></div>
+          <div class="wk-attr" data-tooltip="INI = Agilidad + Atención − 2"><span>INI</span><b>{{wkSigned system.ini}}</b></div>
+          <div class="wk-attr" data-tooltip="MOV = (Agilidad + Vigor + 3) / 3"><span>MOV</span><b>{{system.mov}}</b></div>
+          <div class="wk-attr" data-tooltip="½ Vigor + talentos + dones"><span>Daño CaC</span><b>{{wkSigned system.dano}}</b></div>
+          <div class="wk-attr" data-tooltip="Armadura + talentos + dones"><span>RD</span><b>{{system.rd}}</b></div>
+          <div class="wk-attr" data-tooltip="½ Vigor + armadura + talentos + dones"><span>RD fatiga</span><b>{{system.rdFatiga}}</b></div>
+          <div class="wk-attr"><span>Escala</span><b>{{wkSigned system.escala}}</b></div>
+          <div class="wk-attr" data-tooltip="Límite sin penalizar: {{system.estorboLimite}}"><span>Estorbo</span><b>{{system.estorbo}}{{#if system.penEstorbo}} <small class="rojo">({{system.penEstorbo}})</small>{{/if}}</b></div>
+        </div>
+        <table class="wk-tabla wk-mov">
+          <tr><th>MOV turno</th><th>MOV minuto</th><th>MOV hora</th></tr>
+          <tr><td>{{system.movTurno}} m</td><td>{{system.movMinuto}} m</td><td>{{wkNum system.movHora}} m</td></tr>
+        </table>
+        <div class="wk-botonera">
+          <a class="wk-btn" data-action="iniciativa"><i class="fa-solid fa-flag-checkered"></i> Iniciativa</a>
+          <a class="wk-btn" data-action="curacion"><i class="fa-solid fa-kit-medical"></i> Curación natural</a>
+          <a class="wk-btn" data-action="liderazgo"><i class="fa-solid fa-person-military-pointing"></i> Liderazgo</a>
+          <a class="wk-btn" data-action="estres"><i class="fa-solid fa-brain"></i> Tirada de estrés</a>
+        </div>
+
+        {{#if (wkEq actor.type "pnj")}}
+        <h3 class="wk-h3">Horda <span class="wk-h3-nota">Combate de masas (pág. 247)</span></h3>
+        <div class="wk-mods-grid wk-horda">
+          <label>Activa <input type="checkbox" name="system.horda.activa" {{checked system.horda.activa}}></label>
+          <label>Miembros <input type="number" name="system.horda.miembros" value="{{system.horda.miembros}}"></label>
+          <label>Daño por baja <input type="number" name="system.horda.umbral" value="{{system.horda.umbral}}" min="1"></label>
+        </div>
+        {{/if}}
+        <h3 class="wk-h3">Modificadores manuales</h3>
+        <div class="wk-mods-grid wk-mods-actor">
+          <label>AC <input type="number" name="system.mods.ac" value="{{system.mods.ac}}"></label>
+          <label>INI <input type="number" name="system.mods.ini" value="{{system.mods.ini}}"></label>
+          <label>MOV <input type="number" name="system.mods.mov" value="{{system.mods.mov}}"></label>
+          <label>RD <input type="number" name="system.mods.rd" value="{{system.mods.rd}}"></label>
+          <label>Daño <input type="number" name="system.mods.dano" value="{{system.mods.dano}}"></label>
+          <label>Escala <input type="number" name="system.mods.escala" value="{{system.mods.escala}}"></label>
+        </div>
+      </div>
+
+      <div class="wk-col">
+        <h3 class="wk-h3">Heridas <span class="wk-h3-nota">Vigor {{system.base.vigor}} · {{system.pv.value}}/{{system.pv.max}} PV</span></h3>
+        {{> "systems/walkure/templates/partials/pista.hbs" track=system.pistaHeridas nombre="heridas" clase="heridas"}}
+        <h3 class="wk-h3">Fatiga <span class="wk-h3-nota">Voluntad {{system.base.voluntad}} · {{system.pf.value}}/{{system.pf.max}} PF</span></h3>
+        {{> "systems/walkure/templates/partials/pista.hbs" track=system.pistaFatiga nombre="fatiga" clase="fatiga" final="inconsciente"}}
+
+        <div class="wk-destino">
+          <div class="wk-destino-lbl">Puntos de destino</div>
+          <div class="wk-destino-ctrl">
+            {{#if editable}}<a data-action="destino" data-delta="-1" class="wk-btn-mini">−</a>{{/if}}
+            <span class="wk-destino-num">{{system.destino.value}}</span>
+            {{#if editable}}<a data-action="destino" data-delta="1" class="wk-btn-mini">+</a>{{/if}}
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="wk-h3">Contabilidad de puntos de desarrollo <span class="wk-h3-nota">Nivel {{np.label}}: {{np.habilidades}}</span></h3>
+    <table class="wk-tabla wk-pd">
+      <tr>
+        <th>PD recibidos</th><th>PD experiencia</th><th>Habilidades</th><th>Talentos</th><th>Dones</th><th>Plantillas</th><th>Implantes</th><th>Humanidad</th><th>Limitaciones</th><th>Restantes</th>
+      </tr>
+      <tr>
+        <td><input type="number" name="system.pd.recibidos" value="{{system.pd.recibidos}}" class="wk-mini"></td>
+        <td class="wk-nowrap">{{#if editable}}<a data-action="pd" data-delta="-1" class="wk-btn-mini">−</a>{{/if}}<input type="number" name="system.pd.experiencia" value="{{system.pd.experiencia}}" class="wk-mini">{{#if editable}}<a data-action="pd" data-delta="1" class="wk-btn-mini">+</a>{{/if}}</td>
+        <td>{{cont.habilidades}}</td>
+        <td class="{{#if cont.avisoTalentos}}rojo{{/if}}">{{cont.talentos}}{{#if cont.topeTalentos}}<small>/{{cont.topeTalentos}}</small>{{/if}}</td>
+        <td class="{{#if cont.avisoDones}}rojo{{/if}}">{{cont.dones}}{{#if cont.topeDones}}<small>/{{cont.topeDones}}</small>{{/if}}</td>
+        <td>{{cont.plantillas}}</td>
+        <td>{{cont.implantes}}</td>
+        <td>{{cont.humanidad}}</td>
+        <td>−{{cont.limitaciones}} <small>({{cont.numLimitaciones}}/{{cont.topeLimitaciones}})</small></td>
+        <td class="wk-restantes {{#if (wkGt 0 cont.restantes)}}rojo{{/if}}"><b>{{cont.restantes}}</b></td>
+      </tr>
+    </table>
+    <p class="wk-pie">Habilidades entrenadas sin coste (época, lengua materna y plantillas): <b>{{cont.gratis}}</b>. Cada época concede 10. Entrenar cuesta 3 PD; subir un nivel cuesta el doble del nivel alcanzado (pág. 140).</p>
+  </section>
+
+  {{!-- ================= HABILIDADES ================= --}}
+  <section class="wk-tab" data-tab="habilidades">
+    <div class="wk-barra">
+      <input type="search" class="wk-filtro" placeholder="Buscar habilidad…">
+      <span class="wk-barra-info">{{numEntrenadas}} habilidades entrenadas · {{epocaInfo.opciones}}</span>
+      <a class="wk-btn-mini" data-action="verHabilidades">{{#if verNoEntrenadas}}Ocultar no entrenadas{{else}}Ver todas{{/if}}</a>
+      {{#if editable}}
+      <a class="wk-btn-mini" data-action="nuevaHabilidad"><i class="fa-solid fa-plus"></i> Especialidad</a>
+      <a class="wk-btn-mini" data-action="epoca"><i class="fa-solid fa-calendar"></i> Aplicar época</a>
+      {{/if}}
+    </div>
+    <p class="wk-pie">Pulsa el nombre para tirar (2D6 + habilidad). Mayúsculas + clic: tirada rápida contra dificultad 9. No entrenada: −4.</p>
+    <div class="wk-habilidades">
+      {{#each habilidades as |g|}}
+      <div class="wk-grupo-hab">
+        <h4 class="wk-h4">{{g.label}}</h4>
+        <table class="wk-tabla wk-hab">
+          <thead><tr><th data-tooltip="Entrenada">E.</th><th data-tooltip="Entrenada sin coste (época, plantilla o lengua materna)">G.</th><th class="wk-c-nombre">Habilidad</th><th>Nivel</th><th>NT</th><th>Tirada</th><th>PD</th><th></th></tr></thead>
+          <tbody>
+          {{#each g.skills as |s|}}
+            <tr class="draggable {{#unless s.sys.entrenada}}no-entrenada{{/unless}}" data-item-id="{{s.id}}">
+              <td><input type="checkbox" {{checked s.sys.entrenada}} data-item-field="system.entrenada" {{#unless @root.editable}}disabled{{/unless}}></td>
+              <td><input type="checkbox" {{checked s.sys.entrenadaGratis}} data-item-field="system.entrenadaGratis" {{#unless @root.editable}}disabled{{/unless}}></td>
+              <td class="wk-c-nombre"><a class="wk-tirar" data-action="tirarHab"><i class="fa-solid fa-dice"></i> {{s.name}}</a></td>
+              <td><input type="number" class="wk-mini" value="{{s.sys.nivel}}" min="0" max="12" data-item-field="system.nivel" data-dtype="Number" {{#unless @root.editable}}disabled{{/unless}}></td>
+              <td>{{#if s.sys.usaNT}}<input type="number" class="wk-mini" value="{{#if s.sys.nt}}{{s.sys.nt}}{{/if}}" data-item-field="system.nt" data-dtype="Number" placeholder="NT" {{#unless @root.editable}}disabled{{/unless}}>{{/if}}</td>
+              <td class="wk-tirada">{{s.tirada}}</td>
+              <td class="wk-coste">{{#if s.coste}}{{s.coste}}{{/if}}</td>
+              <td class="wk-c-ctrl"><a data-action="itemEdit" data-tooltip="Editar"><i class="fa-solid fa-pen"></i></a>{{#if @root.editable}}<a data-action="itemDelete" data-tooltip="Eliminar"><i class="fa-solid fa-trash"></i></a>{{/if}}</td>
+            </tr>
+          {{/each}}
+          </tbody>
+        </table>
+      </div>
+      {{/each}}
+    </div>
+  </section>
+
+  {{!-- ================= RASGOS ================= --}}
+  <section class="wk-tab" data-tab="rasgos">
+    <div class="wk-bloque">
+      <h3 class="wk-h3">Aspectos de personalidad {{#if editable}}<a class="wk-add" data-action="itemCreate" data-type="aspecto"><i class="fa-solid fa-plus"></i></a>{{/if}}</h3>
+      <p class="wk-pie">Aplicar: gasta 1 Destino para +3 (o 2 para repetir). Invocar: obtienes 1 Destino a cambio de una complicación (pág. 152).</p>
+      <ul class="wk-aspectos">
+        {{#each aspectos as |a|}}
+        <li class="draggable" data-item-id="{{a.id}}">
+          <a class="wk-desplegar" data-action="toggleDesc" data-tooltip="Ver detalles"><i class="fa-solid fa-caret-down"></i></a>
+          <a class="wk-aspecto-nombre" data-action="itemEdit">«{{a.name}}»</a>
+          <span class="wk-aspecto-ctrl">
+            {{#if @root.editable}}
+            <a class="wk-btn-mini" data-action="aspecto" data-modo="aplicar" data-tooltip="Gastar 1 Destino">Aplicar −1</a>
+            <a class="wk-btn-mini" data-action="aspecto" data-modo="invocar" data-tooltip="Ganar 1 Destino">Invocar +1</a>
+            <a data-action="itemDelete"><i class="fa-solid fa-trash"></i></a>
+            {{/if}}
+          </span>
+        </li>
+        <li class="wk-desc-fila">{{#if a.system.aplicacion}}<b>Aplicación:</b> {{a.system.aplicacion}} {{/if}}{{#if a.system.invocacion}}<b>Invocación:</b> {{a.system.invocacion}}{{/if}}{{{a.system.descripcion}}}</li>
+        {{else}}<li class="wk-vacio">Se recomiendan dos aspectos.</li>{{/each}}
+      </ul>
+    </div>
+    {{> "systems/walkure/templates/partials/lista-rasgos.hbs" titulo="Plantillas" tipo="plantilla" lista=plantillas}}
+    {{> "systems/walkure/templates/partials/lista-rasgos.hbs" titulo="Talentos" tipo="talento" lista=talentos}}
+    {{> "systems/walkure/templates/partials/lista-rasgos.hbs" titulo="Dones" tipo="don" lista=dones}}
+    {{> "systems/walkure/templates/partials/lista-rasgos.hbs" titulo="Implantes y biomods" tipo="implante" lista=implantes}}
+    {{> "systems/walkure/templates/partials/lista-rasgos.hbs" titulo="Limitaciones" tipo="limitacion" lista=limitaciones}}
+  </section>
+
+  {{!-- ================= COMBATE ================= --}}
+  <section class="wk-tab" data-tab="combate">
+    <div class="wk-turno">
+      <div class="wk-turno-ac">
+        <span class="wk-mini-lbl">Acciones de combate este turno</span>
+        <div class="wk-ac-casillas">{{#each acCasillas as |c|}}<span class="wk-ac {{#if c.gastada}}gastada{{/if}}"></span>{{/each}}</div>
+        <span class="wk-ac-txt">{{system.ac.value}} de {{system.ac.max}} AC · ataques {{system.combate.ataques}} ({{#if system.combate.ataques}}−{{system.combate.ataques}}{{else}}±0{{/if}}) · defensas {{system.combate.defensas}} ({{#if system.combate.defensas}}−{{system.combate.defensas}}{{else}}±0{{/if}}) · apuntado +{{system.combate.apuntado}}</span>
+        {{#if combatiente}}<span class="wk-ac-txt">Momento de iniciativa actual: <b>{{combatiente.initiative}}</b></span>{{/if}}
+      </div>
+      <div class="wk-botonera">
+        <a class="wk-btn" data-action="iniciativa"><i class="fa-solid fa-flag-checkered"></i> Iniciativa (1D6{{wkSigned system.ini}})</a>
+        <a class="wk-btn" data-action="nuevoTurno"><i class="fa-solid fa-rotate"></i> Nuevo turno</a>
+        <a class="wk-btn" data-action="sorprendido" data-tooltip="Solo la mitad de las AC este turno"><i class="fa-solid fa-triangle-exclamation"></i> Sorprendido</a>
+        <a class="wk-btn {{#if system.combate.ignorarHeridas}}activo{{/if}}" data-action="ignorarHeridas" data-tooltip="1 Destino: sin negativos por heridas este turno"><i class="fa-solid fa-heart-pulse"></i> Ignorar heridas (1)</a>
+        {{#if puedeIgnorarDano}}<a class="wk-btn" data-action="ignorarDano" data-tooltip="3 Destino: anula todo el daño recibido este turno"><i class="fa-solid fa-clover"></i> Ignorar daño del turno (3)</a>{{/if}}
+      </div>
+    </div>
+    <div class="wk-estados">
+      <span class="wk-mini-lbl">Estado</span>
+      {{#each estadosPostura as |e|}}<a class="wk-estado {{#if e.activo}}activo{{/if}}" data-action="estado" data-estado="{{e.id}}" data-tooltip="{{e.name}}"><img src="{{e.img}}" alt=""> {{e.name}}</a>{{/each}}
+    </div>
+
+    <div class="wk-bloque">
+      <h3 class="wk-h3">Armamento {{#if editable}}<a class="wk-add" data-action="itemCreate" data-type="arma"><i class="fa-solid fa-plus"></i></a>{{/if}}</h3>
+      <table class="wk-tabla wk-armas">
+        <thead><tr><th class="wk-c-nombre">Arma</th><th>Tipo</th><th>Daño</th><th>Alcance</th><th>CdF</th><th>Munición</th><th>AC</th><th data-tooltip="Empuñada / equipada">Eq.</th><th></th></tr></thead>
+        <tbody>
+        {{#each armas as |w|}}
+          <tr class="draggable" data-item-id="{{w.id}}">
+            <td class="wk-c-nombre"><a class="wk-tirar" data-action="atacar" data-tooltip="Atacar"><i class="fa-solid fa-crosshairs"></i> {{w.name}}</a></td>
+            <td>{{w.cat}}</td>
+            <td>{{w.sys.dano}}{{#if w.sys.danoFatiga}} <small>F</small>{{/if}}</td>
+            <td>{{w.sys.alcance}}</td>
+            <td>{{w.sys.cdf}}</td>
+            <td>{{#if w.municion}}<input type="number" class="wk-mini" value="{{w.sys.municion.value}}" data-item-field="system.municion.value" data-dtype="Number">/{{w.sys.municion.max}} <a data-action="recargar" data-tooltip="Recargar (5 AC)"><i class="fa-solid fa-rotate-right"></i></a>{{else}}—{{/if}}</td>
+            <td>{{w.ac}}</td>
+            <td><a data-action="toggleEquip" class="wk-equip {{#if w.sys.equipada}}on{{/if}}"><i class="fa-solid fa-hand-fist"></i></a></td>
+            <td class="wk-c-ctrl"><a data-action="itemEdit"><i class="fa-solid fa-pen"></i></a>{{#if @root.editable}}<a data-action="itemDelete"><i class="fa-solid fa-trash"></i></a>{{/if}}</td>
+          </tr>
+          {{#if w.sys.notas}}<tr class="wk-nota-fila"><td colspan="9">{{w.sys.notas}}</td></tr>{{/if}}
+        {{else}}<tr class="wk-vacio"><td colspan="9">Sin armamento asignado. Arrastra armas desde el compendio.</td></tr>{{/each}}
+        </tbody>
+      </table>
+    </div>
+
+    <div class="wk-bloque">
+      <h3 class="wk-h3">Protecciones {{#if editable}}<a class="wk-add" data-action="itemCreate" data-type="armadura"><i class="fa-solid fa-plus"></i></a>{{/if}}</h3>
+      <table class="wk-tabla">
+        <thead><tr><th class="wk-c-nombre">Protección</th><th>RD</th><th>AC</th><th>Estorbo</th><th>Cobertura</th><th>Eq.</th><th></th></tr></thead>
+        <tbody>
+        {{#each armaduras as |a|}}
+          <tr class="draggable" data-item-id="{{a.id}}">
+            <td class="wk-c-nombre"><a data-action="itemEdit"><img src="{{a.img}}" class="wk-ico" alt=""> {{a.name}}</a></td>
+            <td>{{a.system.rd}}{{#if a.system.rdLaser}} <small>({{a.system.rdLaser}} láser)</small>{{/if}}</td>
+            <td>{{a.system.ac}}</td><td>{{a.system.estorbo}}</td><td>{{a.system.cobertura}}</td>
+            <td><a data-action="toggleEquip" class="wk-equip {{#if a.system.equipada}}on{{/if}}"><i class="fa-solid fa-shirt"></i></a></td>
+            <td class="wk-c-ctrl">{{#if @root.editable}}<a data-action="itemDelete"><i class="fa-solid fa-trash"></i></a>{{/if}}</td>
+          </tr>
+        {{else}}<tr class="wk-vacio"><td colspan="7">Sin protección.</td></tr>{{/each}}
+        </tbody>
+      </table>
+    </div>
+
+    <div class="wk-bloque">
+      <h3 class="wk-h3">Maniobras <span class="wk-h3-nota">Pulsa para gastar AC y retrasar tu momento de iniciativa</span></h3>
+      <div class="wk-maniobras">
+        {{#each maniobras as |g|}}
+        <div class="wk-man-grupo">
+          <h4 class="wk-h4">{{g.label}}</h4>
+          {{#each g.lista as |m|}}
+            <a class="wk-man {{m.clase}}" data-action="maniobra" data-id="{{m.id}}"><span>{{m.label}}</span><b>{{m.acTxt}}</b></a>
+          {{/each}}
+        </div>
+        {{/each}}
+      </div>
+      <p class="wk-pie"><span class="wk-leyenda ataque"></span> Ataque: −1 acumulativo a cada ataque tras el primero del turno. <span class="wk-leyenda defensa"></span> Defensa: −1 acumulativo a cada defensa tras la primera.</p>
+    </div>
+  </section>
+
+  {{!-- ================= EQUIPO ================= --}}
+  <section class="wk-tab" data-tab="equipo">
+    <div class="wk-barra">
+      <label class="wk-campo-inline">Créditos <input type="number" name="system.dinero" value="{{system.dinero}}"></label>
+      {{#if editable}}<a class="wk-btn-mini" data-action="dineroInicial" data-tooltip="2400 + 2D6×100 cr"><i class="fa-solid fa-coins"></i> Dinero inicial</a>{{/if}}
+      <span class="wk-barra-info">Estorbo total {{system.estorbo}} · sin penalizar hasta {{system.estorboLimite}} (Vigor×2) · penalizador {{system.penEstorbo}}</span>
+    </div>
+    <div class="wk-bloque">
+      <h3 class="wk-h3">Equipo e intendencia {{#if editable}}<a class="wk-add" data-action="itemCreate" data-type="equipo"><i class="fa-solid fa-plus"></i></a>{{/if}}</h3>
+      <table class="wk-tabla">
+        <thead><tr><th class="wk-c-nombre">Objeto</th><th>Cant.</th><th>Estorbo</th><th>NT</th><th>Coste</th><th></th></tr></thead>
+        <tbody>
+        {{#each equipo as |e|}}
+          <tr class="draggable" data-item-id="{{e.id}}">
+            <td class="wk-c-nombre"><a data-action="itemEdit"><img src="{{e.img}}" class="wk-ico" alt=""> {{e.name}}</a></td>
+            <td><input type="number" class="wk-mini" value="{{e.system.cantidad}}" min="0" data-item-field="system.cantidad" data-dtype="Number"></td>
+            <td>{{e.system.estorbo}}</td><td>{{e.system.nt}}</td><td>{{e.system.coste}}</td>
+            <td class="wk-c-ctrl"><a data-action="itemChat"><i class="fa-solid fa-comment"></i></a>{{#if @root.editable}}<a data-action="itemDelete"><i class="fa-solid fa-trash"></i></a>{{/if}}</td>
+          </tr>
+        {{else}}<tr class="wk-vacio"><td colspan="6">Mochila vacía.</td></tr>{{/each}}
+        </tbody>
+      </table>
+    </div>
+    {{#if maniobrasPropias.length}}
+    {{> "systems/walkure/templates/partials/lista-rasgos.hbs" titulo="Maniobras anotadas" tipo="maniobra" lista=maniobrasPropias}}
+    {{/if}}
+  </section>
+
+  {{!-- ================= PSIQUE ================= --}}
+  <section class="wk-tab" data-tab="psique">
+    <div class="wk-columnas">
+      <div class="wk-col">
+        <h3 class="wk-h3">Humanidad</h3>
+        <table class="wk-tabla wk-hum">
+          <tr><td>Base (50 + Voluntad × 10, máx. 99)</td><td>{{system.humanidadBase}}</td></tr>
+          <tr><td>Comprada con PD (+5 por PD)</td><td><input type="number" class="wk-mini" name="system.humanidad.comprada" value="{{system.humanidad.comprada}}"> PD</td></tr>
+          <tr><td>Perdida por implantes y biomods</td><td>−{{system.humanidadPerdidaRasgos}}</td></tr>
+          <tr><td>Otras pérdidas / ganancias (−)</td><td><input type="number" class="wk-mini" name="system.humanidad.perdida" value="{{system.humanidad.perdida}}"></td></tr>
+          <tr class="wk-total"><td>Humanidad actual</td><td><b>{{system.humanidadValor}}</b></td></tr>
+        </table>
+        <h3 class="wk-h3">Estrés</h3>
+        <div class="wk-estres">
+          <label>Puntos de estrés <input type="number" name="system.estres" value="{{system.estres}}" class="wk-mini"></label>
+          <span>Humanidad − Estrés: <b class="{{#if (wkGt 0 system.estabilidad)}}rojo{{/if}}">{{system.estabilidad}}</b></span>
+          <a class="wk-btn" data-action="estres"><i class="fa-solid fa-brain"></i> Tirada de estrés</a>
+        </div>
+        <p class="wk-pie">Cuando el estrés supera la humanidad, el personaje enloquece y deja de ser jugable (pág. 219).</p>
+      </div>
+      <div class="wk-col">
+        <h3 class="wk-h3">Usos del destino</h3>
+        <ul class="wk-lista-ref">
+          <li><b>1</b> · Aplicar un aspecto: +3 a la tirada (antes o después).</li>
+          <li><b>2</b> · Aplicar un aspecto para repetir la tirada (te quedas la mejor).</li>
+          <li><b>3</b> · Repetir cualquier tirada (te quedas la mejor).</li>
+          <li><b>1</b> · Tras tirar: +1 al resultado (hasta 3, en un mismo uso).</li>
+          <li><b>1</b> · Ignorar los negativos por heridas durante un turno.</li>
+          <li><b>2</b> · Ignorar todo el daño de un ataque.</li>
+          <li><b>3</b> · Ignorar todo el daño recibido en un turno.</li>
+          <li><b>1-3</b> · Crear una coincidencia favorable (a criterio del DJ).</li>
+          <li><b>2</b> · Una vez por partida, antes de jugar: 1 PD.</li>
+          <li><b>+1</b> · Invocar un aspecto o narrar una pifia (doble 1).</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  {{!-- ================= NOTAS ================= --}}
+  <section class="wk-tab" data-tab="notas">
+    <h3 class="wk-h3">Biografía e historial</h3>
+    <div class="wk-editor">{{formInput fields.biografia name="system.biografia" value=source.biografia enriched=biografiaHTML toggled=true}}</div>
+    <h3 class="wk-h3">Notas del agente</h3>
+    <div class="wk-editor">{{formInput fields.notas name="system.notas" value=source.notas enriched=notasHTML toggled=true}}</div>
+  </section>
+</div>

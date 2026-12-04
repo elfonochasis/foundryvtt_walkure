@@ -1,0 +1,32 @@
+{
+ "_id": "0DdG9zCXO0qbKx5L",
+ "_key": "!items!0DdG9zCXO0qbKx5L",
+ "name": "Sistema de soporte espacial",
+ "type": "implante",
+ "img": "systems/walkure/assets/icons/implante.svg",
+ "system": {
+  "descripcion": "<p>Solo se paga el don asociado.</p><p><b>Dones a los que da acceso:</b> sobrevives en el vacío.</p><p>Cada don se compra aparte con su origen. Asocia la limitación correspondiente (dependencia o causa fatiga).</p>",
+  "referencia": "Manual básico de Walküre, pág. 320-327",
+  "origen": "implante",
+  "costePD": 0,
+  "humanidad": 0,
+  "costeCr": "según el don",
+  "dones": "sobrevives en el vacío",
+  "nt": "7"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "_id": "EErkhDSq0QUixji9",
+ "_key": "!macros!EErkhDSq0QUixji9",
+ "name": "Tirada rápida de Atención (seleccionados)",
+ "type": "script",
+ "command": "for (const t of canvas.tokens.controlled) { const a = t.actor; if (a?.getHabilidad) await a.tirarHabilidad('atencion', { rapida: true, dificultad: 9 }); }",
+ "img": "systems/walkure/assets/icons/habilidad.svg",
+ "scope": "global",
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "_id": "f40wNMh6oII431Lj",
+ "_key": "!items!f40wNMh6oII431Lj",
+ "name": "Golpe en el aire (3 + movimiento)",
+ "type": "maniobra",
+ "img": "systems/walkure/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Saltar y golpear: +1 al ataque y +2 al daño; cuesta 3 AC más el movimiento.</p>",
+  "referencia": "Manual básico de Walküre, pág. 226-240",
+  "tipo": "marcial",
+  "ac": "Vr",
+  "clase": "ataque",
+  "requisito": "Talento Artista Marcial",
+  "efecto": "Saltar y golpear: +1 al ataque y +2 al daño; cuesta 3 AC más el movimiento."
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "fMPOhpe5DizXidDS",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

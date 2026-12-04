@@ -1,0 +1,23 @@
+{
+ "_id": "1ZMLZJNKirZGmWCr",
+ "_key": "!macros!1ZMLZJNKirZGmWCr",
+ "name": "Sincronizar estados de los seleccionados",
+ "type": "script",
+ "command": "for (const t of canvas.tokens.controlled) await t.actor?.sincronizarEstados?.();",
+ "img": "systems/walkure/assets/icons/medicina.svg",
+ "scope": "global",
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

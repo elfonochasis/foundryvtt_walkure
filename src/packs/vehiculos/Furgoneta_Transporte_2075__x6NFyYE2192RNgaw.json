@@ -1,0 +1,71 @@
+{
+ "_id": "x6NFyYE2192RNgaw",
+ "_key": "!actors!x6NFyYE2192RNgaw",
+ "name": "Furgoneta Transporte (2075)",
+ "type": "vehiculo",
+ "img": "systems/walkure/assets/icons/coche.svg",
+ "system": {
+  "tipo": "ligero",
+  "subtipo": "",
+  "nt": 7,
+  "nacionalidad": "Todas",
+  "autonomia": "960 km",
+  "carga": "400",
+  "coste": "18.750",
+  "blindaje": 2,
+  "maniobrabilidad": 1,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 60,
+  "velMax": 240,
+  "mov": 0,
+  "tripulantes": "1",
+  "pasajeros": "2",
+  "escala": 6,
+  "modDano": 6,
+  "rd": 6,
+  "multAlcance": "x1",
+  "modDificultad": -3,
+  "sistemas": "Piloto",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "",
+  "descripcion": "<p>Ficha técnica del manual básico de Walküre, pág. 399.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "Z7lcteIb0mP7yaGO",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Furgoneta Transporte (2075)",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "systems/walkure/assets/icons/coche.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

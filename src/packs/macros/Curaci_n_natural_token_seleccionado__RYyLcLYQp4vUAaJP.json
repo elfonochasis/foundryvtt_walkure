@@ -1,0 +1,23 @@
+{
+ "_id": "RYyLcLYQp4vUAaJP",
+ "_key": "!macros!RYyLcLYQp4vUAaJP",
+ "name": "Curación natural (token seleccionado)",
+ "type": "script",
+ "command": "const a = canvas.tokens.controlled[0]?.actor ?? game.user.character;\nif (!a) ui.notifications.warn('Selecciona un token');\nelse a.tirarCuracion();",
+ "img": "systems/walkure/assets/icons/medicina.svg",
+ "scope": "global",
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

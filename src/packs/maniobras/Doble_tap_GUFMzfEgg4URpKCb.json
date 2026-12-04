@@ -1,0 +1,31 @@
+{
+ "_id": "GUFMzfEgg4URpKCb",
+ "_key": "!items!GUFMzfEgg4URpKCb",
+ "name": "Doble tap",
+ "type": "maniobra",
+ "img": "systems/walkure/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Dos disparos rápidos (armas con DT): −1 al ataque, +2 al daño.</p>",
+  "referencia": "Manual básico de Walküre, pág. 226-240",
+  "tipo": "dist",
+  "ac": "5",
+  "clase": "ataque",
+  "requisito": "",
+  "efecto": "Dos disparos rápidos (armas con DT): −1 al ataque, +2 al daño."
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "z0rGRJ6luHeJZ6lh",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

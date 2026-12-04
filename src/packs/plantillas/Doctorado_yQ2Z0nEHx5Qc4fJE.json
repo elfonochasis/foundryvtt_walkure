@@ -1,0 +1,32 @@
+{
+ "_id": "yQ2Z0nEHx5Qc4fJE",
+ "_key": "!items!yQ2Z0nEHx5Qc4fJE",
+ "name": "Doctorado",
+ "type": "plantilla",
+ "img": "systems/walkure/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Esta plantilla representa a una persona que ha cursado estudios universitarios y obtenido un doctorado.</p><p><b>Habilidades:</b> Escoge una habilidad de entre Ciencia (Biología, Física, Ingeniería, Medicina o Química) 3 o Conocimiento (Arte, Historia, Leyes o Teología) 3</p><p><b>Talentos:</b> Escoge un talento de entre doctorado en (Arte, Biología, Física, Historia, Ingeniería, Leyes, Medicina o Química) o teólogo; evidentemente debe corresponder con la habilidad escogida.</p><p>Arrastra la plantilla a la ficha para aplicar sus habilidades: quedan entrenadas sin coste adicional, porque el coste de la plantilla ya lo incluye (pág. 120).</p>",
+  "referencia": "Manual básico de Walküre, pág. 121-125",
+  "epoca": "2gm",
+  "coste": 19,
+  "habilidades": [],
+  "talentos": "Escoge un talento de entre doctorado en (Arte, Biología, Física, Historia, Ingeniería, Leyes, Medicina o Química) o teólogo; evidentemente debe corresponder con la habilidad escogida",
+  "aspectos": "",
+  "requisitos": "A elegir: Escoge una habilidad de entre Ciencia (Biología, Física, Ingeniería, Medicina o Química) 3 o Conocimiento (Arte, Historia, Leyes o Teología) 3"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "AHMrBoZDfwUzzkFa",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

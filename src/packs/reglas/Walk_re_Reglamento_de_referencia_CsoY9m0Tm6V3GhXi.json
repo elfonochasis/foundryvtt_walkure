@@ -1,0 +1,259 @@
+{
+ "_id": "CsoY9m0Tm6V3GhXi",
+ "_key": "!journal!CsoY9m0Tm6V3GhXi",
+ "name": "Walküre — Reglamento de referencia",
+ "pages": [
+  {
+   "_id": "KMH85Q83tzCo0MEa",
+   "_key": "!journal.pages!CsoY9m0Tm6V3GhXi.KMH85Q83tzCo0MEa",
+   "name": "Cómo usar este sistema",
+   "type": "text",
+   "text": {
+    "content": "<div class=\"wk-diario\"><p class=\"wk-aviso\">Expediente de instrucciones</p>\n<p>Este sistema no oficial automatiza las reglas del CdB Engine tal y como aparecen en el manual básico de <i>Walküre</i>. Las descripciones de los compendios son resúmenes: consulta el manual para el texto completo (cada objeto indica su página).</p>\n<h2>Crear un personaje</h2>\n<ol>\n<li>Crea un actor de tipo <b>Personaje</b>. Recibe automáticamente todas las habilidades básicas, Conducir (Ligeros) y la lengua materna a +2.</li>\n<li>Elige <b>nivel de poder</b> y <b>época</b> en el membrete. En la pestaña Habilidades pulsa <i>Aplicar época</i> para marcar las habilidades entrenadas gratuitas y elige a mano las opcionales (columna G).</li>\n<li>Arrastra una <b>plantilla</b> desde el compendio: se aplican sus habilidades sin coste extra y su coste se descuenta en la contabilidad de PD.</li>\n<li>Añade talentos, dones, limitaciones y aspectos desde los compendios. La tabla de <i>Contabilidad de PD</i> avisa si te pasas de los topes del nivel de poder.</li>\n<li>Equipa armas y protecciones (icono de puño/camisa). Los atributos de combate se calculan solos.</li>\n</ol>\n<h2>Tiradas</h2>\n<p>Pulsa el nombre de una habilidad: 2D6 + nivel (−4 si no está entrenada) + modificadores. Mayúsculas + clic lanza directamente contra dificultad 9. La tarjeta del chat permite gastar destino después de tirar (+1, aspecto +3, repetir) y cobrar 1 destino por narrar una pifia con doble 1.</p>\n<h2>Combate</h2>\n<ul>\n<li><b>Iniciativa</b>: 1D6 + INI. Cada AC gastada (maniobras de la pestaña Combate, ataques y defensas) reduce automáticamente tu momento de iniciativa en el gestor de combate.</li>\n<li>Al pasar de turno, todos vuelven a su momento inicial y recuperan las AC (desactivable en Ajustes).</li>\n<li><b>Atacar</b>: marca un objetivo (tecla T) y pulsa el arma. La distancia, el alcance, el modo de disparo, apuntar y las penalizaciones se calculan solas.</li>\n<li>El dueño del objetivo pulsa <i>Esquivar</i>, <i>A cubierto</i> o <i>Parar</i> en la tarjeta. La defensa resuelve el impacto y ofrece <i>Aplicar daño</i>, que resta la RD y marca heridas o fatiga.</li>\n</ul>\n<h2>Vehículos</h2>\n<p>Selecciona el token del piloto o artillero y usa los botones de la ficha del vehículo. La conducción nunca supera la Maniobrabilidad; las armas montadas suman el modificador de daño de la EV y multiplican su alcance.</p>\n</div>",
+    "format": 1
+   },
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "sort": 100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "sqdkgw1IwRafZi7W",
+   "_key": "!journal.pages!CsoY9m0Tm6V3GhXi.sqdkgw1IwRafZi7W",
+   "name": "Resolución de acciones",
+   "type": "text",
+   "text": {
+    "content": "<div class=\"wk-diario\"><h2>Tirada básica</h2>\n<p><b>2D6 + habilidad + talentos/dones − limitaciones ± aspectos ± modificadores de acción</b> contra una dificultad o contra la tirada de otro personaje. Igualar la dificultad es un éxito; cada punto por encima es un grado de éxito.</p>\n<table><thead><tr><th>Dificultad</th><th>Resultado</th></tr></thead><tbody><tr><td>Fácil</td><td>5</td></tr><tr><td>Trivial</td><td>7</td></tr><tr><td>Media (la habitual)</td><td>9</td></tr><tr><td>Desafiante</td><td>11</td></tr><tr><td>Difícil</td><td>13</td></tr><tr><td>Muy difícil</td><td>15</td></tr><tr><td>Asombrosa</td><td>17</td></tr><tr><td>Legendaria</td><td>19</td></tr><tr><td>Imposible</td><td>21</td></tr></tbody></table>\n<ul><li>Habilidad no entrenada: −4.</li>\n<li>Los modificadores de acción (todo lo que no sea habilidad, talento o don) no pueden sumar más de +3; los negativos no tienen tope.</li>\n<li>Acciones opuestas: en caso de empate gana el defensor.</li>\n<li>Acciones opuestas extendidas: además hay que superar una dificultad mínima, y gana quien acumula antes el grado pedido.</li>\n<li>No hay críticos: con un doble 1 natural el jugador puede narrar una pifia divertida y ganar 1 destino.</li></ul>\n<h2>Reacción de PNJ (2D6)</h2>\n<table><thead><tr><th>Tirada</th><th>Reacción</th></tr></thead><tbody><tr><td>2</td><td>Claramente hostil</td></tr><tr><td>3</td><td>Posiblemente hostil</td></tr><tr><td>4-5</td><td>Indiferente, no ayudará</td></tr><tr><td>6-8</td><td>Neutral, ayudará si no le cuesta</td></tr><tr><td>9-10</td><td>Sociable, ayudará si puede</td></tr><tr><td>11</td><td>Amistoso, salvo que sea peligroso</td></tr><tr><td>12</td><td>Devoto, aunque sea peligroso</td></tr></tbody></table>\n<h2>Tiradas técnicas</h2>\n<p>Construir, modificar, reparar y desmantelar usan la familiaridad con la tecnología y su complejidad para fijar una dificultad base (de 3 a 21). Un taller bien equipado da +2; trabajar sin herramientas ni recambios, −2.</p>\n<h2>Niveles tecnológicos</h2>\n<p>Las habilidades /NT sufren −1 por cada NT de diferencia con el aparato que se usa, en ambos sentidos.</p></div>",
+    "format": 1
+   },
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "sort": 200000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "M3tOaGzmefBpnVLH",
+   "_key": "!journal.pages!CsoY9m0Tm6V3GhXi.M3tOaGzmefBpnVLH",
+   "name": "Creación de personajes",
+   "type": "text",
+   "text": {
+    "content": "<div class=\"wk-diario\">\n<table><thead><tr><th>Nivel de poder</th><th>PD</th><th>Talentos</th><th>Dones</th><th>Limitaciones</th><th>Habilidades</th></tr></thead><tbody><tr><td>Mediocre</td><td>75</td><td>20</td><td>15</td><td>3</td><td>2 a +3</td></tr><tr><td>Normal</td><td>100</td><td>25</td><td>20</td><td>2</td><td>3 a +3 y 1 a +4</td></tr><tr><td>Grande</td><td>150</td><td>30</td><td>25</td><td>1</td><td>1 a +5</td></tr><tr><td>Legendario</td><td>200</td><td>50</td><td>40</td><td>1</td><td>2 a +5, 1 a +6</td></tr><tr><td>Superheroico</td><td>300</td><td>—</td><td>—</td><td>0</td><td>sin límite</td></tr></tbody></table>\n<h2>Habilidades entrenadas por época</h2>\n<ul><li><b>II GM:</b> Agilidad, Atención, Escalar, Esquivar, Pelea, Vigor y Voluntad, más 3 a elegir entre Arcos, Armas Arrojadizas, Armas CaC, Conducir (Ligeros), Etiqueta, Mecánica, Montar, Nadar, Supervivencia o un Conocimiento/Ciencia.</li>\n<li><b>Guerra Fría:</b> Agilidad, Atención, Conducir (Ligeros), Escalar, Esquivar, Etiqueta, Pelea, Vigor y Voluntad, más un Conocimiento o Ciencia.</li>\n<li><b>2075:</b> Agilidad, Atención, Computadora, Conducir (Ligeros), Esquivar, Etiqueta, Pelea, Vigor y Voluntad, más un Conocimiento o Ciencia.</li></ul>\n<h2>Coste de las habilidades</h2>\n<table><thead><tr><th>Nivel</th><th>PD por nivel</th><th>Total (entrenada)</th><th>Total (no entrenada)</th></tr></thead><tbody><tr><td>Entrenar (0)</td><td>3</td><td>0</td><td>3</td></tr><tr><td>1</td><td>2</td><td>2</td><td>5</td></tr><tr><td>2</td><td>4</td><td>6</td><td>9</td></tr><tr><td>3</td><td>6</td><td>12</td><td>15</td></tr><tr><td>4</td><td>8</td><td>20</td><td>23</td></tr><tr><td>5</td><td>10</td><td>30</td><td>33</td></tr><tr><td>6</td><td>12</td><td>42</td><td>45</td></tr><tr><td>7</td><td>14</td><td>56</td><td>59</td></tr><tr><td>8</td><td>16</td><td>72</td><td>75</td></tr></tbody></table>\n<h2>Atributos de combate</h2>\n<table><thead><tr><th>Atributo</th><th>Fórmula</th></tr></thead><tbody><tr><td>AC</td><td>Agilidad + Atención + 2</td></tr><tr><td>INI</td><td>Agilidad + Atención − 2</td></tr><tr><td>MOV</td><td>(Agilidad + Vigor + 3) / 3</td></tr><tr><td>MOV turno / minuto / hora</td><td>MOV × AC / ×6 / ×60</td></tr><tr><td>Bonificación al daño</td><td>½ Vigor (hacia abajo) + talentos + dones</td></tr><tr><td>RD</td><td>Armadura + talentos + dones</td></tr><tr><td>RD contra fatiga</td><td>½ Vigor + armadura + talentos + dones</td></tr><tr><td>Humanidad</td><td>50 + Voluntad × 10 (máx. 99)</td></tr></tbody></table>\n<p>Redondeo: 0,5 o más hacia arriba, salvo bonificación al daño, RD de fatiga y daño de área (siempre hacia abajo).</p>\n<h2>Experiencia</h2>\n<p>El DJ concede 0-3 PD por sesión. Cada habilidad solo sube un nivel por vez y solo los rasgos usados durante la aventura. Opcionalmente: 1 PD por rasgo y sesión, máximo 3 por sesión. Alternativa: entrenamiento con maestro o autodidacta (horas diarias = 5 + Voluntad).</p></div>",
+    "format": 1
+   },
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "sort": 300000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "NMG7o1LDlLJ7wCog",
+   "_key": "!journal.pages!CsoY9m0Tm6V3GhXi.NMG7o1LDlLJ7wCog",
+   "name": "Combate",
+   "type": "text",
+   "text": {
+    "content": "<div class=\"wk-diario\"><h2>Secuencia</h2>\n<p>Un turno dura 10 segundos. Iniciativa: 1D6 + INI (desempate por Agilidad y luego Atención). Cada AC gastada retrasa tu momento de iniciativa en la misma cantidad. Las AC no gastadas se pierden, pero conviene guardar alguna para esquivar. Los sorprendidos tienen la mitad de AC el primer turno.</p>\n<p>Cada maniobra de ataque tras la primera del turno sufre −1 acumulativo; lo mismo con las de defensa (esquivar, parar, bloquear, ponerse a cubierto).</p>\n<h2>Cuerpo a cuerpo</h2>\n<p>Ataque (Armas CaC o Pelea) contra defensa (Armas CaC, Pelea o Esquivar), ambos contra dificultad 7. Si el atacante supera al defensor y la dificultad, daño = grado de éxito + bonificación al daño + daño del arma. Por cada 2 niveles de escala de diferencia, la dificultad sube o baja 1.</p>\n<h2>A distancia</h2>\n<table><thead><tr><th>Distancia</th><th>Dificultad</th><th>Notas</th></tr></thead><tbody><tr><td>Por debajo del alcance mínimo</td><td>8 (cortas), 10 (arrojadizas, largas), 11 (arcos, pesadas)</td><td></td></tr><tr><td>Hasta el alcance efectivo</td><td>9</td><td></td></tr><tr><td>Hasta el alcance máximo</td><td>15</td><td>−2 al daño (mínimo 1)</td></tr></tbody></table>\n<table><thead><tr><th>Modo</th><th>Ataque</th><th>Daño</th><th>AC</th></tr></thead><tbody><tr><td>Disparo único (S: hasta N por turno, −1 acumulativo)</td><td>0</td><td>0</td><td>las del arma</td></tr><tr><td>Doble tap (DT)</td><td>-1</td><td>+2</td><td>5</td></tr><tr><td>Ráfaga corta R2-R4</td><td>-1</td><td>+2</td><td>las del arma</td></tr><tr><td>Ráfaga media A6-A15</td><td>0</td><td>+2</td><td>+1</td></tr><tr><td>Ráfaga larga A16-A20</td><td>+1</td><td>+3</td><td>+2</td></tr><tr><td>Fuego de cobertura</td><td>—</td><td>Voluntad para cruzar</td><td>5</td></tr></tbody></table>\n<p>Apuntar: +1 por maniobra hasta +3 en turnos sucesivos (mira telescópica a más de 20 m: +1 extra). Parte general del cuerpo +2 a la dificultad; específica +4. Objetivo arrodillado −1, en el suelo −2, inmovilizado +2. Cada objetivo extra en el turno: −1.</p>\n<h2>Coste en acciones de combate</h2>\n<table><thead><tr><th>Maniobra</th><th>AC</th></tr></thead><tbody><tr><td>Desplazarse el MOV / esquivar / ponerse a cubierto / reconocimiento</td><td>1</td></tr><tr><td>Levantarse, saltar, puñetazo, parada, apuntar, desenfundar, abrir puerta, lanzar</td><td>2</td></tr><tr><td>Disparar (cortas, largas, arcos), usar arma CaC, patada, desarmar, coger objeto, acción mental</td><td>3</td></tr><tr><td>Disparar armas pesadas, agarrón, presa, observador, usar arma CaC a 2 manos</td><td>4</td></tr><tr><td>Recargar, doble tap, fuego de cobertura, atravesar una ventana</td><td>5</td></tr></tbody></table>\n<h2>Liderazgo</h2><p>El líder de cada bando tira Liderazgo contra 9: obtiene 1 + grado de éxito bonos de +1 para repartir, uno por tirada, anunciándolo antes.</p>\n<h2>Cobertura</h2>\n<table><thead><tr><th>Material</th><th>RD</th><th>Puntos de dureza</th></tr></thead><tbody><tr><td>Papel</td><td>0</td><td>1</td></tr><tr><td>Cristal</td><td>2</td><td>3</td></tr><tr><td>Escayola, sofá, estantería</td><td>4</td><td>5</td></tr><tr><td>Cristal reforzado, tablas</td><td>4</td><td>10</td></tr><tr><td>Lámina de metal, escritorio, ladrillo</td><td>6</td><td>10</td></tr><tr><td>Madera remachada, materiales blindados</td><td>8</td><td>15</td></tr><tr><td>Piedra, cristal antibalas, metal reforzado</td><td>10</td><td>20</td></tr></tbody></table>\n<p>Al impactar a alguien a cubierto se resta primero la RD del material y con lo que quede se calcula el daño. Las armas de área dividen su daño a la mitad por cada unidad de área de distancia al punto de impacto.</p></div>",
+    "format": 1
+   },
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "sort": 400000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "skgp3PAVymSPbRVj",
+   "_key": "!journal.pages!CsoY9m0Tm6V3GhXi.skgp3PAVymSPbRVj",
+   "name": "Daño, heridas y curación",
+   "type": "text",
+   "text": {
+    "content": "<div class=\"wk-diario\">\n<table><thead><tr><th>Categoría</th><th>Casillas</th><th>Efecto</th></tr></thead><tbody><tr><td>Rasguño</td><td>Vigor + 4</td><td>—</td></tr><tr><td>Herido</td><td>Vigor + 1</td><td>−1 a toda acción</td></tr><tr><td>Gravemente herido</td><td>(Vigor + 2) / 2</td><td>−2 adicional (−3)</td></tr><tr><td>Incapacitado</td><td>(Vigor + 4) / 4</td><td>−3 adicional (−6)</td></tr><tr><td>Moribundo</td><td>(Vigor + 8) / 8</td><td>Inconsciente: Vigor 9 o muere; sin ayuda muere en una hora</td></tr></tbody></table>\n<p>Daño total = daño − RD. Si es negativo no pasa nada; si es 0 se marca un rasguño. La fatiga funciona igual con Voluntad (Fatigado, Aturdido, Gravemente aturdido, Incapacitado, Exhausto) y se recupera descansando: 1 punto cada 30 minutos de descanso total o cada hora de descanso parcial. La fatiga que excede la pista pasa a heridas.</p>\n<p>PNJ secundarios: Rasguño 6, Herido 1, Fuera de combate 1; sin destino; dificultad 7 para impactarles.</p>\n<h2>Curación</h2>\n<ul><li><b>Primeros auxilios</b> (hasta 1 hora después, solo rasguños y heridas): dificultad 9, cura 1 PV + 1 por grado; una vez por combate. Estabilizar a un moribundo: 11.</li>\n<li><b>Ciencia (Medicina)</b>: cualquier herida, fuera de combate, una tirada al día. Dificultad 9 (7 en hospital, 11 sin equipo; moribundo +2).</li></ul>\n<table><thead><tr><th>Curación natural (Vigor)</th><th>Plazo</th><th>Empeora</th><th>Igual</th><th>Mejora</th></tr></thead><tbody><tr><td>Rasguños</td><td>15 min</td><td>≤5</td><td>6-8</td><td>≥9: se curan</td></tr><tr><td>Herido</td><td>24 h</td><td>≤5</td><td>6-8</td><td>≥9: 1 PV</td></tr><tr><td>Grave</td><td>72 h</td><td>≤5</td><td>6-8</td><td>≥9: 1 PV</td></tr><tr><td>Incapacitado</td><td>2 semanas</td><td>≤7</td><td>8-10</td><td>≥11: 1 PV</td></tr><tr><td>Moribundo</td><td>—</td><td>muere sin tratamiento</td><td></td><td></td></tr></tbody></table>\n<h2>Otros peligros</h2>\n<ul><li><b>Caídas:</b> daño = metros × gravedad / 2; ignora la RD.</li>\n<li><b>Asfixia:</b> 1 punto de fatiga por turno; si cae inconsciente y sigue sin aire 2 minutos, muere.</li>\n<li><b>Fuego:</b> daño 1-2 por turno y quemaduras de 1º a 4º grado según la categoría de herida alcanzada.</li>\n<li><b>Calor y frío:</b> fuera del rango −12 ºC / 27 ºC, Vigor 9 con −1 por cada 15 ºC; el fallo es daño de fatiga.</li>\n<li><b>Electricidad:</b> descargas débiles hacen fatiga (máx. 3); las fuertes, daño normal.</li>\n<li><b>Vacío:</b> asfixia y, pasados 30 s + Vigor×2 s, descompresión.</li>\n<li><b>Venenos:</b> Vigor contra la dificultad del veneno; arsénico 11, cianuro sin tirada, gas mostaza 13, gas nervioso 15, sedante 9.</li></ul></div>",
+    "format": 1
+   },
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "sort": 500000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "fwEaXaGURbEbFChQ",
+   "_key": "!journal.pages!CsoY9m0Tm6V3GhXi.fwEaXaGURbEbFChQ",
+   "name": "Destino, humanidad y estrés",
+   "type": "text",
+   "text": {
+    "content": "<div class=\"wk-diario\"><h2>Destino</h2>\n<p>Se empieza cada campaña con 3 puntos; los no gastados se conservan. Antes de una tirada solo se puede gastar 1; después, hasta 3 en un mismo uso.</p>\n<table><thead><tr><th>Coste</th><th>Uso</th></tr></thead><tbody><tr><td>1</td><td>Aplicar un aspecto: +3</td></tr><tr><td>2</td><td>Aplicar un aspecto para repetir la tirada</td></tr><tr><td>3</td><td>Repetir cualquier tirada</td></tr><tr><td>1</td><td>+1 al resultado tras tirar</td></tr><tr><td>1</td><td>Ignorar los negativos por heridas un turno</td></tr><tr><td>2</td><td>Ignorar el daño de un ataque</td></tr><tr><td>3</td><td>Ignorar todo el daño de un turno</td></tr><tr><td>1-3</td><td>Coincidencia favorable (a criterio del DJ)</td></tr><tr><td>2</td><td>1 PD, una vez por partida y antes de empezar</td></tr><tr><td>+1</td><td>Invocar un aspecto o narrar una pifia</td></tr></tbody></table>\n<h2>Aspectos</h2><p>Frases que describen defectos del personaje. Se <b>aplican</b> (positivo, gastando destino) o se <b>invocan</b> (negativo, ganando destino). Tanto el jugador como el DJ pueden invocarlos; si el DJ invoca, el jugador puede pagar 1 destino para evitarlo.</p>\n<h2>Humanidad</h2><p>50 + Voluntad × 10 (máx. 99), +5 por cada PD invertido (con permiso del DJ). Los biomods e implantes restan su coste en PD. A humanidad 0 el personaje deja de ser jugable.</p>\n<h2>Estrés</h2><p>Tirada de Voluntad contra la dificultad que marque el DJ. Si falla, gana los puntos de la situación + el grado de fracaso y se consulta la tabla de efectos con <i>Humanidad − Estrés</i>: con 1-7 puntos ganados se usa la columna de shock traumático; con 8 o más, la de efectos psicológicos. Si el estrés supera la humanidad, el personaje enloquece.</p>\n<table><thead><tr><th>Situación</th><th>Estrés</th></tr></thead><tbody><tr><td>Ver un cadáver reciente o un asesinato</td><td>2</td></tr><tr><td>Ver cómo torturan a alguien sin impedirlo</td><td>3</td></tr><tr><td>Ver un campo de batalla o muchos cadáveres</td><td>4</td></tr><tr><td>Ver asesinar o torturar a un ser querido</td><td>5</td></tr><tr><td>Torturar a alguien</td><td>6</td></tr><tr><td>Asesinar a sangre fría a un amigo</td><td>7</td></tr><tr><td>Ser responsable de cientos de muertes</td><td>8</td></tr><tr><td>Ser responsable de miles o millones</td><td>9</td></tr></tbody></table></div>",
+    "format": 1
+   },
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "sort": 600000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "LHx2iIwC3raQK2bB",
+   "_key": "!journal.pages!CsoY9m0Tm6V3GhXi.LHx2iIwC3raQK2bB",
+   "name": "Vehículos",
+   "type": "text",
+   "text": {
+    "content": "<div class=\"wk-diario\"><p>Los vehículos se definen por su tipo (aeronave, andador, astronave, barco, ligero, pesado, submarino), su escala de vehículo (EV) y tres habilidades: Blindaje, Maniobrabilidad y Sensores.</p>\n<ul><li>Cada +1 de EV da +1 al daño de las armas montadas y +1 a la RD, y multiplica el alcance efectivo y máximo. La dificultad para impactarle varía 1 por cada 2 niveles de diferencia de escala.</li>\n<li>La tirada de conducir o pilotar nunca supera la Maniobrabilidad.</li>\n<li>Los andadores (mechs) usan MOV como un personaje; el resto, VEL (km/h por maniobra de acelerar) y VEL máxima.</li>\n<li>Autonomía: 4 veces la VEL máxima en kilómetros.</li></ul>\n<table><thead><tr><th>Categoría de avería</th><th>Puntos de integridad</th><th>Efecto</th></tr></thead><tbody><tr><td>Abollado</td><td>Blindaje + 6</td><td>—</td></tr><tr><td>Dañado</td><td>Blindaje + 4</td><td>−1 a un sistema (armas, conducción, comunicaciones, computadora o sensores)</td></tr><tr><td>Gravemente dañado</td><td>Blindaje + 2</td><td>VEL máxima a la mitad y −2 a un sistema</td></tr><tr><td>Inmovilizado</td><td>Blindaje</td><td>No dispara y solo se mueve al 5 %</td></tr><tr><td>Destruido</td><td>(Blindaje + 2) / 2</td><td>Inutilizable; puede explotar</td></tr></tbody></table></div>",
+    "format": 1
+   },
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "sort": 700000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  }
+ ],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

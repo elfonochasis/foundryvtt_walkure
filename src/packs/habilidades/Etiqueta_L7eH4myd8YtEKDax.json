@@ -1,0 +1,35 @@
+{
+ "_id": "L7eH4myd8YtEKDax",
+ "_key": "!items!L7eH4myd8YtEKDax",
+ "name": "Etiqueta",
+ "type": "habilidad",
+ "img": "systems/walkure/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Protocolo, modales y saber estar en cada ambiente (alta sociedad, militar, bajos fondos…).</p>",
+  "referencia": "Manual básico de Walküre, pág. 162",
+  "clave": "etiqueta",
+  "especialidad": "",
+  "categoria": "social",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": false,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "HWzbADKozJFtl2fh",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

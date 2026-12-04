@@ -1,0 +1,35 @@
+{
+ "_id": "tLZo0BOFIAoNTtI6",
+ "_key": "!items!tLZo0BOFIAoNTtI6",
+ "name": "Armas Pesadas",
+ "type": "habilidad",
+ "img": "systems/walkure/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Ametralladoras de posición, bazookas, lanzagranadas pesados, lanzamisiles y morteros. El fuego indirecto necesita un observador.</p>",
+  "referencia": "Manual básico de Walküre, pág. 159",
+  "clave": "armasPesadas",
+  "especialidad": "",
+  "categoria": "combate",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": true,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "HWzbADKozJFtl2fh",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

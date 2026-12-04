@@ -1,0 +1,192 @@
+{
+ "_id": "phdM0Bgcahfoldkz",
+ "_key": "!actors!phdM0Bgcahfoldkz",
+ "name": "ISU-152",
+ "type": "vehiculo",
+ "img": "systems/walkure/assets/icons/vehiculo.svg",
+ "system": {
+  "tipo": "pesado",
+  "subtipo": "",
+  "nt": 6,
+  "nacionalidad": "Unión Soviética",
+  "autonomia": "240 km",
+  "carga": "80",
+  "coste": "61.000",
+  "blindaje": 3,
+  "maniobrabilidad": 1,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 15,
+  "velMax": 60,
+  "mov": 0,
+  "tripulantes": "3",
+  "pasajeros": "1",
+  "escala": 6,
+  "modDano": 6,
+  "rd": 8,
+  "multAlcance": "x1",
+  "modDificultad": -3,
+  "sistemas": "Piloto y 2 Artilleros",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>El Pasajero es el Comandante del Tanque. Tiene el Don SuperResistencia 1 (aplicado). Lleva una Radio Militar.</p>",
+  "descripcion": "<p>Ficha técnica del manual básico de Walküre, pág. 375.</p>"
+ },
+ "items": [
+  {
+   "_id": "5zsSlTqlkq93wuq5",
+   "_key": "!actors.items!phdM0Bgcahfoldkz.5zsSlTqlkq93wuq5",
+   "name": "Cañón ML-20S 85mm",
+   "type": "arma",
+   "img": "systems/walkure/assets/icons/arma.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "Manual básico de Walküre, pág. 375",
+    "categoria": "montada",
+    "habilidad": "",
+    "dano": "12",
+    "alcance": "60/3km/6km",
+    "cdf": "1 (8 AC Recargar)",
+    "cargador": "",
+    "municion": {
+     "value": 0,
+     "max": 0
+    },
+    "energia": "",
+    "area": 3,
+    "vigorMin": 0,
+    "penalizadorAC": 0,
+    "costeAC": 0,
+    "estorbo": 0,
+    "nacionalidad": "",
+    "nt": "6",
+    "coste": "",
+    "notas": "",
+    "danoFatiga": false,
+    "dosManos": false,
+    "montada": true,
+    "equipada": true,
+    "mods": {
+     "ac": 0,
+     "ini": 0,
+     "mov": 0,
+     "rd": 0,
+     "rdFatiga": 0,
+     "dano": 0,
+     "danoPelea": 0,
+     "escala": 0
+    }
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "FVkjyMyTYVgWiUIb",
+   "_key": "!actors.items!phdM0Bgcahfoldkz.FVkjyMyTYVgWiUIb",
+   "name": "Kord 12.7 6P50",
+   "type": "arma",
+   "img": "systems/walkure/assets/icons/ametralladora.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "Manual básico de Walküre, pág. 375",
+    "categoria": "pesada",
+    "habilidad": "",
+    "dano": "5",
+    "alcance": "3/2.000/2.500",
+    "cdf": "20A",
+    "cargador": "",
+    "municion": {
+     "value": 0,
+     "max": 0
+    },
+    "energia": "",
+    "area": 0,
+    "vigorMin": 0,
+    "penalizadorAC": 0,
+    "costeAC": 0,
+    "estorbo": 0,
+    "nacionalidad": "",
+    "nt": "6",
+    "coste": "",
+    "notas": "",
+    "danoFatiga": false,
+    "dosManos": false,
+    "montada": true,
+    "equipada": true,
+    "mods": {
+     "ac": 0,
+     "ini": 0,
+     "mov": 0,
+     "rd": 0,
+     "rdFatiga": 0,
+     "dano": 0,
+     "danoPelea": 0,
+     "escala": 0
+    }
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  }
+ ],
+ "effects": [],
+ "folder": "P2wbGRiQcd9zPgxG",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "ISU-152",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "systems/walkure/assets/icons/vehiculo.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

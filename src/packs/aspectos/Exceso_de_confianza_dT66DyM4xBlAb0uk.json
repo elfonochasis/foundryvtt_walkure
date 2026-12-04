@@ -1,0 +1,28 @@
+{
+ "_id": "dT66DyM4xBlAb0uk",
+ "_key": "!items!dT66DyM4xBlAb0uk",
+ "name": "Exceso de confianza",
+ "type": "aspecto",
+ "img": "systems/walkure/assets/icons/aspecto.svg",
+ "system": {
+  "descripcion": "<p>Está seguro de que no puede fallar.</p><p><b>Ejemplos de formulación:</b> El Mejor Tirador · No Sabe Decir No a un Desafío.</p><p>Aplicar un aspecto cuesta 1 Destino (+3 a la tirada, o 2 Destino para repetirla). Invocarlo da 1 Destino a cambio de una complicación negociada con el DJ.</p>",
+  "referencia": "Manual básico de Walküre, pág. 151-157",
+  "aplicacion": "En aquello de lo que presume.",
+  "invocacion": "Para no haberse preparado o fallar lo que presume."
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

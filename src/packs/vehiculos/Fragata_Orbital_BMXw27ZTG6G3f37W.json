@@ -1,0 +1,312 @@
+{
+ "_id": "BMXw27ZTG6G3f37W",
+ "_key": "!actors!BMXw27ZTG6G3f37W",
+ "name": "Fragata Orbital",
+ "type": "vehiculo",
+ "img": "systems/walkure/assets/icons/nave.svg",
+ "system": {
+  "tipo": "astronave",
+  "subtipo": "",
+  "nt": 8,
+  "nacionalidad": "Todas",
+  "autonomia": "20.800 km / 3 meses",
+  "carga": "5.000",
+  "coste": "30.486.000",
+  "blindaje": 5,
+  "maniobrabilidad": 2,
+  "sensores": 2,
+  "tieneSensores": true,
+  "vel": 1300,
+  "velMax": 5200,
+  "mov": 0,
+  "tripulantes": "12",
+  "pasajeros": "138",
+  "escala": 13,
+  "modDano": 13,
+  "rd": 13,
+  "multAlcance": "x4",
+  "modDificultad": -6,
+  "sistemas": "Piloto, Copiloto, Sensores, Comunicaciones, Artillero, (x8)",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Contramedidas Electrónicas 2. Escudos 42.Telecomunicación Tecnológica (200 km o Red de Telecomunicaciones).Soporte Vital.</p>",
+  "descripcion": "<p>Ficha técnica del manual básico de Walküre, pág. 394.</p>"
+ },
+ "items": [
+  {
+   "_id": "Kb6GFhusoMhrD4XH",
+   "_key": "!actors.items!BMXw27ZTG6G3f37W.Kb6GFhusoMhrD4XH",
+   "name": "Cañón de Plasma (x2)",
+   "type": "arma",
+   "img": "systems/walkure/assets/icons/arma.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "Manual básico de Walküre, pág. 394",
+    "categoria": "montada",
+    "habilidad": "",
+    "dano": "26",
+    "alcance": "400/40km/80km",
+    "cdf": "1S",
+    "cargador": "",
+    "municion": {
+     "value": 0,
+     "max": 0
+    },
+    "energia": "",
+    "area": 0,
+    "vigorMin": 0,
+    "penalizadorAC": 0,
+    "costeAC": 0,
+    "estorbo": 0,
+    "nacionalidad": "",
+    "nt": "8",
+    "coste": "",
+    "notas": "",
+    "danoFatiga": false,
+    "dosManos": false,
+    "montada": true,
+    "equipada": true,
+    "mods": {
+     "ac": 0,
+     "ini": 0,
+     "mov": 0,
+     "rd": 0,
+     "rdFatiga": 0,
+     "dano": 0,
+     "danoPelea": 0,
+     "escala": 0
+    }
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "eGq98oJGgb4rq301",
+   "_key": "!actors.items!BMXw27ZTG6G3f37W.eGq98oJGgb4rq301",
+   "name": "Cañones Gauss (x4)",
+   "type": "arma",
+   "img": "systems/walkure/assets/icons/arma.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "Manual básico de Walküre, pág. 394",
+    "categoria": "montada",
+    "habilidad": "",
+    "dano": "25",
+    "alcance": "400/20km/100km",
+    "cdf": "5S - 3R",
+    "cargador": "",
+    "municion": {
+     "value": 0,
+     "max": 0
+    },
+    "energia": "",
+    "area": 0,
+    "vigorMin": 0,
+    "penalizadorAC": 0,
+    "costeAC": 0,
+    "estorbo": 0,
+    "nacionalidad": "",
+    "nt": "8",
+    "coste": "",
+    "notas": "",
+    "danoFatiga": false,
+    "dosManos": false,
+    "montada": true,
+    "equipada": true,
+    "mods": {
+     "ac": 0,
+     "ini": 0,
+     "mov": 0,
+     "rd": 0,
+     "rdFatiga": 0,
+     "dano": 0,
+     "danoPelea": 0,
+     "escala": 0
+    }
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "pbYDyK9YPRvoBiTW",
+   "_key": "!actors.items!BMXw27ZTG6G3f37W.pbYDyK9YPRvoBiTW",
+   "name": "Misiles de Plasma (x25)",
+   "type": "arma",
+   "img": "systems/walkure/assets/icons/arma.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "Manual básico de Walküre, pág. 394",
+    "categoria": "montada",
+    "habilidad": "",
+    "dano": "24",
+    "alcance": "40km/4.000km/40.000km",
+    "cdf": "1S",
+    "cargador": "",
+    "municion": {
+     "value": 0,
+     "max": 0
+    },
+    "energia": "",
+    "area": 50,
+    "vigorMin": 0,
+    "penalizadorAC": 0,
+    "costeAC": 0,
+    "estorbo": 0,
+    "nacionalidad": "",
+    "nt": "8",
+    "coste": "",
+    "notas": "",
+    "danoFatiga": false,
+    "dosManos": false,
+    "montada": true,
+    "equipada": true,
+    "mods": {
+     "ac": 0,
+     "ini": 0,
+     "mov": 0,
+     "rd": 0,
+     "rdFatiga": 0,
+     "dano": 0,
+     "danoPelea": 0,
+     "escala": 0
+    }
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "TRR88swxZXQXwxdE",
+   "_key": "!actors.items!BMXw27ZTG6G3f37W.TRR88swxZXQXwxdE",
+   "name": "Misiles Nucleares (x5)",
+   "type": "arma",
+   "img": "systems/walkure/assets/icons/arma.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "Manual básico de Walküre, pág. 394",
+    "categoria": "montada",
+    "habilidad": "",
+    "dano": "35",
+    "alcance": "40km/4.000km/40.000km",
+    "cdf": "1S",
+    "cargador": "",
+    "municion": {
+     "value": 0,
+     "max": 0
+    },
+    "energia": "",
+    "area": 400,
+    "vigorMin": 0,
+    "penalizadorAC": 0,
+    "costeAC": 0,
+    "estorbo": 0,
+    "nacionalidad": "",
+    "nt": "8",
+    "coste": "",
+    "notas": "",
+    "danoFatiga": false,
+    "dosManos": false,
+    "montada": true,
+    "equipada": true,
+    "mods": {
+     "ac": 0,
+     "ini": 0,
+     "mov": 0,
+     "rd": 0,
+     "rdFatiga": 0,
+     "dano": 0,
+     "danoPelea": 0,
+     "escala": 0
+    }
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  }
+ ],
+ "effects": [],
+ "folder": "ytSdpzBLOViAAWGW",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Fragata Orbital",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 3,
+  "height": 3,
+  "texture": {
+   "src": "systems/walkure/assets/icons/nave.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

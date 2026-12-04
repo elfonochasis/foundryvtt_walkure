@@ -1,0 +1,60 @@
+{
+ "_id": "1SIAl6wX4xeh08Qs",
+ "_key": "!items!1SIAl6wX4xeh08Qs",
+ "name": "Steyr IWS 2000, 15.2×169 mm",
+ "type": "arma",
+ "img": "systems/walkure/assets/icons/fusil.svg",
+ "system": {
+  "descripcion": "",
+  "referencia": "Manual básico de Walküre, pág. 261-321",
+  "categoria": "larga",
+  "habilidad": "",
+  "dano": "4",
+  "alcance": "5/1.000/2.500",
+  "cdf": "3S",
+  "cargador": "5",
+  "municion": {
+   "value": 5,
+   "max": 5
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 3.0,
+  "nacionalidad": "Italia, Tercer Reich, Japón",
+  "nt": "6",
+  "coste": "",
+  "notas": "Si se realiza una maniobra de Apuntar con el se obtiene un +2 en lugar de un +1. Lleva munición Perforante.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "n7ZdMYoyFpvmDHsc",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

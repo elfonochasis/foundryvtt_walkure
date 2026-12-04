@@ -1,0 +1,23 @@
+{
+ "_id": "UiCXlmj29WgLZh5T",
+ "_key": "!macros!UiCXlmj29WgLZh5T",
+ "name": "Conceder PD de sesión",
+ "type": "script",
+ "command": "game.walkure.concederPD();",
+ "img": "systems/walkure/assets/icons/plantilla.svg",
+ "scope": "global",
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

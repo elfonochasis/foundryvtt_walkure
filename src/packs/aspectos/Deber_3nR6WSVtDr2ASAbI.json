@@ -1,0 +1,28 @@
+{
+ "_id": "3nR6WSVtDr2ASAbI",
+ "_key": "!items!3nR6WSVtDr2ASAbI",
+ "name": "Deber",
+ "type": "aspecto",
+ "img": "systems/walkure/assets/icons/aspecto.svg",
+ "system": {
+  "descripcion": "<p>Pertenece a una organización que puede reclamarle en cualquier momento.</p><p><b>Ejemplos de formulación:</b> Una Vez de Servicio, Siempre de Servicio · Espía Infiltrado en las SS.</p><p>Aplicar un aspecto cuesta 1 Destino (+3 a la tirada, o 2 Destino para repetirla). Invocarlo da 1 Destino a cambio de una complicación negociada con el DJ.</p>",
+  "referencia": "Manual básico de Walküre, pág. 151-157",
+  "aplicacion": "Si se formula con cuidado, al actuar en nombre de la organización.",
+  "invocacion": "Fuente habitual de complicaciones y destino."
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

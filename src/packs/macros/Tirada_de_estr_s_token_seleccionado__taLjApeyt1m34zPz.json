@@ -1,0 +1,23 @@
+{
+ "_id": "taLjApeyt1m34zPz",
+ "_key": "!macros!taLjApeyt1m34zPz",
+ "name": "Tirada de estrés (token seleccionado)",
+ "type": "script",
+ "command": "const a = canvas.tokens.controlled[0]?.actor ?? game.user.character;\nif (!a) ui.notifications.warn('Selecciona un token');\nelse a.tirarEstres();",
+ "img": "systems/walkure/assets/icons/aspecto.svg",
+ "scope": "global",
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "_id": "1lzInHYtBjYZNCEM",
+ "_key": "!items!1lzInHYtBjYZNCEM",
+ "name": "Retroceder el MOV",
+ "type": "maniobra",
+ "img": "systems/walkure/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Retroceder sin dar la espalda.</p>",
+  "referencia": "Manual básico de Walküre, pág. 226-240",
+  "tipo": "mov",
+  "ac": "3 ",
+  "clase": "",
+  "requisito": "",
+  "efecto": "Retroceder sin dar la espalda."
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "JQtHhqIYkmNkk72O",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

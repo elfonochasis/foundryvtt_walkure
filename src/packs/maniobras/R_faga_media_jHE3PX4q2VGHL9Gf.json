@@ -1,0 +1,31 @@
+{
+ "_id": "jHE3PX4q2VGHL9Gf",
+ "_key": "!items!jHE3PX4q2VGHL9Gf",
+ "name": "Ráfaga media",
+ "type": "maniobra",
+ "img": "systems/walkure/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>A6-A15: +2 al daño; puede repartirse entre varios objetivos a menos de 3 m.</p>",
+  "referencia": "Manual básico de Walküre, pág. 226-240",
+  "tipo": "dist",
+  "ac": "AC+1",
+  "clase": "ataque",
+  "requisito": "",
+  "efecto": "A6-A15: +2 al daño; puede repartirse entre varios objetivos a menos de 3 m."
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "z0rGRJ6luHeJZ6lh",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "_id": "SlI4wTB8Iyv5V7xy",
+ "_key": "!items!SlI4wTB8Iyv5V7xy",
+ "name": "Infravisión",
+ "type": "don",
+ "img": "systems/walkure/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Ve el espectro infrarrojo; cambiar de modo es una acción mental (3 AC).</p><p><b>Orígenes:</b> biomod, implante, tecnológico.</p><p>Biomod: asocia la limitación <i>Causa fatiga</i>. Implante: asocia <i>Dependencia (mantenimiento)</i>. Ambos restan humanidad igual a su coste en PD. Tecnológico: se paga a 500 cr por PD.</p>",
+  "referencia": "Manual básico de Walküre, pág. 182-202",
+  "origen": "implante",
+  "origenes": "biomod, implante, tecnológico",
+  "coste": 5,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 5,
+  "requiereHabilidad": "",
+  "modificaciones": "",
+  "efecto": "Ve el espectro infrarrojo; cambiar de modo es una acción mental (3 AC).",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

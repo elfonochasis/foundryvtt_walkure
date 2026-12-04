@@ -1,0 +1,170 @@
+{
+ "_id": "VAtBkQte93ezcPgT",
+ "_key": "!tables!VAtBkQte93ezcPgT",
+ "name": "Localización de impacto (opcional)",
+ "img": "systems/walkure/assets/icons/tabla.svg",
+ "description": "Tabla opcional del sistema de Foundry para narrar impactos; el manual asume impactos al torso salvo que se apunte.",
+ "results": [
+  {
+   "_id": "m2EfY0KBLmtX2zHh",
+   "_key": "!tables.results!VAtBkQte93ezcPgT.m2EfY0KBLmtX2zHh",
+   "type": "text",
+   "name": "Cabeza",
+   "description": "Cabeza",
+   "text": "Cabeza",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    2,
+    2
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "wJuST7UNCHDFGy4t",
+   "_key": "!tables.results!VAtBkQte93ezcPgT.wJuST7UNCHDFGy4t",
+   "type": "text",
+   "name": "Brazo izquierdo",
+   "description": "Brazo izquierdo",
+   "text": "Brazo izquierdo",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    3,
+    4
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "Nt2U9FRQSG5ZnGQu",
+   "_key": "!tables.results!VAtBkQte93ezcPgT.Nt2U9FRQSG5ZnGQu",
+   "type": "text",
+   "name": "Torso",
+   "description": "Torso",
+   "text": "Torso",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    5,
+    9
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "PcQJkpckzcRDCqI1",
+   "_key": "!tables.results!VAtBkQte93ezcPgT.PcQJkpckzcRDCqI1",
+   "type": "text",
+   "name": "Brazo derecho",
+   "description": "Brazo derecho",
+   "text": "Brazo derecho",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    10,
+    10
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "XxbT6shtqxjMScUh",
+   "_key": "!tables.results!VAtBkQte93ezcPgT.XxbT6shtqxjMScUh",
+   "type": "text",
+   "name": "Pierna izquierda",
+   "description": "Pierna izquierda",
+   "text": "Pierna izquierda",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    11,
+    11
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "QiCjN1KKz21fNVmL",
+   "_key": "!tables.results!VAtBkQte93ezcPgT.QiCjN1KKz21fNVmL",
+   "type": "text",
+   "name": "Pierna derecha",
+   "description": "Pierna derecha",
+   "text": "Pierna derecha",
+   "img": "icons/svg/d20-black.svg",
+   "weight": 1,
+   "range": [
+    12,
+    12
+   ],
+   "drawn": false,
+   "flags": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  }
+ ],
+ "formula": "2d6",
+ "replacement": true,
+ "displayRoll": true,
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,23 @@
+{
+ "_id": "Wcp4OvQzIlVzCjAy",
+ "_key": "!macros!Wcp4OvQzIlVzCjAy",
+ "name": "Tirada enfrentada",
+ "type": "script",
+ "command": "game.walkure.tiradaEnfrentada();",
+ "img": "systems/walkure/assets/icons/habilidad.svg",
+ "scope": "global",
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

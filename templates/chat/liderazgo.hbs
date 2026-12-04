@@ -1,0 +1,10 @@
+<div class="walkure-card liderazgo">
+  <header class="wk-card-head">
+    <img src="{{actor.img}}" alt="">
+    <div><span class="wk-card-tipo">Orden del día</span><h3>Liderazgo en combate</h3><span class="wk-card-sub">Liderazgo {{wkSigned nivel}} contra dificultad 9</span></div>
+  </header>
+  <div class="wk-card-dados">{{#each dados as |d|}}<span class="wk-dado d{{d}}">{{d}}</span>{{/each}}</div>
+  <div class="wk-card-total"><span class="wk-total">{{total}}</span><span class="wk-vs">vs. 9</span></div>
+  <div class="wk-sello wk-sello-res {{res.clase}}">{{#if bonos}}{{bonos}} BONO(S) DE +1{{else}}SIN BONOS{{/if}}</div>
+  <p class="wk-card-nota">El líder reparte los bonos de +1 entre sus compañeros, como máximo uno por tirada, anunciándolo antes de tirar (pág. 230).</p>
+</div>

@@ -1,0 +1,23 @@
+{
+ "_id": "7HXEJkUQvZ1mL0BE",
+ "_key": "!macros!7HXEJkUQvZ1mL0BE",
+ "name": "Tirada de reacción de PNJ",
+ "type": "script",
+ "command": "game.walkure.tiradaReaccion(0);",
+ "img": "systems/walkure/assets/icons/tabla.svg",
+ "scope": "global",
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

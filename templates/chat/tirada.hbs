@@ -1,0 +1,20 @@
+<div class="walkure-card tirada">
+  <header class="wk-card-head">
+    <img src="{{actor.img}}" alt="">
+    <div><span class="wk-card-tipo">Informe de acción</span><h3>{{f.label}}</h3></div>
+  </header>
+  <div class="wk-card-dados">{{#each f.dados as |d|}}<span class="wk-dado d{{d}}">{{d}}</span>{{/each}}</div>
+  <div class="wk-card-total"><span class="wk-total">{{f.total}}</span>{{#if f.dificultad}}<span class="wk-vs">vs. {{f.dificultad}}</span>{{/if}}</div>
+  {{#if res.grado includeZero=true}}<div class="wk-sello wk-sello-res {{res.clase}}">{{res.texto}}{{#if (wkGt res.grado 0)}} · grado {{res.grado}}{{/if}}{{#if (wkGt 0 res.grado)}} · {{res.grado}}{{/if}}</div>{{/if}}
+  <table class="wk-desglose">{{#each desglose as |l|}}<tr><td>{{l.l}}</td><td>{{l.v}}</td></tr>{{/each}}</table>
+  {{#if capado}}<p class="wk-card-nota">Modificadores de acción limitados a +3.</p>{{/if}}
+  {{#if f.repetida}}<p class="wk-card-nota">Repetida: {{#each f.repetida.dados as |d|}}{{d}} {{/each}}{{#if f.repetida.mejor}}(se conserva la nueva){{else}}(se conserva la original){{/if}}</p>{{/if}}
+  {{#if doble1}}<p class="wk-card-nota rojo">¡Doble 1! Puedes narrar una pifia espectacular y ganar 1 Destino.</p>{{/if}}
+  <div class="wk-card-botones wk-autor">
+    {{#if puedeMas1}}<button type="button" data-wk-action="mas1">+1 <small>(1 Destino)</small></button>{{/if}}
+    {{#if puedeAspecto}}<button type="button" data-wk-action="aspectoPost">Aspecto +3 <small>(1)</small></button>{{/if}}
+    {{#if puedeRepetir}}<button type="button" data-wk-action="repetirAspecto">Repetir con aspecto <small>(2)</small></button><button type="button" data-wk-action="repetir">Repetir <small>(3)</small></button>{{/if}}
+    {{#if doble1}}{{#unless f.pifiaCobrada}}<button type="button" data-wk-action="pifia">Narrar pifia <small>(+1 Destino)</small></button>{{/unless}}{{/if}}
+  </div>
+  {{#if curar}}<div class="wk-card-botones"><button type="button" data-wk-action="curar" data-pv="{{curar}}"><i class="fa-solid fa-kit-medical"></i> Curar {{curar}} PV al objetivo</button></div>{{/if}}
+</div>

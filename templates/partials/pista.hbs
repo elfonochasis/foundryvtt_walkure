@@ -1,0 +1,10 @@
+<div class="wk-pista {{clase}}">
+  {{#each track.cats as |cat|}}
+  <div class="wk-pista-cat {{#if cat.tocada}}tocada{{/if}}">
+    <span class="wk-pista-lbl">{{cat.label}}{{#if cat.pen}} <em>({{cat.pen}})</em>{{/if}}{{#if (wkEq cat.pen null)}} <em>({{#if ../final}}{{../final}}{{else}}no actúa{{/if}})</em>{{/if}}</span>
+    <span class="wk-pista-boxes">
+      {{#each cat.boxes as |b|}}<a class="wk-box {{#if b.marcada}}x{{/if}}" {{#if @root.editable}}data-action="marcar"{{/if}} data-track="{{../../nombre}}" data-idx="{{b.idx}}" data-tooltip="{{b.idx}}"></a>{{/each}}
+    </span>
+  </div>
+  {{/each}}
+</div>

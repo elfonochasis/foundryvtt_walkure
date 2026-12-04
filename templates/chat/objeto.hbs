@@ -1,0 +1,19 @@
+<div class="walkure-card objeto">
+  <header class="wk-card-head">
+    <img src="{{item.img}}" alt="">
+    <div><span class="wk-card-tipo">{{item.type}}</span><h3>{{item.name}}</h3></div>
+  </header>
+  <table class="wk-desglose">
+    {{#if system.efecto}}<tr><td>Efecto</td><td>{{system.efecto}}</td></tr>{{/if}}
+    {{#if system.coste}}<tr><td>Coste</td><td>{{system.coste}}</td></tr>{{/if}}
+    {{#if system.pd}}<tr><td>PD</td><td>+{{system.pd}}</td></tr>{{/if}}
+    {{#if system.dano}}<tr><td>Daño</td><td>{{system.dano}}</td></tr>{{/if}}
+    {{#if system.alcance}}<tr><td>Alcance</td><td>{{system.alcance}}</td></tr>{{/if}}
+    {{#if system.cdf}}<tr><td>CdF</td><td>{{system.cdf}}</td></tr>{{/if}}
+    {{#if system.rd}}<tr><td>RD</td><td>{{system.rd}}</td></tr>{{/if}}
+    {{#if system.notas}}<tr><td>Notas</td><td>{{system.notas}}</td></tr>{{/if}}
+    {{#if system.aplicacion}}<tr><td>Aplicación</td><td>{{system.aplicacion}}</td></tr>{{/if}}
+    {{#if system.invocacion}}<tr><td>Invocación</td><td>{{system.invocacion}}</td></tr>{{/if}}
+  </table>
+  <div class="wk-card-desc">{{{descripcion}}}</div>
+</div>

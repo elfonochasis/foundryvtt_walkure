@@ -1,0 +1,158 @@
+<div class="wk-sheet wk-papel wk-item-sheet {{tipo}}">
+  <div class="wk-mancha"></div>
+  <header class="wk-item-head">
+    <img src="{{item.img}}" alt="" class="wk-item-img" {{#if editable}}data-action="editImage" data-edit="img"{{/if}}>
+    <div class="wk-item-titulo">
+      <span class="wk-mini-lbl">{{tipoLabel}}</span>
+      <input type="text" name="name" value="{{item.name}}" class="wk-item-nombre">
+    </div>
+    <div class="wk-sello wk-sello-item">{{sello}}</div>
+  </header>
+
+  <div class="wk-item-body">
+    <div class="wk-item-campos">
+
+    {{#if is.habilidad}}
+      <div class="wk-campo"><label>Habilidad base</label><select name="system.clave">{{wkOptions claves system.clave}}</select></div>
+      <div class="wk-campo"><label>Especialidad</label><input type="text" name="system.especialidad" value="{{system.especialidad}}"></div>
+      <div class="wk-campo"><label>Categoría</label><select name="system.categoria">{{wkOptions categoriasHab system.categoria}}</select></div>
+      <div class="wk-campo"><label>Nivel</label><input type="number" name="system.nivel" value="{{system.nivel}}" min="0" max="12"></div>
+      <div class="wk-campo wk-check"><label>Entrenada</label><input type="checkbox" name="system.entrenada" {{checked system.entrenada}}></div>
+      <div class="wk-campo wk-check"><label>Entrenada gratis</label><input type="checkbox" name="system.entrenadaGratis" {{checked system.entrenadaGratis}}></div>
+      <div class="wk-campo"><label>Nivel gratuito</label><input type="number" name="system.nivelGratis" value="{{system.nivelGratis}}" min="0"></div>
+      <div class="wk-campo wk-check"><label>Usa /NT</label><input type="checkbox" name="system.usaNT" {{checked system.usaNT}}></div>
+      <div class="wk-campo"><label>NT</label><input type="number" name="system.nt" value="{{system.nt}}"></div>
+      {{#if item.actor}}<div class="wk-campo"><a class="wk-btn" data-action="tirar"><i class="fa-solid fa-dice"></i> Tirar</a></div>{{/if}}
+    {{/if}}
+
+    {{#if is.talento}}
+      <div class="wk-campo"><label>Coste (PD por nivel)</label><input type="number" name="system.coste" value="{{system.coste}}"></div>
+      <div class="wk-campo"><label>Nivel</label><input type="number" name="system.nivel" value="{{system.nivel}}" min="1"></div>
+      <div class="wk-campo"><label>Nivel máximo</label><input type="number" name="system.nivelMax" value="{{system.nivelMax}}" min="1"></div>
+      <div class="wk-campo"><label>Regla especial</label><select name="system.especial">{{wkOptions especiales system.especial}}</select></div>
+      <div class="wk-campo wk-ancho"><label>Efecto</label><input type="text" name="system.efecto" value="{{system.efecto}}"></div>
+    {{/if}}
+
+    {{#if is.don}}
+      <div class="wk-campo"><label>Origen</label><select name="system.origen">{{wkOptions origenes system.origen}}</select></div>
+      <div class="wk-campo"><label>Orígenes posibles</label><input type="text" name="system.origenes" value="{{system.origenes}}"></div>
+      <div class="wk-campo"><label>Coste (PD por nivel)</label><input type="number" name="system.coste" value="{{system.coste}}"></div>
+      <div class="wk-campo"><label>Nivel</label><input type="number" name="system.nivel" value="{{system.nivel}}" min="1"></div>
+      <div class="wk-campo"><label>Nivel máximo</label><input type="number" name="system.nivelMax" value="{{system.nivelMax}}" min="1"></div>
+      <div class="wk-campo"><label>Pérdida de humanidad</label><input type="number" name="system.humanidad" value="{{system.humanidad}}"></div>
+      <div class="wk-campo wk-check"><label>Activo</label><input type="checkbox" name="system.activo" {{checked system.activo}}></div>
+      <div class="wk-campo"><label>Requiere habilidad</label><input type="text" name="system.requiereHabilidad" value="{{system.requiereHabilidad}}"></div>
+      <div class="wk-campo"><label>Regla especial</label><select name="system.especial">{{wkOptions especiales system.especial}}</select></div>
+      <div class="wk-campo wk-ancho"><label>Efecto</label><input type="text" name="system.efecto" value="{{system.efecto}}"></div>
+      <div class="wk-campo wk-ancho"><label>Modificaciones</label><input type="text" name="system.modificaciones" value="{{system.modificaciones}}"></div>
+      <p class="wk-pie wk-ancho">Biomod: requiere la limitación Causa fatiga (6 PD + 1 por don). Implante: requiere Dependencia (mantenimiento). Ambos restan humanidad igual a su coste en PD. Tecnológico: no cuesta PD, sino 500 cr por PD (pág. 182-185).</p>
+    {{/if}}
+
+    {{#if is.limitacion}}
+      <div class="wk-campo"><label>PD que proporciona (por nivel)</label><input type="number" name="system.pd" value="{{system.pd}}"></div>
+      <div class="wk-campo"><label>Nivel</label><input type="number" name="system.nivel" value="{{system.nivel}}" min="1"></div>
+      <div class="wk-campo"><label>Nivel máximo</label><input type="number" name="system.nivelMax" value="{{system.nivelMax}}" min="1"></div>
+      <div class="wk-campo"><label>Regla especial</label><select name="system.especial">{{wkOptions especiales system.especial}}</select></div>
+      <div class="wk-campo wk-ancho"><label>Efecto</label><input type="text" name="system.efecto" value="{{system.efecto}}"></div>
+    {{/if}}
+
+    {{#if is.aspecto}}
+      <div class="wk-campo wk-ancho"><label>Aplicación (uso positivo)</label><textarea name="system.aplicacion" rows="2">{{system.aplicacion}}</textarea></div>
+      <div class="wk-campo wk-ancho"><label>Invocación (uso negativo)</label><textarea name="system.invocacion" rows="2">{{system.invocacion}}</textarea></div>
+    {{/if}}
+
+    {{#if is.plantilla}}
+      <div class="wk-campo"><label>Época</label><select name="system.epoca">{{wkOptions epocas system.epoca}}</select></div>
+      <div class="wk-campo"><label>Coste (PD)</label><input type="number" name="system.coste" value="{{system.coste}}"></div>
+      <div class="wk-campo wk-ancho"><label>Talentos</label><input type="text" name="system.talentos" value="{{system.talentos}}"></div>
+      <div class="wk-campo wk-ancho"><label>Requisitos</label><input type="text" name="system.requisitos" value="{{system.requisitos}}"></div>
+      <div class="wk-ancho">
+        <h4 class="wk-h4">Habilidades de la plantilla {{#if editable}}<a class="wk-add" data-action="addHab"><i class="fa-solid fa-plus"></i></a>{{/if}}</h4>
+        <table class="wk-tabla">
+          <thead><tr><th>Habilidad</th><th>Especialidad</th><th>Nivel</th><th></th></tr></thead>
+          <tbody>
+          {{#each system.habilidades as |h idx|}}
+            <tr>
+              <td><input type="hidden" name="system.habilidades.{{idx}}.nombre" value="{{h.nombre}}"><select name="system.habilidades.{{idx}}.clave">{{wkOptions @root.claves h.clave}}</select></td>
+              <td><input type="text" name="system.habilidades.{{idx}}.especialidad" value="{{h.especialidad}}"></td>
+              <td><input type="number" class="wk-mini" name="system.habilidades.{{idx}}.nivel" value="{{h.nivel}}"></td>
+              <td>{{#if @root.editable}}<a data-action="delHab" data-idx="{{idx}}"><i class="fa-solid fa-trash"></i></a>{{/if}}</td>
+            </tr>
+          {{/each}}
+          </tbody>
+        </table>
+      </div>
+    {{/if}}
+
+    {{#if is.arma}}
+      <div class="wk-campo"><label>Categoría</label><select name="system.categoria">{{wkOptions categoriasArma system.categoria}}</select></div>
+      <div class="wk-campo"><label>Habilidad (por defecto según categoría)</label><select name="system.habilidad">{{wkOptions claves system.habilidad}}</select></div>
+      <div class="wk-campo"><label>Daño</label><input type="text" name="system.dano" value="{{system.dano}}"></div>
+      <div class="wk-campo"><label>Alcance (mín/efect./máx)</label><input type="text" name="system.alcance" value="{{system.alcance}}" placeholder="1/200/800 · 2/x1/x2"></div>
+      <div class="wk-campo"><label>Cadencia de fuego</label><input type="text" name="system.cdf" value="{{system.cdf}}" placeholder="3S, DT · 10A, 3R"></div>
+      <div class="wk-campo"><label>Cargador</label><input type="text" name="system.cargador" value="{{system.cargador}}"></div>
+      <div class="wk-campo"><label>Munición</label><span class="wk-par"><input type="number" name="system.municion.value" value="{{system.municion.value}}"> / <input type="number" name="system.municion.max" value="{{system.municion.max}}"></span></div>
+      <div class="wk-campo"><label>Energía</label><input type="text" name="system.energia" value="{{system.energia}}"></div>
+      <div class="wk-campo"><label>Área (m)</label><input type="number" name="system.area" value="{{system.area}}"></div>
+      <div class="wk-campo"><label>Vigor mínimo</label><input type="number" name="system.vigorMin" value="{{system.vigorMin}}"></div>
+      <div class="wk-campo"><label>Coste en AC (0 = estándar)</label><input type="number" name="system.costeAC" value="{{system.costeAC}}"></div>
+      <div class="wk-campo"><label>Penalizador de AC</label><input type="number" name="system.penalizadorAC" value="{{system.penalizadorAC}}"></div>
+      <div class="wk-campo"><label>Estorbo</label><input type="number" step="0.01" name="system.estorbo" value="{{system.estorbo}}"></div>
+      <div class="wk-campo"><label>Nacionalidad</label><input type="text" name="system.nacionalidad" value="{{system.nacionalidad}}"></div>
+      <div class="wk-campo"><label>NT</label><input type="text" name="system.nt" value="{{system.nt}}"></div>
+      <div class="wk-campo"><label>Coste (cr.)</label><input type="text" name="system.coste" value="{{system.coste}}"></div>
+      <div class="wk-campo wk-check"><label>Daño de fatiga</label><input type="checkbox" name="system.danoFatiga" {{checked system.danoFatiga}}></div>
+      <div class="wk-campo wk-check"><label>A dos manos</label><input type="checkbox" name="system.dosManos" {{checked system.dosManos}}></div>
+      <div class="wk-campo wk-check"><label>Empuñada / equipada</label><input type="checkbox" name="system.equipada" {{checked system.equipada}}></div>
+      <div class="wk-campo wk-ancho"><label>Notas</label><input type="text" name="system.notas" value="{{system.notas}}"></div>
+      {{#if item.actor}}<div class="wk-campo"><a class="wk-btn" data-action="tirar"><i class="fa-solid fa-crosshairs"></i> Atacar</a></div>{{/if}}
+    {{/if}}
+
+    {{#if is.armadura}}
+      <div class="wk-campo"><label>RD</label><input type="number" name="system.rd" value="{{system.rd}}"></div>
+      <div class="wk-campo"><label>RD contra láser (0 = igual)</label><input type="number" name="system.rdLaser" value="{{system.rdLaser}}"></div>
+      <div class="wk-campo"><label>Modificador a AC</label><input type="number" name="system.ac" value="{{system.ac}}"></div>
+      <div class="wk-campo"><label>Estorbo</label><input type="number" step="0.01" name="system.estorbo" value="{{system.estorbo}}"></div>
+      <div class="wk-campo"><label>Autonomía (h)</label><input type="text" name="system.autonomia" value="{{system.autonomia}}"></div>
+      <div class="wk-campo"><label>Cobertura</label><select name="system.cobertura">{{wkOptions coberturas system.cobertura}}</select></div>
+      <div class="wk-campo"><label>NT</label><input type="text" name="system.nt" value="{{system.nt}}"></div>
+      <div class="wk-campo"><label>Coste (cr.)</label><input type="text" name="system.coste" value="{{system.coste}}"></div>
+      <div class="wk-campo wk-check"><label>Equipada</label><input type="checkbox" name="system.equipada" {{checked system.equipada}}></div>
+      <div class="wk-campo wk-ancho"><label>Notas</label><input type="text" name="system.notas" value="{{system.notas}}"></div>
+    {{/if}}
+
+    {{#if is.equipo}}
+      <div class="wk-campo"><label>Categoría</label><input type="text" name="system.categoria" value="{{system.categoria}}"></div>
+      <div class="wk-campo"><label>Cantidad</label><input type="number" name="system.cantidad" value="{{system.cantidad}}"></div>
+      <div class="wk-campo"><label>Estorbo (unidad)</label><input type="number" step="0.01" name="system.estorbo" value="{{system.estorbo}}"></div>
+      <div class="wk-campo"><label>NT</label><input type="text" name="system.nt" value="{{system.nt}}"></div>
+      <div class="wk-campo"><label>Coste</label><input type="text" name="system.coste" value="{{system.coste}}"></div>
+      <div class="wk-campo wk-check"><label>Equipado (aplica modificadores)</label><input type="checkbox" name="system.equipada" {{checked system.equipada}}></div>
+    {{/if}}
+
+    {{#if is.implante}}
+      <div class="wk-campo"><label>Origen</label><select name="system.origen">{{wkOptions origenes system.origen}}</select></div>
+      <div class="wk-campo"><label>Coste (PD)</label><input type="number" name="system.costePD" value="{{system.costePD}}"></div>
+      <div class="wk-campo"><label>Pérdida de humanidad</label><input type="number" name="system.humanidad" value="{{system.humanidad}}"></div>
+      <div class="wk-campo"><label>Coste (cr.)</label><input type="text" name="system.costeCr" value="{{system.costeCr}}"></div>
+      <div class="wk-campo"><label>NT</label><input type="text" name="system.nt" value="{{system.nt}}"></div>
+      <div class="wk-campo wk-ancho"><label>Dones a los que da acceso</label><input type="text" name="system.dones" value="{{system.dones}}"></div>
+    {{/if}}
+
+    {{#if is.maniobra}}
+      <div class="wk-campo"><label>Tipo</label><select name="system.tipo">{{wkOptions tiposManiobra system.tipo}}</select></div>
+      <div class="wk-campo"><label>Coste en AC</label><input type="text" name="system.ac" value="{{system.ac}}"></div>
+      <div class="wk-campo"><label>Clase</label><select name="system.clase">{{wkOptions clasesManiobra system.clase}}</select></div>
+      <div class="wk-campo"><label>Requisito</label><input type="text" name="system.requisito" value="{{system.requisito}}"></div>
+      <div class="wk-campo wk-ancho"><label>Efecto</label><input type="text" name="system.efecto" value="{{system.efecto}}"></div>
+    {{/if}}
+
+      <div class="wk-campo wk-ancho"><label>Referencia</label><input type="text" name="system.referencia" value="{{system.referencia}}" placeholder="Manual básico, pág. …"></div>
+    </div>
+
+    {{#if tieneMods}}{{> "systems/walkure/templates/partials/mods.hbs" system=system porNivel=(wkOr is.talento is.don is.limitacion)}}{{/if}}
+
+    <h3 class="wk-h3">Descripción {{#if item.actor}}<a class="wk-add" data-action="chat" data-tooltip="Mostrar en el chat"><i class="fa-solid fa-comment"></i></a>{{/if}}</h3>
+    <div class="wk-editor">{{formInput fields.descripcion name="system.descripcion" value=system._source.descripcion enriched=descripcionHTML toggled=true}}</div>
+  </div>
+</div>

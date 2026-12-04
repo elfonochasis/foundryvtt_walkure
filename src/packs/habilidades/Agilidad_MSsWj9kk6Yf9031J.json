@@ -1,0 +1,35 @@
+{
+ "_id": "MSsWj9kk6Yf9031J",
+ "_key": "!items!MSsWj9kk6Yf9031J",
+ "name": "Agilidad",
+ "type": "habilidad",
+ "img": "systems/walkure/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Maniobras corporales de precisión: rodar, saltar con técnica, mantener el equilibrio, caer de pie. Lo que exige fuerza o aguante se tira con Vigor.</p><p><b>Dificultades orientativas:</b> Dif. 5: puente colgante en buen estado. 7: caer de pie de 5 m, voltereta. 9: cruzar corriendo un puente sin barandilla. 13: cuerda floja o exterior de un vehículo en marcha. 19-21: correr por la cuerda floja.</p>",
+  "referencia": "Manual básico de Walküre, pág. 158",
+  "clave": "agilidad",
+  "especialidad": "",
+  "categoria": "fisica",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": false,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "HWzbADKozJFtl2fh",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

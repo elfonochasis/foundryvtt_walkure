@@ -1,0 +1,71 @@
+{
+ "_id": "jt2g27CWjD4RxLs2",
+ "_key": "!actors!jt2g27CWjD4RxLs2",
+ "name": "Deportivo de Lujo",
+ "type": "vehiculo",
+ "img": "systems/walkure/assets/icons/coche.svg",
+ "system": {
+  "tipo": "ligero",
+  "subtipo": "",
+  "nt": 6,
+  "nacionalidad": "Todos",
+  "autonomia": "825 km",
+  "carga": "50",
+  "coste": "34.000",
+  "blindaje": 2,
+  "maniobrabilidad": 3,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 55,
+  "velMax": 275,
+  "mov": 0,
+  "tripulantes": "1",
+  "pasajeros": "4",
+  "escala": 5,
+  "modDano": 5,
+  "rd": 5,
+  "multAlcance": "x1",
+  "modDificultad": -2,
+  "sistemas": "Piloto",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "",
+  "descripcion": "<p>Ficha técnica del manual básico de Walküre, pág. 372.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "5VuJIFNYAi9433tn",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Deportivo de Lujo",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "systems/walkure/assets/icons/coche.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "_id": "7rZLKHDzlj6q3whn",
+ "_key": "!items!7rZLKHDzlj6q3whn",
+ "name": "Disparar armas pesadas",
+ "type": "maniobra",
+ "img": "systems/walkure/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Armas pesadas contra Esquivar.</p>",
+  "referencia": "Manual básico de Walküre, pág. 226-240",
+  "tipo": "dist",
+  "ac": "4",
+  "clase": "ataque",
+  "requisito": "",
+  "efecto": "Armas pesadas contra Esquivar."
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "z0rGRJ6luHeJZ6lh",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "_id": "3roLigxMA6k4tYVL",
+ "_key": "!items!3roLigxMA6k4tYVL",
+ "name": "Espada Bastarda",
+ "type": "arma",
+ "img": "systems/walkure/assets/icons/cuchillo.svg",
+ "system": {
+  "descripcion": "",
+  "referencia": "Manual básico de Walküre, pág. 261-321",
+  "categoria": "cac",
+  "habilidad": "",
+  "dano": "3",
+  "alcance": "",
+  "cdf": "1",
+  "cargador": "",
+  "municion": {
+   "value": 0,
+   "max": 0
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 3,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 2.0,
+  "nacionalidad": "",
+  "nt": "1-5",
+  "coste": "700",
+  "notas": "A 1 o 2 manos.",
+  "danoFatiga": false,
+  "dosManos": true,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "ODrpSiFMWi2IHCFv",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

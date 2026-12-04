@@ -1,0 +1,31 @@
+{
+ "_id": "TQ6lfVRrDejxfMAi",
+ "_key": "!items!TQ6lfVRrDejxfMAi",
+ "name": "Desenfundar un arma",
+ "type": "maniobra",
+ "img": "systems/walkure/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Desenfundar un arma (Gun Fu: 1 AC).</p>",
+  "referencia": "Manual básico de Walküre, pág. 226-240",
+  "tipo": "varias",
+  "ac": "2 ",
+  "clase": "",
+  "requisito": "",
+  "efecto": "Desenfundar un arma (Gun Fu: 1 AC)."
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "aqissnZ8WyD26qPU",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

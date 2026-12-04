@@ -1,0 +1,31 @@
+{
+ "_id": "aqywJBM7zzSsomBW",
+ "_key": "!items!aqywJBM7zzSsomBW",
+ "name": "Parada con armas",
+ "type": "maniobra",
+ "img": "systems/walkure/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Parar con un arma: Armas CaC contra el ataque, ambos contra dificultad 7.</p>",
+  "referencia": "Manual básico de Walküre, pág. 226-240",
+  "tipo": "cac",
+  "ac": "2",
+  "clase": "defensa",
+  "requisito": "",
+  "efecto": "Parar con un arma: Armas CaC contra el ataque, ambos contra dificultad 7."
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "iLs5sTp0XIMs2Tgl",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

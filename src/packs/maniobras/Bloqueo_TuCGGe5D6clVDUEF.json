@@ -1,0 +1,31 @@
+{
+ "_id": "TuCGGe5D6clVDUEF",
+ "_key": "!items!TuCGGe5D6clVDUEF",
+ "name": "Bloqueo",
+ "type": "maniobra",
+ "img": "systems/walkure/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Como esquivar; si tiene éxito el atacante sufre −2 en su próxima tirada.</p>",
+  "referencia": "Manual básico de Walküre, pág. 226-240",
+  "tipo": "marcial",
+  "ac": "3",
+  "clase": "defensa",
+  "requisito": "Talento Artista Marcial",
+  "efecto": "Como esquivar; si tiene éxito el atacante sufre −2 en su próxima tirada."
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "fMPOhpe5DizXidDS",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

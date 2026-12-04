@@ -1,0 +1,312 @@
+{
+ "_id": "OT1BpkaqoGjMIQuV",
+ "_key": "!actors!OT1BpkaqoGjMIQuV",
+ "name": "Submarino Orbital Clase Bagration",
+ "type": "vehiculo",
+ "img": "systems/walkure/assets/icons/nave.svg",
+ "system": {
+  "tipo": "astronave",
+  "subtipo": "",
+  "nt": 8,
+  "nacionalidad": "China, Unión Soviética",
+  "autonomia": "20.800 km / 3 meses",
+  "carga": "5.000",
+  "coste": "35.016.000",
+  "blindaje": 5,
+  "maniobrabilidad": 2,
+  "sensores": 2,
+  "tieneSensores": true,
+  "vel": 1300,
+  "velMax": 5200,
+  "mov": 0,
+  "tripulantes": "12",
+  "pasajeros": "138",
+  "escala": 13,
+  "modDano": 13,
+  "rd": 13,
+  "multAlcance": "x4",
+  "modDificultad": -6,
+  "sistemas": "Piloto, Copiloto, Sensores, Comunicaciones, Artillero (x7)",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Contramedidas Electrónicas 2. Escudos 42.Telecomunicación Tecnológica (200 km o Red de Telecomunicaciones).Soporte Vital.</p>",
+  "descripcion": "<p>Ficha técnica del manual básico de Walküre, pág. 398.</p>"
+ },
+ "items": [
+  {
+   "_id": "cNNm58YFULm86gfG",
+   "_key": "!actors.items!OT1BpkaqoGjMIQuV.cNNm58YFULm86gfG",
+   "name": "Cañón de Plasma (x1)",
+   "type": "arma",
+   "img": "systems/walkure/assets/icons/arma.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "Manual básico de Walküre, pág. 398",
+    "categoria": "montada",
+    "habilidad": "",
+    "dano": "26",
+    "alcance": "400/40km/80km",
+    "cdf": "1S",
+    "cargador": "",
+    "municion": {
+     "value": 0,
+     "max": 0
+    },
+    "energia": "",
+    "area": 0,
+    "vigorMin": 0,
+    "penalizadorAC": 0,
+    "costeAC": 0,
+    "estorbo": 0,
+    "nacionalidad": "",
+    "nt": "8",
+    "coste": "",
+    "notas": "",
+    "danoFatiga": false,
+    "dosManos": false,
+    "montada": true,
+    "equipada": true,
+    "mods": {
+     "ac": 0,
+     "ini": 0,
+     "mov": 0,
+     "rd": 0,
+     "rdFatiga": 0,
+     "dano": 0,
+     "danoPelea": 0,
+     "escala": 0
+    }
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "LqPfPrqv4tzt1Mh0",
+   "_key": "!actors.items!OT1BpkaqoGjMIQuV.LqPfPrqv4tzt1Mh0",
+   "name": "Cañones Gauss (x2)",
+   "type": "arma",
+   "img": "systems/walkure/assets/icons/arma.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "Manual básico de Walküre, pág. 398",
+    "categoria": "montada",
+    "habilidad": "",
+    "dano": "25",
+    "alcance": "400/20km/100km",
+    "cdf": "5S - 3R",
+    "cargador": "",
+    "municion": {
+     "value": 0,
+     "max": 0
+    },
+    "energia": "",
+    "area": 0,
+    "vigorMin": 0,
+    "penalizadorAC": 0,
+    "costeAC": 0,
+    "estorbo": 0,
+    "nacionalidad": "",
+    "nt": "8",
+    "coste": "",
+    "notas": "",
+    "danoFatiga": false,
+    "dosManos": false,
+    "montada": true,
+    "equipada": true,
+    "mods": {
+     "ac": 0,
+     "ini": 0,
+     "mov": 0,
+     "rd": 0,
+     "rdFatiga": 0,
+     "dano": 0,
+     "danoPelea": 0,
+     "escala": 0
+    }
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "TYQpQ6RId60tdkfx",
+   "_key": "!actors.items!OT1BpkaqoGjMIQuV.TYQpQ6RId60tdkfx",
+   "name": "Misiles de Plasma (x100)",
+   "type": "arma",
+   "img": "systems/walkure/assets/icons/arma.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "Manual básico de Walküre, pág. 398",
+    "categoria": "montada",
+    "habilidad": "",
+    "dano": "24",
+    "alcance": "40km/4.000km/40.000km",
+    "cdf": "1S",
+    "cargador": "",
+    "municion": {
+     "value": 0,
+     "max": 0
+    },
+    "energia": "",
+    "area": 50,
+    "vigorMin": 0,
+    "penalizadorAC": 0,
+    "costeAC": 0,
+    "estorbo": 0,
+    "nacionalidad": "",
+    "nt": "8",
+    "coste": "",
+    "notas": "",
+    "danoFatiga": false,
+    "dosManos": false,
+    "montada": true,
+    "equipada": true,
+    "mods": {
+     "ac": 0,
+     "ini": 0,
+     "mov": 0,
+     "rd": 0,
+     "rdFatiga": 0,
+     "dano": 0,
+     "danoPelea": 0,
+     "escala": 0
+    }
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "qAlJTve11s4YROaa",
+   "_key": "!actors.items!OT1BpkaqoGjMIQuV.qAlJTve11s4YROaa",
+   "name": "Misiles Nucleares (x10)",
+   "type": "arma",
+   "img": "systems/walkure/assets/icons/arma.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "Manual básico de Walküre, pág. 398",
+    "categoria": "montada",
+    "habilidad": "",
+    "dano": "35",
+    "alcance": "40km/4.000km/40.000km",
+    "cdf": "1S",
+    "cargador": "",
+    "municion": {
+     "value": 0,
+     "max": 0
+    },
+    "energia": "",
+    "area": 400,
+    "vigorMin": 0,
+    "penalizadorAC": 0,
+    "costeAC": 0,
+    "estorbo": 0,
+    "nacionalidad": "",
+    "nt": "8",
+    "coste": "",
+    "notas": "",
+    "danoFatiga": false,
+    "dosManos": false,
+    "montada": true,
+    "equipada": true,
+    "mods": {
+     "ac": 0,
+     "ini": 0,
+     "mov": 0,
+     "rd": 0,
+     "rdFatiga": 0,
+     "dano": 0,
+     "danoPelea": 0,
+     "escala": 0
+    }
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  }
+ ],
+ "effects": [],
+ "folder": "ytSdpzBLOViAAWGW",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Submarino Orbital Clase Bagration",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 3,
+  "height": 3,
+  "texture": {
+   "src": "systems/walkure/assets/icons/nave.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

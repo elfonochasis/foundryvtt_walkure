@@ -1,0 +1,10 @@
+<div class="walkure-card curacion">
+  <header class="wk-card-head">
+    <img src="{{actor.img}}" alt="">
+    <div><span class="wk-card-tipo">Parte médico</span><h3>Curación natural</h3><span class="wk-card-sub">{{categoria}} · tirada a los {{regla.plazo}} · Vigor {{wkSigned nivel}}</span></div>
+  </header>
+  <div class="wk-card-dados">{{#each dados as |d|}}<span class="wk-dado d{{d}}">{{d}}</span>{{/each}}</div>
+  <div class="wk-card-total"><span class="wk-total">{{total}}</span></div>
+  <div class="wk-sello wk-sello-res {{#if (wkEq efecto "mejor")}}exito{{else}}{{#if (wkEq efecto "peor")}}fallo{{else}}neutral{{/if}}{{/if}}">{{texto}}</div>
+  {{#if (wkNe efecto "igual")}}<div class="wk-card-botones"><button type="button" data-wk-action="curacion">Aplicar resultado</button></div>{{/if}}
+</div>

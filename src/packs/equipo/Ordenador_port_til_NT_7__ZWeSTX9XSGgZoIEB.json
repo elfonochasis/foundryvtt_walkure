@@ -1,0 +1,42 @@
+{
+ "_id": "ZWeSTX9XSGgZoIEB",
+ "_key": "!items!ZWeSTX9XSGgZoIEB",
+ "name": "Ordenador portátil (NT 7)",
+ "type": "equipo",
+ "img": "systems/walkure/assets/icons/radio.svg",
+ "system": {
+  "descripcion": "<p>Ordenador ultraligero.</p>",
+  "referencia": "Manual básico de Walküre, pág. 327-337",
+  "categoria": "informática",
+  "cantidad": 1,
+  "estorbo": 0.2,
+  "nt": "7",
+  "coste": "600 cr",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "oPx2d5fwDJH5UJ5o",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "_id": "Gu3biNssJhXVpQio",
+ "_key": "!items!Gu3biNssJhXVpQio",
+ "name": "Galaxy Electric M134 Minigun, 7,62 x 51",
+ "type": "arma",
+ "img": "systems/walkure/assets/icons/ametralladora.svg",
+ "system": {
+  "descripcion": "",
+  "referencia": "Manual básico de Walküre, pág. 261-321",
+  "categoria": "pesada",
+  "habilidad": "",
+  "dano": "5",
+  "alcance": "5/1.000/3.000",
+  "cdf": "20A",
+  "cargador": "500",
+  "municion": {
+   "value": 500,
+   "max": 500
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": -1,
+  "costeAC": 0,
+  "estorbo": 8.0,
+  "nacionalidad": "EE.UU.",
+  "nt": "6",
+  "coste": "20.000",
+  "notas": "Debe usarse con un trípode o soporte.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "55OQInz55pxd3tUM",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

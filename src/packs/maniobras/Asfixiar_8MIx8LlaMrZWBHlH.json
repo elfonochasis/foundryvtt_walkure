@@ -1,0 +1,31 @@
+{
+ "_id": "8MIx8LlaMrZWBHlH",
+ "_key": "!items!8MIx8LlaMrZWBHlH",
+ "name": "Asfixiar",
+ "type": "maniobra",
+ "img": "systems/walkure/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Requiere presa al cuello (−1): 2 puntos de fatiga por turno (4 con grado 2+).</p>",
+  "referencia": "Manual básico de Walküre, pág. 226-240",
+  "tipo": "cac",
+  "ac": "4",
+  "clase": "ataque",
+  "requisito": "",
+  "efecto": "Requiere presa al cuello (−1): 2 puntos de fatiga por turno (4 con grado 2+)."
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "iLs5sTp0XIMs2Tgl",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

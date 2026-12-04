@@ -1,0 +1,31 @@
+{
+ "_id": "lbrjyDu2HB9LuEdv",
+ "_key": "!items!lbrjyDu2HB9LuEdv",
+ "name": "Sacar objeto a mano",
+ "type": "maniobra",
+ "img": "systems/walkure/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Sacar un objeto a mano (una flecha del carcaj, una granada del cinturón).</p>",
+  "referencia": "Manual básico de Walküre, pág. 226-240",
+  "tipo": "varias",
+  "ac": "2 ",
+  "clase": "",
+  "requisito": "",
+  "efecto": "Sacar un objeto a mano (una flecha del carcaj, una granada del cinturón)."
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "aqissnZ8WyD26qPU",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

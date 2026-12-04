@@ -1,0 +1,348 @@
+{
+  "id": "walkure",
+  "title": "Walküre",
+  "description": "Sistema no oficial para jugar a Walküre (CdB Engine) en Foundry VTT: expedientes de personaje con estética de archivo militar de la II Guerra Mundial, tiradas 2D6, momentos de iniciativa y acciones de combate, heridas y fatiga, destino, humanidad y estrés, vehículos, y compendios con habilidades, talentos, dones, limitaciones, plantillas, armamento, equipo, vehículos y un bestiario de tropas.",
+  "version": "1.1.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "Adaptación para Foundry VTT (uso personal)"
+    }
+  ],
+  "esmodules": [
+    "walkure.mjs"
+  ],
+  "styles": [
+    "styles/walkure.css"
+  ],
+  "languages": [
+    {
+      "lang": "es",
+      "name": "Español",
+      "path": "lang/es.json"
+    }
+  ],
+  "documentTypes": {
+    "Actor": {
+      "personaje": {
+        "htmlFields": [
+          "biografia",
+          "notas"
+        ]
+      },
+      "pnj": {
+        "htmlFields": [
+          "biografia",
+          "notas"
+        ]
+      },
+      "vehiculo": {
+        "htmlFields": [
+          "notas",
+          "descripcion"
+        ]
+      }
+    },
+    "Item": {
+      "habilidad": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "talento": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "don": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "limitacion": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "aspecto": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "plantilla": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "arma": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "armadura": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "equipo": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "implante": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      },
+      "maniobra": {
+        "htmlFields": [
+          "descripcion"
+        ]
+      }
+    }
+  },
+  "packs": [
+    {
+      "name": "reglas",
+      "label": "Walküre — Reglamento de referencia",
+      "path": "packs/reglas",
+      "type": "JournalEntry",
+      "system": "walkure",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "habilidades",
+      "label": "Habilidades",
+      "path": "packs/habilidades",
+      "type": "Item",
+      "system": "walkure",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "talentos",
+      "label": "Talentos",
+      "path": "packs/talentos",
+      "type": "Item",
+      "system": "walkure",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "dones",
+      "label": "Dones",
+      "path": "packs/dones",
+      "type": "Item",
+      "system": "walkure",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "limitaciones",
+      "label": "Limitaciones",
+      "path": "packs/limitaciones",
+      "type": "Item",
+      "system": "walkure",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "aspectos",
+      "label": "Aspectos de ejemplo",
+      "path": "packs/aspectos",
+      "type": "Item",
+      "system": "walkure",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "plantillas",
+      "label": "Plantillas profesionales",
+      "path": "packs/plantillas",
+      "type": "Item",
+      "system": "walkure",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "armas",
+      "label": "Armamento",
+      "path": "packs/armas",
+      "type": "Item",
+      "system": "walkure",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "protecciones",
+      "label": "Protecciones",
+      "path": "packs/protecciones",
+      "type": "Item",
+      "system": "walkure",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "equipo",
+      "label": "Equipo y municiones",
+      "path": "packs/equipo",
+      "type": "Item",
+      "system": "walkure",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "implantes",
+      "label": "Implantes y biomods",
+      "path": "packs/implantes",
+      "type": "Item",
+      "system": "walkure",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "maniobras",
+      "label": "Maniobras de combate",
+      "path": "packs/maniobras",
+      "type": "Item",
+      "system": "walkure",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "bestiario",
+      "label": "Bestiario — Tropas y PNJ",
+      "path": "packs/bestiario",
+      "type": "Actor",
+      "system": "walkure",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "vehiculos",
+      "label": "Vehículos, naves y mechs",
+      "path": "packs/vehiculos",
+      "type": "Actor",
+      "system": "walkure",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "tablas",
+      "label": "Tablas del DJ",
+      "path": "packs/tablas",
+      "type": "RollTable",
+      "system": "walkure",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "macros",
+      "label": "Macros de Walküre",
+      "path": "packs/macros",
+      "type": "Macro",
+      "system": "walkure",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Walküre",
+      "sorting": "m",
+      "color": "#5b1a14",
+      "packs": [
+        "reglas",
+        "tablas",
+        "macros"
+      ],
+      "folders": [
+        {
+          "name": "Personajes",
+          "sorting": "m",
+          "color": "#4a4a3a",
+          "packs": [
+            "habilidades",
+            "talentos",
+            "dones",
+            "limitaciones",
+            "aspectos",
+            "plantillas",
+            "implantes"
+          ]
+        },
+        {
+          "name": "Intendencia",
+          "sorting": "m",
+          "color": "#4d5a3a",
+          "packs": [
+            "armas",
+            "protecciones",
+            "equipo",
+            "maniobras"
+          ]
+        },
+        {
+          "name": "Unidades",
+          "sorting": "m",
+          "color": "#3a3f4a",
+          "packs": [
+            "bestiario",
+            "vehiculos"
+          ]
+        }
+      ]
+    }
+  ],
+  "grid": {
+    "distance": 1,
+    "units": "m"
+  },
+  "primaryTokenAttribute": "pv",
+  "secondaryTokenAttribute": "pf",
+  "initiative": "1d6 + @ini",
+  "background": "systems/walkure/assets/ui/fondo.webp",
+  "url": "https://github.com/elfonochasis/foundryvtt_walkure",
+  "manifest": "https://github.com/elfonochasis/foundryvtt_walkure/releases/latest/download/system.json",
+  "download": "https://github.com/elfonochasis/foundryvtt_walkure/releases/latest/download/walkure.zip",
+  "license": "LICENSE.txt",
+  "readme": "README.md",
+  "flags": {},
+  "bugs": "https://github.com/elfonochasis/foundryvtt_walkure/issues"
+}

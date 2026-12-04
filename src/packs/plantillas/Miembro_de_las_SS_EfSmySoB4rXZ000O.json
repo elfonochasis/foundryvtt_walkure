@@ -1,0 +1,105 @@
+{
+ "_id": "EfSmySoB4rXZ000O",
+ "_key": "!items!EfSmySoB4rXZ000O",
+ "name": "Miembro de las SS",
+ "type": "plantilla",
+ "img": "systems/walkure/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Esta plantilla personifica a un miembro de las SS. A diferencia de otras plantillas, representa el mínimo de conocimientos y estado físico requerido a un miembro de las SS, generalmente un sujeto adscrito a las Allgemeine-SS. Teniendo en cuenta que muchas otras plantillas comparten estos mismos requisitos, cruzando esta plantilla con cualquier otra (de tal manera que se tengan las habilidades indicadas en ambas plantillas), podremos crear un miembro de las SS con un entrenamiento especial, sea civil o militar.</p><p><b>Habilidades:</b> Agilidad 2, Arma Corta 0, Armas Largas 0, Atención 2, Averiguar Intenciones 1, Conducir Vehículos (Ligeros) 1, Conocimiento (Leyes) 1, Intimidar 1, Pelea 1, Persuadir 1, Vigor 2, Voluntad 2</p><p>Arrastra la plantilla a la ficha para aplicar sus habilidades: quedan entrenadas sin coste adicional, porque el coste de la plantilla ya lo incluye (pág. 120).</p>",
+  "referencia": "Manual básico de Walküre, pág. 129-140",
+  "epoca": "2075",
+  "coste": 54,
+  "habilidades": [
+   {
+    "nombre": "Agilidad",
+    "clave": "agilidad",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Arma Corta",
+    "clave": "armasCortas",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Armas Largas",
+    "clave": "armasLargas",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Atención",
+    "clave": "atencion",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Averiguar Intenciones",
+    "clave": "averiguarIntenciones",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Conducir Vehículos (Ligeros)",
+    "clave": "conducir",
+    "especialidad": "Ligeros",
+    "nivel": 1
+   },
+   {
+    "nombre": "Conocimiento (Leyes)",
+    "clave": "conocimiento",
+    "especialidad": "Leyes",
+    "nivel": 1
+   },
+   {
+    "nombre": "Intimidar",
+    "clave": "intimidar",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Pelea",
+    "clave": "pelea",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Persuadir",
+    "clave": "persuadir",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Vigor",
+    "clave": "vigor",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Voluntad",
+    "clave": "voluntad",
+    "especialidad": "",
+    "nivel": 2
+   }
+  ],
+  "talentos": "",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "yrDj7JjXkkh9ttFO",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

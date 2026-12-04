@@ -1,0 +1,31 @@
+{
+ "_id": "cGQeIIIvVV3lXOYQ",
+ "_key": "!items!cGQeIIIvVV3lXOYQ",
+ "name": "Apuntar (+1 al ataque)",
+ "type": "maniobra",
+ "img": "systems/walkure/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>+1 al siguiente ataque a distancia por maniobra, hasta +3, en turnos sucesivos (mira telescópica: +1 extra a más de 20 m).</p>",
+  "referencia": "Manual básico de Walküre, pág. 226-240",
+  "tipo": "dist",
+  "ac": "2 ",
+  "clase": "",
+  "requisito": "",
+  "efecto": "+1 al siguiente ataque a distancia por maniobra, hasta +3, en turnos sucesivos (mira telescópica: +1 extra a más de 20 m)."
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "z0rGRJ6luHeJZ6lh",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

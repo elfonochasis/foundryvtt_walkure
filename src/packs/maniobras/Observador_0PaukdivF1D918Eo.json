@@ -1,0 +1,31 @@
+{
+ "_id": "0PaukdivF1D918Eo",
+ "_key": "!items!0PaukdivF1D918Eo",
+ "name": "Observador",
+ "type": "maniobra",
+ "img": "systems/walkure/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Localizar y corregir el tiro de la artillería.</p>",
+  "referencia": "Manual básico de Walküre, pág. 226-240",
+  "tipo": "dist",
+  "ac": "4 ",
+  "clase": "",
+  "requisito": "",
+  "efecto": "Localizar y corregir el tiro de la artillería."
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "z0rGRJ6luHeJZ6lh",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

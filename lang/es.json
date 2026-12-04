@@ -1,0 +1,28 @@
+{
+  "TYPES": {
+    "Actor": {
+      "personaje": "Personaje",
+      "pnj": "PNJ",
+      "vehiculo": "Vehículo"
+    },
+    "Item": {
+      "habilidad": "Habilidad",
+      "talento": "Talento",
+      "don": "Don",
+      "limitacion": "Limitación",
+      "aspecto": "Aspecto",
+      "plantilla": "Plantilla",
+      "arma": "Arma",
+      "armadura": "Protección",
+      "equipo": "Equipo",
+      "implante": "Implante / biomod",
+      "maniobra": "Maniobra"
+    }
+  },
+  "WALKURE": {
+    "AvisoSinAC": "{nombre} no tiene suficientes AC este turno: la maniobra continúa en el siguiente.",
+    "AvisoSinDestino": "{nombre} no tiene {n} punto(s) de Destino.",
+    "PlantillaAplicada": "Plantilla «{plantilla}» aplicada a {nombre}.",
+    "AvisoArmaSinActor": "El arma debe estar en la ficha de un personaje para atacar."
+  }
+}

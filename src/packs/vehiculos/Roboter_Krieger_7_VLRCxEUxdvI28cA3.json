@@ -1,0 +1,192 @@
+{
+ "_id": "VLRCxEUxdvI28cA3",
+ "_key": "!actors!VLRCxEUxdvI28cA3",
+ "name": "Roboter Krieger 7",
+ "type": "vehiculo",
+ "img": "systems/walkure/assets/icons/mech.svg",
+ "system": {
+  "tipo": "andador",
+  "subtipo": "Robot",
+  "nt": 7,
+  "nacionalidad": "Japón, Tercer Reich",
+  "autonomia": "960",
+  "carga": "2 a 60",
+  "coste": "72.500",
+  "blindaje": 2,
+  "maniobrabilidad": 2,
+  "sensores": 2,
+  "tieneSensores": true,
+  "vel": 0,
+  "velMax": 0,
+  "mov": 6,
+  "tripulantes": "0 (Remoto o Mente Digital)",
+  "pasajeros": "0",
+  "escala": 1,
+  "modDano": 1,
+  "rd": 3,
+  "multAlcance": "x1",
+  "modDificultad": 0,
+  "sistemas": "-",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "Armas Larga 2, Conducir (Andador] 2, Pelea 2 y Sensores 2",
+  "notas": "<p>Se trata de un vehículo con la Limitación Dron (se controla de manera remota, y las Habilidades Conducir [Vehículo Ligero] y Armas Pesadas del usuario no pueden superar los niveles marcados por el vehículo) Habilidades: Armas Larga 2, Conducir (Andador] 2, Pelea 2 y Sensores 2.</p>",
+  "descripcion": "<p>Ficha técnica del manual básico de Walküre, pág. 391.</p>"
+ },
+ "items": [
+  {
+   "_id": "hiTrz6YoVGOkiOdx",
+   "_key": "!actors.items!VLRCxEUxdvI28cA3.hiTrz6YoVGOkiOdx",
+   "name": "H&K Purazuma 5",
+   "type": "arma",
+   "img": "systems/walkure/assets/icons/arma.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "Manual básico de Walküre, pág. 391",
+    "categoria": "montada",
+    "habilidad": "",
+    "dano": "6",
+    "alcance": "5/700/2.500",
+    "cdf": "10A, 4R",
+    "cargador": "",
+    "municion": {
+     "value": 0,
+     "max": 0
+    },
+    "energia": "",
+    "area": 0,
+    "vigorMin": 0,
+    "penalizadorAC": 0,
+    "costeAC": 0,
+    "estorbo": 0,
+    "nacionalidad": "",
+    "nt": "7",
+    "coste": "",
+    "notas": "",
+    "danoFatiga": false,
+    "dosManos": false,
+    "montada": true,
+    "equipada": true,
+    "mods": {
+     "ac": 0,
+     "ini": 0,
+     "mov": 0,
+     "rd": 0,
+     "rdFatiga": 0,
+     "dano": 0,
+     "danoPelea": 0,
+     "escala": 0
+    }
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "DyBAUdilVftZbsXh",
+   "_key": "!actors.items!VLRCxEUxdvI28cA3.DyBAUdilVftZbsXh",
+   "name": "Filo Retractil (Garras)",
+   "type": "arma",
+   "img": "systems/walkure/assets/icons/arma.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "Manual básico de Walküre, pág. 391",
+    "categoria": "montada",
+    "habilidad": "",
+    "dano": "3",
+    "alcance": "-",
+    "cdf": "-",
+    "cargador": "",
+    "municion": {
+     "value": 0,
+     "max": 0
+    },
+    "energia": "",
+    "area": 0,
+    "vigorMin": 0,
+    "penalizadorAC": 0,
+    "costeAC": 0,
+    "estorbo": 0,
+    "nacionalidad": "",
+    "nt": "7",
+    "coste": "",
+    "notas": "",
+    "danoFatiga": false,
+    "dosManos": false,
+    "montada": true,
+    "equipada": true,
+    "mods": {
+     "ac": 0,
+     "ini": 0,
+     "mov": 0,
+     "rd": 0,
+     "rdFatiga": 0,
+     "dano": 0,
+     "danoPelea": 0,
+     "escala": 0
+    }
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  }
+ ],
+ "effects": [],
+ "folder": "UM8fTerETT0jIEOZ",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Roboter Krieger 7",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "systems/walkure/assets/icons/mech.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

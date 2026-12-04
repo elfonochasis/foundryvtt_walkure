@@ -1,0 +1,58 @@
+<div class="wk-bloque">
+  <h3 class="wk-h3">{{titulo}}
+    {{#if @root.editable}}<a class="wk-add" data-action="itemCreate" data-type="{{tipo}}" data-tooltip="Añadir"><i class="fa-solid fa-plus"></i></a>{{/if}}
+  </h3>
+  <table class="wk-tabla">
+    <thead><tr>
+      <th class="wk-c-nombre">Nombre</th>
+      {{#if (wkEq tipo "talento")}}<th>Nivel</th><th>PD</th><th class="wk-c-efecto">Efecto</th>{{/if}}
+      {{#if (wkEq tipo "don")}}<th>Origen</th><th>Nivel</th><th>PD</th><th>Hum.</th><th>Activo</th>{{/if}}
+      {{#if (wkEq tipo "limitacion")}}<th>Nivel</th><th>PD +</th><th class="wk-c-efecto">Efecto</th>{{/if}}
+      {{#if (wkEq tipo "implante")}}<th>Origen</th><th>PD</th><th>Hum.</th><th class="wk-c-efecto">Dones</th>{{/if}}
+      {{#if (wkEq tipo "plantilla")}}<th>Época</th><th>PD</th><th></th>{{/if}}
+      <th class="wk-c-ctrl"></th>
+    </tr></thead>
+    <tbody>
+    {{#each lista as |it|}}
+      <tr class="draggable" data-item-id="{{it.id}}">
+        <td class="wk-c-nombre"><a class="wk-desplegar" data-action="toggleDesc" data-tooltip="Ver descripción"><i class="fa-solid fa-caret-down"></i></a><a data-action="itemEdit"><img src="{{it.img}}" class="wk-ico" alt=""> {{it.name}}</a></td>
+        {{#if (wkEq ../tipo "talento")}}
+          <td><input type="number" class="wk-mini" value="{{it.system.nivel}}" min="1" max="{{it.system.nivelMax}}" data-item-field="system.nivel" data-dtype="Number" {{#unless @root.editable}}disabled{{/unless}}></td>
+          <td>{{wkMul it.system.coste it.system.nivel}}</td>
+          <td class="wk-c-efecto">{{it.system.efecto}}</td>
+        {{/if}}
+        {{#if (wkEq ../tipo "don")}}
+          <td>{{lookup @root.config.origenesDon it.system.origen}}</td>
+          <td><input type="number" class="wk-mini" value="{{it.system.nivel}}" min="1" data-item-field="system.nivel" data-dtype="Number" {{#unless @root.editable}}disabled{{/unless}}></td>
+          <td>{{wkMul it.system.coste it.system.nivel}}</td>
+          <td>{{it.system.humanidad}}</td>
+          <td><input type="checkbox" {{checked it.system.activo}} data-item-field="system.activo" {{#unless @root.editable}}disabled{{/unless}}></td>
+        {{/if}}
+        {{#if (wkEq ../tipo "limitacion")}}
+          <td><input type="number" class="wk-mini" value="{{it.system.nivel}}" min="1" data-item-field="system.nivel" data-dtype="Number" {{#unless @root.editable}}disabled{{/unless}}></td>
+          <td>{{wkMul it.system.pd it.system.nivel}}</td>
+          <td class="wk-c-efecto">{{it.system.efecto}}</td>
+        {{/if}}
+        {{#if (wkEq ../tipo "implante")}}
+          <td>{{lookup @root.config.origenesDon it.system.origen}}</td>
+          <td>{{it.system.costePD}}</td>
+          <td>{{it.system.humanidad}}</td>
+          <td class="wk-c-efecto">{{it.system.dones}}</td>
+        {{/if}}
+        {{#if (wkEq ../tipo "plantilla")}}
+          <td>{{lookup @root.epocasCortas it.system.epoca}}</td>
+          <td>{{it.system.coste}}</td>
+          <td>{{#if @root.editable}}<a class="wk-btn-mini" data-action="plantilla" data-tooltip="Aplicar habilidades de la plantilla">Aplicar</a>{{/if}}</td>
+        {{/if}}
+        <td class="wk-c-ctrl">
+          <a data-action="itemChat" data-tooltip="Mostrar en el chat"><i class="fa-solid fa-comment"></i></a>
+          {{#if @root.editable}}<a data-action="itemDelete" data-tooltip="Eliminar"><i class="fa-solid fa-trash"></i></a>{{/if}}
+        </td>
+      </tr>
+      <tr class="wk-desc-fila"><td colspan="8">{{#if it.system.descripcion}}{{{it.system.descripcion}}}{{else}}{{it.system.efecto}}{{/if}}{{#if it.system.referencia}} <em class="wk-ref">{{it.system.referencia}}</em>{{/if}}</td></tr>
+    {{else}}
+      <tr class="wk-vacio"><td colspan="8">— Sin registros —</td></tr>
+    {{/each}}
+    </tbody>
+  </table>
+</div>

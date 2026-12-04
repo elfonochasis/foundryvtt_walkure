@@ -1,0 +1,31 @@
+{
+ "_id": "yGMJcziA3xPAY5iz",
+ "_key": "!items!yGMJcziA3xPAY5iz",
+ "name": "Disparo simultáneo (4 con Gun Fu)",
+ "type": "maniobra",
+ "img": "systems/walkure/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Con Ambidiestro: dos disparos como una sola maniobra de ataque.</p>",
+  "referencia": "Manual básico de Walküre, pág. 226-240",
+  "tipo": "gunkata",
+  "ac": "5",
+  "clase": "ataque",
+  "requisito": "Talento Gun Kata",
+  "efecto": "Con Ambidiestro: dos disparos como una sola maniobra de ataque."
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "6B0os8j2hc7CZE80",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

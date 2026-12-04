@@ -1,0 +1,252 @@
+{
+ "_id": "j8Ip4I5LitczfeXt",
+ "_key": "!actors!j8Ip4I5LitczfeXt",
+ "name": "Mikoyan Skat",
+ "type": "vehiculo",
+ "img": "systems/walkure/assets/icons/avion.svg",
+ "system": {
+  "tipo": "aeronave",
+  "subtipo": "UAV",
+  "nt": 7,
+  "nacionalidad": "China, Unión Soviética",
+  "autonomia": "2400",
+  "carga": "40",
+  "coste": "414.500",
+  "blindaje": 2,
+  "maniobrabilidad": 2,
+  "sensores": 2,
+  "tieneSensores": true,
+  "vel": 75,
+  "velMax": 600,
+  "mov": 0,
+  "tripulantes": "0 (Remoto o Mente Digital)",
+  "pasajeros": "0",
+  "escala": 5,
+  "modDano": 5,
+  "rd": 5,
+  "multAlcance": "x1",
+  "modDificultad": -2,
+  "sistemas": "Sensores, Computadora, Comunicaciones y Artillero",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "Armas Montadas 2, Pilotar (Aeronave] 2, y Sensores 2",
+  "notas": "<p>Se trata de un vehículo con la Limitación Dron (se controla de manera remota, y las Habilidades Conducir [Vehículo Ligero] y Armas Pesadas del usuario no pueden superar los niveles marcados por el vehículo) Habilidades: Armas Montadas 2, Pilotar (Aeronave] 2, y Sensores 2. Puede llevar hasta Estorbo 36 en bombas (que restan Estorbo a la Carga).</p>",
+  "descripcion": "<p>Ficha técnica del manual básico de Walküre, pág. 370.</p>"
+ },
+ "items": [
+  {
+   "_id": "bp4MczBRobsae8uV",
+   "_key": "!actors.items!j8Ip4I5LitczfeXt.bp4MczBRobsae8uV",
+   "name": "Cañón Automático de 40 mm",
+   "type": "arma",
+   "img": "systems/walkure/assets/icons/arma.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "Manual básico de Walküre, pág. 370",
+    "categoria": "montada",
+    "habilidad": "",
+    "dano": "10",
+    "alcance": "50/2km/5km",
+    "cdf": "3S , 3R",
+    "cargador": "",
+    "municion": {
+     "value": 0,
+     "max": 0
+    },
+    "energia": "",
+    "area": 1,
+    "vigorMin": 0,
+    "penalizadorAC": 0,
+    "costeAC": 0,
+    "estorbo": 0,
+    "nacionalidad": "",
+    "nt": "7",
+    "coste": "",
+    "notas": "",
+    "danoFatiga": false,
+    "dosManos": false,
+    "montada": true,
+    "equipada": true,
+    "mods": {
+     "ac": 0,
+     "ini": 0,
+     "mov": 0,
+     "rd": 0,
+     "rdFatiga": 0,
+     "dano": 0,
+     "danoPelea": 0,
+     "escala": 0
+    }
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "qsLrLiCTQHgzXgKs",
+   "_key": "!actors.items!j8Ip4I5LitczfeXt.qsLrLiCTQHgzXgKs",
+   "name": "Misil Aire-Aire de Medio Alcance (MRAAM) (x2)",
+   "type": "arma",
+   "img": "systems/walkure/assets/icons/arma.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "Manual básico de Walküre, pág. 370",
+    "categoria": "montada",
+    "habilidad": "",
+    "dano": "13",
+    "alcance": "10/10km/30km",
+    "cdf": "1S",
+    "cargador": "",
+    "municion": {
+     "value": 0,
+     "max": 0
+    },
+    "energia": "",
+    "area": 5,
+    "vigorMin": 0,
+    "penalizadorAC": 0,
+    "costeAC": 0,
+    "estorbo": 0,
+    "nacionalidad": "",
+    "nt": "7",
+    "coste": "",
+    "notas": "",
+    "danoFatiga": false,
+    "dosManos": false,
+    "montada": true,
+    "equipada": true,
+    "mods": {
+     "ac": 0,
+     "ini": 0,
+     "mov": 0,
+     "rd": 0,
+     "rdFatiga": 0,
+     "dano": 0,
+     "danoPelea": 0,
+     "escala": 0
+    }
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "Hw4JcsW5816kb4xP",
+   "_key": "!actors.items!j8Ip4I5LitczfeXt.Hw4JcsW5816kb4xP",
+   "name": "Misil Antitanque Guiado (ATGM) (x2)",
+   "type": "arma",
+   "img": "systems/walkure/assets/icons/arma.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "Manual básico de Walküre, pág. 370",
+    "categoria": "montada",
+    "habilidad": "",
+    "dano": "7",
+    "alcance": "10/1km/5km",
+    "cdf": "1S",
+    "cargador": "",
+    "municion": {
+     "value": 0,
+     "max": 0
+    },
+    "energia": "",
+    "area": 1,
+    "vigorMin": 0,
+    "penalizadorAC": 0,
+    "costeAC": 0,
+    "estorbo": 0,
+    "nacionalidad": "",
+    "nt": "7",
+    "coste": "",
+    "notas": "",
+    "danoFatiga": false,
+    "dosManos": false,
+    "montada": true,
+    "equipada": true,
+    "mods": {
+     "ac": 0,
+     "ini": 0,
+     "mov": 0,
+     "rd": 0,
+     "rdFatiga": 0,
+     "dano": 0,
+     "danoPelea": 0,
+     "escala": 0
+    }
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  }
+ ],
+ "effects": [],
+ "folder": "5bbFEkrJnXiNDnUt",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Mikoyan Skat",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "systems/walkure/assets/icons/avion.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

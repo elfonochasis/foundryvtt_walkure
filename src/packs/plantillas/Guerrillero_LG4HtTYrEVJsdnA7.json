@@ -1,0 +1,141 @@
+{
+ "_id": "LG4HtTYrEVJsdnA7",
+ "_key": "!items!LG4HtTYrEVJsdnA7",
+ "name": "Guerrillero",
+ "type": "plantilla",
+ "img": "systems/walkure/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Fuerzas de combate paramilitares irregulares, integrando individuos de muy diversa procedencia y profesión.</p><p><b>Habilidades:</b> Agilidad 2, Armas Cortas 0, Armas Largas 2, Atención 2, Averiguar Intenciones 0, Comunicaciones 0, Conducir Vehículos (Ligeros) 1, Demoliciones 0, Electrónica 0, Escalar 1, Esquivar 2, Mecánica 0, Navegación 0, Pelea 1, Sigilo 0, Supervivencia 1, Vigor 2, Voluntad 1</p><p>Arrastra la plantilla a la ficha para aplicar sus habilidades: quedan entrenadas sin coste adicional, porque el coste de la plantilla ya lo incluye (pág. 120).</p>",
+  "referencia": "Manual básico de Walküre, pág. 129-140",
+  "epoca": "2075",
+  "coste": 73,
+  "habilidades": [
+   {
+    "nombre": "Agilidad",
+    "clave": "agilidad",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Armas Cortas",
+    "clave": "armasCortas",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Armas Largas",
+    "clave": "armasLargas",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Atención",
+    "clave": "atencion",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Averiguar Intenciones",
+    "clave": "averiguarIntenciones",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Comunicaciones",
+    "clave": "comunicaciones",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Conducir Vehículos (Ligeros)",
+    "clave": "conducir",
+    "especialidad": "Ligeros",
+    "nivel": 1
+   },
+   {
+    "nombre": "Demoliciones",
+    "clave": "demoliciones",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Electrónica",
+    "clave": "electronica",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Escalar",
+    "clave": "escalar",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Esquivar",
+    "clave": "esquivar",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Mecánica",
+    "clave": "mecanica",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Navegación",
+    "clave": "navegacion",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Pelea",
+    "clave": "pelea",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Sigilo",
+    "clave": "sigilo",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Supervivencia",
+    "clave": "supervivencia",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Vigor",
+    "clave": "vigor",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Voluntad",
+    "clave": "voluntad",
+    "especialidad": "",
+    "nivel": 1
+   }
+  ],
+  "talentos": "",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "yrDj7JjXkkh9ttFO",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

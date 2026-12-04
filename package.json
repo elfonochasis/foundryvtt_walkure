@@ -1,0 +1,14 @@
+{
+  "name": "foundryvtt-walkure",
+  "private": true,
+  "type": "module",
+  "description": "Sistema Walküre para Foundry VTT",
+  "scripts": {
+    "build": "node tools/compile-packs.mjs",
+    "extract": "node tools/extract-packs.mjs",
+    "check": "for f in walkure.mjs $(find module -name '*.mjs'); do node --check $f || exit 1; done"
+  },
+  "devDependencies": {
+    "@foundryvtt/foundryvtt-cli": "^3.0.5"
+  }
+}
