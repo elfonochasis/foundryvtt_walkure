@@ -1,0 +1,60 @@
+{
+ "_id": "br3RDfQw5dkDkuYt",
+ "_key": "!items!br3RDfQw5dkDkuYt",
+ "name": "Brandt Mle 1935",
+ "type": "arma",
+ "img": "systems/walkure/assets/icons/ametralladora.svg",
+ "system": {
+  "descripcion": "",
+  "referencia": "Sturm und Drang, pág. 302-329",
+  "categoria": "pesada",
+  "habilidad": "",
+  "dano": "6",
+  "alcance": "100/1.000/4.000",
+  "cdf": "1",
+  "cargador": "-",
+  "municion": {
+   "value": 0,
+   "max": 0
+  },
+  "energia": "",
+  "area": 2,
+  "vigorMin": 0,
+  "penalizadorAC": -3,
+  "costeAC": 0,
+  "estorbo": 5.0,
+  "nacionalidad": "Francia",
+  "nt": "6",
+  "coste": "1000 cr",
+  "notas": "Penalizador de AC: -3 (menos de 3 personas) / -1 (3 personas o +). Si se maneja por 3 personas o más los operadores tienen -1 AC; si solo lo manejan entre 2 operadores, tienen -3 AC; no lo puede usar una sola persona, y normalmente se maneja entre 5. Cuesta 12 AC recargarlo (suele hacerse entre 3 personas a 4 AC cada uno, mientras otro operador hace de Observador y el artillero dispara). Solo se puede disparar usando la Habilidad Observador. Estorbo: 5 mortero + 3 bípode + 2 base.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "3bxzD3FQoWvLrlnn",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

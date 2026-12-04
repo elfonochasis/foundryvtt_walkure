@@ -1,0 +1,60 @@
+{
+ "_id": "Za0VxlrY5U6ZsO2U",
+ "_key": "!items!Za0VxlrY5U6ZsO2U",
+ "name": "Lanzallamas ROKS",
+ "type": "arma",
+ "img": "systems/walkure/assets/icons/ametralladora.svg",
+ "system": {
+  "descripcion": "",
+  "referencia": "Sturm und Drang, pág. 302-329",
+  "categoria": "pesada",
+  "habilidad": "",
+  "dano": "6",
+  "alcance": "2/25/45",
+  "cdf": "1",
+  "cargador": "5 / diferentes líquidos",
+  "municion": {
+   "value": 5,
+   "max": 5
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": -1,
+  "costeAC": 0,
+  "estorbo": 2.5,
+  "nacionalidad": "Unión Soviética",
+  "nt": "6",
+  "coste": "1500 cr",
+  "notas": "El Daño se reduce en 1 por cada 5 metros de distancia del objetivo. Existen modelos distintos para muchos líquidos. El ROKS-2 proporciona un +2 a Sigilo para evitar que se vea el lanzallamas. El ROKS-3 no lo proporciona, pero vale solo 600 Cr. Estorbo: 2,5+10 del tanque.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "3bxzD3FQoWvLrlnn",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

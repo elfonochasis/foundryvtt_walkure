@@ -1,0 +1,252 @@
+{
+ "_id": "sF9GHXCO5ozw89Wq",
+ "_key": "!actors!sF9GHXCO5ozw89Wq",
+ "name": "Panzerkampfwagen IX “Ratte”",
+ "type": "vehiculo",
+ "img": "systems/walkure/assets/retratos/vehiculo-battle-tank.svg",
+ "system": {
+  "tipo": "pesado",
+  "subtipo": "",
+  "nt": 6,
+  "nacionalidad": "Tercer Reich",
+  "autonomia": "160 km",
+  "carga": "750",
+  "coste": "738.000",
+  "blindaje": 4,
+  "maniobrabilidad": 2,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 5,
+  "velMax": 20,
+  "mov": 0,
+  "tripulantes": "6",
+  "pasajeros": "12",
+  "escala": 8,
+  "modDano": 8,
+  "rd": 12,
+  "multAlcance": "x2",
+  "modDificultad": -4,
+  "sistemas": "Todos los Pasajeros tienen alguna función en el tanque. Tiene el Don Súper-Resistencia 2 (aplicado). Lleva una Radio Militar.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "",
+  "descripcion": "<p>Ficha técnica del suplemento <i>Sturm und Drang</i>, pág. 194–195. Integridad según la tabla: 10/8/6/4/3.</p>"
+ },
+ "items": [
+  {
+   "_id": "omeQMWEKDzeh2e3P",
+   "_key": "!actors.items!sF9GHXCO5ozw89Wq.omeQMWEKDzeh2e3P",
+   "name": "Cañón 280mm (x2)",
+   "type": "arma",
+   "img": "systems/walkure/assets/icons/arma.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "Sturm und Drang, pág. 195",
+    "categoria": "montada",
+    "habilidad": "",
+    "dano": "16",
+    "alcance": "100/10km/30km",
+    "cdf": "1 (9 AC recargar)",
+    "cargador": "",
+    "municion": {
+     "value": 0,
+     "max": 0
+    },
+    "energia": "",
+    "area": 3,
+    "vigorMin": 0,
+    "penalizadorAC": 0,
+    "costeAC": 0,
+    "estorbo": 0,
+    "nacionalidad": "Tercer Reich",
+    "nt": "6",
+    "coste": "",
+    "notas": "",
+    "danoFatiga": false,
+    "dosManos": false,
+    "montada": true,
+    "equipada": true,
+    "mods": {
+     "ac": 0,
+     "ini": 0,
+     "mov": 0,
+     "rd": 0,
+     "rdFatiga": 0,
+     "dano": 0,
+     "danoPelea": 0,
+     "escala": 0
+    }
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "FKUiU8bscKHYoqsn",
+   "_key": "!actors.items!sF9GHXCO5ozw89Wq.FKUiU8bscKHYoqsn",
+   "name": "Cañón128mm",
+   "type": "arma",
+   "img": "systems/walkure/assets/icons/arma.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "Sturm und Drang, pág. 195",
+    "categoria": "montada",
+    "habilidad": "",
+    "dano": "14",
+    "alcance": "100/10km/30km",
+    "cdf": "1 (9 AC recargar)",
+    "cargador": "",
+    "municion": {
+     "value": 0,
+     "max": 0
+    },
+    "energia": "",
+    "area": 3,
+    "vigorMin": 0,
+    "penalizadorAC": 0,
+    "costeAC": 0,
+    "estorbo": 0,
+    "nacionalidad": "Tercer Reich",
+    "nt": "6",
+    "coste": "",
+    "notas": "",
+    "danoFatiga": false,
+    "dosManos": false,
+    "montada": true,
+    "equipada": true,
+    "mods": {
+     "ac": 0,
+     "ini": 0,
+     "mov": 0,
+     "rd": 0,
+     "rdFatiga": 0,
+     "dano": 0,
+     "danoPelea": 0,
+     "escala": 0
+    }
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "Q31Qjw5z1OxfImDc",
+   "_key": "!actors.items!sF9GHXCO5ozw89Wq.Q31Qjw5z1OxfImDc",
+   "name": "Cañón Automático Flak38 (x8), 20mm",
+   "type": "arma",
+   "img": "systems/walkure/assets/icons/arma.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "Sturm und Drang, pág. 195",
+    "categoria": "montada",
+    "habilidad": "",
+    "dano": "12",
+    "alcance": "100/2km/4km",
+    "cdf": "3S / 3R",
+    "cargador": "",
+    "municion": {
+     "value": 0,
+     "max": 0
+    },
+    "energia": "",
+    "area": 0,
+    "vigorMin": 0,
+    "penalizadorAC": 0,
+    "costeAC": 0,
+    "estorbo": 0,
+    "nacionalidad": "Tercer Reich",
+    "nt": "6",
+    "coste": "",
+    "notas": "",
+    "danoFatiga": false,
+    "dosManos": false,
+    "montada": true,
+    "equipada": true,
+    "mods": {
+     "ac": 0,
+     "ini": 0,
+     "mov": 0,
+     "rd": 0,
+     "rdFatiga": 0,
+     "dano": 0,
+     "danoPelea": 0,
+     "escala": 0
+    }
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  }
+ ],
+ "effects": [],
+ "folder": "zvALSbV1AbO1O3Sa",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Panzerkampfwagen IX “Ratte”",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "systems/walkure/assets/retratos/vehiculo-battle-tank.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

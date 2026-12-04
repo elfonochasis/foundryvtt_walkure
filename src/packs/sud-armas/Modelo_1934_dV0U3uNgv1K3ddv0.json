@@ -1,0 +1,60 @@
+{
+ "_id": "dV0U3uNgv1K3ddv0",
+ "_key": "!items!dV0U3uNgv1K3ddv0",
+ "name": "Modelo 1934",
+ "type": "arma",
+ "img": "systems/walkure/assets/icons/arma.svg",
+ "system": {
+  "descripcion": "",
+  "referencia": "Sturm und Drang, pág. 281-284",
+  "categoria": "corta",
+  "habilidad": "",
+  "dano": "3",
+  "alcance": "5/15/75",
+  "cdf": "3S",
+  "cargador": "8 / 9x17 short",
+  "municion": {
+   "value": 8,
+   "max": 8
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 0.6,
+  "nacionalidad": "Italia",
+  "nt": "6",
+  "coste": "180 cr",
+  "notas": "Proporciona un +1 a tiradas de Sigilo realizadas para ocultarla.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "7WesgVkS4kRYAWfY",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

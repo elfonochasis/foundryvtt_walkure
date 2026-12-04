@@ -1,0 +1,60 @@
+{
+ "_id": "GYL6BN93bYXRzHul",
+ "_key": "!items!GYL6BN93bYXRzHul",
+ "name": "Walther P38",
+ "type": "arma",
+ "img": "systems/walkure/assets/icons/arma.svg",
+ "system": {
+  "descripcion": "",
+  "referencia": "Sturm und Drang, pág. 281-284",
+  "categoria": "corta",
+  "habilidad": "",
+  "dano": "3",
+  "alcance": "1/100/500",
+  "cdf": "2S, DT",
+  "cargador": "8 / ver notas",
+  "municion": {
+   "value": 8,
+   "max": 8
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 0.9,
+  "nacionalidad": "Tercer Reich",
+  "nt": "6",
+  "coste": "530 cr",
+  "notas": "Existen modelos que usan munición 7,65 x 17 mm browning, 9x 17 mm Short, entre otros.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "7WesgVkS4kRYAWfY",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

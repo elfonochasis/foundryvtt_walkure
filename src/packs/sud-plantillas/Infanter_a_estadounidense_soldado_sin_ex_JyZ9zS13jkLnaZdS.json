@@ -1,0 +1,135 @@
+{
+ "_id": "JyZ9zS13jkLnaZdS",
+ "_key": "!items!JyZ9zS13jkLnaZdS",
+ "name": "Infantería estadounidense: soldado sin experiencia",
+ "type": "plantilla",
+ "img": "systems/walkure/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Plantilla de 75 PD para la Segunda Guerra Mundial, lista para jugar sin más ajustes.</p><p><b>Habilidades:</b> Agilidad 2, Armas Largas 2, Armas Pesadas 0, Atención 2, Comunicaciones 0, Conducir Vehículos (Ligeros) 1, Demoliciones 1, Escalar 1, Esquivar 1, Etiqueta 0, Navegación 0, Pelea 2, Primeros Auxilios 0, Sigilo 1, Supervivencia 1, Vigor 3, Voluntad 2</p><p>Como todas las plantillas de la época, tiene entrenadas de base Agilidad, Atención, Escalar, Esquivar, Pelea, Vigor y Voluntad. Sus tres habilidades extra sin coste son: <b>Conducir Vehículos (Ligeros), Etiqueta, Supervivencia</b>. Arrastra la plantilla a la ficha para aplicarla.</p>",
+  "referencia": "Sturm und Drang, pág. 372-377",
+  "epoca": "2gm",
+  "coste": 75,
+  "habilidades": [
+   {
+    "nombre": "Agilidad",
+    "clave": "agilidad",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Armas Largas",
+    "clave": "armasLargas",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Armas Pesadas",
+    "clave": "armasPesadas",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Atención",
+    "clave": "atencion",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Comunicaciones",
+    "clave": "comunicaciones",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Conducir Vehículos (Ligeros)",
+    "clave": "conducir",
+    "especialidad": "Ligeros",
+    "nivel": 1
+   },
+   {
+    "nombre": "Demoliciones",
+    "clave": "demoliciones",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Escalar",
+    "clave": "escalar",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Esquivar",
+    "clave": "esquivar",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Etiqueta",
+    "clave": "etiqueta",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Navegación",
+    "clave": "navegacion",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Pelea",
+    "clave": "pelea",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Primeros Auxilios",
+    "clave": "primerosAuxilios",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Sigilo",
+    "clave": "sigilo",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Supervivencia",
+    "clave": "supervivencia",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Vigor",
+    "clave": "vigor",
+    "especialidad": "",
+    "nivel": 3
+   },
+   {
+    "nombre": "Voluntad",
+    "clave": "voluntad",
+    "especialidad": "",
+    "nivel": 2
+   }
+  ],
+  "talentos": "",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

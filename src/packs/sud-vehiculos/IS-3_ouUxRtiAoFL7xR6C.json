@@ -1,0 +1,252 @@
+{
+ "_id": "ouUxRtiAoFL7xR6C",
+ "_key": "!actors!ouUxRtiAoFL7xR6C",
+ "name": "IS-3",
+ "type": "vehiculo",
+ "img": "systems/walkure/assets/retratos/vehiculo-battle-tank.svg",
+ "system": {
+  "tipo": "pesado",
+  "subtipo": "",
+  "nt": 6,
+  "nacionalidad": "Unión Soviética",
+  "autonomia": "240 km",
+  "carga": "105",
+  "coste": "106.000",
+  "blindaje": 3,
+  "maniobrabilidad": 2,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 15,
+  "velMax": 60,
+  "mov": 0,
+  "tripulantes": "4",
+  "pasajeros": "-",
+  "escala": 6,
+  "modDano": 6,
+  "rd": 8,
+  "multAlcance": "x1",
+  "modDificultad": -3,
+  "sistemas": "Piloto, 2 Artilleros y Comandante/ Comunicaciones. Tiene el Don Súper-Resistencia 2 (Aplicado). Lleva una Radio Militar.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "",
+  "descripcion": "<p>Ficha técnica del suplemento <i>Sturm und Drang</i>, pág. 206–207. Integridad según la tabla: 9/7/5/3/3.</p>"
+ },
+ "items": [
+  {
+   "_id": "AVehDadGfXGjquHd",
+   "_key": "!actors.items!ouUxRtiAoFL7xR6C.AVehDadGfXGjquHd",
+   "name": "Cañón D-25T, 100mm",
+   "type": "arma",
+   "img": "systems/walkure/assets/icons/arma.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "Sturm und Drang, pág. 207",
+    "categoria": "montada",
+    "habilidad": "",
+    "dano": "13",
+    "alcance": "100/4km/12km",
+    "cdf": "1 (12 AC recargar)",
+    "cargador": "",
+    "municion": {
+     "value": 0,
+     "max": 0
+    },
+    "energia": "",
+    "area": 3,
+    "vigorMin": 0,
+    "penalizadorAC": 0,
+    "costeAC": 0,
+    "estorbo": 0,
+    "nacionalidad": "Unión Soviética",
+    "nt": "6",
+    "coste": "",
+    "notas": "",
+    "danoFatiga": false,
+    "dosManos": false,
+    "montada": true,
+    "equipada": true,
+    "mods": {
+     "ac": 0,
+     "ini": 0,
+     "mov": 0,
+     "rd": 0,
+     "rdFatiga": 0,
+     "dano": 0,
+     "danoPelea": 0,
+     "escala": 0
+    }
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "XK9oPRCJIBSIfAhj",
+   "_key": "!actors.items!ouUxRtiAoFL7xR6C.XK9oPRCJIBSIfAhj",
+   "name": "Ametralladora DshK, 12,7x108mm",
+   "type": "arma",
+   "img": "systems/walkure/assets/icons/ametralladora.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "Sturm und Drang, pág. 207",
+    "categoria": "pesada",
+    "habilidad": "",
+    "dano": "6",
+    "alcance": "20/2.000/2.500",
+    "cdf": "15A",
+    "cargador": "",
+    "municion": {
+     "value": 0,
+     "max": 0
+    },
+    "energia": "",
+    "area": 0,
+    "vigorMin": 0,
+    "penalizadorAC": 0,
+    "costeAC": 0,
+    "estorbo": 0,
+    "nacionalidad": "Unión Soviética",
+    "nt": "6",
+    "coste": "",
+    "notas": "",
+    "danoFatiga": false,
+    "dosManos": false,
+    "montada": true,
+    "equipada": true,
+    "mods": {
+     "ac": 0,
+     "ini": 0,
+     "mov": 0,
+     "rd": 0,
+     "rdFatiga": 0,
+     "dano": 0,
+     "danoPelea": 0,
+     "escala": 0
+    }
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "vra6PvCAY2eCcEx8",
+   "_key": "!actors.items!ouUxRtiAoFL7xR6C.vra6PvCAY2eCcEx8",
+   "name": "Ametralladora DT, 7,62mm",
+   "type": "arma",
+   "img": "systems/walkure/assets/icons/ametralladora.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "Sturm und Drang, pág. 207",
+    "categoria": "pesada",
+    "habilidad": "",
+    "dano": "4",
+    "alcance": "10/1.500/2.000",
+    "cdf": "17A",
+    "cargador": "",
+    "municion": {
+     "value": 0,
+     "max": 0
+    },
+    "energia": "",
+    "area": 0,
+    "vigorMin": 0,
+    "penalizadorAC": 0,
+    "costeAC": 0,
+    "estorbo": 0,
+    "nacionalidad": "Unión Soviética",
+    "nt": "6",
+    "coste": "",
+    "notas": "",
+    "danoFatiga": false,
+    "dosManos": false,
+    "montada": true,
+    "equipada": true,
+    "mods": {
+     "ac": 0,
+     "ini": 0,
+     "mov": 0,
+     "rd": 0,
+     "rdFatiga": 0,
+     "dano": 0,
+     "danoPelea": 0,
+     "escala": 0
+    }
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  }
+ ],
+ "effects": [],
+ "folder": "PjkVi2xqkxm6MQjH",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "IS-3",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "systems/walkure/assets/retratos/vehiculo-battle-tank.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "_id": "REHW3Ki4CAotsXl4",
+ "_key": "!actors!REHW3Ki4CAotsXl4",
+ "name": "Nakajima B5N",
+ "type": "vehiculo",
+ "img": "systems/walkure/assets/retratos/vehiculo-airplane.svg",
+ "system": {
+  "tipo": "aeronave",
+  "subtipo": "",
+  "nt": 6,
+  "nacionalidad": "Japón",
+  "autonomia": "1.900 km",
+  "carga": "500",
+  "coste": "97.500",
+  "blindaje": 1,
+  "maniobrabilidad": 2,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 95,
+  "velMax": 380,
+  "mov": 0,
+  "tripulantes": "3",
+  "pasajeros": "0",
+  "escala": 7,
+  "modDano": 7,
+  "rd": 7,
+  "multAlcance": "x2",
+  "modDificultad": -3,
+  "sistemas": "Piloto, Navegador y Artillero. Lleva una Radio Militar. Puede llevar hasta Estorbo 400 en bombas de muy distintos tipos.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "",
+  "descripcion": "<p>Ficha técnica del suplemento <i>Sturm und Drang</i>, pág. 234–235. Integridad según la tabla: 7/5/3/1/2.</p>"
+ },
+ "items": [
+  {
+   "_id": "Cs64Hb1wqraAjIQY",
+   "_key": "!actors.items!REHW3Ki4CAotsXl4.Cs64Hb1wqraAjIQY",
+   "name": "Tipo 92, 7,92 x 33",
+   "type": "arma",
+   "img": "systems/walkure/assets/icons/ametralladora.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "Sturm und Drang, pág. 235",
+    "categoria": "pesada",
+    "habilidad": "",
+    "dano": "5",
+    "alcance": "5/800/1.800",
+    "cdf": "20A",
+    "cargador": "",
+    "municion": {
+     "value": 0,
+     "max": 0
+    },
+    "energia": "",
+    "area": 0,
+    "vigorMin": 0,
+    "penalizadorAC": 0,
+    "costeAC": 0,
+    "estorbo": 0,
+    "nacionalidad": "Japón",
+    "nt": "6",
+    "coste": "",
+    "notas": "",
+    "danoFatiga": false,
+    "dosManos": false,
+    "montada": true,
+    "equipada": true,
+    "mods": {
+     "ac": 0,
+     "ini": 0,
+     "mov": 0,
+     "rd": 0,
+     "rdFatiga": 0,
+     "dano": 0,
+     "danoPelea": 0,
+     "escala": 0
+    }
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  }
+ ],
+ "effects": [],
+ "folder": "cRH2YFiJQ7Et5VUa",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Nakajima B5N",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "systems/walkure/assets/retratos/vehiculo-airplane.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

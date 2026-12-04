@@ -1,0 +1,192 @@
+{
+ "_id": "uXI13dDCuHq2nOog",
+ "_key": "!actors!uXI13dDCuHq2nOog",
+ "name": "SdKfz 234",
+ "type": "vehiculo",
+ "img": "systems/walkure/assets/retratos/vehiculo-apc.svg",
+ "system": {
+  "tipo": "ligero",
+  "subtipo": "",
+  "nt": 6,
+  "nacionalidad": "Tercer Reich",
+  "autonomia": "320 km",
+  "carga": "50",
+  "coste": "98.500",
+  "blindaje": 2,
+  "maniobrabilidad": 4,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 20,
+  "velMax": 80,
+  "mov": 0,
+  "tripulantes": "3",
+  "pasajeros": "1",
+  "escala": 5,
+  "modDano": 5,
+  "rd": 7,
+  "multAlcance": "x1",
+  "modDificultad": -2,
+  "sistemas": "Piloto, Piloto / Artillero, Artillero. El Pasajero es el Comandante / Comunicaciones. Tiene el Don Súper-Resistencia (Aplicado). Lleva una Radio Militar.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "",
+  "descripcion": "<p>Ficha técnica del suplemento <i>Sturm und Drang</i>, pág. 196–197. Integridad según la tabla: 8/6/4/2/2.</p>"
+ },
+ "items": [
+  {
+   "_id": "eSWSbzhL4HMBJAk9",
+   "_key": "!actors.items!uXI13dDCuHq2nOog.eSWSbzhL4HMBJAk9",
+   "name": "Cañón PaK 40, 75mm",
+   "type": "arma",
+   "img": "systems/walkure/assets/icons/arma.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "Sturm und Drang, pág. 197",
+    "categoria": "montada",
+    "habilidad": "",
+    "dano": "11",
+    "alcance": "100/3km/8km",
+    "cdf": "1 (9 AC recargar)",
+    "cargador": "",
+    "municion": {
+     "value": 0,
+     "max": 0
+    },
+    "energia": "",
+    "area": 2,
+    "vigorMin": 0,
+    "penalizadorAC": 0,
+    "costeAC": 0,
+    "estorbo": 0,
+    "nacionalidad": "Tercer Reich",
+    "nt": "6",
+    "coste": "",
+    "notas": "",
+    "danoFatiga": false,
+    "dosManos": false,
+    "montada": true,
+    "equipada": true,
+    "mods": {
+     "ac": 0,
+     "ini": 0,
+     "mov": 0,
+     "rd": 0,
+     "rdFatiga": 0,
+     "dano": 0,
+     "danoPelea": 0,
+     "escala": 0
+    }
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "VykCam4gCHj1QIzm",
+   "_key": "!actors.items!uXI13dDCuHq2nOog.VykCam4gCHj1QIzm",
+   "name": "MG 34 (x2), 7,92 x 57 mm",
+   "type": "arma",
+   "img": "systems/walkure/assets/icons/ametralladora.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "Sturm und Drang, pág. 197",
+    "categoria": "pesada",
+    "habilidad": "",
+    "dano": "5",
+    "alcance": "3/250/1.000",
+    "cdf": "20A",
+    "cargador": "",
+    "municion": {
+     "value": 0,
+     "max": 0
+    },
+    "energia": "",
+    "area": 0,
+    "vigorMin": 0,
+    "penalizadorAC": 0,
+    "costeAC": 0,
+    "estorbo": 0,
+    "nacionalidad": "Tercer Reich",
+    "nt": "6",
+    "coste": "",
+    "notas": "",
+    "danoFatiga": false,
+    "dosManos": false,
+    "montada": true,
+    "equipada": true,
+    "mods": {
+     "ac": 0,
+     "ini": 0,
+     "mov": 0,
+     "rd": 0,
+     "rdFatiga": 0,
+     "dano": 0,
+     "danoPelea": 0,
+     "escala": 0
+    }
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  }
+ ],
+ "effects": [],
+ "folder": "zvALSbV1AbO1O3Sa",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "SdKfz 234",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/walkure/assets/retratos/vehiculo-apc.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "_id": "IGDy7oQ5UowseYMh",
+ "_key": "!actors!IGDy7oQ5UowseYMh",
+ "name": "Boeing B-29 Superfortress",
+ "type": "vehiculo",
+ "img": "systems/walkure/assets/retratos/vehiculo-bomber.svg",
+ "system": {
+  "tipo": "aeronave",
+  "subtipo": "",
+  "nt": 6,
+  "nacionalidad": "Estados Unidos",
+  "autonomia": "9.000 km",
+  "carga": "4.000",
+  "coste": "1.152.000",
+  "blindaje": 4,
+  "maniobrabilidad": 3,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 95,
+  "velMax": 570,
+  "mov": 0,
+  "tripulantes": "11",
+  "pasajeros": "0",
+  "escala": 9,
+  "modDano": 9,
+  "rd": 11,
+  "multAlcance": "x2",
+  "modDificultad": -4,
+  "sistemas": "2 Pilotos, Ingeniero de Vuelo, Navegador, Operador de Comunicaciones y 6 Artilleros. Lleva una Radio Militar. Tiene el Don Súper-Resistencia (aplicado). Puede llevar hasta Estorbo 3.700 en bombas de muy distintos tipos.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "",
+  "descripcion": "<p>Ficha técnica del suplemento <i>Sturm und Drang</i>, pág. 216–217. Integridad según la tabla: 10/8/6/4/3.</p>"
+ },
+ "items": [
+  {
+   "_id": "7d71ubXiGMTuN3H1",
+   "_key": "!actors.items!IGDy7oQ5UowseYMh.7d71ubXiGMTuN3H1",
+   "name": "Browning M2 (x10) calibre .50",
+   "type": "arma",
+   "img": "systems/walkure/assets/icons/ametralladora.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "Sturm und Drang, pág. 217",
+    "categoria": "pesada",
+    "habilidad": "",
+    "dano": "5",
+    "alcance": "3/1.800/2.000",
+    "cdf": "20A",
+    "cargador": "",
+    "municion": {
+     "value": 0,
+     "max": 0
+    },
+    "energia": "",
+    "area": 0,
+    "vigorMin": 0,
+    "penalizadorAC": 0,
+    "costeAC": 0,
+    "estorbo": 0,
+    "nacionalidad": "Estados Unidos",
+    "nt": "6",
+    "coste": "",
+    "notas": "",
+    "danoFatiga": false,
+    "dosManos": false,
+    "montada": true,
+    "equipada": true,
+    "mods": {
+     "ac": 0,
+     "ini": 0,
+     "mov": 0,
+     "rd": 0,
+     "rdFatiga": 0,
+     "dano": 0,
+     "danoPelea": 0,
+     "escala": 0
+    }
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  }
+ ],
+ "effects": [],
+ "folder": "Qwd1TGugACu5rqFo",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Boeing B-29 Superfortress",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "systems/walkure/assets/retratos/vehiculo-bomber.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

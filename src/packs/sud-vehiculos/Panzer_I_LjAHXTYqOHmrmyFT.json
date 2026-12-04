@@ -1,0 +1,132 @@
+{
+ "_id": "LjAHXTYqOHmrmyFT",
+ "_key": "!actors!LjAHXTYqOHmrmyFT",
+ "name": "Panzer I",
+ "type": "vehiculo",
+ "img": "systems/walkure/assets/retratos/vehiculo-battle-tank.svg",
+ "system": {
+  "tipo": "pesado",
+  "subtipo": "",
+  "nt": 6,
+  "nacionalidad": "Tercer Reich",
+  "autonomia": "240 km",
+  "carga": "80",
+  "coste": "22.000",
+  "blindaje": 2,
+  "maniobrabilidad": 3,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 15,
+  "velMax": 60,
+  "mov": 0,
+  "tripulantes": "2",
+  "pasajeros": "-",
+  "escala": 5,
+  "modDano": 5,
+  "rd": 5,
+  "multAlcance": "x1",
+  "modDificultad": -2,
+  "sistemas": "Piloto y Comandante (Comunicaciones/ Artillero). Lleva una Radio Militar.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "",
+  "descripcion": "<p>Ficha técnica del suplemento <i>Sturm und Drang</i>, pág. 192–193. Integridad según la tabla: 8/6/4/2/2.</p>"
+ },
+ "items": [
+  {
+   "_id": "cJMixi6G8tVKNjGv",
+   "_key": "!actors.items!LjAHXTYqOHmrmyFT.cJMixi6G8tVKNjGv",
+   "name": "MG 13 (x2), 7,92 x 57 mm",
+   "type": "arma",
+   "img": "systems/walkure/assets/icons/ametralladora.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "Sturm und Drang, pág. 193",
+    "categoria": "pesada",
+    "habilidad": "",
+    "dano": "5",
+    "alcance": "3/250/1.000",
+    "cdf": "10A",
+    "cargador": "",
+    "municion": {
+     "value": 0,
+     "max": 0
+    },
+    "energia": "",
+    "area": 0,
+    "vigorMin": 0,
+    "penalizadorAC": 0,
+    "costeAC": 0,
+    "estorbo": 0,
+    "nacionalidad": "Tercer Reich",
+    "nt": "6",
+    "coste": "",
+    "notas": "75 Proyectiles",
+    "danoFatiga": false,
+    "dosManos": false,
+    "montada": true,
+    "equipada": true,
+    "mods": {
+     "ac": 0,
+     "ini": 0,
+     "mov": 0,
+     "rd": 0,
+     "rdFatiga": 0,
+     "dano": 0,
+     "danoPelea": 0,
+     "escala": 0
+    }
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  }
+ ],
+ "effects": [],
+ "folder": "zvALSbV1AbO1O3Sa",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Panzer I",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "systems/walkure/assets/retratos/vehiculo-battle-tank.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

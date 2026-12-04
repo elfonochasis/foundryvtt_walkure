@@ -1,0 +1,60 @@
+{
+ "_id": "ygJhZQm2I8Y3s4yG",
+ "_key": "!items!ygJhZQm2I8Y3s4yG",
+ "name": "Revólver Enfield No. 2",
+ "type": "arma",
+ "img": "systems/walkure/assets/icons/arma.svg",
+ "system": {
+  "descripcion": "",
+  "referencia": "Sturm und Drang, pág. 281-284",
+  "categoria": "corta",
+  "habilidad": "",
+  "dano": "3",
+  "alcance": "4/40/180",
+  "cdf": "2S",
+  "cargador": "6 / .38/200",
+  "municion": {
+   "value": 6,
+   "max": 6
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 0.8,
+  "nacionalidad": "Reino Unido",
+  "nt": "6",
+  "coste": "200 cr",
+  "notas": "",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "7WesgVkS4kRYAWfY",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

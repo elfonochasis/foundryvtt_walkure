@@ -1,0 +1,192 @@
+{
+ "_id": "eqXT11wwymE97Dx0",
+ "_key": "!actors!eqXT11wwymE97Dx0",
+ "name": "StuG V “Krokodil”",
+ "type": "vehiculo",
+ "img": "systems/walkure/assets/retratos/vehiculo-battle-tank.svg",
+ "system": {
+  "tipo": "pesado",
+  "subtipo": "",
+  "nt": 6,
+  "nacionalidad": "Tercer Reich",
+  "autonomia": "320",
+  "carga": "90",
+  "coste": "91.800",
+  "blindaje": 3,
+  "maniobrabilidad": 3,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 20,
+  "velMax": 80,
+  "mov": 0,
+  "tripulantes": "4",
+  "pasajeros": "1",
+  "escala": 6,
+  "modDano": 6,
+  "rd": 8,
+  "multAlcance": "x1",
+  "modDificultad": -3,
+  "sistemas": "Piloto y 2 Artilleros, Artillero / Técnico de Comunicaciones. El Pasajero es el Comandante del Tanque. Tiene el Don Súper-Resistencia 1 (aplicado). Lleva una Radio Militar.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "",
+  "descripcion": "<p>Ficha técnica del suplemento <i>Sturm und Drang</i>, pág. 196–197. Integridad según la tabla: 9/7/5/3/3.</p>"
+ },
+ "items": [
+  {
+   "_id": "NjxKISBA3QNXAc3s",
+   "_key": "!actors.items!eqXT11wwymE97Dx0.NjxKISBA3QNXAc3s",
+   "name": "Cañón StiK L/53 170mm",
+   "type": "arma",
+   "img": "systems/walkure/assets/icons/arma.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "Sturm und Drang, pág. 197",
+    "categoria": "montada",
+    "habilidad": "",
+    "dano": "14",
+    "alcance": "100/3km/8km",
+    "cdf": "1 (9 AC recargar)",
+    "cargador": "",
+    "municion": {
+     "value": 0,
+     "max": 0
+    },
+    "energia": "",
+    "area": 3,
+    "vigorMin": 0,
+    "penalizadorAC": 0,
+    "costeAC": 0,
+    "estorbo": 0,
+    "nacionalidad": "Tercer Reich",
+    "nt": "6",
+    "coste": "",
+    "notas": "",
+    "danoFatiga": false,
+    "dosManos": false,
+    "montada": true,
+    "equipada": true,
+    "mods": {
+     "ac": 0,
+     "ini": 0,
+     "mov": 0,
+     "rd": 0,
+     "rdFatiga": 0,
+     "dano": 0,
+     "danoPelea": 0,
+     "escala": 0
+    }
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "qCG83X5hZ6hqk51d",
+   "_key": "!actors.items!eqXT11wwymE97Dx0.qCG83X5hZ6hqk51d",
+   "name": "MG 42 (x2), 7,92 x 57 mm",
+   "type": "arma",
+   "img": "systems/walkure/assets/icons/ametralladora.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "Sturm und Drang, pág. 197",
+    "categoria": "pesada",
+    "habilidad": "",
+    "dano": "5",
+    "alcance": "3/250/1.000",
+    "cdf": "20A",
+    "cargador": "",
+    "municion": {
+     "value": 0,
+     "max": 0
+    },
+    "energia": "",
+    "area": 0,
+    "vigorMin": 0,
+    "penalizadorAC": 0,
+    "costeAC": 0,
+    "estorbo": 0,
+    "nacionalidad": "Tercer Reich",
+    "nt": "6",
+    "coste": "",
+    "notas": "",
+    "danoFatiga": false,
+    "dosManos": false,
+    "montada": true,
+    "equipada": true,
+    "mods": {
+     "ac": 0,
+     "ini": 0,
+     "mov": 0,
+     "rd": 0,
+     "rdFatiga": 0,
+     "dano": 0,
+     "danoPelea": 0,
+     "escala": 0
+    }
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  }
+ ],
+ "effects": [],
+ "folder": "zvALSbV1AbO1O3Sa",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "StuG V “Krokodil”",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "systems/walkure/assets/retratos/vehiculo-battle-tank.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

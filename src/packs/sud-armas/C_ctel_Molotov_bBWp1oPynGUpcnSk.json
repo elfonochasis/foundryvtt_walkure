@@ -1,0 +1,60 @@
+{
+ "_id": "bBWp1oPynGUpcnSk",
+ "_key": "!items!bBWp1oPynGUpcnSk",
+ "name": "Cóctel Molotov",
+ "type": "arma",
+ "img": "systems/walkure/assets/icons/cuchillo.svg",
+ "system": {
+  "descripcion": "",
+  "referencia": "Sturm und Drang, pág. 275-280",
+  "categoria": "arrojadiza",
+  "habilidad": "",
+  "dano": "4",
+  "alcance": "1/x1/x2",
+  "cdf": "1",
+  "cargador": "",
+  "municion": {
+   "value": 0,
+   "max": 0
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 1.0,
+  "nacionalidad": "Unión Soviética",
+  "nt": "6",
+  "coste": "",
+  "notas": "Tirada de Ciencia (Química) o Delito de dificultad 7 para fabricarlo. Hace daño de Fuego y durante los siguientes 5 turnos todo lo que haya sufrido Daño susceptible de inflamar sufrirá la mitad del daño recibido inicialmente.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "KMNGGs1eDDl6r05j",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

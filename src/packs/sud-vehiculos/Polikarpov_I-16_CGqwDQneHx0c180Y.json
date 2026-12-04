@@ -1,0 +1,192 @@
+{
+ "_id": "CGqwDQneHx0c180Y",
+ "_key": "!actors!CGqwDQneHx0c180Y",
+ "name": "Polikarpov I-16",
+ "type": "vehiculo",
+ "img": "systems/walkure/assets/retratos/vehiculo-airplane.svg",
+ "system": {
+  "tipo": "aeronave",
+  "subtipo": "",
+  "nt": 6,
+  "nacionalidad": "Unión Soviética",
+  "autonomia": "500 km (700 con tanques de combustible).",
+  "carga": "300",
+  "coste": "113.500",
+  "blindaje": 2,
+  "maniobrabilidad": 3,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 100,
+  "velMax": 500,
+  "mov": 0,
+  "tripulantes": "1",
+  "pasajeros": "0",
+  "escala": 6,
+  "modDano": 6,
+  "rd": 6,
+  "multAlcance": "x1",
+  "modDificultad": -3,
+  "sistemas": "Piloto/Artillero. Lleva una Radio CB. Puede llevar hasta Estorbo 250 en bombas de muy distintos tipos.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "",
+  "descripcion": "<p>Ficha técnica del suplemento <i>Sturm und Drang</i>, pág. 262–263. Integridad según la tabla: 8/6/4/2/2.</p>"
+ },
+ "items": [
+  {
+   "_id": "iz6FySRXVqpdSRpB",
+   "_key": "!actors.items!CGqwDQneHx0c180Y.iz6FySRXVqpdSRpB",
+   "name": "ShVAK (x2), 20mm",
+   "type": "arma",
+   "img": "systems/walkure/assets/icons/arma.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "Sturm und Drang, pág. 263",
+    "categoria": "montada",
+    "habilidad": "",
+    "dano": "11",
+    "alcance": "40/1km/2km",
+    "cdf": "3S/3R",
+    "cargador": "",
+    "municion": {
+     "value": 0,
+     "max": 0
+    },
+    "energia": "",
+    "area": 1,
+    "vigorMin": 0,
+    "penalizadorAC": 0,
+    "costeAC": 0,
+    "estorbo": 0,
+    "nacionalidad": "Unión Soviética",
+    "nt": "6",
+    "coste": "",
+    "notas": "",
+    "danoFatiga": false,
+    "dosManos": false,
+    "montada": true,
+    "equipada": true,
+    "mods": {
+     "ac": 0,
+     "ini": 0,
+     "mov": 0,
+     "rd": 0,
+     "rdFatiga": 0,
+     "dano": 0,
+     "danoPelea": 0,
+     "escala": 0
+    }
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "XRFPXQTyzAAeqReW",
+   "_key": "!actors.items!CGqwDQneHx0c180Y.XRFPXQTyzAAeqReW",
+   "name": "ShKAS (x2), 7,62 mm x 54 R",
+   "type": "arma",
+   "img": "systems/walkure/assets/icons/ametralladora.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "Sturm und Drang, pág. 263",
+    "categoria": "pesada",
+    "habilidad": "",
+    "dano": "4",
+    "alcance": "10/1.500/2.000",
+    "cdf": "17A",
+    "cargador": "",
+    "municion": {
+     "value": 0,
+     "max": 0
+    },
+    "energia": "",
+    "area": 0,
+    "vigorMin": 0,
+    "penalizadorAC": 0,
+    "costeAC": 0,
+    "estorbo": 0,
+    "nacionalidad": "Unión Soviética",
+    "nt": "6",
+    "coste": "",
+    "notas": "",
+    "danoFatiga": false,
+    "dosManos": false,
+    "montada": true,
+    "equipada": true,
+    "mods": {
+     "ac": 0,
+     "ini": 0,
+     "mov": 0,
+     "rd": 0,
+     "rdFatiga": 0,
+     "dano": 0,
+     "danoPelea": 0,
+     "escala": 0
+    }
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  }
+ ],
+ "effects": [],
+ "folder": "eTJrzyEr4WbfR9Hn",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Polikarpov I-16",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "systems/walkure/assets/retratos/vehiculo-airplane.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

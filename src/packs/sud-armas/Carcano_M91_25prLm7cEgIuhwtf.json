@@ -1,0 +1,60 @@
+{
+ "_id": "25prLm7cEgIuhwtf",
+ "_key": "!items!25prLm7cEgIuhwtf",
+ "name": "Carcano M91",
+ "type": "arma",
+ "img": "systems/walkure/assets/icons/fusil.svg",
+ "system": {
+  "descripcion": "",
+  "referencia": "Sturm und Drang, pág. 286-301",
+  "categoria": "larga",
+  "habilidad": "",
+  "dano": "3",
+  "alcance": "10/1.000/2.000",
+  "cdf": "1 (3 AC Cerrojo)",
+  "cargador": "6 / 6,5x52mm MannlicherCarcano",
+  "municion": {
+   "value": 6,
+   "max": 6
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 2.5,
+  "nacionalidad": "Italia",
+  "nt": "6",
+  "coste": "530 cr",
+  "notas": "Utiliza un sistema de cerrojo para recargar. 3 AC usar el cerrojo.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "NAXAA5wx0S4khXQG",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

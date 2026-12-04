@@ -1,0 +1,71 @@
+{
+ "_id": "P5Tq1yTyupZhbMEx",
+ "_key": "!actors!P5Tq1yTyupZhbMEx",
+ "name": "Sd.Kfz.11",
+ "type": "vehiculo",
+ "img": "systems/walkure/assets/retratos/vehiculo-apc.svg",
+ "system": {
+  "tipo": "ligero",
+  "subtipo": "",
+  "nt": 6,
+  "nacionalidad": "Tercer Reich",
+  "autonomia": "250 km",
+  "carga": "100",
+  "coste": "10.500",
+  "blindaje": 2,
+  "maniobrabilidad": 2,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 15,
+  "velMax": 50,
+  "mov": 0,
+  "tripulantes": "2",
+  "pasajeros": "6",
+  "escala": 5,
+  "modDano": 5,
+  "rd": 5,
+  "multAlcance": "x1",
+  "modDificultad": -2,
+  "sistemas": "Piloto, copiloto y 6 Pasajeros. No tiene armamento, pero suele remolcar piezas de artillería.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "",
+  "descripcion": "<p>Ficha técnica del suplemento <i>Sturm und Drang</i>, pág. 194–195. Integridad según la tabla: 8/6/4/2/2.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "zvALSbV1AbO1O3Sa",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Sd.Kfz.11",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/walkure/assets/retratos/vehiculo-apc.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

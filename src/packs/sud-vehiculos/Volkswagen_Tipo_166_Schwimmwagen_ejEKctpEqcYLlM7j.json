@@ -1,0 +1,71 @@
+{
+ "_id": "ejEKctpEqcYLlM7j",
+ "_key": "!actors!ejEKctpEqcYLlM7j",
+ "name": "Volkswagen Tipo 166 Schwimmwagen",
+ "type": "vehiculo",
+ "img": "systems/walkure/assets/retratos/vehiculo-jeep.svg",
+ "system": {
+  "tipo": "ligero",
+  "subtipo": "",
+  "nt": 6,
+  "nacionalidad": "Tercer Reich",
+  "autonomia": "180 km",
+  "carga": "200",
+  "coste": "2.500",
+  "blindaje": 2,
+  "maniobrabilidad": 3,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 20,
+  "velMax": 80,
+  "mov": 0,
+  "tripulantes": "1",
+  "pasajeros": "3",
+  "escala": 4,
+  "modDano": 4,
+  "rd": 4,
+  "multAlcance": "x1",
+  "modDificultad": -2,
+  "sistemas": "Se trata de un vehículo con ciertas capacidades anfibias, lo que le permite ir por el agua 20 km (tras lo que es necesario rellenar de combustible la hélice y someterla a mantenimiento).",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "",
+  "descripcion": "<p>Ficha técnica del suplemento <i>Sturm und Drang</i>, pág. 196–197. Integridad según la tabla: 8/6/4/2/2.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "zvALSbV1AbO1O3Sa",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Volkswagen Tipo 166 Schwimmwagen",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/walkure/assets/retratos/vehiculo-jeep.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

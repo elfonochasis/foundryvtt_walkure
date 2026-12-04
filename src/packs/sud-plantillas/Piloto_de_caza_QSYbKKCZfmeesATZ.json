@@ -1,0 +1,135 @@
+{
+ "_id": "QSYbKKCZfmeesATZ",
+ "_key": "!items!QSYbKKCZfmeesATZ",
+ "name": "Piloto de caza",
+ "type": "plantilla",
+ "img": "systems/walkure/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Plantilla de 100 PD para la Segunda Guerra Mundial, lista para jugar sin más ajustes.</p><p><b>Habilidades:</b> Agilidad 3, Armas Cortas 1, Armas Montadas 2, Armas Pesadas 2, Atención 3, Comunicaciones 1, Escalar 0, Esquivar 1, Etiqueta 1, Mecánica 1, Navegación 2, Pelea 1, Pilotar (Aeronave) 2, Primeros Auxilios 0, Supervivencia 1, Vigor 2, Voluntad 2</p><p><b>Talentos:</b> Piloto de Combate.</p><p>Como todas las plantillas de la época, tiene entrenadas de base Agilidad, Atención, Escalar, Esquivar, Pelea, Vigor y Voluntad. Sus tres habilidades extra sin coste son: <b>Etiqueta, Mecánica, Supervivencia</b>. Arrastra la plantilla a la ficha para aplicarla.</p>",
+  "referencia": "Sturm und Drang, pág. 372-377",
+  "epoca": "2gm",
+  "coste": 100,
+  "habilidades": [
+   {
+    "nombre": "Agilidad",
+    "clave": "agilidad",
+    "especialidad": "",
+    "nivel": 3
+   },
+   {
+    "nombre": "Armas Cortas",
+    "clave": "armasCortas",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Armas Montadas",
+    "clave": "armasMontadas",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Armas Pesadas",
+    "clave": "armasPesadas",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Atención",
+    "clave": "atencion",
+    "especialidad": "",
+    "nivel": 3
+   },
+   {
+    "nombre": "Comunicaciones",
+    "clave": "comunicaciones",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Escalar",
+    "clave": "escalar",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Esquivar",
+    "clave": "esquivar",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Etiqueta",
+    "clave": "etiqueta",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Mecánica",
+    "clave": "mecanica",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Navegación",
+    "clave": "navegacion",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Pelea",
+    "clave": "pelea",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Pilotar (Aeronave)",
+    "clave": "pilotar",
+    "especialidad": "Aeronave",
+    "nivel": 2
+   },
+   {
+    "nombre": "Primeros Auxilios",
+    "clave": "primerosAuxilios",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Supervivencia",
+    "clave": "supervivencia",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Vigor",
+    "clave": "vigor",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Voluntad",
+    "clave": "voluntad",
+    "especialidad": "",
+    "nivel": 2
+   }
+  ],
+  "talentos": "Piloto de Combate",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

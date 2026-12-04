@@ -1,0 +1,71 @@
+{
+ "_id": "sE4gIg74D0dkZQRo",
+ "_key": "!actors!sE4gIg74D0dkZQRo",
+ "name": "SdKfz. 7",
+ "type": "vehiculo",
+ "img": "systems/walkure/assets/retratos/vehiculo-apc.svg",
+ "system": {
+  "tipo": "pesado",
+  "subtipo": "",
+  "nt": 6,
+  "nacionalidad": "Tercer Reich",
+  "autonomia": "250 km",
+  "carga": "140",
+  "coste": "20.500",
+  "blindaje": 1,
+  "maniobrabilidad": 2,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 10,
+  "velMax": 50,
+  "mov": 0,
+  "tripulantes": "1",
+  "pasajeros": "11",
+  "escala": 6,
+  "modDano": 6,
+  "rd": 6,
+  "multAlcance": "x1",
+  "modDificultad": -3,
+  "sistemas": "Piloto y 11 Pasajeros, uno de los cuales suele hacer de copiloto. No tiene armamento, pero suele remolcar piezas de artillería.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "",
+  "descripcion": "<p>Ficha técnica del suplemento <i>Sturm und Drang</i>, pág. 196–197. Integridad según la tabla: 7/5/3/1/2.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "zvALSbV1AbO1O3Sa",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "SdKfz. 7",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "systems/walkure/assets/retratos/vehiculo-apc.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

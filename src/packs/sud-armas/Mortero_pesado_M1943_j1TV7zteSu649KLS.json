@@ -1,0 +1,60 @@
+{
+ "_id": "j1TV7zteSu649KLS",
+ "_key": "!items!j1TV7zteSu649KLS",
+ "name": "Mortero pesado M1943",
+ "type": "arma",
+ "img": "systems/walkure/assets/icons/ametralladora.svg",
+ "system": {
+  "descripcion": "",
+  "referencia": "Sturm und Drang, pág. 302-329",
+  "categoria": "pesada",
+  "habilidad": "",
+  "dano": "7",
+  "alcance": "100/1.500/5.700",
+  "cdf": "1",
+  "cargador": "-",
+  "municion": {
+   "value": 0,
+   "max": 0
+  },
+  "energia": "",
+  "area": 3,
+  "vigorMin": 0,
+  "penalizadorAC": -3,
+  "costeAC": 0,
+  "estorbo": 40.0,
+  "nacionalidad": "Unión Soviética",
+  "nt": "6",
+  "coste": "2500 cr",
+  "notas": "Penalizador de AC: -3 (menos de 4 personas). Debe usarse por al menos cuatro personas, si son menos, los operadores tendrán menos AC. Cuesta 18 AC recargar el mortero (divididas las AC entre los operadores, normalmente 3 AC entre 6 operadores). Solo se puede disparar usando la Habilidad Observador. Estorbo: 40 mortero + 20 bípode + 25 base.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "3bxzD3FQoWvLrlnn",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

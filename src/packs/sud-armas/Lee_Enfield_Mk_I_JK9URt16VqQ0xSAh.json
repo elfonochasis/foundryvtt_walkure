@@ -1,0 +1,60 @@
+{
+ "_id": "JK9URt16VqQ0xSAh",
+ "_key": "!items!JK9URt16VqQ0xSAh",
+ "name": "Lee Enfield Mk. I",
+ "type": "arma",
+ "img": "systems/walkure/assets/icons/fusil.svg",
+ "system": {
+  "descripcion": "",
+  "referencia": "Sturm und Drang, pág. 286-301",
+  "categoria": "larga",
+  "habilidad": "",
+  "dano": "4",
+  "alcance": "5/500/2.500",
+  "cdf": "1 (2 AC Cerrojo)",
+  "cargador": "10 / 7,7x56mmR",
+  "municion": {
+   "value": 10,
+   "max": 10
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 2.9,
+  "nacionalidad": "Reino Unido",
+  "nt": "6",
+  "coste": "800 cr",
+  "notas": "para recargar. 2 AC usar el cerrojo. Se le puede acoplar mira telescópica (si se realiza una maniobra de Apuntar se obtiene un +2 en lugar de un +1 y aumentan su Estorbo en 0,2). La munición va en clips de 5 proyectiles.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "NAXAA5wx0S4khXQG",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

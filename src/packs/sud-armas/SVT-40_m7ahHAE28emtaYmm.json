@@ -1,0 +1,60 @@
+{
+ "_id": "m7ahHAE28emtaYmm",
+ "_key": "!items!m7ahHAE28emtaYmm",
+ "name": "SVT-40",
+ "type": "arma",
+ "img": "systems/walkure/assets/icons/fusil.svg",
+ "system": {
+  "descripcion": "",
+  "referencia": "Sturm und Drang, pág. 286-301",
+  "categoria": "larga",
+  "habilidad": "",
+  "dano": "4",
+  "alcance": "5/500/1.000",
+  "cdf": "3S",
+  "cargador": "10 / 7,62x54 R",
+  "municion": {
+   "value": 10,
+   "max": 10
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 2.5,
+  "nacionalidad": "Unión Soviética",
+  "nt": "6",
+  "coste": "750 cr",
+  "notas": "Se le puede aplicar una mira telescópica que aumenta el Alcance a 8/800/1.600, y aumenta el estorbo en 0,2.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "NAXAA5wx0S4khXQG",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

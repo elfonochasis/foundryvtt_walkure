@@ -1,0 +1,60 @@
+{
+ "_id": "LKWXd89ZGvxSIxEJ",
+ "_key": "!items!LKWXd89ZGvxSIxEJ",
+ "name": "M1937",
+ "type": "arma",
+ "img": "systems/walkure/assets/icons/ametralladora.svg",
+ "system": {
+  "descripcion": "",
+  "referencia": "Sturm und Drang, pág. 302-329",
+  "categoria": "pesada",
+  "habilidad": "",
+  "dano": "6",
+  "alcance": "100/2.000/4.000",
+  "cdf": "1",
+  "cargador": "-",
+  "municion": {
+   "value": 0,
+   "max": 0
+  },
+  "energia": "",
+  "area": 2,
+  "vigorMin": 0,
+  "penalizadorAC": -2,
+  "costeAC": 0,
+  "estorbo": 0.0,
+  "nacionalidad": "Unión Soviética",
+  "nt": "6",
+  "coste": "8500 cr",
+  "notas": "Cuesta 12 AC recargarlo (puede hacerse entre 2 personas a 6 AC cada uno, puede hacerse entre 3 personas a 4 AC cada uno, o entre 4 personas a 3 AC cada uno). Solo se puede disparar usando la Habilidad Observador. Estorbo: Solo transportado por vehículos.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "3bxzD3FQoWvLrlnn",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

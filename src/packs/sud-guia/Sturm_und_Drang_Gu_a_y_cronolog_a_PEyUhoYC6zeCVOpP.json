@@ -1,0 +1,395 @@
+{
+ "_id": "PEyUhoYC6zeCVOpP",
+ "_key": "!journal!PEyUhoYC6zeCVOpP",
+ "name": "Sturm und Drang — Guía y cronología",
+ "pages": [
+  {
+   "_id": "b84pbAF8fo4DQwOo",
+   "_key": "!journal.pages!PEyUhoYC6zeCVOpP.b84pbAF8fo4DQwOo",
+   "name": "Cómo usar Sturm und Drang en Foundry",
+   "type": "text",
+   "text": {
+    "content": "<div class=\"wk-diario\"><p class=\"wk-aviso\">Expediente del suplemento</p>\n<p><i>Sturm und Drang</i> es el suplemento de <i>Walküre</i> dedicado a la Segunda Guerra Mundial de la ucronía (1933-1944) y a los conflictos de posguerra. Este sistema incluye sus datos de juego en compendios propios, agrupados en la carpeta <b>Sturm und Drang</b>:</p>\n<ul>\n<li><b>Sturm und Drang: vehículos</b>: los vehículos de tierra y las aeronaves de las tablas del suplemento, por nación, con su armamento montado tal como aparece en las tablas.</li>\n<li><b>Sturm und Drang: armamento</b>: armas arrojadizas, cortas, largas y pesadas por nación; las armas montadas genéricas por calibre; minas y otro armamento; y la munición de armas montadas.</li>\n<li><b>Sturm und Drang: plantillas</b>: las plantillas de 100 PD del anexo (y algunas de 75 y 85 PD), listas para arrastrar a la ficha.</li>\n<li><b>Sturm und Drang: tropas</b>: PNJ construidos con esas plantillas y el armamento de su país.</li>\n<li>Este diario, con una cronología resumida para el DJ.</li>\n</ul>\n<h2>Consejos de uso</h2>\n<ul>\n<li>Al crear un personaje de la IIGM, elige la época <b>II Guerra Mundial</b> en el asistente: las habilidades de base de esa época (Agilidad, Atención, Escalar, Esquivar, Pelea, Vigor y Voluntad) quedan entrenadas. Cada plantilla indica además las tres habilidades extra que el suplemento eligió sin coste.</li>\n<li>Las armas montadas del compendio son genéricas por calibre. El suplemento enumera cientos de modelos concretos (págs. 330-361) e indica qué calibre genérico usa cada uno: busca el modelo en el libro y arrastra el arma genérica correspondiente.</li>\n<li>Muchas armas pesadas antitanque y granadas indican en sus notas si usan munición AP o HEAT (que divide la RD de los vehículos entre 2 o 3) y cuántas personas necesitan.</li>\n<li>Los buques de guerra solo se describen de forma narrativa en el suplemento (págs. 264-271); no tienen ficha de juego.</li>\n</ul>\n<p class=\"wk-hint\">Referencia: Walküre: Sturm und Drang. Este diario resume la ambientación con palabras propias; consulta el libro para los detalles.</p></div>",
+    "format": 1
+   },
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "sort": 100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "EPpMjOnHe8qmXZ8M",
+   "_key": "!journal.pages!PEyUhoYC6zeCVOpP.EPpMjOnHe8qmXZ8M",
+   "name": "La ucronía en diez claves",
+   "type": "text",
+   "text": {
+    "content": "<div class=\"wk-diario\"><p>Lo que cambia respecto a la historia real, en orden aproximado. Útil para orientar a los jugadores antes de la primera sesión.</p>\n<ol>\n<li><b>Walter Wever no muere</b> y dirige una Luftwaffe con bombarderos estratégicos de largo alcance (el programa «Uralbomber»), que acaban siendo decisivos sobre Gran Bretaña y la URSS.</li>\n<li><b>Franco es asesinado</b> en enero de 1940 por los servicios secretos alemanes; el nuevo gobierno español entra en guerra junto al Eje.</li>\n<li><b>Gibraltar cae</b> en agosto de 1940 (Operación Félix) y <b>Malta</b> es tomada en una gran operación aerotransportada (Operación Hércules).</li>\n<li><b>Charles Lindbergh gana las elecciones</b> de 1940 y mantiene a Estados Unidos fuera de la guerra; es asesinado en octubre de 1941 por Avner Masada. Le sucede Thomas Dewey, que tampoco entra en el conflicto.</li>\n<li><b>Rommel conquista Egipto</b> en marzo de 1941 y el Eje controla el canal de Suez y, más tarde, Oriente Medio.</li>\n<li><b>Armisticio de París</b> (1 de mayo de 1941): el Reino Unido, agotado, firma la paz con el Eje.</li>\n<li><b>Barbarroja</b> empieza en junio de 1941 con apoyo de bombarderos estratégicos; Moscú resiste, pero Alemania llega al Volga, toma el Cáucaso y Bakú, y se retira a tiempo de Stalingrado.</li>\n<li><b>Japón</b> se expande por Asia y el Pacífico contra británicos, holandeses y australianos, sin enfrentarse a Estados Unidos.</li>\n<li><b>Carrera atómica</b>: Alemania prueba un artefacto nuclear en 1943; Estados Unidos y Japón lo hacen a principios de 1944. Himmler muere en un accidente y Heydrich gana poder.</li>\n<li><b>Conferencia de Damasco</b> (25 de septiembre de 1944): una paz que reparte Europa, África y Asia y deja abiertas las tensiones de la Guerra Fría de <i>Walküre</i>.</li>\n</ol></div>",
+    "format": 1
+   },
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "sort": 200000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "M3VKljuMgOkSjBOc",
+   "_key": "!journal.pages!PEyUhoYC6zeCVOpP.M3VKljuMgOkSjBOc",
+   "name": "1933-1939: el camino a la guerra",
+   "type": "text",
+   "text": {
+    "content": "<div class=\"wk-diario\"><ul>\n<li><b>1933</b>: Hitler llega a la cancillería y consolida el poder (incendio del Reichstag, ley habilitante, primeros campos). Alemania abandona la Sociedad de Naciones. Comienza el programa de cohetes Aggregat, que en esta ucronía avanzará mucho más deprisa.</li>\n<li><b>1934-1935</b>: purga de la Noche de los Cuchillos Largos; muere Hindenburg. Se anuncia la Luftwaffe bajo el mando de Wever, que apuesta por el bombardero pesado. Plan Z de expansión naval. Leyes de Núremberg. Italia invade Abisinia.</li>\n<li><b>1936-1937</b>: remilitarización de Renania. Alemania organiza una red económica y de espionaje en España (HISMA/ROWAK y SOFINDUS) durante la Guerra Civil. Japón invade China y crea la Unidad 731.</li>\n<li><b>1938</b>: anexión de Austria y de los Sudetes. La Abwehr y el MI5 multiplican sus redes en Europa.</li>\n<li><b>1939</b>: ocupación de Checoslovaquia; fin de la Guerra Civil Española; pacto de Acero y pacto Molotov-Ribbentrop. Entran en servicio los primeros bombarderos estratégicos alemanes. El 1 de septiembre Alemania invade Polonia y empieza la guerra. Albert Speer pasa a dirigir el armamento del Reich. La URSS ataca Finlandia.</li>\n</ul>\n<p class=\"wk-hint\">Ganchos: agentes de la Abwehr en la España de la Guerra Civil, voluntarios internacionales, contrabando de wolframio, la Unidad 731 en Manchuria.</p></div>",
+    "format": 1
+   },
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "sort": 300000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "bDlc81LEfRwzbwRB",
+   "_key": "!journal.pages!PEyUhoYC6zeCVOpP.bDlc81LEfRwzbwRB",
+   "name": "1940: Europa cae",
+   "type": "text",
+   "text": {
+    "content": "<div class=\"wk-diario\"><ul>\n<li>Franco muere en un atentado y España se alinea con el Eje.</li>\n<li>Primavera: Alemania invade Dinamarca y Noruega y, en mayo, los Países Bajos, Bélgica y Francia. Francia firma el armisticio en junio y nace el régimen de Vichy; de Gaulle organiza la Francia Libre desde Londres.</li>\n<li>Agosto: Operación Félix; Gibraltar cae ante tropas españolas, alemanas e italianas.</li>\n<li>Verano y otoño: la Batalla de Inglaterra y el Blitz, con bombarderos estratégicos alemanes golpeando a diario Londres y las ciudades industriales británicas.</li>\n<li>Septiembre: Operación Hércules, el mayor asalto aerotransportado de la historia. Pacto Tripartito entre Alemania, Italia y Japón.</li>\n<li>Noviembre: Lindbergh gana las elecciones en Estados Unidos. Italia fracasa en Grecia y Hitler envía el Afrikakorps de Rommel al norte de África.</li>\n</ul>\n<p class=\"wk-hint\">Ganchos: evacuaciones desesperadas, la resistencia en la Francia ocupada, el asalto a Gibraltar, pilotos en la Batalla de Inglaterra.</p></div>",
+    "format": 1
+   },
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "sort": 400000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "VnMwUeboe3LMft8Q",
+   "_key": "!journal.pages!PEyUhoYC6zeCVOpP.VnMwUeboe3LMft8Q",
+   "name": "1941: el armisticio y Barbarroja",
+   "type": "text",
+   "text": {
+    "content": "<div class=\"wk-diario\"><ul>\n<li>Marzo: Rommel rompe el frente, toma Alejandría y las guarniciones aliadas de Egipto se rinden.</li>\n<li>Abril: campaña de los Balcanes; Yugoslavia y Grecia caen. Estados Unidos pone en marcha el Proyecto Manhattan.</li>\n<li><b>1 de mayo: Armisticio de París</b> entre el Eje y el Reino Unido. La Luftwaffe deja de atacar Gran Bretaña; Creta cae poco después.</li>\n<li>Junio: comienza la invasión de la URSS. Los bombarderos pesados alemanes atacan Leningrado, Moscú y, desde Irán, los pozos de Bakú. Alemania ocupa el canal de Suez y avanza hacia Oriente Medio.</li>\n<li>Otoño: Kiev cae, Leningrado queda sitiada y la ofensiva contra Moscú se estrella a las puertas de la capital. Lindbergh es asesinado en Detroit; Dewey asume la presidencia.</li>\n<li>Diciembre: Japón se lanza sobre Tailandia, Malasia, Hong Kong y Birmania y entra en guerra con el Reino Unido y sus dominios.</li>\n</ul>\n<p class=\"wk-hint\">Ganchos: partisanos en Yugoslavia, comandos en la retaguardia del frente oriental, intriga en el Irán ocupado, la caída de Hong Kong.</p></div>",
+    "format": 1
+   },
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "sort": 500000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "YtErc9blvnMMSHRu",
+   "_key": "!journal.pages!PEyUhoYC6zeCVOpP.YtErc9blvnMMSHRu",
+   "name": "1942: el apogeo del Eje",
+   "type": "text",
+   "text": {
+    "content": "<div class=\"wk-diario\"><ul>\n<li>Singapur se rinde a Yamashita; Japón ocupa las Indias Orientales Holandesas, Birmania y Nueva Guinea, y amenaza la India y Australia.</li>\n<li>Alemania fabrica sus cohetes en la fábrica subterránea de Mittelwerk; la V1 se usa contra objetivos soviéticos.</li>\n<li>Verano: Sebastopol cae. Comienza la batalla de Stalingrado mientras el ejército de Rommel avanza por el Cáucaso y toma Bakú tras dos semanas de combates.</li>\n<li>Noviembre: los alemanes se retiran a tiempo de Stalingrado, evitando el cerco. La flota francesa de Tolón pasa a manos alemanas.</li>\n<li>Disturbios independentistas en la India; Gandhi es detenido.</li>\n</ul>\n<p class=\"wk-hint\">Ganchos: operaciones en los campos petrolíferos del Cáucaso, la caída de Singapur, el MI6 y la recién creada OSS.</p></div>",
+    "format": 1
+   },
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "sort": 600000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "KX4FBgf9k2i93ezp",
+   "_key": "!journal.pages!PEyUhoYC6zeCVOpP.KX4FBgf9k2i93ezp",
+   "name": "1943: tecnología y desgaste",
+   "type": "text",
+   "text": {
+    "content": "<div class=\"wk-diario\"><ul>\n<li>Febrero: Himmler muere en un accidente aéreo. Tras Stalingrado, Hitler acelera el programa nuclear y Alemania prueba un artefacto atómico en Turingia.</li>\n<li>Entran en servicio armas extremas: los superpesados Maus y Ratte, cazas a reacción como el He 162 y misiles tierra-aire.</li>\n<li>Julio: la gran batalla de blindados de Projorovka y la ofensiva de Kursk. El frente oriental se estabiliza en el Dnieper.</li>\n<li>Heydrich se convierte en ministro del Interior del Reich. Rommel asume el mando en Oriente Medio. Alemania prueba el misil intercontinental A9/A10.</li>\n<li>Tito proclama una Yugoslavia federal; partisanos y resistentes golpean en Italia, Francia y Bélgica.</li>\n</ul>\n<p class=\"wk-hint\">Ganchos: sabotaje a fábricas de armas secretas, espionaje atómico, la guerra de guerrillas en los Balcanes.</p></div>",
+    "format": 1
+   },
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "sort": 700000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "PoOk7SfRs9ZVJN82",
+   "_key": "!journal.pages!PEyUhoYC6zeCVOpP.PoOk7SfRs9ZVJN82",
+   "name": "1944: la Paz de Damasco",
+   "type": "text",
+   "text": {
+    "content": "<div class=\"wk-diario\"><ul>\n<li>Enero: entra en servicio el bombardero intercontinental Horten H. XVIII; Estados Unidos prueba su bomba atómica en Alamogordo y la URSS pone en marcha su primer reactor.</li>\n<li>Febrero-marzo: Alemania prueba un cohete orbital; Japón detona su primer artefacto nuclear en Corea.</li>\n<li>Primavera: oleadas de cientos de bombarderos alemanes golpean Moscú y Leningrado. En mayo empiezan los contactos diplomáticos germano-soviéticos.</li>\n<li>Julio: fracasa el atentado de Stauffenberg. El Ejército Rojo, exhausto, frena sus ofensivas.</li>\n<li><b>25 de septiembre: Conferencia de Damasco</b>. Alemania conserva Polonia, Lituania y Ucrania hasta el Dnieper, con Kiev y Odesa, y se queda Libia y Túnez. Italia se anexiona Albania, Grecia y Chipre y conserva Abisinia. La URSS recupera parte de Bielorrusia y Ucrania, Estonia, Letonia y Crimea. El Reino Unido recupera las islas del Canal y mantiene Egipto como protectorado, Palestina, Irán e Irak. La India se independiza y se divide en India y Pakistán. Japón conserva la Gran Esfera de Coprosperidad (Indias Orientales Holandesas, Malasia, Manchuria, Corea, Indochina, Birmania...). Estados Unidos ocupa las Galápagos.</li>\n</ul>\n<p>La paz no resuelve nada: las tensiones quedan congeladas y desembocan en la Guerra Fría que narra el manual básico.</p></div>",
+    "format": 1
+   },
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "sort": 800000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "CeL5n3GAyDgixwE7",
+   "_key": "!journal.pages!PEyUhoYC6zeCVOpP.CeL5n3GAyDgixwE7",
+   "name": "Notas de reglas del armamento",
+   "type": "text",
+   "text": {
+    "content": "<p>Resumen de las reglas especiales que aparecen en las notas de las tablas de armamento (págs. 272-369).</p>\n<ul>\n<li><b>Munición HEAT</b>: divide entre 3 la RD de los vehículos antes de calcular el daño. <b>Munición AP</b>: divide entre 2.</li>\n<li><b>Armas de dotación</b> (morteros, ametralladoras pesadas): si las maneja menos gente de la indicada, los operadores pierden AC según la columna AC de la tabla. Recargarlas cuesta varias AC, que pueden repartirse entre los servidores.</li>\n<li><b>Morteros y artillería ligera</b>: solo pueden dispararse con la habilidad <b>Observador</b>.</li>\n<li><b>Lanzallamas</b>: el daño baja 1 por cada 5 m de distancia; el daño es de fuego y lo que arde sigue recibiendo la mitad del daño durante varios turnos.</li>\n<li><b>Armas que se atascan</b>: algunas se encasquillan con un 3 o 4 natural en los dados; desatascarlas cuesta AC.</li>\n<li><b>Bombas</b>: muchas aeronaves pueden cargar bombas hasta el Estorbo indicado en sus notas. Las bombas se dejan caer sobre el objetivo; solo los torpedos usan el alcance.</li>\n<li><b>Munición de armas montadas</b>: cada calibre tiene su Estorbo, coste y tiempo de recarga en AC (pág. 364); está en el compendio de armamento.</li>\n</ul>",
+    "format": 1
+   },
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "sort": 900000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "Z1fKjlB52brqGxQV",
+   "_key": "!journal.pages!PEyUhoYC6zeCVOpP.Z1fKjlB52brqGxQV",
+   "name": "Recuadros de ambientación",
+   "type": "text",
+   "text": {
+    "content": "<div class=\"wk-diario\"><p>El suplemento incluye recuadros con información de fondo útil para crear aventuras. Índice por página:</p>\n<table class=\"wk-tabla\"><thead><tr><th>Tema</th><th>Pág.</th></tr></thead><tbody>\n<tr><td>Uralbomber: el programa de bombarderos estratégicos</td><td>12</td></tr>\n<tr><td>HISMA / ROWAK y SOFINDUS: la red económica alemana en España</td><td>15</td></tr>\n<tr><td>Unidad 731</td><td>17</td></tr>\n<tr><td>Organización de la Abwehr (secciones y oficinas)</td><td>21-23</td></tr>\n<tr><td>El MI5 durante la guerra</td><td>25</td></tr>\n<tr><td>Uranprojekt: el programa nuclear alemán</td><td>30</td></tr>\n<tr><td>Departamentos de la Gestapo y equivalencias de rangos con las SS</td><td>33</td></tr>\n<tr><td>El Cuadrado Dorado (Irak)</td><td>52</td></tr>\n<tr><td>Ley de Préstamo y Arriendo</td><td>54</td></tr>\n<tr><td>Proyecto Manhattan</td><td>56-58</td></tr>\n<tr><td>El Armisticio de París</td><td>58</td></tr>\n<tr><td>Centro de detención de Drancy</td><td>64</td></tr>\n<tr><td>Ustacha</td><td>100</td></tr>\n<tr><td>Espionaje atómico soviético</td><td>118</td></tr>\n<tr><td>Libia y Túnez tras la guerra</td><td>125</td></tr>\n</tbody></table></div>",
+    "format": 1
+   },
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "sort": 1000000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "1pJPsGhgnLRWKv10",
+   "_key": "!journal.pages!PEyUhoYC6zeCVOpP.1pJPsGhgnLRWKv10",
+   "name": "Fuerzas navales",
+   "type": "text",
+   "text": {
+    "content": "<div class=\"wk-diario\"><p>El suplemento trata las armadas de forma descriptiva, sin fichas de juego, porque los grandes buques con cientos de tripulantes rara vez son vehículos de los personajes. Resumen por nación (págs. 264-271):</p>\n<ul>\n<li><b>Estados Unidos</b>: gran programa de construcción de portaaviones, escoltas rápidos y submarinos; la flota del Pacífico se traslada a Pearl Harbor, pero no llega a combatir.</li>\n<li><b>Francia</b>: tras el armisticio, parte de la flota es hundida por los británicos y el resto acaba en manos alemanas en Tolón.</li>\n<li><b>Italia</b>: una flota moderna que disputa el Mediterráneo a la Royal Navy hasta el Armisticio de París.</li>\n<li><b>Japón</b>: una poderosa armada de portaaviones y acorazados, protagonista de su expansión por el sudeste asiático.</li>\n<li><b>Reino Unido</b>: la mayor armada al comienzo de la guerra, desgastada en el Atlántico y en Asia.</li>\n<li><b>Tercer Reich</b>: el Plan Z prioriza los submarinos (hasta el Tipo XXI) y, tras la paz con el Reino Unido, completa portaaviones como el Graf Zeppelin y el Peter Strasser.</li>\n<li><b>Unión Soviética</b>: una flota frenada por las purgas, reforzada por envíos estadounidenses.</li>\n</ul>\n<p class=\"wk-hint\">Si una aventura necesita un buque, usa las reglas de vehículos del manual básico con una Escala alta y trátalo como escenario más que como vehículo.</p></div>",
+    "format": 1
+   },
+   "title": {
+    "show": true,
+    "level": 1
+   },
+   "sort": 1100000,
+   "ownership": {
+    "default": -1
+   },
+   "flags": {},
+   "image": {},
+   "video": {
+    "controls": true,
+    "volume": 0.5
+   },
+   "src": null,
+   "system": {},
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  }
+ ],
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

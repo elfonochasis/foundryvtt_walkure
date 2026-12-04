@@ -1,0 +1,71 @@
+{
+ "_id": "4lVpIOZtjoKOQMgA",
+ "_key": "!actors!4lVpIOZtjoKOQMgA",
+ "name": "Krupp-Protze",
+ "type": "vehiculo",
+ "img": "systems/walkure/assets/retratos/vehiculo-city-car.svg",
+ "system": {
+  "tipo": "ligero",
+  "subtipo": "",
+  "nt": 6,
+  "nacionalidad": "Tercer Reich",
+  "autonomia": "480 km",
+  "carga": "120",
+  "coste": "17.000",
+  "blindaje": 2,
+  "maniobrabilidad": 2,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 30,
+  "velMax": 120,
+  "mov": 0,
+  "tripulantes": "2",
+  "pasajeros": "3",
+  "escala": 6,
+  "modDano": 6,
+  "rd": 6,
+  "multAlcance": "x1",
+  "modDificultad": -3,
+  "sistemas": "Piloto y Copiloto. Los Pasajeros suelen ser los Artilleros de la pieza de artillería que remolque. Lleva una Radio CB. No tiene armamento, pero suele remolcar piezas de artillería.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "",
+  "descripcion": "<p>Ficha técnica del suplemento <i>Sturm und Drang</i>, pág. 192–193. Integridad según la tabla: 8/6/4/2/2.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "zvALSbV1AbO1O3Sa",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Krupp-Protze",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/walkure/assets/retratos/vehiculo-city-car.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

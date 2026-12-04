@@ -1,0 +1,71 @@
+{
+ "_id": "iFq5ROmE0r8C52BY",
+ "_key": "!actors!iFq5ROmE0r8C52BY",
+ "name": "Tilly",
+ "type": "vehiculo",
+ "img": "systems/walkure/assets/retratos/vehiculo-city-car.svg",
+ "system": {
+  "tipo": "ligero",
+  "subtipo": "",
+  "nt": 6,
+  "nacionalidad": "Reino Unido",
+  "autonomia": "640 km",
+  "carga": "75",
+  "coste": "2.500",
+  "blindaje": 2,
+  "maniobrabilidad": 2,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 40,
+  "velMax": 160,
+  "mov": 0,
+  "tripulantes": "1",
+  "pasajeros": "4",
+  "escala": 4,
+  "modDano": 4,
+  "rd": 4,
+  "multAlcance": "x1",
+  "modDificultad": -2,
+  "sistemas": "Existen gran cantidad de variantes y de configuraciones de más Carga.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "",
+  "descripcion": "<p>Ficha técnica del suplemento <i>Sturm und Drang</i>, pág. 166–167. Integridad según la tabla: 8/6/4/2/2.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "WQZMBbsme0YW06Sx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Tilly",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/walkure/assets/retratos/vehiculo-city-car.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

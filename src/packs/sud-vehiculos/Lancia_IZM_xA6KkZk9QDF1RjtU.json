@@ -1,0 +1,132 @@
+{
+ "_id": "xA6KkZk9QDF1RjtU",
+ "_key": "!actors!xA6KkZk9QDF1RjtU",
+ "name": "Lancia IZM",
+ "type": "vehiculo",
+ "img": "systems/walkure/assets/retratos/vehiculo-truck.svg",
+ "system": {
+  "tipo": "ligero",
+  "subtipo": "",
+  "nt": 6,
+  "nacionalidad": "Italia",
+  "autonomia": "300 km",
+  "carga": "60",
+  "coste": "11.500",
+  "blindaje": 1,
+  "maniobrabilidad": 3,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 15,
+  "velMax": 60,
+  "mov": 0,
+  "tripulantes": "2",
+  "pasajeros": "4",
+  "escala": 4,
+  "modDano": 4,
+  "rd": 4,
+  "multAlcance": "x1",
+  "modDificultad": -2,
+  "sistemas": "Piloto y Artillero.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "",
+  "descripcion": "<p>Ficha técnica del suplemento <i>Sturm und Drang</i>, pág. 150–151. Integridad según la tabla: 7/5/3/1/2.</p>"
+ },
+ "items": [
+  {
+   "_id": "El7twQuq4qcjGpIQ",
+   "_key": "!actors.items!xA6KkZk9QDF1RjtU.El7twQuq4qcjGpIQ",
+   "name": "SIA 1918",
+   "type": "arma",
+   "img": "systems/walkure/assets/icons/ametralladora.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "Sturm und Drang, pág. 151",
+    "categoria": "pesada",
+    "habilidad": "",
+    "dano": "4",
+    "alcance": "3/1.000/3.000",
+    "cdf": "10A / 3R",
+    "cargador": "",
+    "municion": {
+     "value": 0,
+     "max": 0
+    },
+    "energia": "",
+    "area": 0,
+    "vigorMin": 0,
+    "penalizadorAC": 0,
+    "costeAC": 0,
+    "estorbo": 0,
+    "nacionalidad": "Italia",
+    "nt": "6",
+    "coste": "",
+    "notas": "",
+    "danoFatiga": false,
+    "dosManos": false,
+    "montada": true,
+    "equipada": true,
+    "mods": {
+     "ac": 0,
+     "ini": 0,
+     "mov": 0,
+     "rd": 0,
+     "rdFatiga": 0,
+     "dano": 0,
+     "danoPelea": 0,
+     "escala": 0
+    }
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  }
+ ],
+ "effects": [],
+ "folder": "HCwizaXgpWtUdRj8",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Lancia IZM",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/walkure/assets/retratos/vehiculo-truck.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

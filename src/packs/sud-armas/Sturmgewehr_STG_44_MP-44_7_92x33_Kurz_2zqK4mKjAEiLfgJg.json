@@ -1,0 +1,60 @@
+{
+ "_id": "2zqK4mKjAEiLfgJg",
+ "_key": "!items!2zqK4mKjAEiLfgJg",
+ "name": "Sturmgewehr STG 44 / MP-44, 7,92x33 Kurz",
+ "type": "arma",
+ "img": "systems/walkure/assets/icons/fusil.svg",
+ "system": {
+  "descripcion": "",
+  "referencia": "Sturm und Drang, pág. 286-301",
+  "categoria": "larga",
+  "habilidad": "",
+  "dano": "4",
+  "alcance": "3/500/1.000",
+  "cdf": "9A, 3R",
+  "cargador": "30 / 7,92x33 Kurz",
+  "municion": {
+   "value": 30,
+   "max": 30
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 3.5,
+  "nacionalidad": "Tercer Reich",
+  "nt": "6",
+  "coste": "400 cr",
+  "notas": "",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "NAXAA5wx0S4khXQG",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

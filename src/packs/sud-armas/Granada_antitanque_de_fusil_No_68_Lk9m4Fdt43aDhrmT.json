@@ -1,0 +1,60 @@
+{
+ "_id": "Lk9m4Fdt43aDhrmT",
+ "_key": "!items!Lk9m4Fdt43aDhrmT",
+ "name": "Granada antitanque de fusil No. 68",
+ "type": "arma",
+ "img": "systems/walkure/assets/icons/ametralladora.svg",
+ "system": {
+  "descripcion": "",
+  "referencia": "Sturm und Drang, pág. 302-329",
+  "categoria": "pesada",
+  "habilidad": "",
+  "dano": "5",
+  "alcance": "5/100/200",
+  "cdf": "1",
+  "cargador": "1 / 56 mm",
+  "municion": {
+   "value": 1,
+   "max": 1
+  },
+  "energia": "",
+  "area": 1,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 0.5,
+  "nacionalidad": "Reino Unido",
+  "nt": "6",
+  "coste": "120 cr",
+  "notas": "Usa munición HEAT (divide RD vehículos/3). Se acopla sobre las armas del Reino Unido que usen munición 7,7x56mmR Estorbo: 0,5+0,4 del proyectil.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "3bxzD3FQoWvLrlnn",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

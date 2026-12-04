@@ -1,0 +1,71 @@
+{
+ "_id": "vfIWmVgYapGA7lzH",
+ "_key": "!actors!vfIWmVgYapGA7lzH",
+ "name": "Jeep Willys",
+ "type": "vehiculo",
+ "img": "systems/walkure/assets/retratos/vehiculo-jeep.svg",
+ "system": {
+  "tipo": "ligero",
+  "subtipo": "",
+  "nt": 6,
+  "nacionalidad": "Reino Unido",
+  "autonomia": "180 km",
+  "carga": "250",
+  "coste": "1.600",
+  "blindaje": 2,
+  "maniobrabilidad": 2,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 30,
+  "velMax": 90,
+  "mov": 0,
+  "tripulantes": "1",
+  "pasajeros": "3",
+  "escala": 4,
+  "modDano": 4,
+  "rd": 4,
+  "multAlcance": "x1",
+  "modDificultad": -2,
+  "sistemas": "",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "",
+  "descripcion": "<p>Ficha técnica del suplemento <i>Sturm und Drang</i>, pág. 166–167. Integridad según la tabla: 8/6/4/2/2.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "WQZMBbsme0YW06Sx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Jeep Willys",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/walkure/assets/retratos/vehiculo-jeep.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

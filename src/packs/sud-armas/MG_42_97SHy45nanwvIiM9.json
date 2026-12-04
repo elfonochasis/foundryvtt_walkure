@@ -1,0 +1,60 @@
+{
+ "_id": "97SHy45nanwvIiM9",
+ "_key": "!items!97SHy45nanwvIiM9",
+ "name": "MG 42",
+ "type": "arma",
+ "img": "systems/walkure/assets/icons/ametralladora.svg",
+ "system": {
+  "descripcion": "",
+  "referencia": "Sturm und Drang, pág. 302-329",
+  "categoria": "pesada",
+  "habilidad": "",
+  "dano": "5",
+  "alcance": "3/250/1000",
+  "cdf": "20A",
+  "cargador": "50 o 250 / 7,92x57mm",
+  "municion": {
+   "value": 50,
+   "max": 50
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 5.4,
+  "nacionalidad": "Tercer Reich",
+  "nt": "6",
+  "coste": "3000 cr",
+  "notas": "Se le puede aplicar una mira telescópica especial que aumenta el Alcance a 20/2.000/4.000, y aumenta el estorbo en 0,4. Estorbo: 5,4 o 6.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "3bxzD3FQoWvLrlnn",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

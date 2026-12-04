@@ -1,0 +1,71 @@
+{
+ "_id": "hQOQpB3YVbIevOZI",
+ "_key": "!actors!hQOQpB3YVbIevOZI",
+ "name": "PMZ-A-750",
+ "type": "vehiculo",
+ "img": "systems/walkure/assets/retratos/vehiculo-full-motorcycle-helmet.svg",
+ "system": {
+  "tipo": "ligero",
+  "subtipo": "",
+  "nt": 6,
+  "nacionalidad": "Unión Soviética",
+  "autonomia": "180 km",
+  "carga": "25",
+  "coste": "2.300",
+  "blindaje": 1,
+  "maniobrabilidad": 3,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 30,
+  "velMax": 90,
+  "mov": 0,
+  "tripulantes": "1",
+  "pasajeros": "1",
+  "escala": 2,
+  "modDano": 2,
+  "rd": 2,
+  "multAlcance": "x1",
+  "modDificultad": -1,
+  "sistemas": "",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "",
+  "descripcion": "<p>Ficha técnica del suplemento <i>Sturm und Drang</i>, pág. 206–207. Integridad según la tabla: 7/5/3/1/2.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "PjkVi2xqkxm6MQjH",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "PMZ-A-750",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/walkure/assets/retratos/vehiculo-full-motorcycle-helmet.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

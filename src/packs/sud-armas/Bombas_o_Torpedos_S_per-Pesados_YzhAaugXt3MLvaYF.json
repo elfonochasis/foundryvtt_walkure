@@ -1,0 +1,60 @@
+{
+ "_id": "YzhAaugXt3MLvaYF",
+ "_key": "!items!YzhAaugXt3MLvaYF",
+ "name": "Bombas o Torpedos Súper-Pesados",
+ "type": "arma",
+ "img": "systems/walkure/assets/icons/ametralladora.svg",
+ "system": {
+  "descripcion": "",
+  "referencia": "Sturm und Drang, pág. 330-363",
+  "categoria": "montada",
+  "habilidad": "",
+  "dano": "10",
+  "alcance": "80/2km/4km",
+  "cdf": "-",
+  "cargador": "",
+  "municion": {
+   "value": 0,
+   "max": 0
+  },
+  "energia": "",
+  "area": 5,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 500.0,
+  "nacionalidad": "",
+  "nt": "6",
+  "coste": "50.000 cr",
+  "notas": "El alcance solo se usa en Torpedos, las Bombas deben dejarse caer sobre el objetivo.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": true,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "G8SOguUWdQZtUqUW",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

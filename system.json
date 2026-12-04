@@ -2,7 +2,7 @@
   "id": "walkure",
   "title": "Walküre",
   "description": "Sistema no oficial para jugar a Walküre (CdB Engine) en Foundry VTT: expedientes de personaje con estética de archivo militar de la II Guerra Mundial, tiradas 2D6, momentos de iniciativa y acciones de combate, heridas y fatiga, destino, humanidad y estrés, vehículos, y compendios con habilidades, talentos, dones, limitaciones, plantillas, armamento, equipo, vehículos y un bestiario de tropas.",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "compatibility": {
     "minimum": "13",
     "verified": "14"
@@ -280,6 +280,61 @@
         "PLAYER": "OBSERVER",
         "ASSISTANT": "OWNER"
       }
+    },
+    {
+      "name": "sud-guia",
+      "label": "Sturm und Drang — Guía y cronología",
+      "path": "packs/sud-guia",
+      "type": "JournalEntry",
+      "system": "walkure",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "sud-plantillas",
+      "label": "Sturm und Drang — Plantillas",
+      "path": "packs/sud-plantillas",
+      "type": "Item",
+      "system": "walkure",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "sud-armas",
+      "label": "Sturm und Drang — Armamento",
+      "path": "packs/sud-armas",
+      "type": "Item",
+      "system": "walkure",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "sud-bestiario",
+      "label": "Sturm und Drang — Tropas",
+      "path": "packs/sud-bestiario",
+      "type": "Actor",
+      "system": "walkure",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "sud-vehiculos",
+      "label": "Sturm und Drang — Vehículos",
+      "path": "packs/sud-vehiculos",
+      "type": "Actor",
+      "system": "walkure",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
     }
   ],
   "packFolders": [
@@ -327,6 +382,18 @@
             "vehiculos"
           ]
         }
+      ]
+    },
+    {
+      "name": "Sturm und Drang",
+      "sorting": "m",
+      "color": "#3d3a2a",
+      "packs": [
+        "sud-guia",
+        "sud-plantillas",
+        "sud-armas",
+        "sud-bestiario",
+        "sud-vehiculos"
       ]
     }
   ],

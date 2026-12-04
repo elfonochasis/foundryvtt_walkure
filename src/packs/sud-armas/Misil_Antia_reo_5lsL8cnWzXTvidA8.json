@@ -1,0 +1,60 @@
+{
+ "_id": "5lsL8cnWzXTvidA8",
+ "_key": "!items!5lsL8cnWzXTvidA8",
+ "name": "Misil Antiaéreo",
+ "type": "arma",
+ "img": "systems/walkure/assets/icons/ametralladora.svg",
+ "system": {
+  "descripcion": "",
+  "referencia": "Sturm und Drang, pág. 330-363",
+  "categoria": "montada",
+  "habilidad": "",
+  "dano": "7",
+  "alcance": "10/10km/30km",
+  "cdf": "1S",
+  "cargador": "",
+  "municion": {
+   "value": 0,
+   "max": 0
+  },
+  "energia": "",
+  "area": 1,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 45.0,
+  "nacionalidad": "",
+  "nt": "6",
+  "coste": "60.000 cr",
+  "notas": "Antes de calcular el daño divide la RD de todo lo que haya en el Área de efecto entre 2 (redondeando hacia arriba).",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": true,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "G8SOguUWdQZtUqUW",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

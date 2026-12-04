@@ -1,0 +1,60 @@
+{
+ "_id": "QaukRGRXrgEtSA0z",
+ "_key": "!items!QaukRGRXrgEtSA0z",
+ "name": "Schiessbecher",
+ "type": "arma",
+ "img": "systems/walkure/assets/icons/ametralladora.svg",
+ "system": {
+  "descripcion": "",
+  "referencia": "Sturm und Drang, pág. 302-329",
+  "categoria": "pesada",
+  "habilidad": "",
+  "dano": "5",
+  "alcance": "10/140/280",
+  "cdf": "1",
+  "cargador": "1 / 14,5x114mm",
+  "municion": {
+   "value": 1,
+   "max": 1
+  },
+  "energia": "",
+  "area": 1,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 0.6,
+  "nacionalidad": "Tercer Reich",
+  "nt": "6",
+  "coste": "150 cr",
+  "notas": "Se acopla sobre las armas del Tercer Reich que usen munición 7,92x57 Mauser o 7,92x33 Kurz. Puede llevar munición perforante (AP – divide RD/2). Estorbo: 0,6+0,6 del proyectil.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "3bxzD3FQoWvLrlnn",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

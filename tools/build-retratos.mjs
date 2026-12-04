@@ -3,7 +3,7 @@
 import fs from "fs";
 import path from "path";
 import { createRequire } from "module";
-import { GENERICOS, BESTIARIO, iconoVehiculo } from "./retratos.config.mjs";
+import { GENERICOS, BESTIARIO, TROPAS_SUD, iconoVehiculo } from "./retratos.config.mjs";
 const require = createRequire(import.meta.url);
 const icons = require("@iconify-json/game-icons/icons.json").icons;
 const autores = JSON.parse(fs.readFileSync(new URL("./game-icons-autores.json", import.meta.url)));
@@ -65,12 +65,19 @@ actualizar("bestiario", d => {
   if (!def) { console.warn("Sin retrato:", d.name); return null; }
   return escribir("pnj-" + slug(d.name), def);
 });
+actualizar("sud-bestiario", d => {
+  const def = TROPAS_SUD[d.name] ?? TROPAS_SUD[d.name[0].toLowerCase() + d.name.slice(1)] ?? Object.entries(TROPAS_SUD).find(([k]) => k.toLowerCase() === d.name.toLowerCase())?.[1];
+  if (!def) { console.warn("Sin retrato:", d.name); return null; }
+  return escribir("sud-" + slug(d.name), def);
+});
 const vehiculos = new Set();
-actualizar("vehiculos", d => {
-  const id = iconoVehiculo(d.system.tipo, d.system.nt, d.name);
+const retratoVehiculo = d => {
+  const id = iconoVehiculo(d.system.tipo, d.system.nt, d.name, d.system);
   if (!vehiculos.has(id)) { escribir("vehiculo-" + id, [id]); vehiculos.add(id); }
   return `systems/walkure/assets/retratos/vehiculo-${id}.svg`;
-});
+};
+actualizar("vehiculos", retratoVehiculo);
+actualizar("sud-vehiculos", retratoVehiculo);
 
 // Créditos (CC BY 3.0 exige atribución)
 const lineas = [...usados].sort().map(id => `- \`${id}\` — ${autores[id] ?? "game-icons.net"}`);

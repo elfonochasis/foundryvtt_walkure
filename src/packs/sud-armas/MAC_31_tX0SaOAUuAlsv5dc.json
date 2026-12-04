@@ -1,0 +1,60 @@
+{
+ "_id": "tX0SaOAUuAlsv5dc",
+ "_key": "!items!tX0SaOAUuAlsv5dc",
+ "name": "MAC 31",
+ "type": "arma",
+ "img": "systems/walkure/assets/icons/ametralladora.svg",
+ "system": {
+  "descripcion": "",
+  "referencia": "Sturm und Drang, pág. 302-329",
+  "categoria": "pesada",
+  "habilidad": "",
+  "dano": "5",
+  "alcance": "10/700/1.400",
+  "cdf": "9A, 3R",
+  "cargador": "150 / 7,5x54mm French",
+  "municion": {
+   "value": 150,
+   "max": 150
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 5.9,
+  "nacionalidad": "Francia",
+  "nt": "6",
+  "coste": "4200 cr",
+  "notas": "Debe usarse con trípode o soporte, si no se hace se tiene un -1 al disparo.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "3bxzD3FQoWvLrlnn",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

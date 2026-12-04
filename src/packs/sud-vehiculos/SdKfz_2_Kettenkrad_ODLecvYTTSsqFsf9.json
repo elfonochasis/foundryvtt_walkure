@@ -1,0 +1,71 @@
+{
+ "_id": "ODLecvYTTSsqFsf9",
+ "_key": "!actors!ODLecvYTTSsqFsf9",
+ "name": "SdKfz. 2 Kettenkrad",
+ "type": "vehiculo",
+ "img": "systems/walkure/assets/retratos/vehiculo-full-motorcycle-helmet.svg",
+ "system": {
+  "tipo": "ligero",
+  "subtipo": "",
+  "nt": 6,
+  "nacionalidad": "Tercer Reich",
+  "autonomia": "230 km",
+  "carga": "25",
+  "coste": "4.500 + 500 Sidecar",
+  "blindaje": 2,
+  "maniobrabilidad": 2,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 20,
+  "velMax": 70,
+  "mov": 0,
+  "tripulantes": "1",
+  "pasajeros": "2",
+  "escala": 3,
+  "modDano": 3,
+  "rd": 3,
+  "multAlcance": "x1",
+  "modDificultad": -1,
+  "sistemas": "Se puede añadir un remolque para transportar Estorbo 200, aunque reduce su VEL Max a 60.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "",
+  "descripcion": "<p>Ficha técnica del suplemento <i>Sturm und Drang</i>, pág. 196–197. Integridad según la tabla: 8/6/4/2/2.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "zvALSbV1AbO1O3Sa",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "SdKfz. 2 Kettenkrad",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/walkure/assets/retratos/vehiculo-full-motorcycle-helmet.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

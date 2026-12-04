@@ -1,0 +1,32 @@
+{
+ "_id": "IxbkXGWfpfcjkWKx",
+ "_key": "!items!IxbkXGWfpfcjkWKx",
+ "name": "Munición de armas montadas 94 mm",
+ "type": "equipo",
+ "img": "systems/walkure/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Proyectil para armas montadas de 94 mm. Recargar un proyectil cuesta 10 AC.</p>",
+  "referencia": "Sturm und Drang, pág. 364",
+  "categoria": "munición",
+  "cantidad": 0,
+  "estorbo": 9.0,
+  "nt": "6",
+  "coste": "90 cr/u",
+  "equipada": false
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "ktgVvrYhZrbpcgL4",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

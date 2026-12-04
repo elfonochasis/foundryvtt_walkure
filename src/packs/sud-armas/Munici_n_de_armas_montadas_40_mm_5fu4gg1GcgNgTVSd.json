@@ -1,0 +1,32 @@
+{
+ "_id": "5fu4gg1GcgNgTVSd",
+ "_key": "!items!5fu4gg1GcgNgTVSd",
+ "name": "Munición de armas montadas 40 mm",
+ "type": "equipo",
+ "img": "systems/walkure/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Proyectil para armas montadas de 40 mm. Recargar un proyectil cuesta 5 AC.</p>",
+  "referencia": "Sturm und Drang, pág. 364",
+  "categoria": "munición",
+  "cantidad": 0,
+  "estorbo": 2.0,
+  "nt": "6",
+  "coste": "30 cr/u",
+  "equipada": false
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "ktgVvrYhZrbpcgL4",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

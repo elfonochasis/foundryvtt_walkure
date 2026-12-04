@@ -1,0 +1,60 @@
+{
+ "_id": "vD2HbQWkg9v3Vgl3",
+ "_key": "!items!vD2HbQWkg9v3Vgl3",
+ "name": "Ametralladora Vickers",
+ "type": "arma",
+ "img": "systems/walkure/assets/icons/ametralladora.svg",
+ "system": {
+  "descripcion": "",
+  "referencia": "Sturm und Drang, pág. 302-329",
+  "categoria": "pesada",
+  "habilidad": "",
+  "dano": "5",
+  "alcance": "10/2.000/4.100",
+  "cdf": "20A",
+  "cargador": "250 / 7,7x56mm R",
+  "municion": {
+   "value": 250,
+   "max": 250
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": -2,
+  "costeAC": 0,
+  "estorbo": 12.0,
+  "nacionalidad": "Reino Unido",
+  "nt": "6",
+  "coste": "6500 cr",
+  "notas": "Penalizador de AC: -2 (solo 1 persona). Debe usarse con trípode o soporte por dos personas, si solo se usa por una, esta tendrá menos AC. Estorbo: 12 + 13 del trípode..",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "3bxzD3FQoWvLrlnn",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

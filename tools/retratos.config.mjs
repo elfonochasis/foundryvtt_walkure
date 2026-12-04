@@ -55,12 +55,44 @@ export const BESTIARIO = {
   "Vivien «Viv» Pistone": ["scales", "pistol-gun"]
 };
 
-/** Icono de un vehículo según su tipo, época y nombre. */
-export function iconoVehiculo(tipo, nt, nombre) {
+// Tropas de Sturm und Drang
+export const TROPAS_SUD = {
+  "Commando británico": ["brodie-helmet", "trench-knife"],
+  "Fallschirmjäger": ["parachute", "stahlhelm"],
+  "Gebirgsjäger": ["mountain-climbing", "rifle"],
+  "Infante de marina japonés": ["samurai-helmet", "anchor"],
+  "Infantería alemana: soldado sin experiencia": ["stahlhelm", "rifle"],
+  "Infantería alemana: soldado": ["stahlhelm", "stick-grenade"],
+  "Infantería británica": ["brodie-helmet", "rifle"],
+  "Infantería china": ["billed-cap", "rifle"],
+  "Infantería estadounidense: soldado sin experiencia": ["brodie-helmet", "rifle"],
+  "Infantería estadounidense: soldado": ["brodie-helmet", "allied-star"],
+  "Infantería francesa": ["brodie-helmet", "flying-flag"],
+  "Infantería italiana": ["billed-cap", "bayonet"],
+  "Infantería japonesa": ["samurai-helmet", "rifle"],
+  "Infantería Naval Soviética": ["ushanka", "anchor"],
+  "Infantería soviética": ["ushanka", "rifle"],
+  "Marine estadounidense": ["brodie-helmet", "anchor"],
+  "Miembro de la Resistencia francesa": ["robber-mask", "molotov"],
+  "Oficial nazi": ["captain-hat-profile", "pistol-gun"],
+  "Paracaidista británico Red Devils": ["parachute", "brodie-helmet"],
+  "Paracaidista estadounidense": ["parachute", "allied-star"],
+  "Paracaidista italiano": ["parachute", "bayonet"],
+  "Piloto de caza": ["plane-pilot", "medal"],
+  "Resistencia polaca": ["molotov", "flying-flag"],
+  "Soldado de la Legión Extranjera Francesa": ["billed-cap", "flying-flag"],
+  "Soldado de las Waffen SS": ["stahlhelm", "crosshair"],
+  "Tanquista división Panzer": ["battle-tank", "pistol-gun"]
+};
+
+/** Icono de un vehículo según su tipo, nivel tecnológico, nombre y datos. */
+export function iconoVehiculo(tipo, nt, nombre, sys = {}) {
   const n = nombre.toLowerCase();
+  const carga = Number(String(sys.carga ?? "").replace(/\./g, "").match(/\d+/)?.[0] ?? 0);
   if (tipo === "aeronave") {
     if (n.includes("helicóptero")) return "helicopter";
-    if (n.includes("avenger")) return "stealth-bomber";
+    if (nt <= 6 && (sys.escala ?? 0) >= 9 && carga >= 1000) return "bomber";
+    if (n.includes("avenger") && nt >= 7) return "stealth-bomber";
     return nt <= 6 ? "airplane" : "jet-fighter";
   }
   if (tipo === "andador") {
@@ -77,11 +109,14 @@ export function iconoVehiculo(tipo, nt, nombre) {
     return "spaceship";
   }
   if (tipo === "ligero") {
-    if (n.includes("jeep") || n.includes("kubelwagen")) return "jeep";
+    if (/harley|bmw r75|zündapp|dnepr|ariel|pmz|kettenkrad/.test(n)) return "full-motorcycle-helmet";
+    if (/camión|blitz|l3000|lancia|fiat 6|gaz-mm|borgward|isuzu|studebaker|bedford|zis|dodge|dukw|su-ki/.test(n)) return "truck";
+    if (/sd\.? ?kfz|ba-\d|autoblind|daimler|humber|greyhound|staghound|panhard|guy |marmon|aec /.test(n)) return "apc";
+    if (n.includes("jeep") || n.includes("kubelwagen") || n.includes("kübelwagen") || n.includes("schwimmwagen") || n.includes("gaz-6")) return "jeep";
     if (n.includes("furgoneta")) return "surfer-van";
     if (n.includes("deportivo") || n.includes("talon")) return "race-car";
     return "city-car";
   }
-  if (n.includes("halftrack") || n.includes("transporte")) return "apc";
+  if (n.includes("halftrack") || n.includes("transporte") || n.includes("semioruga") || /sdkfz\.? ?(2|6|7|8|9|10|11|25)\b|sd\.kfz\.11|carrier|lvt/.test(n) || sys.subtipo === "Semioruga") return "apc";
   return "battle-tank";
 }

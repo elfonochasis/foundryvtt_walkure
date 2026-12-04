@@ -5,6 +5,7 @@ Iconos bajo licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); 
 
 - `airplane` — Skoll
 - `allied-star` — Skoll
+- `anchor` — Lorc
 - `apc` — Skoll
 - `apollo-capsule` — Delapouite
 - `astronaut-helmet` — Delapouite
@@ -12,11 +13,14 @@ Iconos bajo licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); 
 - `battle-mech` — Delapouite
 - `battle-tank` — Lorc
 - `bayonet` — Skoll
+- `billed-cap` — Delapouite
+- `bomber` — Lord Berandas
 - `bowie-knife` — Lorc / Skoll
 - `brain` — Lorc
 - `brodie-helmet` — Skoll
 - `bundle-grenade` — Skoll
 - `butterfly-knife` — Delapouite / Skoll
+- `captain-hat-profile` — Delapouite
 - `cargo-crate` — Delapouite
 - `city-car` — Delapouite
 - `crosshair` — badges / Delapouite
@@ -29,6 +33,7 @@ Iconos bajo licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); 
 - `fedora` — Lorc
 - `fist` — Lorc / Skoll
 - `flying-flag` — Lorc
+- `full-motorcycle-helmet` — Delapouite
 - `gas-mask` — Lorc / Skoll
 - `grenade` — Lorc / Sbed
 - `hammer-sickle` — Delapouite
@@ -43,7 +48,9 @@ Iconos bajo licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); 
 - `magnifying-glass` — Lorc
 - `medal` — Lorc
 - `medical-pack` — Sbed
+- `molotov` — Lorc
 - `money-stack` — Delapouite
+- `mountain-climbing` — Caro Asercion
 - `ninja-mask` — Lorc
 - `parachute` — Lorc
 - `pistol-gun` — John Colburn
@@ -54,6 +61,7 @@ Iconos bajo licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); 
 - `race-car` — Skoll
 - `rifle` — Sbed
 - `robber` — Delapouite
+- `robber-mask` — Delapouite
 - `robot-golem` — Lorc
 - `samurai-helmet` — Delapouite
 - `scales` — Lorc
@@ -69,6 +77,7 @@ Iconos bajo licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); 
 - `surfer-van` — Delapouite
 - `test-tubes` — Lorc
 - `trench-knife` — Skoll
+- `truck` — Delapouite
 - `ushanka` — Delapouite
 - `visored-helm` — Lorc
 - `walking-scout` — Delapouite

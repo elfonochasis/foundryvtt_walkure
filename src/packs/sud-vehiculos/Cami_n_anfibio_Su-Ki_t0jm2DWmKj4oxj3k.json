@@ -1,0 +1,71 @@
+{
+ "_id": "t0jm2DWmKj4oxj3k",
+ "_key": "!actors!t0jm2DWmKj4oxj3k",
+ "name": "Camión anfibio Su-Ki",
+ "type": "vehiculo",
+ "img": "systems/walkure/assets/retratos/vehiculo-truck.svg",
+ "system": {
+  "tipo": "ligero",
+  "subtipo": "",
+  "nt": 6,
+  "nacionalidad": "Japón",
+  "autonomia": "120 km agua – 240 km tierra",
+  "carga": "600",
+  "coste": "50.000",
+  "blindaje": 2,
+  "maniobrabilidad": 3,
+  "sensores": 0,
+  "tieneSensores": true,
+  "vel": 2,
+  "velMax": 10,
+  "mov": 0,
+  "tripulantes": "1",
+  "pasajeros": "18",
+  "escala": 4,
+  "modDano": 4,
+  "rd": 4,
+  "multAlcance": "x1",
+  "modDificultad": -2,
+  "sistemas": "Es un vehículo totalmente anfibio. Velocidad: 2 / 10 Agua - 20 60 Tierra. Autonomía: 120 km agua – 240 km tierra.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "",
+  "descripcion": "<p>Ficha técnica del suplemento <i>Sturm und Drang</i>, pág. 158–159. Integridad según la tabla: 8/6/4/2/2.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "ueJuVb0dBYAXPSSx",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Camión anfibio Su-Ki",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/walkure/assets/retratos/vehiculo-truck.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}
