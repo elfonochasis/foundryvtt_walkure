@@ -1,0 +1,71 @@
+{
+ "_id": "ObIHnxMLQU1eBeJM",
+ "_key": "!actors!ObIHnxMLQU1eBeJM",
+ "name": "Velocípedo",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-dutch-bike.svg",
+ "system": {
+  "tipo": "ligero",
+  "subtipo": "",
+  "nt": 5,
+  "nacionalidad": "",
+  "autonomia": "No Aplicable",
+  "carga": "0",
+  "coste": "875 Cr.",
+  "blindaje": 1,
+  "maniobrabilidad": 2,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 5,
+  "velMax": 20,
+  "mov": 0,
+  "tripulantes": "1",
+  "pasajeros": "0",
+  "escala": 1,
+  "modDano": 1,
+  "rd": 1,
+  "multAlcance": "x1",
+  "modDificultad": 0,
+  "sistemas": "",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "",
+  "descripcion": "<p>Esta no es sino una de las versiones más primitivas de las modernas bicicletas, por lo general usando ruedas de distinto tamaño.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 308–309. Puntos de integridad según la tabla: 7/5/3/1/2.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "VxzZtyuky2LbX8N7",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Velocípedo",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-dutch-bike.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "_id": "RCypLum1ELWFbUHb",
+ "_key": "!items!RCypLum1ELWFbUHb",
+ "name": "Cámaras de Hibernación",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/medicina.svg",
+ "system": {
+  "descripcion": "<p>Estas cámaras están diseñadas para “apagar” el cuerpo de una persona. También reciben el nombre de “cámaras de criogenización”, o “cámaras de estasis”. Ponen al sujeto que se introduce en su interior en un estado de animación suspendida del que solo se puede salir con ayuda externa. Para colocar a alguien en estasis es necesario pasar una tirada de Ciencia (Medicina) de dificultad 9 . Si se falla la persona sufre un daño igual al grado de fracaso de la tirada. Para sacar a alguien en estasis es necesario pasar una tirada de Ciencia (Medicina) de dificultad 9 . Si se falla la persona sufre un daño igual al grado de fracaso de la tirada y no despierta. Algunos DJs considerarán que dos tiradas son demasiado peligrosas, y son libres de pedir solo una tirada, la necesaria para despertar, si se ajusta a su estilo. Don (Origen Tecnológico): Hibernación con la Modificación Hibernar a Otro . Energía : Tipo 4 (200 horas) o Fuente Externa. Estorbo : 120. Coste : 800.000 Cr.</p><p><b>Energía:</b> Tipo 4 (200 horas) o Fuente Externa</p><p><b>Notas:</b> Para hibernar a alguien es necesario pasar una tirada de Ciencia (Medicina) de dificultad 9. Si se falla se sufre un daño igual al grado de fracaso de la tirada. Para sacar a alguien en estasis es necesario pasar una tirada de Ciencia (Medicina) de dificultad 9. Si se falla la persona sufre un daño igual al grado de fracaso de la tirada y no despierta. Proporciona el Don (Origen Tecnológico) Hibernación con la Modificación Hibernar a Otro.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 194",
+  "categoria": "medicina",
+  "cantidad": 1,
+  "estorbo": 120.0,
+  "nt": "8",
+  "coste": "800.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "sL8nZrzLu8eDay2j",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

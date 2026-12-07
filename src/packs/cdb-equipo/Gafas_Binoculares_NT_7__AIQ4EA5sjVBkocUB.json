@@ -1,0 +1,42 @@
+{
+ "_id": "AIQ4EA5sjVBkocUB",
+ "_key": "!items!AIQ4EA5sjVBkocUB",
+ "name": "Gafas Binoculares (NT 7)",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Estas gafas binoculares tienen el tamaño de unas gafas normales y corrientes (pudiendo pasar por unas sin problemas), pero han sido diseñadas para tareas militares, por lo que además del efecto binocular, las gafas protegen a su portador de todo tipo de flashes de luz repentinos. A efectos prácticos unifican los efectos de usar binoculares y miras telescópicas en una sola tecnología, pero que por el elevado coste solo se suele proporcionar en misiones muy concretas. Puede hacer fotos de lo que ve, que guarda en un Soporte Sólido Tipo 1 (150 imágenes alta calidad). Alcance : 1 km. Dispositivos de Almacenamiento : Soportes Sólidos Tipo 1. Dones (Origen Tecnológico) : Membrana Ocular, Visión Telescópica. Energía : Tipo 2 (8 horas) o Fuente Externa. Estorbo : 0,1 cuando están en su funda. 0 si se llevan puestas. Coste : 5.500 Cr.</p><p><b>Alcance:</b> 1 km</p><p><b>Energía:</b> Tipo 2 (8 horas) o Fuente Externa</p><p><b>Notas:</b> Dones (Origen Tecnológico): Membrana Ocular y Visión Telescópica. Puede hacer fotos de lo que ve, que guarda en un Soporte Sólido Tipo 1 (150 imágenes alta calidad).</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 257",
+  "categoria": "viaje y supervivencia",
+  "cantidad": 1,
+  "estorbo": 0.1,
+  "nt": "7",
+  "coste": "5.500 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "v7L6tHOtvDRstZ1N",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

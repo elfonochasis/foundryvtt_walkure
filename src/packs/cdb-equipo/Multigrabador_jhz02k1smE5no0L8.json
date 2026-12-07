@@ -1,0 +1,42 @@
+{
+ "_id": "jhz02k1smE5no0L8",
+ "_key": "!items!jhz02k1smE5no0L8",
+ "name": "Multigrabador",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Este aparato solo existirá en las ambientaciones con más ficción y menos ciencia, y el DJ es completamente libre de prohibirlo. El Multigrabador mientras está activado graba una imagen holográfica sólida (esto es, tangible) de lo que sucede en 25 metros a su alrededor, pero lo que es más importante, es capaz de grabar todos los pensamientos y sentimientos de aquel que se encuentre en la zona de grabación mientras está grabando y falle un tirada de VOL dificultad 9 . Tiempo de Grabación (por Cristal de Datos Tipo 3) : 5 horas. Energía : Tipo 3 (20 horas) o Fuente Externa. Estorbo : 0,1. Coste : 25.000 Cr.</p><p><b>Imágenes / grabación:</b> 5 horas por cristal de datos</p><p><b>Energía:</b> Tipo 3 (20 horas) o Fuente Externa</p><p><b>Notas:</b> Cada Cristal de Datos Tipo 3 de 5 horas cuesta 1 Cr. Mientras está activado graba una imagen holográfica sólida de lo que sucede en 25 metros a su alrededor, y además graba todos los pensamientos y sentimientos de aquellos que se encuentren en la zona de grabación mientras está grabando y fallen un tirada de VOL dificultad 9.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 123",
+  "categoria": "grabación",
+  "cantidad": 1,
+  "estorbo": 0.1,
+  "nt": "10",
+  "coste": "25.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "TLynhr08bUGKZtYK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

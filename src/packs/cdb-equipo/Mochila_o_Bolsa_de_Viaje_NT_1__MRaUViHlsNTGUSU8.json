@@ -1,0 +1,42 @@
+{
+ "_id": "MRaUViHlsNTGUSU8",
+ "_key": "!items!MRaUViHlsNTGUSU8",
+ "name": "Mochila o Bolsa de Viaje (NT 1)",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Desde NT 1 aparecen distintos tipos de bolsas destinadas a transportar cosas. Se lleven a la espalda o en un brazo, el precio depende de la cantidad de material que puedan transportar. El aumento en NT las hace más resistentes y ergonómicas pero la capacidad que pueden llevar sigue siendo lo que marca el precio. Coste : por cada 0,1 de Estorbo que pueda transportar cuesta 1 Cr., hasta un máximo de Estorbo 10.</p><p><b>Notas:</b> Por cada 0,1 de Estorbo que pueda transportar cuesta 1 Cr., hasta un máximo de Estorbo 10</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 252",
+  "categoria": "viaje y supervivencia",
+  "cantidad": 1,
+  "estorbo": 0.0,
+  "nt": "1",
+  "coste": "Ver Notas Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "v7L6tHOtvDRstZ1N",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

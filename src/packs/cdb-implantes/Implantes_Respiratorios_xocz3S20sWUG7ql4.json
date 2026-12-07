@@ -1,0 +1,32 @@
+{
+ "_id": "xocz3S20sWUG7ql4",
+ "_key": "!items!xocz3S20sWUG7ql4",
+ "name": "Implantes Respiratorios",
+ "type": "implante",
+ "img": "systems/cdb-engine/assets/icons/implante.svg",
+ "system": {
+  "descripcion": "<p>La mayoría de los ejércitos cuentan con importantes arsenales de armamento químico y bacteriológico. Para protegerse contra esta amenaza es muy extendido el uso de diferentes implantes, desde filtros que pueden implantarse en las fosas nasales, siendo capaces de impedir la entrada por vía respiratoria de agentes tóxicos; pasando por implantes que permiten almacenar oxígeno, o que directamente no necesitan respirar. Con el tiempo algunos de esos implantes se han hecho comunes en la industria civil, como por ejemplo filtros para aquellos que tienen que trabajar en zonas de mucha polución, o con materiales tóxicos.</p><p>Los Implantes Respiratorios dan acceso a 1 Don de Origen Implante asociado de la lista que podrás encontrar más abajo. Si en el Don no indica nada cuesta 3 AC activar o desactivar el Don asociado al Implante Respiratorio. Coste (PD) : Solo se paga el Coste en PD del Don. Coste (Cr.) : Solo se paga el Coste en Créditos del Don. Coste (Humanidad) : Solo se paga el Coste en Humanidad del Don. Dones a los que da acceso : Escoge uno de entre Almacenador de Oxígeno, Branquias, Filtros o No Respira.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 100",
+  "origen": "implante",
+  "costePD": 0,
+  "humanidad": 0,
+  "costeCr": "Solo se paga el Coste en Créditos del Don.",
+  "dones": "Escoge uno de entre Almacenador de Oxígeno, Branquias, Filtros o No Respira",
+  "nt": "7"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "joejTXd3s33jwux9",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "_id": "07iTrol0tQKpmIFd",
+ "_key": "!actors!07iTrol0tQKpmIFd",
+ "name": "Tanque Ligero (NT 6)",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-battle-tank.svg",
+ "system": {
+  "tipo": "pesado",
+  "subtipo": "",
+  "nt": 6,
+  "nacionalidad": "",
+  "autonomia": "240 km",
+  "carga": "80",
+  "coste": "59.800 Cr.",
+  "blindaje": 3,
+  "maniobrabilidad": 2,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 15,
+  "velMax": 60,
+  "mov": 0,
+  "tripulantes": "4",
+  "pasajeros": "1",
+  "escala": 6,
+  "modDano": 6,
+  "rd": 6,
+  "multAlcance": "x1",
+  "modDificultad": -3,
+  "sistemas": "El Pasajero es el Comandante del Tanque. Lleva tres Ametralladoras 12,7 x 108 mm incluidas en el Coste (Armas Pesadas). Lleva un Cañón de 88 mm incluido en el Coste (Arma Montada). Lleva una Radio Militar.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>El Pasajero es el Comandante del Tanque. Lleva tres Ametralladoras 12,7 x 108 mm incluidas en el Coste (Armas Pesadas). Lleva un Cañón de 88 mm incluido en el Coste (Arma Montada). Lleva una Radio Militar.</p>",
+  "descripcion": "<p>Los primeros tanques adaptan los sistemas de orugas que están empezando a usarse para tractores y los incorporan en un vehículo blindado diseñado para dar apoyo a infantería, aunque al entrar en batalla se les darán muchos otros usos. Son los vehículos que preceden a los tanques modernos, y su uso durante la Primera Guerra Mundial será el campo de cultivo en el que germinarán los versátiles tanques de NT 6.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 316–317. Puntos de integridad según la tabla: 9/7/5/3/3.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "gu9voB79cIVh05ku",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Tanque Ligero",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-battle-tank.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

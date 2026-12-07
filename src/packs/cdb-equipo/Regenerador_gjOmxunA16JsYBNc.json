@@ -1,0 +1,42 @@
+{
+ "_id": "gjOmxunA16JsYBNc",
+ "_key": "!items!gjOmxunA16JsYBNc",
+ "name": "Regenerador",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/medicina.svg",
+ "system": {
+  "descripcion": "<p>Este aparato regenera cualquier herida, sea a piel, hueso u otro órgano. Este aparato puede parecer muy poderoso, pero si se tiene en cuenta que la mayoría de armas de NT 5 desintegran al oponente no resulta tan efectivo. Utilizarlo requiere una tirada de Ciencia (Biología, Medicina o Xenología) dificultad 7. Si se tiene éxito y nada interrumpe el tratamiento durante cierto tiempo (1 minuto para tratar una Herida , 5 minutos para tratar una Herida Grave , 15 minutos para tratar un Incapacitado y 30 minutos para tratar un Moribundo ) la herida será curada por completo, sea de la gravedad que sea (aunque no puede devolver a la vida a un muerto). Energía : Tipo 3 (10 horas) o Fuente Externa. Estorbo : 10. Coste : 50.000 Cr.</p><p><b>Energía:</b> Tipo 3 (10 horas) o Fuente Externa</p><p><b>Notas:</b> Utilizarlo requiere una tirada de Ciencia (Biología, Medicina o Xenología) dificultad 7. Si se tiene éxito y nada interrumpe el tratamiento durante cierto tiempo (1 minuto para tratar una Herida, 5 minutos para tratar una Herida Grave, 15 minutos para tratar un Incapacitado y 30 minutos para tratar un Moribundo) la herida será curada por completo, sea de la gravedad que sea (aunque no puede devolver a la vida a un muerto)</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 195",
+  "categoria": "medicina",
+  "cantidad": 1,
+  "estorbo": 10.0,
+  "nt": "10",
+  "coste": "50.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "sL8nZrzLu8eDay2j",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

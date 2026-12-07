@@ -1,0 +1,46 @@
+{
+ "_id": "ZR8zwVMGEQRpcdGX",
+ "_key": "!items!ZR8zwVMGEQRpcdGX",
+ "name": "Do-maru",
+ "type": "armadura",
+ "img": "systems/cdb-engine/assets/icons/armadura.svg",
+ "system": {
+  "descripcion": "<p>Armadura oriental ligera que combina pieles y algunas piezas de metal en las zonas vitales. Solo la llevaban los samuráis. Mucho más ligera que la O-yoroi, pero mucho más barata.</p><p><b>RD:</b> 2</p><p><b>Notas:</b> Solo cubre el torso.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 25",
+  "rd": 2,
+  "rdLaser": 0,
+  "ac": -1,
+  "estorbo": 4.0,
+  "autonomia": "",
+  "cobertura": "torso",
+  "nt": "3",
+  "coste": "1.500 Cr.",
+  "notas": "Solo cubre el torso.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "rT8iV0slCAW3ldQJ",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "_id": "UAWiHQ6nAbZXIW8u",
+ "_key": "!items!UAWiHQ6nAbZXIW8u",
+ "name": "Ballesta de Repetición (NT 4)",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/arco.svg",
+ "system": {
+  "descripcion": "<p>Esta Ballesta lleva 10 virotes en un cargador que puede lanzar seguidos, sin tener que ser recargada, aunque recargar los 10 virotes es más lento que una recarga normal de una ballesta. Para utilizar esta ballesta se necesita Vigor 1, y cuesta 8 AC recargarla. Los virotes tienen Estorbo 0,1 y cuesta 1 Cr.</p><ul><li>Notas</li></ul><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 86",
+  "categoria": "ballesta",
+  "habilidad": "",
+  "dano": "2",
+  "alcance": "3/75/150",
+  "cdf": "3S",
+  "cargador": "10",
+  "fiabilidad": 0,
+  "acRecarga": "8",
+  "municion": {
+   "value": 10,
+   "max": 10
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 1,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 2.5,
+  "nacionalidad": "",
+  "nt": "4",
+  "coste": "600 Cr.",
+  "notas": "",
+  "danoFatiga": false,
+  "dosManos": true,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Sfvi74RTJpmDF1Sn",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

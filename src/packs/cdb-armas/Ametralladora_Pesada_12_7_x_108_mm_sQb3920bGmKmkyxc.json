@@ -1,0 +1,62 @@
+{
+ "_id": "sQb3920bGmKmkyxc",
+ "_key": "!items!sQb3920bGmKmkyxc",
+ "name": "Ametralladora Pesada 12,7 x 108 mm",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
+ "system": {
+  "descripcion": "<p>Esta ametralladora pesada usa municiones del calibre 12,7 x 108 mm. La ametralladora debe usarse sobre un trípode o soporte. El cargador de 100 proyectiles tiene Estorbo 6 y el de 225 proyectiles Estorbo 12. La ametralladora sin cargador tiene Estorbo 5.</p><p><b>Notas:</b> Debe usarse con un trípode o soporte. El Estorbo depende del Cargador que se lleve.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 82",
+  "categoria": "pesada",
+  "habilidad": "",
+  "dano": "5",
+  "alcance": "3/2.000/2.500",
+  "cdf": "20A",
+  "cargador": "100 o 225",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 100,
+   "max": 100
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 11.0,
+  "nacionalidad": "",
+  "nt": "6",
+  "coste": "6.000 Cr.",
+  "notas": "Debe usarse con un trípode o soporte. El Estorbo depende del Cargador que se lleve.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "zH23cQhLAs5njQjK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

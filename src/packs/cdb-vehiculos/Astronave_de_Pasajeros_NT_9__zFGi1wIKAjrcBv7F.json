@@ -1,0 +1,71 @@
+{
+ "_id": "zFGi1wIKAjrcBv7F",
+ "_key": "!actors!zFGi1wIKAjrcBv7F",
+ "name": "Astronave de Pasajeros (NT 9)",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-spaceship.svg",
+ "system": {
+  "tipo": "astronave",
+  "subtipo": "",
+  "nt": 9,
+  "nacionalidad": "",
+  "autonomia": "52.000 / 1 año",
+  "carga": "6.000",
+  "coste": "45,25 MCr.",
+  "blindaje": 5,
+  "maniobrabilidad": 2,
+  "sensores": 3,
+  "tieneSensores": true,
+  "vel": 1300,
+  "velMax": 5200,
+  "mov": 0,
+  "tripulantes": "8",
+  "pasajeros": "500",
+  "escala": 13,
+  "modDano": 13,
+  "rd": 13,
+  "multAlcance": "x4",
+  "modDificultad": -6,
+  "sistemas": "Para ser pilotada requiere un Piloto, un Copiloto, un Navegador, un Operador de Comunicaciones y cuatro Ingenieros (con Electrónica y Mecánica). Lleva un Enlace de Comunicaciones integrado. Tiene los Dones Soporte Vital y Escudos 2.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Para ser pilotada requiere un Piloto, un Copiloto, un Navegador, un Operador de Comunicaciones y cuatro Ingenieros (con Electrónica y Mecánica). Lleva un Enlace de Comunicaciones integrado. Tiene los Dones Soporte Vital y Escudos 2.</p>",
+  "descripcion": "<p>Este vehículo representa una nave espacial diseñada para transportar grandes cantidades de pasajeros de un lugar a otro de un sistema solar.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 330–331. Puntos de integridad según la tabla: 11/9/7/5/4.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "xkfWDQEdfr8GVw8P",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Astronave de Pasajeros",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-spaceship.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

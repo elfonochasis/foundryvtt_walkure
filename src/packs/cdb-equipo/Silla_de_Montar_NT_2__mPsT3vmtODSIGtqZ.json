@@ -1,0 +1,42 @@
+{
+ "_id": "mPsT3vmtODSIGtqZ",
+ "_key": "!items!mPsT3vmtODSIGtqZ",
+ "name": "Silla de Montar (NT 2)",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Sea una silla de montar de cojines (desarrollada en el 400 a.C), una silla de montar rígida (desarrollada en el 300 a.C.), o una silla de cuatro cuerno (desarrollada en el 100 a.C., y usada por los romanos), todas sirven para lo mismo, montar caballos. Montar a caballo sin una de estas proporciona 1 Puntos de Fatiga por cada 30 minutos. Si se usa esta silla de montar se obtiene 1 Punto de Fatiga cada 90 minutos. Estorbo : 7. Coste : 100 Cr.</p><p><b>Notas:</b> Montar a caballo sin una de estas proporciona 1 Puntos de Fatiga por cada 30 minutos. Si se usa esta silla de montar se obtiene 1 Punto de Fatiga cada 90 minutos.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 253",
+  "categoria": "viaje y supervivencia",
+  "cantidad": 1,
+  "estorbo": 7.0,
+  "nt": "2",
+  "coste": "100 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "v7L6tHOtvDRstZ1N",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

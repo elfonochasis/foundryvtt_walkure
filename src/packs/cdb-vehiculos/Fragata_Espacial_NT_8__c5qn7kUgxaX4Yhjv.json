@@ -1,0 +1,71 @@
+{
+ "_id": "c5qn7kUgxaX4Yhjv",
+ "_key": "!actors!c5qn7kUgxaX4Yhjv",
+ "name": "Fragata Espacial (NT 8)",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-spaceship.svg",
+ "system": {
+  "tipo": "astronave",
+  "subtipo": "",
+  "nt": 8,
+  "nacionalidad": "",
+  "autonomia": "52.000 / 10 meses",
+  "carga": "7.000",
+  "coste": "41 MCr.",
+  "blindaje": 5,
+  "maniobrabilidad": 2,
+  "sensores": 3,
+  "tieneSensores": true,
+  "vel": 1300,
+  "velMax": 5200,
+  "mov": 0,
+  "tripulantes": "20",
+  "pasajeros": "300",
+  "escala": 13,
+  "modDano": 13,
+  "rd": 15,
+  "multAlcance": "x4",
+  "modDificultad": -6,
+  "sistemas": "Lleva 5 Cañones de Plasma, , 5 Cañones Gauss, 5 Cañones Láser, 10 Misiles Nucleares y 20 Misiles de Plasma incluidos en el Coste (Armas Montadas). Lleva un Comunicador Lumínico de igual alcance que el de NT 8. Tiene los Dones Escudos 2 y Soporte Vital.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Lleva 5 Cañones de Plasma, , 5 Cañones Gauss, 5 Cañones Láser, 10 Misiles Nucleares y 20 Misiles de Plasma incluidos en el Coste (Armas Montadas). Lleva un Comunicador Lumínico de igual alcance que el de NT 8. Tiene los Dones Escudos 2 y Soporte Vital.</p>",
+  "descripcion": "<p>Más pequeñas de los Cruceros y Destructores, las fragatas sirven tanto para tareas militares o de transporte, y representan los primeros intentos de vehículos espaciales diseñados para viajar por el sistema solar.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 326–327. Puntos de integridad según la tabla: 11/9/7/5/4.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "9mQlHbf1pkFq5K1D",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Fragata Espacial",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-spaceship.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

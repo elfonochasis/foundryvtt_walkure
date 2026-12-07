@@ -1,0 +1,42 @@
+{
+ "_id": "OOku7aWMq8Lcere3",
+ "_key": "!items!OOku7aWMq8Lcere3",
+ "name": "Cerraduras de Combinación",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Estas cerraduras están formadas por discos capaces de girar en dos direcciones, con números en su exterior que deben girarse un número predeterminado de pasos en una dirección u otra, y que al girarse de manera correcta se abren. Forzar las cerraduras requiere una Acción No Opuesta de Mecánica contra dificultad de 9 para cerraduras de calidad baja , 11 para cerraduras de calidad media , y 13 para cerraduras de gran calidad . No requiere el uso de ganzúas (por lo que no aumenta en 2 la dificultad si no se tienen). RD : 6. Dureza : 15. Coste : 200 Cr. las cerraduras de calidad baja, 400 Cr. las de calidad media y 600 Cr. las de gran calidad.</p><p><b>RD:</b> 6</p><p><b>Dureza:</b> 15</p><p><b>Notas:</b> Forzar las cerraduras requiere una Acción No Opuesta de Mecánica contra dificultad de 9 para cerraduras de calidad baja, 11 para cerraduras de calidad media, y 13 para cerraduras de gran calidad. Los Costes indican las 3 calidades. No requieren uso de ganzúas.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 225",
+  "categoria": "seguridad",
+  "cantidad": 1,
+  "estorbo": 0.0,
+  "nt": "5",
+  "coste": "200 / 400 / 600 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eeeAzxCRP8pjuhQG",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "_id": "BxGo2qCSpOykhC5F",
+ "_key": "!items!BxGo2qCSpOykhC5F",
+ "name": "Chaleco de Asalto",
+ "type": "armadura",
+ "img": "systems/cdb-engine/assets/icons/armadura.svg",
+ "system": {
+  "descripcion": "<p>Estos chalecos representan los chalecos de los Swat que combina placas metálicas dentro del chaleco, unido con materiales como el Kevlar (y otros a medida que avanza el NT).</p><p><b>RD:</b> 3</p><p><b>Notas:</b> Solo cubre el torso.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 25",
+  "rd": 3,
+  "rdLaser": 0,
+  "ac": -1,
+  "estorbo": 4.0,
+  "autonomia": "",
+  "cobertura": "torso",
+  "nt": "6",
+  "coste": "900 Cr.",
+  "notas": "Solo cubre el torso.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "rT8iV0slCAW3ldQJ",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "_id": "qfO5uQiLXf7iOVW8",
+ "_key": "!items!qfO5uQiLXf7iOVW8",
+ "name": "Armadura de Nanofibras",
+ "type": "armadura",
+ "img": "systems/cdb-engine/assets/icons/armadura.svg",
+ "system": {
+  "descripcion": "<p>Sucesora natural de los Chalecos Antibalas, de los Chalecos de Fragmentación y las Armaduras Reflex. Suele estar fabricada con varias capas de fibras laminadas mezcladas con capas de materiales magnetorreológico entre otros nanomateriales avanzados que protegen de manera efectiva contra impactos de proyectiles. Por su bajo coste y ligereza, suele ser la más empleada en infantería. Se puede llevar oculta, e incluso diseñar para que parezca un traje normal y corriente, pero en tal caso su coste se duplica.</p><p><b>RD:</b> 4</p><p><b>Notas:</b> Solo cubre el torso. Protege también contra armas láser.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 25",
+  "rd": 4,
+  "rdLaser": 0,
+  "ac": 0,
+  "estorbo": 2.0,
+  "autonomia": "",
+  "cobertura": "torso",
+  "nt": "8",
+  "coste": "2.500 Cr.",
+  "notas": "Solo cubre el torso. Protege también contra armas láser.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "rT8iV0slCAW3ldQJ",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

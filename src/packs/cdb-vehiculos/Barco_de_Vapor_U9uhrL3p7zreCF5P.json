@@ -1,0 +1,71 @@
+{
+ "_id": "U9uhrL3p7zreCF5P",
+ "_key": "!actors!U9uhrL3p7zreCF5P",
+ "name": "Barco de Vapor",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-cargo-ship.svg",
+ "system": {
+  "tipo": "barco",
+  "subtipo": "",
+  "nt": 5,
+  "nacionalidad": "",
+  "autonomia": "480 km",
+  "carga": "350",
+  "coste": "6 MCr.",
+  "blindaje": 3,
+  "maniobrabilidad": 1,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 30,
+  "velMax": 120,
+  "mov": 0,
+  "tripulantes": "5",
+  "pasajeros": "20",
+  "escala": 8,
+  "modDano": 8,
+  "rd": 8,
+  "multAlcance": "x2",
+  "modDificultad": -4,
+  "sistemas": "Para ser manejado requiere 1 Piloto, 1 Navegador y 3 tripulantes con Oficio (Marinero).",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Para ser manejado requiere 1 Piloto, 1 Navegador y 3 tripulantes con Oficio (Marinero).</p>",
+  "descripcion": "<p>Se trata de un pequeño barco impulsado por máquinas de vapor. No es capaz de largas travesías como un buque transatlántico, ni alcanza sus velocidades, pero es claramente superior a cualquier barco que haya existido hasta el momento.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 308–309. Puntos de integridad según la tabla: 9/7/5/3/3.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "VxzZtyuky2LbX8N7",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Barco de Vapor",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-cargo-ship.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "_id": "qfgdLmD8CRqQW6vB",
+ "_key": "!items!qfgdLmD8CRqQW6vB",
+ "name": "Estribos",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Los Estribos son piezas, generalmente de metal, donde el jinete puede colocar sus pies para tener más estabilidad cuando esté montado a caballo, y lo más importante, poder ponerse en pie sobre el caballo. Estorbo : 2,5. Coste : 135 Cr.</p><p><b>Notas:</b> Permiten ponerse en pie sobre el caballo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 253",
+  "categoria": "viaje y supervivencia",
+  "cantidad": 1,
+  "estorbo": 2.5,
+  "nt": "3",
+  "coste": "135 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "v7L6tHOtvDRstZ1N",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

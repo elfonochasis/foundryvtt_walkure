@@ -1,0 +1,42 @@
+{
+ "_id": "My4TrLhZpWsK4PBA",
+ "_key": "!items!My4TrLhZpWsK4PBA",
+ "name": "Cámara de Regeneración Celular Avanzada",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/medicina.svg",
+ "system": {
+  "descripcion": "<p>Versión avanzada de la Cámara de Regeneración de NT 8. Cura completamente Rasguños en 1 minuto, Heridas en 30 minutos, Heridas Graves en 1 hora, Incapacitado en 12 horas y Mo- -</p><p>- r - y n e - - - s .</p><p>e</p><p>- e o ) - e - o</p><p><b>Energía:</b> Fuente Externa</p><p><b>Notas:</b> Cura completamente Rasguños en 1 minuto, Heridas en 30 minutos, Heridas Graves en 1 hora, Incapacitado en 12 horas y Moribundo en 24 horas. Requiere una tirada de Ciencia (Biología, Medicina o Xenología) contra Dificultad 7 para ser utilizado</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 195",
+  "categoria": "medicina",
+  "cantidad": 1,
+  "estorbo": 100.0,
+  "nt": "9",
+  "coste": "300.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "sL8nZrzLu8eDay2j",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "_id": "89xHbcrnY6CcXhvg",
+ "_key": "!items!89xHbcrnY6CcXhvg",
+ "name": "Cuerda Inteligente",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Esta cuerda hecha de nanitos y materiales sensitivos es capaz de anudarse u soltarse por medio de un pequeño mando a distancia, o puede ser controlada por cualquier clase de ordenador que lleve el personaje. Conoce todos los tipos de nudos que existen. Estorbo : 0,05 cada metro. Coste : 1.000 Cr. cada metro.</p><p><b>Notas:</b> Puede anudarse u soltarse por medio de un pequeño mando a distancia, o puede ser controlada por cualquier clase de ordenador que lleve el personaje. Conoce todos los tipos de nudos que existen.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 258",
+  "categoria": "viaje y supervivencia",
+  "cantidad": 1,
+  "estorbo": 0.05,
+  "nt": "9",
+  "coste": "1.000 / metro Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "v7L6tHOtvDRstZ1N",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

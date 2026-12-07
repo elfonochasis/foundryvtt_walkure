@@ -1,0 +1,42 @@
+{
+ "_id": "YPkszDLXABSbb0f7",
+ "_key": "!items!YPkszDLXABSbb0f7",
+ "name": "Cámara de Holografía Sólida (NT 8)",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Versión de NT 8 del Holograbador, capaz de grabar Holografía Sólida, aunque para realizar la grabación con el máximo de calidad hay que extender un mínimo de 4 cámaras que cubran todo el espacio que se quiere grabar. Los estudios de grabación tienen habitualmente un sistema de holografía sólida integrado en sus paredes. Tiempo de Grabación (por Holocristal Tipo 4) : 10 horas. Energía : Tipo 3 (10 horas) o Fuente Externa. Estorbo : 1,5. Coste : 1.800 Cr. 100 Cr. por holocristal.</p><p><b>Imágenes / grabación:</b> 10 horas por holocristal</p><p><b>Energía:</b> Tipo 3 (10 horas) o Fuente Externa</p><p><b>Notas:</b> Cada Holocristal Tipo 4 de 10 horas cuesta 100 Cr.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 122",
+  "categoria": "grabación",
+  "cantidad": 1,
+  "estorbo": 1.5,
+  "nt": "8",
+  "coste": "1.800 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "TLynhr08bUGKZtYK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

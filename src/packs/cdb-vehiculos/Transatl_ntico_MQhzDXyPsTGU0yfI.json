@@ -1,0 +1,71 @@
+{
+ "_id": "MQhzDXyPsTGU0yfI",
+ "_key": "!actors!MQhzDXyPsTGU0yfI",
+ "name": "Transatlántico",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-cargo-ship.svg",
+ "system": {
+  "tipo": "barco",
+  "subtipo": "",
+  "nt": 6,
+  "nacionalidad": "",
+  "autonomia": "7.200 km",
+  "carga": "5000",
+  "coste": "22,145 MCr.",
+  "blindaje": 5,
+  "maniobrabilidad": 0,
+  "sensores": 1,
+  "tieneSensores": true,
+  "vel": 45,
+  "velMax": 180,
+  "mov": 0,
+  "tripulantes": "10",
+  "pasajeros": "300",
+  "escala": 11,
+  "modDano": 11,
+  "rd": 11,
+  "multAlcance": "x3",
+  "modDificultad": -5,
+  "sistemas": "Para ser manejado requiere 1 Piloto, 1 Navegador y 8 tripulantes con Oficio (Marinero). Lleva una Radio y sistemas de conexión vía satélite.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Para ser manejado requiere 1 Piloto, 1 Navegador y 8 tripulantes con Oficio (Marinero). Lleva una Radio y sistemas de conexión vía satélite.</p>",
+  "descripcion": "<p>Este vehículo representa un barco transatlántico moderno, y no uno de los más grandes, sino uno de los “medianos”. n r u e</p><p>, y s</p><p>- , u l</p><p>- y</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 314–315. Puntos de integridad según la tabla: 11/9/7/5/4.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "gu9voB79cIVh05ku",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Transatlántico",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-cargo-ship.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

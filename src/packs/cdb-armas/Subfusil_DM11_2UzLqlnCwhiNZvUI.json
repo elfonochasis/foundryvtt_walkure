@@ -1,0 +1,62 @@
+{
+ "_id": "2UzLqlnCwhiNZvUI",
+ "_key": "!items!2UzLqlnCwhiNZvUI",
+ "name": "Subfusil DM11",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/arma.svg",
+ "system": {
+  "descripcion": "<p>Subfusil que usa municiones sin casquillo DM11, que tienen mucho menos alcance que los CaseLess y los 6mmBK, pero tienen mayor poder de penetración. Los cargadores de 54 proyectiles tienen Estorbo 0,4. El subfusil sin cargador tiene Estorbo 0,9.</p><ul><li>E</li></ul><p><b>Notas:</b> Utiliza munición sin casquillo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 57",
+  "categoria": "corta",
+  "habilidad": "",
+  "dano": "4",
+  "alcance": "1/100/300",
+  "cdf": "18A,3R",
+  "cargador": "54",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 54,
+   "max": 54
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 1.3,
+  "nacionalidad": "",
+  "nt": "7",
+  "coste": "2.100 Cr.",
+  "notas": "Utiliza munición sin casquillo.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Qr6IYZONSXTO5FYe",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

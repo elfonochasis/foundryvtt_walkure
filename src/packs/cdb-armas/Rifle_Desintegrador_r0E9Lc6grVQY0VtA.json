@@ -1,0 +1,62 @@
+{
+ "_id": "r0E9Lc6grVQY0VtA",
+ "_key": "!items!r0E9Lc6grVQY0VtA",
+ "name": "Rifle Desintegrador",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/fusil.svg",
+ "system": {
+  "descripcion": "<p>El rifle definitivo. Dispara rayos capaces de desintegrar por completo a una persona en 5 segundos (medio turno), aunque pueden ser regulados para hacer menos daño. Materiales más densos necesitan más tiempo de exposición para ser vaporizados. Si un desintegrador vaporiza solo una extremidad del objetivo éste no sangra, ya que la herida es cauterizada. No utilizan munición, sino que funcionan a base de células de energía Tipo 4 , que proporcionan energía para un Daño total de 200, y es que el Daño de los desintegradores puede ser regulado desde +1 a +10 (hacer esto requiere 3 AC). Cualquier persona que muera por disparos de desintegrador resulta vaporizada.</p><p><b>Notas:</b> Daño puede ser regulado desde +1 a +10; (3 AC).</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 77",
+  "categoria": "larga",
+  "habilidad": "",
+  "dano": "10",
+  "alcance": "5/400/1.200",
+  "cdf": "9A,3R",
+  "cargador": "",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 0,
+   "max": 0
+  },
+  "energia": "Tipo 4 / 200 Daño",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 2.0,
+  "nacionalidad": "",
+  "nt": "10",
+  "coste": "10.000 Cr.",
+  "notas": "Daño puede ser regulado desde +1 a +10; (3 AC).",
+  "danoFatiga": false,
+  "dosManos": true,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Gr4b77zqG1c8GCZd",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

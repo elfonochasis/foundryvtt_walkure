@@ -1,0 +1,62 @@
+{
+ "_id": "7F7doM1F4tPNxYRq",
+ "_key": "!items!7F7doM1F4tPNxYRq",
+ "name": "Subfusil 5,7x28mm",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/arma.svg",
+ "system": {
+  "descripcion": "<p>Subfusil que usa la munición de calibre 5,7 x 28mm, munición que fue especialmente diseñada para ser usada en situaciones de rehenes, ya que tras atravesar un objetivo se desestabiliza y gira perdiendo toda capacidad perforante. Los cargadores de 50 proyectiles tienen Estorbo 0,5. El subfusil sin cargador tiene Estorbo 1.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 56",
+  "categoria": "corta",
+  "habilidad": "",
+  "dano": "3",
+  "alcance": "3/200/1.000",
+  "cdf": "10A,3R",
+  "cargador": "50",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 50,
+   "max": 50
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 1.5,
+  "nacionalidad": "",
+  "nt": "6",
+  "coste": "1.600 Cr.",
+  "notas": "",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Qr6IYZONSXTO5FYe",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

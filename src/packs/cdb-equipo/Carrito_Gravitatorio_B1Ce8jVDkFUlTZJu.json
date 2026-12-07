@@ -1,0 +1,42 @@
+{
+ "_id": "B1Ce8jVDkFUlTZJu",
+ "_key": "!items!B1Ce8jVDkFUlTZJu",
+ "name": "Carrito Gravitatorio",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Este es un carro de transporte que flota a 1 metro del suelo por medio de un sistema antigravedad. Es capaz de transportar hasta Estorbo 50. Para moverlo en combate cualquier Maniobra de movimiento que se quiera hacer con el carrito requiere poder cogerlo con una mano y gastar 1 AC más por maniobra. Energía : Tipo 4 (20 horas). Estorbo : 8. Coste : 20.000 Cr.</p><p><b>Energía:</b> Tipo 4 (20 horas)</p><p><b>Notas:</b> Es capaz de transportar hasta Estorbo 50 sin problemas. Para mover el Carrito en combate considera que cualquier Maniobra de movimiento que se quiera hacer con el carrito requiere poder cogerlo con una mano y gastar 1 AC más por maniobra</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 258",
+  "categoria": "viaje y supervivencia",
+  "cantidad": 1,
+  "estorbo": 8.0,
+  "nt": "9",
+  "coste": "20.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "v7L6tHOtvDRstZ1N",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

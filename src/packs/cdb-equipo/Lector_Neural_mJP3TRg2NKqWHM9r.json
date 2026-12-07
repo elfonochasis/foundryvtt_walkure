@@ -1,0 +1,42 @@
+{
+ "_id": "mJP3TRg2NKqWHM9r",
+ "_key": "!items!mJP3TRg2NKqWHM9r",
+ "name": "Lector Neural",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Este aparato intenta, al igual que el Lector Mental, leer la mente de aquel que se lo coloque. Tiene apariencia de casco, y al colocárselo a un sujeto se pueden usar sobre el los Dones de Origen Tecnológico Leer Mentes y Leer Pensamientos usando la Habilidad de Ciencia (Medicina o Xenología) de quien controle el aparato. El Lector Neural considera que tienen las Habilidades pertinentes para usar los Dones Leer Mentes y Leer Pensamientos a +3 . Dones (Origen Tecnológico) : Leer Mentes y Leer Pensamientos. Energía : Tipo 3 (20 horas). Estorbo : 3. Coste : 200.000 Cr.</p><p><b>Energía:</b> Tipo 3 (20 horas)</p><p><b>Notas:</b> Don (Origen Tecnológico): Leer Mentes y Leer Pensamientos. Al colocárselo a un sujeto se pueden usar sobre él los Dones de Origen Tecnológico Leer Mentes y Leer Pensamientos usando la Habilidad de Ciencia (Medicina o Xenología) de quien controle el aparato. El Lector Neural considera que tienen las Habilidades pertinentes para usar los Dones Leer Mentes y Leer Pensamientos a +3.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 230",
+  "categoria": "seguridad",
+  "cantidad": 1,
+  "estorbo": 3.0,
+  "nt": "9",
+  "coste": "200.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eeeAzxCRP8pjuhQG",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

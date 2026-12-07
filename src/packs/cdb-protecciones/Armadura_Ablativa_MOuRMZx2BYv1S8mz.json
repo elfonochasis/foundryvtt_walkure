@@ -1,0 +1,46 @@
+{
+ "_id": "MOuRMZx2BYv1S8mz",
+ "_key": "!items!MOuRMZx2BYv1S8mz",
+ "name": "Armadura Ablativa",
+ "type": "armadura",
+ "img": "systems/cdb-engine/assets/icons/armadura.svg",
+ "system": {
+  "descripcion": "<p>Esta armadura está especialmente diseñada para proteger contra ataques de armas láser, pero es poco útil contra otro tipo de armas. Por esto la RD de las Armadura Ablativa protege contra disparos de armas láser, aunque a diferencia de las armaduras Reflectantes lleva algo de protección adicional, lo que le protege algo contra otros tipos de ataques.</p><p><b>RD:</b> 1 / 3 Láser</p><p><b>Notas:</b> RD 3 contra armas láser, y RD 1 contra armas que no sean láser. Solo cubre el torso.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 25",
+  "rd": 1,
+  "rdLaser": 0,
+  "ac": -1,
+  "estorbo": 4.0,
+  "autonomia": "",
+  "cobertura": "torso",
+  "nt": "7",
+  "coste": "850 Cr.",
+  "notas": "RD 3 contra armas láser, y RD 1 contra armas que no sean láser. Solo cubre el torso.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "rT8iV0slCAW3ldQJ",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

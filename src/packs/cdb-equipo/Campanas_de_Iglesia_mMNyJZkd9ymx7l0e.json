@@ -1,0 +1,42 @@
+{
+ "_id": "mMNyJZkd9ymx7l0e",
+ "_key": "!items!mMNyJZkd9ymx7l0e",
+ "name": "Campanas de Iglesia",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/radio.svg",
+ "system": {
+  "descripcion": "<p>Las clásicas campanas de iglesia se han usado a lo largo de la historia no solo como método de comunicación para marcar las horas, llamar a la oración o a ciertos rituales, sino que en muchas poblaciones se establecían ritmos y cadencias concretas para ciertos eventos, como un incendio, la muerte de un miembro de la población o la llegada de enemigos. Alcance : Realmente las campanas se escucharán más o menos según su tamaño, pero por lo general se diseñan para escucharse en la zona cercana a donde están colocadas, siendo lo normal que no se escuchen más allá de 1 o 2 km.</p><p><b>Alcance:</b> 2 km</p><p><b>Notas:</b> Realmente el Alcance depende del tamaño e incluso de la localización de la Campana.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 116",
+  "categoria": "comunicaciones",
+  "cantidad": 1,
+  "estorbo": 0.0,
+  "nt": "3",
+  "coste": "-",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "lKchL2vMpNV6s7R4",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "_id": "UuTeLcHx7BURq8vg",
+ "_key": "!items!UuTeLcHx7BURq8vg",
+ "name": "Traje Subacuático de Biocuero",
+ "type": "armadura",
+ "img": "systems/cdb-engine/assets/icons/armadura.svg",
+ "system": {
+  "descripcion": "<p>Este traje de biocuero está diseñado para proteger del frío de los océanos y proporcionar movilidad bajo el agua. Asimismo lleva un sistema que permite extraer oxígeno del agua y proporciona considerable protección. El Biocuero es realmente una criatura semiviva, cuya piel no solo es extremadamente resistente, sino que además tiene una cierta capacidad regenerativa. Se “alimenta” del campo eléctrico del portador, pero a un nivel tan lento que no tiene efectos de juego.</p><p><b>RD:</b> 4</p><p><b>Notas:</b> Proporciona los Dones Anfibio, Branquias y Tolerancia (Frío) con Origen Tecnológico, aunque solo por un período limitado de tiempo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 34",
+  "rd": 4,
+  "rdLaser": 0,
+  "ac": 0,
+  "estorbo": 3.0,
+  "autonomia": "Tipo 3 (300 Horas)",
+  "cobertura": "completo",
+  "nt": "9",
+  "coste": "12.500 Cr.",
+  "notas": "Proporciona los Dones Anfibio, Branquias y Tolerancia (Frío) con Origen Tecnológico, aunque solo por un período limitado de tiempo.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "tNDxKkDhpfpdmP7F",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

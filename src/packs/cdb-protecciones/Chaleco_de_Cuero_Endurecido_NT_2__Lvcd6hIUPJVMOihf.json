@@ -1,0 +1,46 @@
+{
+ "_id": "Lvcd6hIUPJVMOihf",
+ "_key": "!items!Lvcd6hIUPJVMOihf",
+ "name": "Chaleco de Cuero Endurecido (NT 2)",
+ "type": "armadura",
+ "img": "systems/cdb-engine/assets/icons/armadura.svg",
+ "system": {
+  "descripcion": "<p>Versión en chaleco de la misma técnica que la armadura equivalente.</p><p><b>RD:</b> 2</p><p><b>Notas:</b> Solo cubre el torso.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 24",
+  "rd": 2,
+  "rdLaser": 0,
+  "ac": -1,
+  "estorbo": 3.0,
+  "autonomia": "",
+  "cobertura": "torso",
+  "nt": "2",
+  "coste": "350 Cr.",
+  "notas": "Solo cubre el torso.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "rT8iV0slCAW3ldQJ",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

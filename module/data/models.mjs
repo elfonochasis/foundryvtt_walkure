@@ -244,7 +244,7 @@ export class PersonajeData extends foundry.abstract.TypeDataModel {
 function buildTrack(tabla, base, marcadas) {
   let start = 0;
   const cats = tabla.map(t => {
-    const n = Math.max(1, t.formula(base));
+    const n = Math.max(t.key === "inmovilizado" ? 0 : 1, t.formula(base));
     const boxes = [];
     for (let i = 0; i < n; i++) boxes.push({ idx: start + i + 1, marcada: start + i < marcadas });
     const c = { key: t.key, label: t.label, pen: t.pen, n, boxes, desde: start, tocada: marcadas > start };

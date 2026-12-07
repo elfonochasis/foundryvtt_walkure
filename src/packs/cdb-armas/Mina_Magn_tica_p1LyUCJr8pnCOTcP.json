@@ -1,0 +1,62 @@
+{
+ "_id": "p1LyUCJr8pnCOTcP",
+ "_key": "!items!p1LyUCJr8pnCOTcP",
+ "name": "Mina Magnética",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/explosivo.svg",
+ "system": {
+  "descripcion": "<p>Este tipo de minas se activan provocando una gran explosión cuando su campo magnético es alterado por la proximidad de un vehículo u otro objeto metálico que supere los 100 kg de metal.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 95",
+  "categoria": "explosivo",
+  "habilidad": "",
+  "dano": "4",
+  "alcance": "",
+  "cdf": "1",
+  "cargador": "",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 0,
+   "max": 0
+  },
+  "energia": "",
+  "area": 1,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 0.3,
+  "nacionalidad": "",
+  "nt": "7",
+  "coste": "50 Cr.",
+  "notas": "",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "4TtXj1RZ9RvbjC9E",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

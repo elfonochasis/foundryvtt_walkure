@@ -1,0 +1,32 @@
+{
+ "_id": "ZM1NO4ZvAT3PMYV0",
+ "_key": "!items!ZM1NO4ZvAT3PMYV0",
+ "name": "Inyectores Subcutáneos Sintéticos",
+ "type": "implante",
+ "img": "systems/cdb-engine/assets/icons/implante.svg",
+ "system": {
+  "descripcion": "<p>Cuando las condiciones físicas se tornan exigentes, es posible contribuir a prolongar la resistencia, velocidad o inmunodeficiencia de los combatientes recurriendo a los últimos avances que la química pone al servicio de la maquinaria bélica. Existe una extensa variedad de sustancias que son capaces de alterar el normal comportamiento del organismo para conseguir ciertos efectos. D - e ,</p><p>r - - - - Entre las más conocidas destacan:</p><p>Adrenalina : una dosis de esta hormona es capaz de provocar una reacción explosiva en el organismo de quien la recibe, de forma que se reactiva su frecuencia cardíaca y aumente su capacidad de resistencia. Aunque un uso excesivo o prolongado puede provocar un fallo cardíaco. Atropina : de características similares a la adrenalina, la atropina es un excitante del sistema nervioso, aunque en dosis excesivas es capaz de provocar alucinaciones y hacer creer a quien la utiliza que es invencible. Su uso está muy extendido en contiendas que exijan la ejecución de acciones suicidas o ataques relámpago. Antitoxinas : se trata de anticuerpos generados artificialmente con los que se reduce el riesgo de contraer ciertas enfermedades o evitar el contagio por agentes bacteriológicos y químicos.</p><p>Los Inyectores Subcutáneos Sintéticos pueden contener hasta 2 sustancias distintas que dan acceso a 2 Dones de Origen Implante asociados de la lista que podrás encontrar más abajo. Si en el Don no indica nada cuesta 3 AC activar o desactivar los Dones asociados los Inyectores Subcutáneos Sintéticos. Coste (PD) : 2 Coste (Cr.) : 1.000 Coste (Humanidad) : 2 Dones a los que da acceso : Movimiento Acelerado, Resistencia a (Enfermedades, Venenos o Radiación), Super-Rapidez, Super-Veloz.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 102",
+  "origen": "implante",
+  "costePD": 2,
+  "humanidad": 2,
+  "costeCr": "1.000",
+  "dones": "Movimiento Acelerado, Resistencia a (Enfermedades, Venenos o Radiación), Super-Rapidez, Super-Veloz",
+  "nt": "7"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "joejTXd3s33jwux9",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

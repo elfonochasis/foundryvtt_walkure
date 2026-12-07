@@ -1,0 +1,46 @@
+{
+ "_id": "XWRdqIj9mvP2PZvH",
+ "_key": "!items!XWRdqIj9mvP2PZvH",
+ "name": "Armadura de Biocuero",
+ "type": "armadura",
+ "img": "systems/cdb-engine/assets/icons/armadura.svg",
+ "system": {
+  "descripcion": "<p>Armadura (que puede tener forma de cazadora o similar) de biocuero que mientras se lleve puesta no necesita mantenimiento gracias a su capacidad regenerativa. El Biocuero es realmente una criatura semiviva, cuya piel no solo es extremadamente resistente, sino que además tiene una cierta capacidad regenerativa. Se “alimenta” del campo eléctrico del portador, pero a un nivel tan lento que no tiene efectos de juego.</p><p><b>RD:</b> 9</p><p><b>Notas:</b> Solo cubre el torso y brazos.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 25",
+  "rd": 9,
+  "rdLaser": 0,
+  "ac": 0,
+  "estorbo": 2.0,
+  "autonomia": "",
+  "cobertura": "torso",
+  "nt": "9",
+  "coste": "1.800 Cr.",
+  "notas": "Solo cubre el torso y brazos.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "rT8iV0slCAW3ldQJ",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

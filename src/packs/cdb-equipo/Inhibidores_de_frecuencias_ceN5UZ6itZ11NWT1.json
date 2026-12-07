@@ -1,0 +1,42 @@
+{
+ "_id": "ceN5UZ6itZ11NWT1",
+ "_key": "!items!ceN5UZ6itZ11NWT1",
+ "name": "Inhibidores de frecuencias",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Estos aparatos son capaces de crear una interferencia de radio que hace que nadie dentro del radio de efecto pueda transmitir señales de radio, impidiendo que cualquier micrófono pueda, con la excepción de un Micrófono Parabólico. Proporciona un +1 para realizar tiradas de Comunicaciones para crear una interferencia que impida las comunicaciones de radio. Alcance : cubre un área de 2 metros de radio. Energía : Tipo 3 (10 horas) o Fuente Externa. Estorbo : 0,5 Coste : 1.000 Cr.</p><p><b>Alcance:</b> 2 m</p><p><b>Energía:</b> Tipo 3 (10 horas) o Fuente Externa</p><p><b>Notas:</b> Proporciona un +1 para realizar tiradas de Comunicaciones para crear una interferencia que impida las comunicaciones de radio.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 226",
+  "categoria": "seguridad",
+  "cantidad": 1,
+  "estorbo": 0.5,
+  "nt": "6",
+  "coste": "1.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eeeAzxCRP8pjuhQG",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

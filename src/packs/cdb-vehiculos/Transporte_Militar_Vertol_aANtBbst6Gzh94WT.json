@@ -1,0 +1,71 @@
+{
+ "_id": "aANtBbst6Gzh94WT",
+ "_key": "!actors!aANtBbst6Gzh94WT",
+ "name": "Transporte Militar Vertol",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-jet-fighter.svg",
+ "system": {
+  "tipo": "aeronave",
+  "subtipo": "",
+  "nt": 7,
+  "nacionalidad": "",
+  "autonomia": "1.200 km",
+  "carga": "500",
+  "coste": "9,9 MCr.",
+  "blindaje": 4,
+  "maniobrabilidad": 3,
+  "sensores": 1,
+  "tieneSensores": true,
+  "vel": 75,
+  "velMax": 300,
+  "mov": 0,
+  "tripulantes": "2",
+  "pasajeros": "30",
+  "escala": 9,
+  "modDano": 9,
+  "rd": 9,
+  "multAlcance": "x2",
+  "modDificultad": -4,
+  "sistemas": "Tiene un Piloto / Operador de Radio y un Artillero / Navegador. Lleva 1 Cañón Automático de 40 mm (como Arma Montada e incluida en el Coste). Lleva un sistema de comunicación vía satélite.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Tiene un Piloto / Operador de Radio y un Artillero / Navegador. Lleva 1 Cañón Automático de 40 mm (como Arma Montada e incluida en el Coste). Lleva un sistema de comunicación vía satélite.</p>",
+  "descripcion": "<p>Este vehículo usa la misma tecnología de ventiladores de flujo guiado que usan el Aerocoche, el Aerodron y el Aerotransporte, pero su objetivo es transportar unidades militares y su equipo a zonas de batalla o misiones de infiltración.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 320–321. Puntos de integridad según la tabla: 10/8/6/4/3.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "a06jD8m11cFEQcXI",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Transporte Militar Vertol",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-jet-fighter.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "_id": "nixOhqAlzXXx3EvE",
+ "_key": "!items!nixOhqAlzXXx3EvE",
+ "name": "Guardaespaldas (NT 9)",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Los programas Guardaespaldas se dedican a proteger y vigilar a otros programas. Cuando se dirija un ataque de algún tipo al programa que defiende el Guardaespaldas, este se interpondrá y recibirá el ataque en lugar del programa al que defiende.</p><p>Uso del Programa : El programa requiere realizar una Acción No Opuesta de Computadora contra dificultad 9 para ser ejecutado. Una vez esté ejecutado no es necesario realizar tiradas con él, sino que directamente proporciona su función. Si nadie ha activado el programa, sino que se ha activado como respuesta automatizada, el Guardaespaldas consume el doble de Procesos y utiliza la Potencia del ordenador en que se encuentre funcionando en lugar de Computadora .</p><p>Función : Una vez está activado proporciona un bono a la PD al programa que protege (por lo general un navegador, aunque puede proteger a cualquier programa), y dicho bono dependerá del NT del Guardaespaldas. Es perfectamente posible atacar al Guardaespaldas (que no tiene ningún bono a su PD), pero salvo que su Resistencia se reduzca a 0 o quien lo ha ejecutado lo desconecte, seguirá proporcionando el bono a la PD del programa al que protege.</p><p><b>Procesos:</b> 8</p><p><b>Resistencia:</b> 10</p><p><b>Función:</b> Proporciona +4 PD al programa al que protege</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 150",
+  "categoria": "software",
+  "cantidad": 1,
+  "estorbo": 0.0,
+  "nt": "9",
+  "coste": "225 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "yQCfG9TuX81ua2wr",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "_id": "MkDyCXRyrPinHYth",
+ "_key": "!items!MkDyCXRyrPinHYth",
+ "name": "Pistola Lanzallamas",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/arma.svg",
+ "system": {
+  "descripcion": "<p>Esta pistola es capaz de disparar un líquido inflamable que lleva en botes, aunque tiene un alcance muy reducido, y cuando más lejos esté el objetivo menos daño hace. Cada bote tiene Estorbo 0,6 y cuesta 25 Cr. La pistola sin bote tiene Estorbo 1.</p><p><b>Notas:</b> No utiliza proyectiles convencionales, sino botes de líquido incendiario que permiten realizar 15disparos. El Daño se reduce en 1 por cada 5 metros de distancia del objetivo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 57",
+  "categoria": "corta",
+  "habilidad": "",
+  "dano": "4",
+  "alcance": "1/10/20",
+  "cdf": "2S",
+  "cargador": "15",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 15,
+   "max": 15
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 1.6,
+  "nacionalidad": "",
+  "nt": "8",
+  "coste": "800 Cr.",
+  "notas": "No utiliza proyectiles convencionales, sino botes de líquido incendiario que permiten realizar 15disparos. El Daño se reduce en 1 por cada 5 metros de distancia del objetivo.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Qr6IYZONSXTO5FYe",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

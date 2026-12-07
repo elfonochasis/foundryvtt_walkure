@@ -1,0 +1,42 @@
+{
+ "_id": "iAJnyjghHwt7eUfl",
+ "_key": "!items!iAJnyjghHwt7eUfl",
+ "name": "Aparato de Escuchas Telefónicas",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Este aparato representa el clásico terminal de teléfono unido a una caja que se conecta a una línea telefónica para escuchar las conversaciones que se tiene en dicha línea. Es posible conectarlo a unos altavoces para que otros lo escuchen también (no solo quien tiene el teléfono), o incluso grabarlo. Requiere tirada de Comunicaciones para instalarse y operarlo correctamente. Estorbo : 2. Coste : 200 Cr.</p><p><b>Notas:</b> Requiere tirada de Comunicaciones para instalarse y operar correctamente.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 225",
+  "categoria": "seguridad",
+  "cantidad": 1,
+  "estorbo": 2.0,
+  "nt": "6",
+  "coste": "200 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eeeAzxCRP8pjuhQG",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

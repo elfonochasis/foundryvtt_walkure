@@ -138,3 +138,48 @@ export function retratoPM(nombre) {
   if (MUJERES_PM.some(n => nombre.includes(n))) return ["western-hat", "gun-rose"];
   return ["western-hat", "crossed-pistols"];
 }
+
+// CdB Engine: vehículos de NT 1 a 10 (barcos, carros, astronaves...)
+export function iconoVehiculoCdB(tipo, nt, nombre, sys = {}) {
+  const n = nombre.toLowerCase();
+  if (tipo === "barco") {
+    if (/balsa/.test(n)) return "raft";
+    if (/canoa|kayak|sampán|faering/.test(n)) return "canoe";
+    if (/trirreme|birreme|galera|bergantín|galeón|balandra|vela|carabela/.test(n)) return "shooner-sailboat";
+    if (/pesca|bote/.test(n)) return "fishing-boat";
+    if (/lancha|hidroala|patrullera|yate/.test(n)) return "speed-boat";
+    if (/transatlántico|buque|vapor|carguero/.test(n)) return "cargo-ship";
+    if (/barcaza/.test(n)) return "boat-horizon";
+    return nt >= 6 ? "iron-hulled-warship" : "sailboat";
+  }
+  if (tipo === "submarino") return "submarine";
+  if (tipo === "aeronave") {
+    if (/globo/.test(n)) return "air-balloon";
+    if (/dirigible/.test(n)) return "zeppelin";
+    if (/biplano/.test(n)) return "biplane";
+    if (/planeador|ultraligero|ala delta/.test(n)) return "hang-glider";
+    if (/comercial|pasajeros/.test(n)) return "commercial-airplane";
+    if (/dron/.test(n)) return "delivery-drone";
+    if (/aerocoche|aeromoto/.test(n)) return "aero-bike";
+  }
+  if (tipo === "astronave") {
+    if (/estación/.test(n)) return "space-needle";
+    if (/cohete/.test(n)) return "rocket";
+    if (/caza/.test(n)) return "interceptor-ship";
+    if (/explorador|exploración/.test(n)) return "scout-ship";
+  }
+  if (tipo === "ligero" || tipo === "pesado") {
+    if (/carreta|carromato|carro(?! de combate| a vela)|vagón|diligencia|carroza|carruaje|carro de guerra/.test(n)) return /carro de guerra|carruaje de guerra/.test(n) ? "cartwheel" : "old-wagon";
+    if (/trineo/.test(n)) return "old-wagon";
+    if (/carro a vela/.test(n)) return "sail";
+    if (/bicicleta|velocípedo/.test(n)) return "dutch-bike";
+    if (/moto|monociclo/.test(n)) return "full-motorcycle-helmet";
+    if (/skate/.test(n)) return "skateboard";
+    if (/autobús/.test(n)) return "bus";
+    if (/policía/.test(n)) return "police-car";
+    if (/carreras/.test(n)) return "f1-car";
+    if (/tren|locomotora/.test(n)) return "steam-locomotive";
+    if (/grav|hover|aerodeslizador/.test(n) && tipo === "ligero") return "aero-bike";
+  }
+  return iconoVehiculo(tipo, nt, nombre, sys);
+}

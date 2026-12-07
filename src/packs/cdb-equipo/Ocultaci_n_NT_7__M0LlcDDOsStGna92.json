@@ -1,0 +1,42 @@
+{
+ "_id": "M0LlcDDOsStGna92",
+ "_key": "!items!M0LlcDDOsStGna92",
+ "name": "Ocultación (NT 7)",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Si los programas de Disfraz intentan hacer que el netrunner u otro programa aparenten otra cosa, los de ocultación intentan hacer que no puedan ser detectados.</p><p>Uso del Programa : El programa requiere realizar una Acción No Opuesta de Computadora contra dificultad 9 para ser ejecutado y programado con los parámetros adecuados. Una vez ha sido ejecutado cubre al objetivo (sea el programa que sea) hasta que sea desactivado por el usuario o eliminado (un usuario que detecte que es un programa de Ocultación puede eliminar dicho programa para que otros usuarios vean lo que ocultaba).</p><p>Para evitar ser detectado por un programa de Vigilancia se requiere superar una Acción Opuesta de Sigilo (usando el bono de Sigilo que proporcione el programa de Ocultación dependiendo de su NT) contra la Atención que proporcione el programa de Vigilancia que se está utilizando.</p><p>Función : Sirve para volver al programa (o programas) sobre el que se ejecuta “invisible” a los “sentidos” de otros programas. Se puede ejecutar un programa de Ocultación encima de un programa de Disfraz , aunque no de otro programa de Ocultación .</p><p><b>Procesos:</b> 4</p><p><b>Resistencia:</b> 2</p><p><b>Función:</b> Proporciona Sigilo +2 para hacer tiradas para ocultar un programa.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 146",
+  "categoria": "software",
+  "cantidad": 1,
+  "estorbo": 0.0,
+  "nt": "7",
+  "coste": "400 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "yQCfG9TuX81ua2wr",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

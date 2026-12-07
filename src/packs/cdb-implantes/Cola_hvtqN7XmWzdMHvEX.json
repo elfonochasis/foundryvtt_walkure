@@ -1,0 +1,32 @@
+{
+ "_id": "hvtqN7XmWzdMHvEX",
+ "_key": "!items!hvtqN7XmWzdMHvEX",
+ "name": "Cola",
+ "type": "implante",
+ "img": "systems/cdb-engine/assets/icons/implante.svg",
+ "system": {
+  "descripcion": "<p>Las prótesis biónicas están a la orden del día en cuanto a demanda y evolución, siendo uno de los campos más evolucionados en la nueva ciencia regenerativa. No sólo son capaces de emular en todas sus funciones miembros amputados, sino que además incorporan mejoras operacionales o incluso armas blancas que se activan con un simple movimiento. Estas prótesis suelen estar revestidas de titanio, que las dota de mayor resistencia y funcionalidad.</p><p>El desarrollo de la biotecnología al servicio de la ciencia militar ha supuesto una auténtica revolución en el campo de las prótesis sintéticas, de forma que se puede reproducir en laboratorio cualquier pieza ósea, muscular e incluso orgánica de manera artificial. En la actualidad prácticamente cualquier hueso dañado puede ser restituido mecánicamente, así como realizar micro injertos a nivel muscular capaces de auto-regenerarse.</p><p>Más complicado se presenta la sustitución de órganos vitales, pues aunque las operaciones de trasplantes están muy extendidas, aún su producción artificial resulta poco efectiva, aunque cada vez se logran avances más significativos en este sentido. -</p><p>e a</p><p>l ,</p><p>- n s - o - r r o - s r - -</p><p>,</p><p>Una opción de Prótesis Biónica es implantarse una Cola, de Origen Implante. Coste (PD) : Solo se paga el Coste en PD del Don. Coste (Cr.) : Solo se paga el Coste en Créditos del Don. Coste (Humanidad) : Solo se paga el Coste en Humanidad del Don. Don al que da acceso : Cola.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 104",
+  "origen": "implante",
+  "costePD": 0,
+  "humanidad": 0,
+  "costeCr": "Solo se paga el Coste en Créditos del Don.",
+  "dones": "Cola",
+  "nt": "7"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "joejTXd3s33jwux9",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

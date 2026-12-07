@@ -1,0 +1,42 @@
+{
+ "_id": "u2ZBbO0e8gdgIouL",
+ "_key": "!items!u2ZBbO0e8gdgIouL",
+ "name": "Nanoesposas",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Las Nanoesposas están compuestas de nanomateriales. Las Esposas Electrónicas proporcionan un -3 a la Acción si se colocan en las muñecas, o un -3 MOV si se colocan en los tobillos. r - - s n s</p><p>- n - , - - - 9 - - -</p><p>-</p><p>- - -</p><ul><li>Las nanoesposas requiere una Acción No</li></ul><p>Opuesta de Ciencia (Informática o Robótica) o Computadora contra dificultad 11 para esposas de calidad media , y 13 para esposas de gran calidad . Pero para poder hacer dicha tirada el personaje debe tener las Habilidades Electrónica y Sensores Entrenadas .</p><ul><li>RD : 10. Dureza : 30. Energía : Tipo 3 (1 semana) o Fuente Externa. Estorbo : 0,5 cuando se llevan en el bote. 5</li></ul><p>cuando se colocan y se activan.</p><ul><li>Coste : 10.000 Cr. las esposas de calidad</li></ul><p>media y 20.000 Cr. las esposas de gran calidad.</p><p><b>RD:</b> 10</p><p><b>Dureza:</b> 30</p><p><b>Energía:</b> Tipo 3 (1 semana) o Fuente Externa</p><p><b>Notas:</b> Las nanoesposas requiere una Acción No Opuesta de Ciencia (Informática o Robótica) o Computadora contra dificultad 11 para esposas de calidad media, y 13 para esposas de gran calidad. Pero para poder hacer dicha tirada el personaje debe tener las Habilidades Electrónica y Sensores Entrenadas. Estorbo 0,5 cuando se llevan en el bote. 5 cuando se colocan y se activan.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 230",
+  "categoria": "seguridad",
+  "cantidad": 1,
+  "estorbo": 0.5,
+  "nt": "9",
+  "coste": "10.000 / 20.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eeeAzxCRP8pjuhQG",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

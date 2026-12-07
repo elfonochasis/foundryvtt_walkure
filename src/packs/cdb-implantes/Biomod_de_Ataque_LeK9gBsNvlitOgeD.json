@@ -1,0 +1,32 @@
+{
+ "_id": "LeK9gBsNvlitOgeD",
+ "_key": "!items!LeK9gBsNvlitOgeD",
+ "name": "Biomod de Ataque",
+ "type": "implante",
+ "img": "systems/cdb-engine/assets/icons/implante.svg",
+ "system": {
+  "descripcion": "<p>Existen muchos modelos de Biomods de Ataque, pero todos tienen algo en común, han sido diseñado con el objetivo de causar daño a su objetivo.</p><p>El Biomod de Ataque permite adquirir 1 de los Dones de Origen Biomod asociados de la lista que podrás encontrar más abajo. Si en el Don no indica nada cuesta 3 AC activar o desactivar el Don asociado a la Piel Sintética. Coste (PD) : Solo se paga el Coste en PD del Don. Coste (Cr.) : Solo se paga el Coste en Créditos del Don. Coste (Humanidad) : Solo se paga el Coste en Humanidad del Don. Don al que da acceso : Escoge uno de entre Absorber Salud, Ataque Energético, Ataque Físico o Cortacircuitos.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 106",
+  "origen": "biomod",
+  "costePD": 0,
+  "humanidad": 0,
+  "costeCr": "Solo se paga el Coste en Créditos del Don.",
+  "dones": "Escoge uno de entre Absorber Salud, Ataque Energético, Ataque Físico o Cortacircuitos",
+  "nt": "8"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "BXUONYnM1fNsmGaA",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

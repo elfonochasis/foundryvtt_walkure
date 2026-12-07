@@ -1,0 +1,42 @@
+{
+ "_id": "aGk5JVlgVxxQwvWk",
+ "_key": "!items!aGk5JVlgVxxQwvWk",
+ "name": "Micrófono Láser (NT 6)",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Este micrófono aparece a final del NT, y envía un haz láser (invisible al ojo humano) a una ventana, y capturando el rebote de dicho láser graba las vibraciones en la ventana producidas por las ondas sonoras que haya en la habitación a la que la ventana da, permitiendo así (salvo que la ventana tenga cortinas muy gruesas) escuchar la conversación que se produce en su interior. Habitualmente estos aparatos se colocan el edificios adyacentes, pero se pueden instalar en coches. Alcance : 300 m. Tiempo de Grabación (por Soporte Sólido Tipo 1) : 60 minutos. Energía : Fuente Externa (se puede conectar a baterías de coches). Estorbo : 2,3. Coste : 400 Cr.</p><p><b>Alcance:</b> 300 m</p><p><b>Energía:</b> Fuente Externa</p><p><b>Notas:</b> Tiempo de Grabación (por Soporte Sólido Tipo 1): 60 minutos.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 226",
+  "categoria": "seguridad",
+  "cantidad": 1,
+  "estorbo": 2.3,
+  "nt": "6",
+  "coste": "400 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eeeAzxCRP8pjuhQG",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

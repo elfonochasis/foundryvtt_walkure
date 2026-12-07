@@ -1,0 +1,62 @@
+{
+ "_id": "krzShHjfwCbNIPbw",
+ "_key": "!items!krzShHjfwCbNIPbw",
+ "name": "Rifle de Asalto 7,62 x 25 Tokarev",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/fusil.svg",
+ "system": {
+  "descripcion": "<p>Sustitutos del rifle automático de este mismo NT, los rifles de asalto tienen mucha mayor cadencia de fuego, llevan muchos más proyectiles y en muchos casos tienen mayor alcance. Este en concreto lleva munición de 7,62 x 26 mm. Tokarev Los cargadores son circulares y contienen 71 proyectiles, teniendo Estorbo 0,5. El rifle de asalto sin cargador tiene Estorbo 2,1.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 73",
+  "categoria": "larga",
+  "habilidad": "",
+  "dano": "4",
+  "alcance": "1/150/900",
+  "cdf": "15A,3R",
+  "cargador": "71",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 71,
+   "max": 71
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 2.6,
+  "nacionalidad": "",
+  "nt": "6",
+  "coste": "950 Cr.",
+  "notas": "",
+  "danoFatiga": false,
+  "dosManos": true,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Gr4b77zqG1c8GCZd",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

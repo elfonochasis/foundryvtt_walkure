@@ -1,0 +1,71 @@
+{
+ "_id": "QX25Zy9t0zLkEeKv",
+ "_key": "!actors!QX25Zy9t0zLkEeKv",
+ "name": "Bergantín",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-shooner-sailboat.svg",
+ "system": {
+  "tipo": "barco",
+  "subtipo": "",
+  "nt": 4,
+  "nacionalidad": "",
+  "autonomia": "",
+  "carga": "400",
+  "coste": "285.000 Cr.",
+  "blindaje": 2,
+  "maniobrabilidad": 2,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 10,
+  "velMax": 40,
+  "mov": 0,
+  "tripulantes": "10",
+  "pasajeros": "15",
+  "escala": 6,
+  "modDano": 6,
+  "rd": 6,
+  "multAlcance": "x1",
+  "modDificultad": -3,
+  "sistemas": "Para ser manejado requiere 1 Piloto, un Navegador y 8 tripulantes con Oficio (Marinero).",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Para ser manejado requiere 1 Piloto, un Navegador y 8 tripulantes con Oficio (Marinero).</p>",
+  "descripcion": "<p>Se trata de un barco de dos mástiles y velas cuadradas, lo que hace que buena parte de la tripulación sea requerida para manejar las velas. Es un barco ideal para los viajes mar adentro.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 304–305. Puntos de integridad según la tabla: 8/6/4/2/2.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "FGBrBYasSqCgbGaS",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Bergantín",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-shooner-sailboat.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

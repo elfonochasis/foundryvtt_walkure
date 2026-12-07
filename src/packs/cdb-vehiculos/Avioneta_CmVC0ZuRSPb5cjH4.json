@@ -1,0 +1,71 @@
+{
+ "_id": "CmVC0ZuRSPb5cjH4",
+ "_key": "!actors!CmVC0ZuRSPb5cjH4",
+ "name": "Avioneta",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-airplane.svg",
+ "system": {
+  "tipo": "aeronave",
+  "subtipo": "",
+  "nt": 6,
+  "nacionalidad": "",
+  "autonomia": "880 km",
+  "carga": "100",
+  "coste": "135.000 Cr.",
+  "blindaje": 1,
+  "maniobrabilidad": 3,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 55,
+  "velMax": 220,
+  "mov": 0,
+  "tripulantes": "2",
+  "pasajeros": "2",
+  "escala": 5,
+  "modDano": 5,
+  "rd": 5,
+  "multAlcance": "x1",
+  "modDificultad": -2,
+  "sistemas": "Tiene un Piloto y un Navegador / Operador de Radio. Lleva una Radio Militar y sistemas de conexión vía satélite.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Tiene un Piloto y un Navegador / Operador de Radio. Lleva una Radio Militar y sistemas de conexión vía satélite.</p>",
+  "descripcion": "<p>Este vehículo representa una avioneta capaz de transportar a cuatro personas, un piloto y tres tripulantes. Se puede convertir en un hidroavión con facilidad, ya que el que aterrice en tierra o en agua no afecta mecánicamente.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 312–313. Puntos de integridad según la tabla: 7/5/3/1/2.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "gu9voB79cIVh05ku",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Avioneta",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-airplane.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

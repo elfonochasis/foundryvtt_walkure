@@ -1,0 +1,62 @@
+{
+ "_id": "6A3EPW6Uau7SWnRX",
+ "_key": "!items!6A3EPW6Uau7SWnRX",
+ "name": "Escopeta Calibre 20",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/fusil.svg",
+ "system": {
+  "descripcion": "<p>Esta Escopeta en concreto usa municiones del calibre 20, también conocido como .615. Cada proyectil tiene Estorbo 0,06. El cargador de 10 proyectiles tiene Estorbo 0,6. La escopeta sin cargador tiene Estorbo 1,4.</p><p><b>Notas:</b> Se le puede acoplar mira telescópica (si se realiza una maniobra de Apuntar se obtiene un +2 en lugar de un +1 y aumentan su Estorbo en 0,2). Si el daño realizado (tras restar el RD al Daño) es 3 o + el daño aumenta en 2.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 73",
+  "categoria": "larga",
+  "habilidad": "",
+  "dano": "4",
+  "alcance": "5/300/900",
+  "cdf": "3S",
+  "cargador": "10",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 10,
+   "max": 10
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 2.0,
+  "nacionalidad": "",
+  "nt": "6",
+  "coste": "1.000 Cr.",
+  "notas": "Se le puede acoplar mira telescópica (si se realiza una maniobra de Apuntar se obtiene un +2 en lugar de un +1 y aumentan su Estorbo en 0,2). Si el daño realizado (tras restar el RD al Daño) es 3 o + el daño aumenta en 2.",
+  "danoFatiga": false,
+  "dosManos": true,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Gr4b77zqG1c8GCZd",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

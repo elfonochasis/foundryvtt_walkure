@@ -1,0 +1,71 @@
+{
+ "_id": "o0yrHvFAI8mSxdEU",
+ "_key": "!actors!o0yrHvFAI8mSxdEU",
+ "name": "Aerotransporte",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-jet-fighter.svg",
+ "system": {
+  "tipo": "aeronave",
+  "subtipo": "",
+  "nt": 7,
+  "nacionalidad": "",
+  "autonomia": "1.120 km",
+  "carga": "100",
+  "coste": "76.000 Cr.",
+  "blindaje": 3,
+  "maniobrabilidad": 3,
+  "sensores": 0,
+  "tieneSensores": true,
+  "vel": 70,
+  "velMax": 280,
+  "mov": 0,
+  "tripulantes": "1",
+  "pasajeros": "6",
+  "escala": 6,
+  "modDano": 6,
+  "rd": 6,
+  "multAlcance": "x1",
+  "modDificultad": -3,
+  "sistemas": "El Piloto hace las veces de Navegador y Operador de Radio. Lleva un sistema de comunicación vía satélite.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>El Piloto hace las veces de Navegador y Operador de Radio. Lleva un sistema de comunicación vía satélite.</p>",
+  "descripcion": "<p>Este vehículo podría considerarse al Aerocoche lo que una furgoneta de pasajeros es a un coche.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 320–321. Puntos de integridad según la tabla: 9/7/5/3/3.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "a06jD8m11cFEQcXI",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Aerotransporte",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-jet-fighter.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

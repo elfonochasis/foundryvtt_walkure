@@ -1,0 +1,42 @@
+{
+ "_id": "cmFAccp2zFvifCCT",
+ "_key": "!items!cmFAccp2zFvifCCT",
+ "name": "Monitor (NT 9)",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Los programas Monitor sirven para vigilar otros programas, personas o localizaciones; y reaccionar de cierta manera cuando pase algo que se le ha programado de antemano. Por ejemplo, en todas las entradas de una red privada de una empresa (un Cluster de más de 1.000 procesos) hay un Monitor que avisa a los controladores del mismo si alguien sin autorización pretende atravesar el Portal de entrada que ha sido programado para vigilar.</p><p>Uso del Programa : El programa requiere realizar una Acción No Opuesta de Computadora contra dificultad 9 para ser ejecutado y programado con los parámetros adecuados. Una vez ha sido activado se queda vigilante en el sistema, actuando de forma automática hasta que es desactivado o eliminado.</p><p>Los usuarios del sistema en que está el Monitor (con la acreditación de seguridad correspondiente, claro) pueden acceder a él de forma remota para “ver” lo que el Monitor “ve”; hacer eso requiere realizar una Acción No Opuesta de Computadora contra dificultad 5 , por lo que raras veces será necesario tirar.</p><p>Para detectar un intruso que no está haciendo algo obviamente prohibido, o para detectar el uso de programas de Sigilo, se requiere una Acción Opuesta Atención (usando el bono de Atención que proporcione el programa Monitor dependiendo de su NT) contra el Sigilo que proporcione el programa de Sigilo que se está utilizando. Si el objetivo no usa un programa de Sigilo, el Monitor detecta que está haciendo con solo mirarlo (y gastar las AC correspondientes al uso de un programa).</p><p>Función : Puede ser programado para vigilar una persona, lugar o programa y reaccionar a lo que esta persona o programa haga, o a lo que suceda en el lugar que vigila. Habitualmente su reacción es o avisar a un controlador o ejecutar otro programa (comúnmente un Guardaespaldas que proteja el Portal que vigila, o un Muro que bloquee el camino, aunque puede ejecutar programas más ofensivos).</p><p><b>Procesos:</b> 4</p><p><b>Resistencia:</b> 4</p><p><b>Función:</b> Proporciona Atención +4 para vigilar a una persona, lugar o programa.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 150",
+  "categoria": "software",
+  "cantidad": 1,
+  "estorbo": 0.0,
+  "nt": "9",
+  "coste": "400 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "yQCfG9TuX81ua2wr",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

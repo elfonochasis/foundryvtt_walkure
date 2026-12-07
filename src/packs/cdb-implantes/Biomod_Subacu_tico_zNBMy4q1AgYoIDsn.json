@@ -1,0 +1,32 @@
+{
+ "_id": "zNBMy4q1AgYoIDsn",
+ "_key": "!items!zNBMy4q1AgYoIDsn",
+ "name": "Biomod Subacuático",
+ "type": "implante",
+ "img": "systems/cdb-engine/assets/icons/implante.svg",
+ "system": {
+  "descripcion": "<p>Gracias los avances alemanes en genética se han diseñado unas criaturas capaces de entrar en simbiosis con un ser humano, tras lo que le permite a este respirar bajo el agua y moverse por esta libremente. Estos Biomods se crearon como un producto alto secreto y fueron desarrollados en la base japonesa de Seiryū Kitora. Con el tiempo la tecnología se hizo pública, y aparecieron versiones comerciales del mismo que han revolucionado el mundo de los deportes acuáticos, entre ellos el mundo del surf.</p><p>El Biomod Subacuático da acceso a 3 de los Dones de Origen Biomod asociados de la lista que podrás encontrar más abajo. Si en el Don no indica nada cuesta 3 AC activar o desactivar los Dones asociados al Biomod. Coste (PD) : 3 Coste (Cr.) : 1.500 si es visible como implante, 7.500 si es indistinguible a simple vista. n o . D - e</p><p>-</p><p>D - e</p><p>s y s y e a - e e n o -</p><ul><li>Coste (Humanidad) : 3 Dones a los que da acceso : Anfibio, Bran-</li></ul><p>quias, No Respira, Resistencia a (Frío) y Sónar.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 107",
+  "origen": "biomod",
+  "costePD": 3,
+  "humanidad": 3,
+  "costeCr": "1.500 si es visible como implante, 7.500 si es indistinguible a simple vista. n o. D - e - D - - e e n o -",
+  "dones": "Anfibio, Branquias, No Respira, Resistencia a (Frío) y Sónar",
+  "nt": "8"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "BXUONYnM1fNsmGaA",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

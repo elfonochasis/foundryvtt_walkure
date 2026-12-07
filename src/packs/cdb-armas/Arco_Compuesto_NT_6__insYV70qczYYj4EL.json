@@ -1,0 +1,62 @@
+{
+ "_id": "insYV70qczYYj4EL",
+ "_key": "!items!insYV70qczYYj4EL",
+ "name": "Arco Compuesto (NT 6)",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/arco.svg",
+ "system": {
+  "descripcion": "<p>Versión moderna del arco, inventada en 1966. Utiliza poleas y cables para aprovechar y transmitir la energía aplicada a él de manera más eficaz. Su uso es principalmente deportivo, pero sigue siendo un arma mortal en unas manos expertas. Se necesitan 2 AC para recargar el arma. Para usarlo de debe tener Vigor 2. Las flechas tienen Estorbo 0,1 y cuestan 5 Cr.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 42",
+  "categoria": "arco",
+  "habilidad": "",
+  "dano": "2",
+  "alcance": "5/100/200",
+  "cdf": "1",
+  "cargador": "",
+  "fiabilidad": 0,
+  "acRecarga": "2",
+  "municion": {
+   "value": 0,
+   "max": 0
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 2,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 2.0,
+  "nacionalidad": "",
+  "nt": "6",
+  "coste": "400 Cr.",
+  "notas": "",
+  "danoFatiga": false,
+  "dosManos": true,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "zH2sCubALaFDQRZf",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

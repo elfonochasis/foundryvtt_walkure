@@ -1,0 +1,62 @@
+{
+ "_id": "GrAaPjxYGcW4eC1R",
+ "_key": "!items!GrAaPjxYGcW4eC1R",
+ "name": "Ballesta Pesada (NT 3)",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/arco.svg",
+ "system": {
+  "descripcion": "<p>Versión más potente de la ballesta. Hace más daño y llega más lejos, pero pesa más. Para utilizar esta ballesta se necesita Vigor 2, y cuesta 6 AC recargarla. Los virotes tienen Estorbo 0,1 y cuesta 1 Cr.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 86",
+  "categoria": "ballesta",
+  "habilidad": "",
+  "dano": "3",
+  "alcance": "3/100/300",
+  "cdf": "1",
+  "cargador": "1",
+  "fiabilidad": 0,
+  "acRecarga": "6",
+  "municion": {
+   "value": 1,
+   "max": 1
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 2,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 2.6,
+  "nacionalidad": "",
+  "nt": "3",
+  "coste": "600 Cr.",
+  "notas": "",
+  "danoFatiga": false,
+  "dosManos": true,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Sfvi74RTJpmDF1Sn",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

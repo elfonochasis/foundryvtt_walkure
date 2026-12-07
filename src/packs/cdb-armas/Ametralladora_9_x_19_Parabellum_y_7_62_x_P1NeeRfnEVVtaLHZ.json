@@ -1,0 +1,62 @@
+{
+ "_id": "P1NeeRfnEVVtaLHZ",
+ "_key": "!items!P1NeeRfnEVVtaLHZ",
+ "name": "Ametralladora 9 x 19 Parabellum y 7,62 x 51 mm",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/fusil.svg",
+ "system": {
+  "descripcion": "<p>Esta ametralladora es capaz de usar tanto munición 9 x 19 Parabellum (una de las municiones más comunes), como la 7,62 x 51 mm (también conocida como .308 Winchester), aunque ajustar el rifle para una nueva munición es algo que se hace en 1 minuto. Cada cargador de 34 proyectiles tiene Estorbo 0,3. La ametralladora sin cargador tiene Estorbo 1,6.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 72",
+  "categoria": "larga",
+  "habilidad": "",
+  "dano": "4",
+  "alcance": "2/200/400",
+  "cdf": "9A,3R",
+  "cargador": "34",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 34,
+   "max": 34
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 1.9,
+  "nacionalidad": "",
+  "nt": "6",
+  "coste": "550 Cr.",
+  "notas": "",
+  "danoFatiga": false,
+  "dosManos": true,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Gr4b77zqG1c8GCZd",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

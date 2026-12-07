@@ -1,0 +1,62 @@
+{
+ "_id": "xy9QSwGpVvxAIbKH",
+ "_key": "!items!xy9QSwGpVvxAIbKH",
+ "name": "Rifle de Agujas",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/fusil.svg",
+ "system": {
+  "descripcion": "<p>Este rifle utiliza CO2 guardado en forma líquida para propulsar pequeñas agujas de 3mm. Es muy silencioso (hace el ruido de un ligero soplido), lo que lo hace ideal para misiones en que el silencio es primordial. El cargador de 100 agujas tiene Estorbo 0,1. El rifle sin el cargador tiene Estorbo 0,9.</p><p><b>Notas:</b> Utiliza munición de 3mm</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 75",
+  "categoria": "larga",
+  "habilidad": "",
+  "dano": "3",
+  "alcance": "3/150/300",
+  "cdf": "5S,3R",
+  "cargador": "100",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 100,
+   "max": 100
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 1.0,
+  "nacionalidad": "",
+  "nt": "7",
+  "coste": "990 Cr.",
+  "notas": "Utiliza munición de 3mm",
+  "danoFatiga": false,
+  "dosManos": true,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Gr4b77zqG1c8GCZd",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

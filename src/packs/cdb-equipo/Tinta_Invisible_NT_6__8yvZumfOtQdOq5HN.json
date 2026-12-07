@@ -1,0 +1,42 @@
+{
+ "_id": "8yvZumfOtQdOq5HN",
+ "_key": "!items!8yvZumfOtQdOq5HN",
+ "name": "Tinta Invisible (NT 6)",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Esta tinta solo es visible bajo luz ultravioleta, y se vende en bolígrafos (que funcionan hasta en gravedad cero). Es la versión moderna de la Tinta Invisible de NT 5. Estorbo : 0.01, un bolígrafo cargado de tinta. Coste : 5 Cr.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 227",
+  "categoria": "seguridad",
+  "cantidad": 1,
+  "estorbo": 0.01,
+  "nt": "6",
+  "coste": "5 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eeeAzxCRP8pjuhQG",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

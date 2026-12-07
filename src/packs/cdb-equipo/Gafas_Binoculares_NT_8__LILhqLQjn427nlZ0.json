@@ -1,0 +1,42 @@
+{
+ "_id": "LILhqLQjn427nlZ0",
+ "_key": "!items!LILhqLQjn427nlZ0",
+ "name": "Gafas Binoculares (NT 8)",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Versión de NT 8 de las Gafas Binoculares, que tienen mucho más alcance, pero mantienen el resto de capacidades. Toma fotos, no holofotos (las holocámaras son más voluminosas), así que usa Soportes Sólidos Tipo 1 (150 imágenes alta calidad). Alcance : 8 km.h Dispositivos de Almacenamiento : Soportes Sólidos Tipo 1. Don (Origen Tecnológico) : Membrana Ocular, Visión Telescópica. Energía : Tipo 3 (20 horas) o Fuente Externa. Estorbo : 0,1 cuando están en su funda. 0 si se llevan puestas. Coste : 16.500 Cr.</p><p><b>Habilidad:</b> Atención</p><p><b>Alcance:</b> 8 km</p><p><b>Don (origen tecnológico):</b> Membrana Ocular y Visión Telescópica</p><p><b>Energía:</b> Tipo 3 (20 horas) o Fuente Externa</p><p><b>Notas:</b> Puede hacer fotos de lo que ve, que guarda en un Soporte Sólido Tipo 1 (150 imágenes alta calidad).</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 176",
+  "categoria": "sensores",
+  "cantidad": 1,
+  "estorbo": 0.1,
+  "nt": "8",
+  "coste": "16.500 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "DsvB7euKQn3NaRKM",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

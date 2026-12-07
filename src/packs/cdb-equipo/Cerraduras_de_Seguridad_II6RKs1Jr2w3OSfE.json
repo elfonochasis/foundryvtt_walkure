@@ -1,0 +1,42 @@
+{
+ "_id": "II6RKs1Jr2w3OSfE",
+ "_key": "!items!II6RKs1Jr2w3OSfE",
+ "name": "Cerraduras de Seguridad",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Este objeto representa las muchas y muy variadas cerraduras de seguridad que aparecen en NT 6. Para Cerraduras de Bombillo o de Combinación los modelos son idénticos a los de NT 5. Forzar las cerraduras de seguridad requiere una Acción No Opuesta de Mecánica contra dificultad de 9 para cerraduras de calidad baja , 11 para cerraduras de calidad media , y 13 para cerraduras de gran calidad . Pero para poder hacer dicha tirada el personaje debe tener la Habilidad Electrónica Entrenada . - - - o - .</p><p>- - u s</p><p>- 3 e - - s -</p><p><b>RD:</b> 8</p><p><b>Dureza:</b> 15</p><p><b>Notas:</b> Forzar las cerraduras requiere una Acción No Opuesta de Mecánica contra dificultad de 9 para cerraduras de calidad baja, 11 para cerraduras de calidad media, y 13 para cerraduras de gran calidad, y tener Electrónica Entrenada. Los Costes indican las 3 calidades.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 225",
+  "categoria": "seguridad",
+  "cantidad": 1,
+  "estorbo": 0.01,
+  "nt": "6",
+  "coste": "60 / 120 / 240 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eeeAzxCRP8pjuhQG",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

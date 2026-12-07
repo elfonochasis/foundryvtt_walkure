@@ -1,0 +1,42 @@
+{
+ "_id": "YaMe1os9JBd9iyyD",
+ "_key": "!items!YaMe1os9JBd9iyyD",
+ "name": "Brasero Portátil",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Solo los más pudientes usarán un aparato como este en sus viajes, o aquellos que vivan permanentemente en la carretera. Es una sartén de metal que se puede tapar y que al llenarse de brasas calienta durante un buen rato el ambiente. Se puede usar para cocinar cosas que necesiten hervir, si se dispone de tiempo, y calentará una tienda de campaña, o por lo menos impedirá que dentro esté helando. Estorbo : 2. Coste : 80 Cr.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 252",
+  "categoria": "viaje y supervivencia",
+  "cantidad": 1,
+  "estorbo": 2.0,
+  "nt": "1",
+  "coste": "80 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "v7L6tHOtvDRstZ1N",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

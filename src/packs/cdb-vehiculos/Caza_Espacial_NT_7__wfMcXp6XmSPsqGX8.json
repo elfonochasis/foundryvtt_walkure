@@ -1,0 +1,71 @@
+{
+ "_id": "wfMcXp6XmSPsqGX8",
+ "_key": "!actors!wfMcXp6XmSPsqGX8",
+ "name": "Caza Espacial (NT 7)",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-interceptor-ship.svg",
+ "system": {
+  "tipo": "astronave",
+  "subtipo": "",
+  "nt": 7,
+  "nacionalidad": "",
+  "autonomia": "32.000 / 1 semana",
+  "carga": "80",
+  "coste": "159,05 MCr.",
+  "blindaje": 3,
+  "maniobrabilidad": 4,
+  "sensores": 3,
+  "tieneSensores": true,
+  "vel": 800,
+  "velMax": 3200,
+  "mov": 0,
+  "tripulantes": "1",
+  "pasajeros": "1",
+  "escala": 8,
+  "modDano": 8,
+  "rd": 10,
+  "multAlcance": "x2",
+  "modDificultad": -4,
+  "sistemas": "El Piloto hace las veces de Artillero, Navegador y Operador de Comunicaciones Lleva una Ametralladora Pesada 6mm CaseLess incluida en el Coste (Arma Pesada). Lleva dos Cañones Automáticos de 40 mm incluidos en el Coste (Armas Montadas). Lleva 10 MRAAM y 2 Misiles Nucleares (todas ellas como Armas Montadas e incluidas en el Coste). Lleva una Radio Militar y sistemas de conexión vía satélite.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>El Piloto hace las veces de Artillero, Navegador y Operador de Comunicaciones Lleva una Ametralladora Pesada 6mm CaseLess incluida en el Coste (Arma Pesada). Lleva dos Cañones Automáticos de 40 mm incluidos en el Coste (Armas Montadas). Lleva 10 MRAAM y 2 Misiles Nucleares (todas ellas como Armas Montadas e incluidas en el Coste). Lleva una Radio Militar y sistemas de conexión vía satélite.</p>",
+  "descripcion": "<p>Los Cazas Espaciales son un vehículo muy típico en la ciencia-ficción. Este vehículo representa los primeros modelos de cazas diseñados para moverse por el espacio.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 320–321. Puntos de integridad según la tabla: 9/7/5/3/3.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "a06jD8m11cFEQcXI",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Caza Espacial",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-interceptor-ship.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

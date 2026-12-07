@@ -1,0 +1,71 @@
+{
+ "_id": "GhdcIoEo5uG2vps9",
+ "_key": "!actors!GhdcIoEo5uG2vps9",
+ "name": "Tanque Ligero (NT 5)",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-battle-tank.svg",
+ "system": {
+  "tipo": "pesado",
+  "subtipo": "",
+  "nt": 5,
+  "nacionalidad": "",
+  "autonomia": "320 km",
+  "carga": "30",
+  "coste": "38.000 Cr.",
+  "blindaje": 3,
+  "maniobrabilidad": 2,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 20,
+  "velMax": 80,
+  "mov": 0,
+  "tripulantes": "2",
+  "pasajeros": "1",
+  "escala": 6,
+  "modDano": 6,
+  "rd": 6,
+  "multAlcance": "x1",
+  "modDificultad": -3,
+  "sistemas": "Lleva 3 Armas Pesadas (Ametralladoras) de NT 5, incluidas en el Coste.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Lleva 3 Armas Pesadas (Ametralladoras) de NT 5, incluidas en el Coste.</p>",
+  "descripcion": "<p>Los primeros tanques adaptan los sistemas de orugas que están empezando a usarse para tractores y los incorporan en un vehículo blindado diseñado para dar apoyo a infantería, aunque al entrar en batalla se les darán muchos otros usos. Son los vehículos que preceden a los tanques modernos, y su uso durante la Primera Guerra Mundial será el campo de cultivo en el que germinarán los versátiles tanques de NT 6.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 308–309. Puntos de integridad según la tabla: 9/7/5/3/3.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "VxzZtyuky2LbX8N7",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Tanque Ligero",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-battle-tank.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

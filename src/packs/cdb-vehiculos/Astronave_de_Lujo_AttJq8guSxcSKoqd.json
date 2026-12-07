@@ -1,0 +1,71 @@
+{
+ "_id": "AttJq8guSxcSKoqd",
+ "_key": "!actors!AttJq8guSxcSKoqd",
+ "name": "Astronave de Lujo",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-spaceship.svg",
+ "system": {
+  "tipo": "astronave",
+  "subtipo": "",
+  "nt": 7,
+  "nacionalidad": "",
+  "autonomia": "48.000 / 6 meses",
+  "carga": "4.000",
+  "coste": "116,8 MCr.",
+  "blindaje": 3,
+  "maniobrabilidad": 3,
+  "sensores": 2,
+  "tieneSensores": true,
+  "vel": 1200,
+  "velMax": 4800,
+  "mov": 0,
+  "tripulantes": "6",
+  "pasajeros": "4",
+  "escala": 12,
+  "modDano": 12,
+  "rd": 12,
+  "multAlcance": "x4",
+  "modDificultad": -6,
+  "sistemas": "Para ser pilotada requiere un Piloto, un Copiloto, un Navegador, un Operador de Comunicaciones y dos Ingenieros (con Electrónica y Mecánica) . Lleva un Comunicador Interplanetario de Microondas de NT 7 (como el de NT 6, pero con Estorbo 200). Tiene los Dones Contramedidas Electrónicas 1, Geolocalizador (Extraplanetario) y Soporte Vital.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Para ser pilotada requiere un Piloto, un Copiloto, un Navegador, un Operador de Comunicaciones y dos Ingenieros (con Electrónica y Mecánica) . Lleva un Comunicador Interplanetario de Microondas de NT 7 (como el de NT 6, pero con Estorbo 200). Tiene los Dones Contramedidas Electrónicas 1, Geolocalizador (Extraplanetario) y Soporte Vital.</p>",
+  "descripcion": "<p>Este vehículo representa una Astronave de lujo diseñada para moverse por el sistema solar, pero este vehículo en concreto está diseñado para transportar a jefes de corporaciones, personas de gran poder o riqueza.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 320–321. Puntos de integridad según la tabla: 9/7/5/3/3.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "a06jD8m11cFEQcXI",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Astronave de Lujo",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-spaceship.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

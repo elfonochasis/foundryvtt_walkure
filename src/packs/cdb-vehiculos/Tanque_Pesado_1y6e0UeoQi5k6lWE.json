@@ -1,0 +1,71 @@
+{
+ "_id": "1y6e0UeoQi5k6lWE",
+ "_key": "!actors!1y6e0UeoQi5k6lWE",
+ "name": "Tanque Pesado",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-battle-tank.svg",
+ "system": {
+  "tipo": "pesado",
+  "subtipo": "",
+  "nt": 6,
+  "nacionalidad": "",
+  "autonomia": "720 km",
+  "carga": "150",
+  "coste": "150.000 Cr.",
+  "blindaje": 3,
+  "maniobrabilidad": 2,
+  "sensores": 0,
+  "tieneSensores": true,
+  "vel": 45,
+  "velMax": 180,
+  "mov": 0,
+  "tripulantes": "4",
+  "pasajeros": "1",
+  "escala": 6,
+  "modDano": 6,
+  "rd": 8,
+  "multAlcance": "x1",
+  "modDificultad": -3,
+  "sistemas": "El Pasajero es el Comandante del Tanque. Lleva una Ametralladora Pesada Calibre .50 incluida en el Coste (Arma Pesada). Lleva dos Ametralladoras 7,92 x 57 mm Mauser incluidas en el Coste (Armas Pesadas). Lleva un Cañón 75 x 350 mm incluido en el Coste (Arma Montada).Lleva una Radio Militar.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>El Pasajero es el Comandante del Tanque. Lleva una Ametralladora Pesada Calibre .50 incluida en el Coste (Arma Pesada). Lleva dos Ametralladoras 7,92 x 57 mm Mauser incluidas en el Coste (Armas Pesadas). Lleva un Cañón 75 x 350 mm incluido en el Coste (Arma Montada).Lleva una Radio Militar.</p>",
+  "descripcion": "<p>Este vehículo representa un tanque más moderno, construido con materiales y tecnologías de finales del NT. brabilidad Sensores VEL / VEL</p><ul><li>Máxima Tripulantes / Pasajeros</li></ul><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 316–317. Puntos de integridad según la tabla: 9/7/5/3/3.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "gu9voB79cIVh05ku",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Tanque Pesado",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-battle-tank.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

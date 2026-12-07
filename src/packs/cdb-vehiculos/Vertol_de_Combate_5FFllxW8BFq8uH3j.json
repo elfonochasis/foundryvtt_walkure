@@ -1,0 +1,71 @@
+{
+ "_id": "5FFllxW8BFq8uH3j",
+ "_key": "!actors!5FFllxW8BFq8uH3j",
+ "name": "Vertol de Combate",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-jet-fighter.svg",
+ "system": {
+  "tipo": "aeronave",
+  "subtipo": "",
+  "nt": 7,
+  "nacionalidad": "",
+  "autonomia": "1.360 km",
+  "carga": "200",
+  "coste": "12,975 MCr.",
+  "blindaje": 4,
+  "maniobrabilidad": 4,
+  "sensores": 2,
+  "tieneSensores": true,
+  "vel": 85,
+  "velMax": 340,
+  "mov": 0,
+  "tripulantes": "2",
+  "pasajeros": "12",
+  "escala": 7,
+  "modDano": 7,
+  "rd": 9,
+  "multAlcance": "x2",
+  "modDificultad": -3,
+  "sistemas": "Tiene un Piloto / Artillero y un Artillero / Navegador / Operador de Radio. Lleva dos Ametralladoras Pesadas DM 11 incluidas en el Coste (Armas Pesadas). Lleva dos Cañones Automáticos de 40 mm incluidos en el Coste (Armas Montadas). Lleva 4 SRAAM, 4 MRAAM y 8 ATGM (todas ellas como Armas Montadas e incluidas en el Coste). Lleva una Radio Militar y sistemas de conexión vía satélite.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Tiene un Piloto / Artillero y un Artillero / Navegador / Operador de Radio. Lleva dos Ametralladoras Pesadas DM 11 incluidas en el Coste (Armas Pesadas). Lleva dos Cañones Automáticos de 40 mm incluidos en el Coste (Armas Montadas). Lleva 4 SRAAM, 4 MRAAM y 8 ATGM (todas ellas como Armas Montadas e incluidas en el Coste). Lleva una Radio Militar y sistemas de conexión vía satélite.</p>",
+  "descripcion": "<p>La misma tecnología de ventiladores de flujo guiado se usa aquí para crear lo que podríamos llamar un “caza vertol”. Un vehículo armado hasta los dientes con todo tipo de cañones y misiles.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 320–321. Puntos de integridad según la tabla: 10/8/6/4/3.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "a06jD8m11cFEQcXI",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Vertol de Combate",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-jet-fighter.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

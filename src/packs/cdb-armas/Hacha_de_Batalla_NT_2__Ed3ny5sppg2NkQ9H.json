@@ -1,0 +1,62 @@
+{
+ "_id": "Ed3ny5sppg2NkQ9H",
+ "_key": "!items!Ed3ny5sppg2NkQ9H",
+ "name": "Hacha de Batalla (NT 2)",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/cuchillo.svg",
+ "system": {
+  "descripcion": "<p>Versión en acero de las Hachas de Batalla de NT 1. Aun así sigue pesando tanto que parar con ellas cuesta 1 AC más.</p><p><b>Notas:</b> Para con ella cuesta 1 AC más. Si el daño realizado (tras restar la RD al Daño) es 3 o superior el daño aumenta en 1.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 52",
+  "categoria": "dosManos",
+  "habilidad": "",
+  "dano": "3",
+  "alcance": "",
+  "cdf": "1",
+  "cargador": "",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 0,
+   "max": 0
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 3,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 2.0,
+  "nacionalidad": "",
+  "nt": "2",
+  "coste": "110 Cr.",
+  "notas": "Para con ella cuesta 1 AC más. Si el daño realizado (tras restar la RD al Daño) es 3 o superior el daño aumenta en 1.",
+  "danoFatiga": false,
+  "dosManos": true,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eGU0KIdKp08haTBB",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

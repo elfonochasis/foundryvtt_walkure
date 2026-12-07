@@ -1,0 +1,42 @@
+{
+ "_id": "yD9bZUgEW1eMNPXK",
+ "_key": "!items!yD9bZUgEW1eMNPXK",
+ "name": "Programas de Diseño (NT 9)",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Estos son programas destinados al diseño, sea de retoque de imágenes, maquetación de libros, programas de diseño industrial, programas de diseño de holografías, etc.</p><p>Uso del Programa : Ejecutar y hacer usos básicos de esta clase de programas tiene una dificultad 9 . De todas formas la dificultad aumenta con la complejidad de las tareas, sobre todo si se quieren hacer con rapidez.</p><p>Función : Se trata de programas creados para facilitar (o posibilitar) el diseño, sea de lo que sea; aunque por lo general cada programa se concentrará en un tipo concreto de diseño, pero siempre es posible que se incluyan versiones básicas de herramientas encontradas en otros programas de Diseño.</p><p>Por ejemplo, un programa de retoque fotográfico probablemente tendrá alguna herramienta de dibujo, aunque no tan completas como las de un programa de dibujo (que también tendrá algunas herramientas de retoque fotográfico).</p><p><b>Procesos:</b> 8</p><p><b>Resistencia:</b> 4</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 150",
+  "categoria": "software",
+  "cantidad": 1,
+  "estorbo": 0.0,
+  "nt": "9",
+  "coste": "250 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "yQCfG9TuX81ua2wr",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

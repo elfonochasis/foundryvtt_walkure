@@ -1,0 +1,42 @@
+{
+ "_id": "RtfOEw2uO2R8mRxx",
+ "_key": "!items!RtfOEw2uO2R8mRxx",
+ "name": "Hábitat Espacial Portátil",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Este es el equivalente espacial de una Tienda de Campaña, hecha de materiales sintéticos especialmente resistentes y láminas de metales ligeros. Ha sido fabricada con la intención de mantener una presión interior de 1 atmósfera, y es capaz de inflarse en el vacío, e incluye una pequeña sala que se puede llenar y vaciar de aire fácilmente para facilitar la entrada y salida. En esta tienda caben 2 personas. Para tiendas más grandes añadir 7 de Estorbo y 10.000 Cr. por cada persona adicional. Dones (Origen Tecnológico) : Sobrevives en el Vacío, Resistencia a la Radiación 1. Energía : Tipo 5 (1 semana) o Fuente Externa. Estorbo : 30. Coste : 125.000 Cr.</p><p><b>Energía:</b> Tipo 5 (1 semana) o Fuente Externa</p><p><b>Notas:</b> Dones (Origen Tecnológico): Sobrevives en el Vacío, Resistencia a la Radiación 1. En esta tienda caben 2 personas. Para tiendas más grandes añadir 7 de Estorbo y 10.000 Cr. por cada persona adicional</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 257",
+  "categoria": "viaje y supervivencia",
+  "cantidad": 1,
+  "estorbo": 30.0,
+  "nt": "7",
+  "coste": "125.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "v7L6tHOtvDRstZ1N",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

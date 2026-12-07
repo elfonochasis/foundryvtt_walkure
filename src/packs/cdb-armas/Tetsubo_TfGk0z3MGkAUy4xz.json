@@ -1,0 +1,62 @@
+{
+ "_id": "TfGk0z3MGkAUy4xz",
+ "_key": "!items!TfGk0z3MGkAUy4xz",
+ "name": "Tetsubo",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/cuchillo.svg",
+ "system": {
+  "descripcion": "<p>Esta arma japonesa es un palo pesado recubierto de metal y lleno de pinchos. Debido a su enorme peso pocos soldados podían usarlo efectivamente, pero es el arma con la que se representa siempre a los onis, para mostrar así su enorme fuerza.</p><p><b>Notas:</b> Para con ella cuesta 1 AC más. Si el daño realizado (tras restar la RD al Daño) es 4 o superior el daño aumenta en 2.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 52",
+  "categoria": "dosManos",
+  "habilidad": "",
+  "dano": "4",
+  "alcance": "",
+  "cdf": "1",
+  "cargador": "",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 0,
+   "max": 0
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 4,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 2.2,
+  "nacionalidad": "",
+  "nt": "2",
+  "coste": "100 Cr.",
+  "notas": "Para con ella cuesta 1 AC más. Si el daño realizado (tras restar la RD al Daño) es 4 o superior el daño aumenta en 2.",
+  "danoFatiga": false,
+  "dosManos": true,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eGU0KIdKp08haTBB",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

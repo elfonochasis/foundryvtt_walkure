@@ -1,0 +1,62 @@
+{
+ "_id": "gp7iPs9P07G8XXeO",
+ "_key": "!items!gp7iPs9P07G8XXeO",
+ "name": "Blaster Pesado",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/arma.svg",
+ "system": {
+  "descripcion": "<p>Versión pesada del Blaster. Por el doble de su coste se puede hacer también daño de Fatiga. No utilizan munición, sino que funcionan a base de células de energía Tipo 4 , que proporcionan energía para 30 disparos (menos que la pistola porque utiliza esa energía en realizar disparos más potentes y tener mayor alcance).</p><p><b>Notas:</b> Se le puede añadir una mochila con una célula de energía Tipo 4 que proporciona 500 disparos adicionales.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 57",
+  "categoria": "corta",
+  "habilidad": "",
+  "dano": "7",
+  "alcance": "2/350/1.000",
+  "cdf": "3S,3R",
+  "cargador": "",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 0,
+   "max": 0
+  },
+  "energia": "Tipo 4 / 30 disparos",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 1.5,
+  "nacionalidad": "",
+  "nt": "9",
+  "coste": "5.000 + 1.000 mochila Cr.",
+  "notas": "Se le puede añadir una mochila con una célula de energía Tipo 4 que proporciona 500 disparos adicionales.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Qr6IYZONSXTO5FYe",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

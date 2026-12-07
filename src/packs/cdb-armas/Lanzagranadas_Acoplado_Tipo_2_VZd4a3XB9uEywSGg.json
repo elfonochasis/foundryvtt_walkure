@@ -1,0 +1,62 @@
+{
+ "_id": "VZd4a3XB9uEywSGg",
+ "_key": "!items!VZd4a3XB9uEywSGg",
+ "name": "Lanzagranadas Acoplado Tipo 2",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
+ "system": {
+  "descripcion": "<p>Este lanzagranadas ha sido diseñado para acoplarse a cualquier arma de NT 7 y usa las granadas Tipo 2 que sustituyen a las granadas Tipo 1. El Estorbo de la tabla es la del arma sin la granada. - o</p><p>- - - - e a . -</p><p><b>Notas:</b> El Daño, Estorbo y el Área dependen de las granadas Tipo 2 que utilicen.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 84",
+  "categoria": "pesada",
+  "habilidad": "",
+  "dano": "N/A",
+  "alcance": "5/200/400",
+  "cdf": "2S",
+  "cargador": "2",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 2,
+   "max": 2
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 0.7,
+  "nacionalidad": "",
+  "nt": "7",
+  "coste": "800 Cr.",
+  "notas": "El Daño, Estorbo y el Área dependen de las granadas Tipo 2 que utilicen.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "zH23cQhLAs5njQjK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

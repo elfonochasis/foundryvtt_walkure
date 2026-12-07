@@ -1,0 +1,42 @@
+{
+ "_id": "EdvyYMeQj431Oglj",
+ "_key": "!items!EdvyYMeQj431Oglj",
+ "name": "Cuernos de Caza",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/radio.svg",
+ "system": {
+  "descripcion": "<p>Versiones de metal de los Cuernos de NT 1. Se llaman así porque originalmente los usaban cazadores para marcar comunicarse entre sí, pero rápidamente se extendió su uso a otros menesteres. Es necesario acordar de antemano el código a usar, y la tirada de Comunicación sirve para comprobar lo bien que se codifica y descodifica el mensaje. Alcance : 200 metros. Estorbo : 0,8. Coste : 100 Cr.</p><p><b>Alcance:</b> 200 m</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 116",
+  "categoria": "comunicaciones",
+  "cantidad": 1,
+  "estorbo": 0.8,
+  "nt": "3",
+  "coste": "100 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "lKchL2vMpNV6s7R4",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

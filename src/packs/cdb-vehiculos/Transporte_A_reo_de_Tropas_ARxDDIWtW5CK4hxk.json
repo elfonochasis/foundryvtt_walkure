@@ -1,0 +1,71 @@
+{
+ "_id": "ARxDDIWtW5CK4hxk",
+ "_key": "!actors!ARxDDIWtW5CK4hxk",
+ "name": "Transporte Aéreo de Tropas",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-bomber.svg",
+ "system": {
+  "tipo": "aeronave",
+  "subtipo": "",
+  "nt": 6,
+  "nacionalidad": "",
+  "autonomia": "1.440 km",
+  "carga": "1000",
+  "coste": "866.000 Cr.",
+  "blindaje": 2,
+  "maniobrabilidad": 2,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 90,
+  "velMax": 360,
+  "mov": 0,
+  "tripulantes": "4",
+  "pasajeros": "28",
+  "escala": 9,
+  "modDano": 9,
+  "rd": 9,
+  "multAlcance": "x2",
+  "modDificultad": -4,
+  "sistemas": "Para ser manejado requiere dos Pilotos, un Navegador y un Operador de Radio. Puede llevar hasta Estorbo 200 en bombas (que restan Estorbo a la Carga y cuyo Coste no está contabilizado). Lleva una Radio Militar.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Para ser manejado requiere dos Pilotos, un Navegador y un Operador de Radio. Puede llevar hasta Estorbo 200 en bombas (que restan Estorbo a la Carga y cuyo Coste no está contabilizado). Lleva una Radio Militar.</p>",
+  "descripcion": "<p>Estos aviones están diseñados para transportar tropas a largas distancias, así como el material que se usará por dichas tropas para sus misiones. Representa a aviones como el C-47 Skytrain o el C-53 Skytrooper. Pero puede usarse para crear un avión bombardero de gran tamaño. Para eso solo hay que quitarle Estorbo de las Bombas que quiera llevar (y tener en cuenta el Coste de dichas bombas), pudiendo llevar hasta Estorbo 200 en bombas.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 312–313. Puntos de integridad según la tabla: 8/6/4/2/2.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "gu9voB79cIVh05ku",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Transporte Aéreo de Tropas",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-bomber.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

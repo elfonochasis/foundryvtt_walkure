@@ -1,0 +1,71 @@
+{
+ "_id": "a1gRXJCPuYRfLSmO",
+ "_key": "!actors!a1gRXJCPuYRfLSmO",
+ "name": "Estación de Batalla Móvil",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-space-needle.svg",
+ "system": {
+  "tipo": "astronave",
+  "subtipo": "",
+  "nt": 9,
+  "nacionalidad": "",
+  "autonomia": "40.000 / 5 años",
+  "carga": "Ver Notas",
+  "coste": "1.794.,5 MCr.",
+  "blindaje": 8,
+  "maniobrabilidad": 0,
+  "sensores": 3,
+  "tieneSensores": true,
+  "vel": 1000,
+  "velMax": 4000,
+  "mov": 0,
+  "tripulantes": "2.500",
+  "pasajeros": "7.500",
+  "escala": 20,
+  "modDano": 20,
+  "rd": 30,
+  "multAlcance": "x8",
+  "modDificultad": -10,
+  "sistemas": "A estas Escalas no hay límites aplicables ni a Pasajeros ni a Carga. El límite que habrá será el del Soporte Vital que se tenga (10.000 personas). Lleva 100 Cañones Blaster, 100 Cañones de Plasma, 100 Cañones Phaser y 100 Misiles Antimateria incluidos en el Coste (Armas Montadas). Lleva un Comunicador Lumínico integrado. Tiene los dones Soporte Vital u Escudos 3",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>A estas Escalas no hay límites aplicables ni a Pasajeros ni a Carga. El límite que habrá será el del Soporte Vital que se tenga (10.000 personas). Lleva 100 Cañones Blaster, 100 Cañones de Plasma, 100 Cañones Phaser y 100 Misiles Antimateria incluidos en el Coste (Armas Montadas). Lleva un Comunicador Lumínico integrado. Tiene los dones Soporte Vital u Escudos 3</p>",
+  "descripcion": "<p>Este vehículo sirve para representar las grandes estaciones de batalla espaciales que pueblan las historias de ciencia ficción, como la Estrella de la Muerte, la estación</p><p>Deep Space 9, o similares. Autonomía Puntos de</p><ul><li>Integridad Carga (Estorbo) Coste (Cr.)</li></ul><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 330–331. Puntos de integridad según la tabla: 14/12/10/8/5.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "xkfWDQEdfr8GVw8P",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Estación de Batalla Móvil",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-space-needle.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "_id": "mYLSmMYQvdqdmxoZ",
+ "_key": "!actors!mYLSmMYQvdqdmxoZ",
+ "name": "Galera",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-shooner-sailboat.svg",
+ "system": {
+  "tipo": "barco",
+  "subtipo": "",
+  "nt": 1,
+  "nacionalidad": "",
+  "autonomia": "",
+  "carga": "300",
+  "coste": "15.000 Cr.",
+  "blindaje": 2,
+  "maniobrabilidad": 2,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 15,
+  "velMax": 30,
+  "mov": 0,
+  "tripulantes": "4",
+  "pasajeros": "16",
+  "escala": 5,
+  "modDano": 5,
+  "rd": 5,
+  "multAlcance": "x1",
+  "modDificultad": -2,
+  "sistemas": "Para ser manejado requiere 1 Piloto, un Navegador y dos tripulantes con Oficio (Marinero). Los Pasajeros son realmente Remeros, 8 a cada lado.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Para ser manejado requiere 1 Piloto, un Navegador y dos tripulantes con Oficio (Marinero). Los Pasajeros son realmente Remeros, 8 a cada lado.</p>",
+  "descripcion": "<p>Las galeras son barcos que usan principalmente la fuerza de los remos para desplazarse (aunque también usan velas). Los remeros son por lo general prisioneros, aunque en el caso de galeras militares serán los propios soldados.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 304–305. Puntos de integridad según la tabla: 8/6/4/2/2.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "MRntcgOabzGSSSjj",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Galera",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-shooner-sailboat.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "_id": "A3BUAwrpVf5Slsbq",
+ "_key": "!actors!A3BUAwrpVf5Slsbq",
+ "name": "Yate de Lujo",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-speed-boat.svg",
+ "system": {
+  "tipo": "barco",
+  "subtipo": "",
+  "nt": 6,
+  "nacionalidad": "",
+  "autonomia": "320 km",
+  "carga": "100",
+  "coste": "500.000 Cr.",
+  "blindaje": 2,
+  "maniobrabilidad": 2,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 20,
+  "velMax": 80,
+  "mov": 0,
+  "tripulantes": "1",
+  "pasajeros": "4",
+  "escala": 6,
+  "modDano": 6,
+  "rd": 6,
+  "multAlcance": "x1",
+  "modDificultad": -3,
+  "sistemas": "Para ser manejado requiere 1 Piloto. El yate tiene todos los lujos imaginables para su época como una Radio y sistemas de conexión vía satélite.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Para ser manejado requiere 1 Piloto. El yate tiene todos los lujos imaginables para su época como una Radio y sistemas de conexión vía satélite.</p>",
+  "descripcion": "<p>Este Yate tiene el mismo tamaño que un barco de pesca, pero ha sido construido con el lujo y el esparcimiento en mente, y su precio es considerablemente más elevado de lo que las prestaciones del vehículo merecen realmente.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 314–315. Puntos de integridad según la tabla: 8/6/4/2/2.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "gu9voB79cIVh05ku",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Yate de Lujo",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-speed-boat.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

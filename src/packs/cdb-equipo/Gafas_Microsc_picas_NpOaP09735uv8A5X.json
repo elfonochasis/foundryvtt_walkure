@@ -1,0 +1,42 @@
+{
+ "_id": "NpOaP09735uv8A5X",
+ "_key": "!items!NpOaP09735uv8A5X",
+ "name": "Gafas Microscópicas",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Estas gafas microscópicas tienen el tamaño de unas gafas normales y corrientes (pudiendo pasar por unas sin problemas) y permiten a su portador ver cosas de tamaño microscópico, aunque cuando se usan solo se ven cosas en tamaño microscópico, por lo que hay que tener cuidado de no usarlas en movimiento. Puede hacer fotos de lo que ve, que guarda en un Soporte Sólido Tipo 1 (150 imágenes alta calidad). Dispositivos de Almacenamiento : Soportes Sólidos Tipo 1. Don (Origen Tecnológico) : Visión Microscópica. Energía : Tipo 2 (8 horas) o Fuente Externa. Estorbo : 0,1 cuando están en su funda. 0 si se llevan puestas. Coste : 1.500 Cr.</p><p><b>Habilidad:</b> Atención</p><p><b>Don (origen tecnológico):</b> Visión Microscópica</p><p><b>Energía:</b> Tipo 2 (8 horas) o Fuente Externa</p><p><b>Notas:</b> Puede hacer fotos de lo que ve, que guarda en un Soporte Sólido Tipo 1 (150 imágenes alta calidad).</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 175",
+  "categoria": "sensores",
+  "cantidad": 1,
+  "estorbo": 0.1,
+  "nt": "7",
+  "coste": "1.500 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "DsvB7euKQn3NaRKM",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "_id": "YHqGKDwT3wsNxPCE",
+ "_key": "!items!YHqGKDwT3wsNxPCE",
+ "name": "Chaleco a Prueba de Balas",
+ "type": "armadura",
+ "img": "systems/cdb-engine/assets/icons/armadura.svg",
+ "system": {
+  "descripcion": "<p>Este chaleco está hecho de placas de acero remachadas entre capas de ropa para que parezca un chaleco normal. Su uso se extendió en 1920 hasta que fue sustituido primero por prendas de “Doron” (Fibra de vidrio y plástico) en la batalla de Okinawa (IIWW 1944), y después por Chalecos Antibalas.</p><p><b>RD:</b> 1</p><p><b>Notas:</b> Solo cubre el torso. Atención dificultad 9 o Delito dificultad 7 para saber que se lleva una armadura.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 25",
+  "rd": 1,
+  "rdLaser": 0,
+  "ac": -1,
+  "estorbo": 2.0,
+  "autonomia": "",
+  "cobertura": "torso",
+  "nt": "5",
+  "coste": "750 Cr.",
+  "notas": "Solo cubre el torso. Atención dificultad 9 o Delito dificultad 7 para saber que se lleva una armadura.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "rT8iV0slCAW3ldQJ",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

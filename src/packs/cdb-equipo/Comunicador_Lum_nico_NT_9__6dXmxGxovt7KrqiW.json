@@ -1,0 +1,42 @@
+{
+ "_id": "6dXmxGxovt7KrqiW",
+ "_key": "!items!6dXmxGxovt7KrqiW",
+ "name": "Comunicador Lumínico (NT 9)",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/radio.svg",
+ "system": {
+  "descripcion": "<p>Estos comunicadores varían enormemente dependiendo de las asunciones de viaje espacial que se tengan. Pueden funcionar por medio de hiperespacio (en tal caso hay que instalar repetidores en el mismo), por medio de ondas gravitatorias (lo que requiere control de la gravedad y la instalación de repetidores en el espacio) o cualquier método que el DJ vea que sirve para su campaña (lo que quiere decir que simplemente funcionan, no hace falta explicación, aunque por lo general serán necesarios repetidores de algún tipo). Alcance : 100 parsecs (entre repetidores) (326 años luz). Energía : Tipo 4 (10 días) o Fuente Externa. Estorbo : 50. Coste : 2.000.000 Cr.</p><p><b>Alcance:</b> 100 parsecs</p><p><b>Energía:</b> Tipo 4 (10 días) o Fuente Externa</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 117",
+  "categoria": "comunicaciones",
+  "cantidad": 1,
+  "estorbo": 50.0,
+  "nt": "9",
+  "coste": "2 MCr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "lKchL2vMpNV6s7R4",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

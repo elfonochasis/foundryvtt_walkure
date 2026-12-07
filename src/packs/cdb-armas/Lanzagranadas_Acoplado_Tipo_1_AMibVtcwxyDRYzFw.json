@@ -1,0 +1,62 @@
+{
+ "_id": "AMibVtcwxyDRYzFw",
+ "_key": "!items!AMibVtcwxyDRYzFw",
+ "name": "Lanzagranadas Acoplado Tipo 1",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
+ "system": {
+  "descripcion": "<p>Este lanzagranadas ha sido diseñado para acoplarse a cualquier arma de NT 7 y usa las granadas Tipo 1 que normalmente llevará un soldado encima (a diferencia de los Lanzagranadas normales, que llevan municiones de 20 mm, 25 mm o 46 x 46mmSR. La idea es que se puedan utilizar las mismas granadas que llevarán encima muchos soldados con estos lanzagranadas, que amplían considerablemente el alcance de estas armas. El Estorbo que proporcionamos en la tabla es la del arma sin la granada, pues cada granada de Tipo 2 tiene un Estorbo distinto.</p><p><b>Notas:</b> El Daño, Estorbo y el Área dependen de las granadas Tipo 1 que utilicen.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 84",
+  "categoria": "pesada",
+  "habilidad": "",
+  "dano": "N/A",
+  "alcance": "5/200/500",
+  "cdf": "1S",
+  "cargador": "3",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 3,
+   "max": 3
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 0.6,
+  "nacionalidad": "",
+  "nt": "7",
+  "coste": "500 Cr.",
+  "notas": "El Daño, Estorbo y el Área dependen de las granadas Tipo 1 que utilicen.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "zH23cQhLAs5njQjK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

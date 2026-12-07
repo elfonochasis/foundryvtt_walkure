@@ -1,0 +1,32 @@
+{
+ "_id": "i5YMKHfu4qYlj4V4",
+ "_key": "!items!i5YMKHfu4qYlj4V4",
+ "name": "Modulador de Voz",
+ "type": "implante",
+ "img": "systems/cdb-engine/assets/icons/implante.svg",
+ "system": {
+  "descripcion": "<p>Un implante traqueal con el que se puede conseguir restituir la voz dañada de un paciente o variar el tono y vocalización a través de la alteración de las cuerdas vocales. Existen versiones externas que resultan menos agresivas de este tipo de dispositivos, mediante pequeños micrófonos que por aproximación se sirven de la ondulación de la voz para alterar su entonación. Su uso está extendido en medicina regenerativa y como dispositivo de espionaje o suplantación de identidad.</p><p>El Modulador da acceso al Don Radar con Origen Implante, aparte de restaurar la voz, aunque lo más normal es que el radar solo se instale en modelos militares. Coste (PD) : 1 Coste (Cr.) : 500 Coste (Humanidad) : 1 Don al que da acceso : Radar.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 102",
+  "origen": "implante",
+  "costePD": 1,
+  "humanidad": 1,
+  "costeCr": "500",
+  "dones": "Radar",
+  "nt": "7"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "joejTXd3s33jwux9",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

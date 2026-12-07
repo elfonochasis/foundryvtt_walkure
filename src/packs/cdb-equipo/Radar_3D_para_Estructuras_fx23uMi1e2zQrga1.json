@@ -1,0 +1,42 @@
+{
+ "_id": "fx23uMi1e2zQrga1",
+ "_key": "!items!fx23uMi1e2zQrga1",
+ "name": "Radar 3D para Estructuras",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Estos sensores activos de última generación, que aparecen al final de NT como evolución de la tecnología de Radares Atraviesaparedes, gracias a su radar tridimensional y sus sensores multicanal de banda ultra ancha, permiten penetrar diversos tipos de muros y obstáculos y detectar la presencia de vida en una estructura circular de 200 metros de radio, indicando el número de personas, altura y orientación de los objetivos, así como el plan general de la localización, incluyendo dimensiones y estructura. Alcance : 200 metros de radio. Energía : Tipo 3 (1 hora) o Fuente Externa. Estorbo : 10 . Coste : 250.000 Cr.</p><p><b>Habilidad:</b> Sensores</p><p><b>Alcance:</b> 200 m radio</p><p><b>Energía:</b> Tipo 3 (1 hora) o Fuente Externa</p><p><b>Notas:</b> Detectan presencia de vida en 200m de radio, indicando nº de personas, y plano de la localización, dimensiones y estructura</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 175",
+  "categoria": "sensores",
+  "cantidad": 1,
+  "estorbo": 10.0,
+  "nt": "7",
+  "coste": "250.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "DsvB7euKQn3NaRKM",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

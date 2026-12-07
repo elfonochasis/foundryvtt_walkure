@@ -1,0 +1,62 @@
+{
+ "_id": "os8xcQYM7vBmMxem",
+ "_key": "!items!os8xcQYM7vBmMxem",
+ "name": "Misil de Plasma",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
+ "system": {
+  "descripcion": "<p>La tecnología de Armas de Plasma aplicada a una explosión de plasma capaz de causar grandes daños, aunque sin llegar a los extremos de las armas nucleares.</p><p><b>Notas:</b> Antes de calcular el daño divide la RD de todo lo que haya en el Área de efecto entre 3 (redondeando hacia arriba).</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 298",
+  "categoria": "montada",
+  "habilidad": "",
+  "dano": "11",
+  "alcance": "10km/1.000km/10.000km",
+  "cdf": "1S",
+  "cargador": "",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 0,
+   "max": 0
+  },
+  "energia": "",
+  "area": 50,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 22.0,
+  "nacionalidad": "",
+  "nt": "8",
+  "coste": "60.000 Cr.",
+  "notas": "Antes de calcular el daño divide la RD de todo lo que haya en el Área de efecto entre 3 (redondeando hacia arriba).",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": true,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "MOMThcfUNg19FaUO",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

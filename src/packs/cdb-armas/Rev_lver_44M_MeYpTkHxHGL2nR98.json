@@ -1,0 +1,62 @@
+{
+ "_id": "MeYpTkHxHGL2nR98",
+ "_key": "!items!MeYpTkHxHGL2nR98",
+ "name": "Revólver .44M",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/arma.svg",
+ "system": {
+  "descripcion": "<p>Revólver con proyectiles.44 Magnum, también conocidos como 10,9 x 33 mmR. Un cilindro con 6 proyectiles tiene Estorbo 0,3, y el revólver sin cilindro un Estorbo de 1. Los 6 proyectiles sin cilindro tienen Estorbo 0,1 y el revólver con el cilindro pero sin proyectiles un Estorbo de 1,2. El cilindro se puede recargar con rapidez si se lleva uno preparado (5AC); pero también se puede recargar las balas una a una (3AC cada bala).</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 56",
+  "categoria": "corta",
+  "habilidad": "",
+  "dano": "4",
+  "alcance": "2/180/700",
+  "cdf": "2S,DT",
+  "cargador": "9",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 9,
+   "max": 9
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 1.3,
+  "nacionalidad": "",
+  "nt": "6",
+  "coste": "900 Cr.",
+  "notas": "",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Qr6IYZONSXTO5FYe",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

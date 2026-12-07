@@ -1,0 +1,71 @@
+{
+ "_id": "n2zOlWb0eO46VMdv",
+ "_key": "!actors!n2zOlWb0eO46VMdv",
+ "name": "Súper-Destructor Espacial",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-spaceship.svg",
+ "system": {
+  "tipo": "astronave",
+  "subtipo": "",
+  "nt": 9,
+  "nacionalidad": "",
+  "autonomia": "64.000 / 1 año",
+  "carga": "100.000",
+  "coste": "220,05 MCr.",
+  "blindaje": 6,
+  "maniobrabilidad": 1,
+  "sensores": 4,
+  "tieneSensores": true,
+  "vel": 1600,
+  "velMax": 6400,
+  "mov": 0,
+  "tripulantes": "100",
+  "pasajeros": "2.500",
+  "escala": 16,
+  "modDano": 16,
+  "rd": 20,
+  "multAlcance": "x6",
+  "modDificultad": -8,
+  "sistemas": "Lleva 10 Cañones Blaster, 10 Cañones de Plasma, 30 Cañones Phaser y 50 Misiles Antimateria incluidos en el Coste (Armas Montadas). Lleva un Comunicador Lumínico integrado. Tiene los dones Soporte Vital u Escudos 3",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Lleva 10 Cañones Blaster, 10 Cañones de Plasma, 30 Cañones Phaser y 50 Misiles Antimateria incluidos en el Coste (Armas Montadas). Lleva un Comunicador Lumínico integrado. Tiene los dones Soporte Vital u Escudos 3</p>",
+  "descripcion": "<p>Con la excepción de su contrapartida de NT 10, estos destructores solo pueden ser superados por la Estación de Batalla Móvil. El súper-destructor Imperial en el que viaja Darth Vader es la imagen que deberías conjurar para ilustrar un vehículo como este.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 330–331. Puntos de integridad según la tabla: 12/10/8/6/4.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "xkfWDQEdfr8GVw8P",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Súper-Destructor Espacial",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-spaceship.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "_id": "4J0rc1oLcp21E0mk",
+ "_key": "!actors!4J0rc1oLcp21E0mk",
+ "name": "Helicóptero de Combate",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-helicopter.svg",
+ "system": {
+  "tipo": "aeronave",
+  "subtipo": "",
+  "nt": 6,
+  "nacionalidad": "",
+  "autonomia": "800 Km",
+  "carga": "80",
+  "coste": "2,37 MCr.",
+  "blindaje": 2,
+  "maniobrabilidad": 3,
+  "sensores": 1,
+  "tieneSensores": true,
+  "vel": 80,
+  "velMax": 400,
+  "mov": 0,
+  "tripulantes": "3",
+  "pasajeros": "5",
+  "escala": 6,
+  "modDano": 6,
+  "rd": 6,
+  "multAlcance": "x1",
+  "modDificultad": -3,
+  "sistemas": "El Piloto hace las veces de Navegador y el Copiloto hace de Artillero (Armas Montadas) y Operador de Radio. Lleva una Ametralladora Pesada 12,7 x 108 mm incluida en el Coste (Arma Pesada) y que debe ser operada por el tercer Tripulante. Lleva un Cañón Automático de 25 x 137 mm incluido en el Coste (Arma Montada). Lleva 2 ATGM (como Armas Montadas e incluidas en el Coste). Lleva una Radio Militar y sistemas de conexión vía satélite.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>El Piloto hace las veces de Navegador y el Copiloto hace de Artillero (Armas Montadas) y Operador de Radio. Lleva una Ametralladora Pesada 12,7 x 108 mm incluida en el Coste (Arma Pesada) y que debe ser operada por el tercer Tripulante. Lleva un Cañón Automático de 25 x 137 mm incluido en el Coste (Arma Montada). Lleva 2 ATGM (como Armas Montadas e incluidas en el Coste). Lleva una Radio Militar y sistemas de conexión vía satélite.</p>",
+  "descripcion": "<p>Este vehículos representa un helicóptero de combate moderno, cargado de armamento.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 312–313. Puntos de integridad según la tabla: 8/6/4/2/2.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "gu9voB79cIVh05ku",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Helicóptero de Combate",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-helicopter.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

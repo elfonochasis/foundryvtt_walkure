@@ -1,0 +1,71 @@
+{
+ "_id": "Xh7jrSNHL9RXcZO7",
+ "_key": "!actors!Xh7jrSNHL9RXcZO7",
+ "name": "Aerodron",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-delivery-drone.svg",
+ "system": {
+  "tipo": "aeronave",
+  "subtipo": "",
+  "nt": 7,
+  "nacionalidad": "",
+  "autonomia": "1.840 km",
+  "carga": "100",
+  "coste": "272.500 Cr.",
+  "blindaje": 2,
+  "maniobrabilidad": 3,
+  "sensores": 2,
+  "tieneSensores": true,
+  "vel": 115,
+  "velMax": 460,
+  "mov": 0,
+  "tripulantes": "0 (Remoto)",
+  "pasajeros": "0",
+  "escala": 5,
+  "modDano": 5,
+  "rd": 5,
+  "multAlcance": "x1",
+  "modDificultad": -2,
+  "sistemas": "Se trata de un vehículo con la Limitación Dron (se controla de manera remota, y la Habilidad Armas Montadas del usuario no puede superar los niveles marcados por el vehículo): Habilidad Armas Montadas 3. Puede llevar hasta Estorbo 100 en Bombas (que restan Estorbo a la Carga). Lleva 2 Cañones Automáticos de 40 mm (como Armas Montadas e incluidos en el Coste).",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Se trata de un vehículo con la Limitación Dron (se controla de manera remota, y la Habilidad Armas Montadas del usuario no puede superar los niveles marcados por el vehículo): Habilidad Armas Montadas 3. Puede llevar hasta Estorbo 100 en Bombas (que restan Estorbo a la Carga). Lleva 2 Cañones Automáticos de 40 mm (como Armas Montadas e incluidos en el Coste).</p>",
+  "descripcion": "<p>Un Aerodron que usa la misma tecnología de ventiladores de flujo guiado que el Aerocoche. Nótese que este vehículo tiene la Limitación Dron, que hace que se controle de manera remota, pero que las Habilidad Armas Montadas del usuario no puede superar el nivel marcado por el vehículo (+3 en el ejemplo que mostramos).</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 320–321. Puntos de integridad según la tabla: 8/6/4/2/2.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "a06jD8m11cFEQcXI",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Aerodron",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-delivery-drone.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

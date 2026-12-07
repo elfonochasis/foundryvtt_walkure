@@ -1,0 +1,71 @@
+{
+ "_id": "zdMzn3u1oYbUDEyo",
+ "_key": "!actors!zdMzn3u1oYbUDEyo",
+ "name": "Fragata Espacial (NT 9)",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-spaceship.svg",
+ "system": {
+  "tipo": "astronave",
+  "subtipo": "",
+  "nt": 9,
+  "nacionalidad": "",
+  "autonomia": "56.000 / 1 año",
+  "carga": "30.000",
+  "coste": "99,58 MCr.",
+  "blindaje": 5,
+  "maniobrabilidad": 2,
+  "sensores": 3,
+  "tieneSensores": true,
+  "vel": 1400,
+  "velMax": 5600,
+  "mov": 0,
+  "tripulantes": "20",
+  "pasajeros": "500",
+  "escala": 14,
+  "modDano": 14,
+  "rd": 16,
+  "multAlcance": "x5",
+  "modDificultad": -7,
+  "sistemas": "Lleva 5 Cañones Blaster, 5 Cañones de Plasma, 20 Cañones Phaser y 20 Misiles Antimateria incluidos en el Coste (Armas Montadas). Lleva un Enlace de Comunicaciones integrado. Tiene los Dones Soporte Vital y Escudos 2.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Lleva 5 Cañones Blaster, 5 Cañones de Plasma, 20 Cañones Phaser y 20 Misiles Antimateria incluidos en el Coste (Armas Montadas). Lleva un Enlace de Comunicaciones integrado. Tiene los Dones Soporte Vital y Escudos 2.</p>",
+  "descripcion": "<p>Más pequeñas de los Cruceros y Destructores, las fragatas sirven tanto para tareas militares o de transporte, y representan los primeros intentos de vehículos espaciales diseñados para viajar por el sistema solar.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 330–331. Puntos de integridad según la tabla: 11/9/7/5/4.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "xkfWDQEdfr8GVw8P",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Fragata Espacial",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-spaceship.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

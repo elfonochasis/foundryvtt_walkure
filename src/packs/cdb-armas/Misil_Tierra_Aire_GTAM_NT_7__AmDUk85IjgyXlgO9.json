@@ -1,0 +1,62 @@
+{
+ "_id": "AmDUk85IjgyXlgO9",
+ "_key": "!items!AmDUk85IjgyXlgO9",
+ "name": "Misil Tierra Aire (GTAM) (NT 7)",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
+ "system": {
+  "descripcion": "<p>Misiles diseñados para ser lanzados desde tierra para destruir aeronaves de todo tipo. Los primeros intentos de esta clase de proyectiles se dan durante la II Guerra Mundial, pero hasta los 50 estos proyectiles no fueron efectivos. También se les llama GTAM (Ground to air missile) o SAM (surface to air missile).</p><ul><li>Arma Daño Alcance (m /km/km) CdF Energ</li></ul><p>Cañón Phaser 12 10km /</p><ul><li>100 km / 1.000km 15A / 3R Fuent Extern</li><li>Misil Antimateria 23 30km / 3.000km / 10.000km 1S -</li></ul><p><b>Notas:</b> Antes de calcular el daño divide la RD de todo lo que haya en el Área de efecto entre 2 (redondeando hacia arriba).</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 298",
+  "categoria": "montada",
+  "habilidad": "",
+  "dano": "9",
+  "alcance": "10/4km/12km",
+  "cdf": "1S",
+  "cargador": "",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 0,
+   "max": 0
+  },
+  "energia": "",
+  "area": 1,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 18.0,
+  "nacionalidad": "",
+  "nt": "7",
+  "coste": "65.000 Cr.",
+  "notas": "Antes de calcular el daño divide la RD de todo lo que haya en el Área de efecto entre 2 (redondeando hacia arriba).",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": true,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "MOMThcfUNg19FaUO",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

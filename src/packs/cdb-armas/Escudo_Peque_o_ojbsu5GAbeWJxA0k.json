@@ -1,0 +1,62 @@
+{
+ "_id": "ojbsu5GAbeWJxA0k",
+ "_key": "!items!ojbsu5GAbeWJxA0k",
+ "name": "Escudo Pequeño",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/cuchillo.svg",
+ "system": {
+  "descripcion": "<p>Ligeramente más grande que el Escudo Rodela, es mucho más común que aquel, aunque es lo suficientemente pequeño como para no dar un bono a parada, y lo suficientemente grande como para no recudir el coste en AC al parar. Pero su bajo Coste y su poco Estorbo lo hacen un arma muy útil.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 50",
+  "categoria": "unaMano",
+  "habilidad": "",
+  "dano": "0",
+  "alcance": "",
+  "cdf": "1",
+  "cargador": "",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 0,
+   "max": 0
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 1,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 1.0,
+  "nacionalidad": "",
+  "nt": "1",
+  "coste": "20 Cr.",
+  "notas": "",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mWX083SbFbPFqmIb",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

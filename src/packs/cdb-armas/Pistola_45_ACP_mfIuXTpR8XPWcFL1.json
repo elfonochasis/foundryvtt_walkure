@@ -1,0 +1,62 @@
+{
+ "_id": "mfIuXTpR8XPWcFL1",
+ "_key": "!items!mfIuXTpR8XPWcFL1",
+ "name": "Pistola .45 ACP",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/arma.svg",
+ "system": {
+  "descripcion": "<p>Pistola que usa municiones del calibre.45 ACP, también conocido como 11.43 x 23 mm. Cada cargador de 7 proyectiles tiene Estorbo 0,2. La pistola sin cargador tiene Estorbo 0.8.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 56",
+  "categoria": "corta",
+  "habilidad": "",
+  "dano": "3",
+  "alcance": "1/150/450",
+  "cdf": "3S,DT",
+  "cargador": "7",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 7,
+   "max": 7
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 1.0,
+  "nacionalidad": "",
+  "nt": "6",
+  "coste": "950 Cr.",
+  "notas": "",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Qr6IYZONSXTO5FYe",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

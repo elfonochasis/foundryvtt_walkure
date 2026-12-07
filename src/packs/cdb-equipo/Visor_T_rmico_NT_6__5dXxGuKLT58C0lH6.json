@@ -1,0 +1,42 @@
+{
+ "_id": "5dXxGuKLT58C0lH6",
+ "_key": "!items!5dXxGuKLT58C0lH6",
+ "name": "Visor Térmico (NT 6)",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Esta versión de los Visores Nocturnos es capaz de identificar fuentes de calor y amplificar su intensidad, de forma que devuelven una imagen nítida que permita identificar todo tipo de fuentes de calor. Don (Origen Tecnológico) : Infravisión. Energía : Tipo 3 (20 horas). Estorbo : 1. Coste : 2.500 Cr.</p><p><b>Habilidad:</b> Atención</p><p><b>Don (origen tecnológico):</b> Infravisión</p><p><b>Energía:</b> Tipo 3 (20 horas)</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 175",
+  "categoria": "sensores",
+  "cantidad": 1,
+  "estorbo": 1.0,
+  "nt": "6",
+  "coste": "2.500 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "DsvB7euKQn3NaRKM",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

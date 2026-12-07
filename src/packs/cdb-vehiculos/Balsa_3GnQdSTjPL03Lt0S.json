@@ -1,0 +1,71 @@
+{
+ "_id": "3GnQdSTjPL03Lt0S",
+ "_key": "!actors!3GnQdSTjPL03Lt0S",
+ "name": "Balsa",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-raft.svg",
+ "system": {
+  "tipo": "barco",
+  "subtipo": "",
+  "nt": 1,
+  "nacionalidad": "",
+  "autonomia": "",
+  "carga": "15",
+  "coste": "150 Cr.",
+  "blindaje": 0,
+  "maniobrabilidad": 2,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 4,
+  "velMax": 16,
+  "mov": 0,
+  "tripulantes": "1",
+  "pasajeros": "2",
+  "escala": 2,
+  "modDano": 2,
+  "rd": 2,
+  "multAlcance": "x1",
+  "modDificultad": -1,
+  "sistemas": "Para ser manejado requiere 1 Piloto que debe tener también el Oficio (Marinero).",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Para ser manejado requiere 1 Piloto que debe tener también el Oficio (Marinero).</p>",
+  "descripcion": "<p>Este vehículo representa la clásica balsa hecha con maderos atados, y es sin duda el vehículo acuático más primitivo que existe. El Coste será el de comprar los materiales, si fuese posible, aunque normalmente se fabricarán a mano por los usuarios, pues no es una clase de vehículo que se suela adquirir, sino que suele estar fabricada por alguien con la Habilidad Oficio (Marinero) y los materiales adecuados cuando la necesidad aparece.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 304–305. Puntos de integridad según la tabla: 6/4/2/0/1.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "MRntcgOabzGSSSjj",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Balsa",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-raft.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

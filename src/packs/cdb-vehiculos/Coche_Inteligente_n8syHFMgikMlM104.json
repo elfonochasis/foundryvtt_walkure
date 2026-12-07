@@ -1,0 +1,71 @@
+{
+ "_id": "n8syHFMgikMlM104",
+ "_key": "!actors!n8syHFMgikMlM104",
+ "name": "Coche Inteligente",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-city-car.svg",
+ "system": {
+  "tipo": "ligero",
+  "subtipo": "",
+  "nt": 7,
+  "nacionalidad": "",
+  "autonomia": "560 km",
+  "carga": "120",
+  "coste": "22.000 Cr.",
+  "blindaje": 2,
+  "maniobrabilidad": 2,
+  "sensores": 0,
+  "tieneSensores": true,
+  "vel": 35,
+  "velMax": 140,
+  "mov": 0,
+  "tripulantes": "1",
+  "pasajeros": "5",
+  "escala": 5,
+  "modDano": 5,
+  "rd": 5,
+  "multAlcance": "x1",
+  "modDificultad": -2,
+  "sistemas": "Tiene el Don Geolocalizador. Conduce por si mismo (con una Habilidad de Conducir de +1) si el conductor no puede o sabe conducir.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Tiene el Don Geolocalizador. Conduce por si mismo (con una Habilidad de Conducir de +1) si el conductor no puede o sabe conducir.</p>",
+  "descripcion": "<p>Este vehículo representa el clásico coche avanzado, no muy distinto en tecnología motriz a los coches actuales (aunque sin duda mucho más limpio, si es que contamina algo), pero que tienen unos complejos sistemas informáticos capaces de conducir el coche por el propietario, con una Habilidad de Conducir Vehículo (Ligero) +1 si el conductor no puede o sabe conducir. Eso sí, dichos sistemas deben ser reprogramados para que conduzcan de forma que rompa la ley, ya que están programados para no hacerlo bajo ningún concepto. n -</p><p>s</p><p>- - -</p><p>o , n</p><p>- s o o</p><p>e - a - r e - -</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 322–323. Puntos de integridad según la tabla: 8/6/4/2/2.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "a06jD8m11cFEQcXI",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Coche Inteligente",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-city-car.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

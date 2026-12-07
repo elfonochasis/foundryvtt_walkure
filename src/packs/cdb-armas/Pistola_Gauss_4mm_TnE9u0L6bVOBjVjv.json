@@ -1,0 +1,62 @@
+{
+ "_id": "TnE9u0L6bVOBjVjv",
+ "_key": "!items!TnE9u0L6bVOBjVjv",
+ "name": "Pistola Gauss 4mm",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/arma.svg",
+ "system": {
+  "descripcion": "<p>Las armas Gauss utilizan campos electromagnéticos para acelerar los proyectiles a velocidades muy elevadas, lo que proporciona mayor precisión y daño, y evita el molesto retroceso. Esta pistola utiliza munición gauss de 4mm en cargadores de 40 balas; pero necesitan una célula de energía Tipo 3 para disparar, y como ésta proporciona energía para 80 disparos cada 2 cargadores utilizados hay que cambiar también la batería. Los cargadores de 40 proyectiles tienen Estorbo 0,2. La pistola sin cargador tiene Estorbo 0,7. La batería Tipo 3 que usa es de Estorbo 0,05 y cada batería cuesta 10 Cr.</p><p><b>Notas:</b> Utiliza munición gauss de 4mm.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 57",
+  "categoria": "corta",
+  "habilidad": "",
+  "dano": "4",
+  "alcance": "2/400/1.600",
+  "cdf": "4S",
+  "cargador": "40",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 40,
+   "max": 40
+  },
+  "energia": "Tipo 3 / 80 disparos",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 0.9,
+  "nacionalidad": "",
+  "nt": "8",
+  "coste": "1.500 Cr.",
+  "notas": "Utiliza munición gauss de 4mm.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Qr6IYZONSXTO5FYe",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

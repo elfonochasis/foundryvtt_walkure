@@ -1,0 +1,71 @@
+{
+ "_id": "FcmSYSLBkoNKxYGq",
+ "_key": "!actors!FcmSYSLBkoNKxYGq",
+ "name": "Transporte Gravitatorio de Tropas (TGT)",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-apc.svg",
+ "system": {
+  "tipo": "pesado",
+  "subtipo": "",
+  "nt": 8,
+  "nacionalidad": "",
+  "autonomia": "720 km",
+  "carga": "80-1.000",
+  "coste": "288.000 Cr.",
+  "blindaje": 4,
+  "maniobrabilidad": 2,
+  "sensores": 1,
+  "tieneSensores": true,
+  "vel": 45,
+  "velMax": 180,
+  "mov": 0,
+  "tripulantes": "2",
+  "pasajeros": "50",
+  "escala": 8,
+  "modDano": 8,
+  "rd": 10,
+  "multAlcance": "x2",
+  "modDificultad": -4,
+  "sistemas": "Requiere un Conductor / Navegador y un Artillero / Operador de Radio. Lleva un Cañón Gauss incluido en el Coste (Arma Montada). Lleva un Persolink Integrado por cada Tripulante.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Requiere un Conductor / Navegador y un Artillero / Operador de Radio. Lleva un Cañón Gauss incluido en el Coste (Arma Montada). Lleva un Persolink Integrado por cada Tripulante.</p>",
+  "descripcion": "<p>Tecnología gravitatoria como la usada en el tanque, pero destinada al transporte de tropas. Aunque va armado, no es tan potente como el tanque</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 328–329. Puntos de integridad según la tabla: 10/8/6/4/3.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "9mQlHbf1pkFq5K1D",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Transporte Gravitatorio de Tropas (TGT)",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-apc.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

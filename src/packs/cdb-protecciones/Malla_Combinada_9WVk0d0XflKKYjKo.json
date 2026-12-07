@@ -1,0 +1,46 @@
+{
+ "_id": "9WVk0d0XflKKYjKo",
+ "_key": "!items!9WVk0d0XflKKYjKo",
+ "name": "Malla Combinada",
+ "type": "armadura",
+ "img": "systems/cdb-engine/assets/icons/armadura.svg",
+ "system": {
+  "descripcion": "<p>Esta armadura consta de una cota de mallas que tiene láminas de metal verticales incorporadas sobre la cota, cubriendo también la cabeza en un todo. Aparece a mediados del Siglo XIV en la India, Rusia y en el Medio Este.</p><p><b>RD:</b> 3</p><p><b>Notas:</b> Cubre todo el cuerpo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 25",
+  "rd": 3,
+  "rdLaser": 0,
+  "ac": -2,
+  "estorbo": 6.0,
+  "autonomia": "",
+  "cobertura": "completo",
+  "nt": "3",
+  "coste": "1.500 Cr.",
+  "notas": "Cubre todo el cuerpo.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "rT8iV0slCAW3ldQJ",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

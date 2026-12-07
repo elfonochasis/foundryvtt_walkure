@@ -1,0 +1,42 @@
+{
+ "_id": "GzplqOYyC8ASZHyg",
+ "_key": "!items!GzplqOYyC8ASZHyg",
+ "name": "Multidetectores",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Los Multidetectore son los primeros intentos de introducir en un aparato buena parte de la tecnología de sensores pasivos existente hasta el momento. Contienen considerable información sobre cientos de temas asociados, y también contienen comunicadores que les permiten transmitir y recibir datos de otros aparatos, redes de datos, etc. Un personaje puede utilizar un Multidetector para analizar todo tipo de entorno peligroso (cómo gases o toxinas), analizar un trozo de terreno o la composición de un objeto, identificar a una forma de vida, predecir el clima o rastrear fluctuaciones de energía. Un análisis simple requiere un turno o dos, un análisis completo puede requerir una hora y conexión a el ordenador de una nave (o similar). Usar un Multidetector requiere una tirada de Sensores . Interpretar los datos que se obtengan requerirá una tirada de la Habilidad a .</p><p>- - - a - - e , - -</p><p>- .</p><p>- e - e - s</p><p>e - a - s a a - d pertinente: Ciencia (Biología) , Ciencia (Física), Ciencia (Forense), Ciencia (Genética), Ciencia (Geología), Ciencia (Informática), Ciencia (Ingeniería), Ciencia (Matemáticas), Ciencia (Medicina), Ciencia (Química), Ciencia (Robótica) o Ciencia (Xenología) .</p><ul><li>A efectos prácticos usar un Mutidetector se</li></ul><p>considera como llevar consigo un pequeño laboratorio: no proporciona bonos, pero permite cualquier tirada científica cuya dificultad no sea igual o superior a 13, tiradas que en circunstancias normales solo se harían con acceso a un laboratorio .</p><ul><li>Alcance comunicación : 50 km. Planetario</li></ul><p>si accede a una red de comunicaciones de las características necesarias.</p><ul><li>Alcance sensores : 50 metros en todas las</li></ul><p>direcciones.</p><ul><li>Dispositivos de Almacenamiento : Holo-</li></ul><p>cristales Tipo 3.</p><ul><li>Energía : Tipo 3 (10 horas) o Fuente Externa. Estorbo : 1,5. Coste : 15.000.</li></ul><p><b>Habilidad:</b> Sensores y Todas las Ciencias</p><p><b>Alcance:</b> Comunicación: 50 km. Sensores: 50 m</p><p><b>Energía:</b> Tipo 3 (10 horas) o Fuente Externa</p><p><b>Notas:</b> Usa Holocristales Tipo 3 de 10 Cr. Permite hacer tiradas de cualquier Habilidad de Ciencia hasta dificultad 15 como en un laboratorio</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 176",
+  "categoria": "sensores",
+  "cantidad": 1,
+  "estorbo": 1.5,
+  "nt": "8",
+  "coste": "15.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "DsvB7euKQn3NaRKM",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

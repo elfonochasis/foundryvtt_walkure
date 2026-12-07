@@ -1,0 +1,42 @@
+{
+ "_id": "XI869KtBHPkqIeb4",
+ "_key": "!items!XI869KtBHPkqIeb4",
+ "name": "Ataque Letal (NT 9)",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Este programa (ilegal en casi todas partes) sirve para atacar al controlador de un navegador (si es una persona conectada con un Interfaz Neuronal o una I.A.) o al ordenador en el que funciona dicho navegador . Este programa hace daño físico letal (una descarga de electricidad de muy alto voltaje), pudiendo producir Muerte Cerebral en una persona o quemar el ordenador al que se ataca.</p><p>Uso del Programa : El programa requiere realizar una Acción No Opuesta de Computadora contra dificultad 11 para ser ejecutado ( 13 si se ejecuta para que funcione de forma automatizada).</p><p>Una vez ejecutado, para atacar a otro programa se realizan Acciones Opuestas de Computadora del atacante (incluso si es un programa automatizado) contra la Computadora o Potencia (si es un sistema automatizado) del objetivo. - a n - - .</p><p>n</p><p>- n r e a o o</p><p>n</p><ul><li>Función : Matar al usuario de un navegador</li></ul><p>o destruir su ordenador. El Daño afecta directamente a la persona ignorando la RD del ordenador (va directo al cerebro o al interior del ordenador) si esta se encuentra conectada por medio de un Interfaz Neuronal, o es alguna clase de Mente Digital (como una I.A.). Si no es ese el caso, afecta al ordenador (que a estos efectos soporta una cantidad de Daño igual a su NT antes de ser destruidos, salvo que tenga la Modificación de Hardware Diseño Reforzado, que normalmente aplicaría también la RD a todo daño recibido, pero no en este caso).</p><p><b>Procesos:</b> 14</p><p><b>Resistencia:</b> 4</p><p><b>Función:</b> Realiza un Ataque de Daño Digital 8 + Grado de Éxito contra el usuario de un ordenador o su terminal.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 150",
+  "categoria": "software",
+  "cantidad": 1,
+  "estorbo": 0.0,
+  "nt": "9",
+  "coste": "10.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "yQCfG9TuX81ua2wr",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

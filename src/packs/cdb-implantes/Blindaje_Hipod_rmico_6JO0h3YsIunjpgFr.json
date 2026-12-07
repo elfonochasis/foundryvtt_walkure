@@ -1,0 +1,32 @@
+{
+ "_id": "6JO0h3YsIunjpgFr",
+ "_key": "!items!6JO0h3YsIunjpgFr",
+ "name": "Blindaje Hipodérmico",
+ "type": "implante",
+ "img": "systems/cdb-engine/assets/icons/implante.svg",
+ "system": {
+  "descripcion": "<p>Uno de los avances más significativos en el campo de biotecnología lo ha supuesto el desarrollo de piel sintética, capaz de combinarse con la piel humana. Sin embargo, este avance ha traspasado el umbral médico para convertirse en un potente escudo defensivo mediante el implante de piel sintética reforzada que se incrusta en el tejido subcutáneo del paciente y lo dota de una mayor resistencia. Así, por ejemplo, se ha comprobado que esta capa hipodérmica es capaz de soportar impactos de bala de pequeño calibre o aguantar altas dosis de energía calorífica sin sufrir menoscabo en su integridad. El principal escollo que presenta este tipo de blindaje es su inserción subcutánea, que se realiza mediante pequeños injertos, y que en elevadas dosis aumenta considerablemente el peso y volumen de su portador, de manera que aumenta su resistencia, pero disminuye su movilidad.</p><p>El Blindaje Hipodérmico da acceso al Don Súper-Resistencia, de Origen Implante. El Don está siempre activo, aunque se pueden crear modelos que se activen o desactiven a voluntad del portador (asociándolos con la Limitación Causa Fatiga). Se pueden adquirir hasta 3 niveles del Don, pero para adquirir Súper-Resistencia 2 se debe asociar a este la Limitación Lento (que si se asocia con Causa Fatiga , se activa y se desactiva con el Don). Coste (PD) : 1 Coste (Cr.) : 500 Coste (Humanidad) : 1 Don al que da acceso : Súper-Resistencia. Especial : para adquirir Súper-Resistencia 2 se debe asociar a este la Limitación Lento.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 100",
+  "origen": "implante",
+  "costePD": 1,
+  "humanidad": 1,
+  "costeCr": "500",
+  "dones": "Súper-Resistencia",
+  "nt": "7"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "joejTXd3s33jwux9",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

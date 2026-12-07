@@ -1,0 +1,42 @@
+{
+ "_id": "yazOemF7xXvnxZUf",
+ "_key": "!items!yazOemF7xXvnxZUf",
+ "name": "Linternas Químicas",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Contenedores plásticos trasparentes con dos productos químicos que al mezclarse (por lo general doblándolo y agitándolo para mezclar los químicos bien) proporciona luz durante 12 horas, tras lo que debe ser tirado. Alcance : 4 metros de radio. Energía : Combustión Interna (12 horas). Estorbo : 0,03. Coste : 5 Cr.</p><p><b>Alcance:</b> 4 m de radio</p><p><b>Energía:</b> Combustión Interna (12 horas)</p><p><b>Notas:</b> Proporciona luz durante 12 horas en un radio de 4 metros.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 256",
+  "categoria": "viaje y supervivencia",
+  "cantidad": 1,
+  "estorbo": 0.03,
+  "nt": "6",
+  "coste": "5 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "v7L6tHOtvDRstZ1N",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

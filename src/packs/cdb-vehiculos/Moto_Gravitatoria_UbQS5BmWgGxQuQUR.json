@@ -1,0 +1,71 @@
+{
+ "_id": "UbQS5BmWgGxQuQUR",
+ "_key": "!actors!UbQS5BmWgGxQuQUR",
+ "name": "Moto Gravitatoria",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-jet-fighter.svg",
+ "system": {
+  "tipo": "aeronave",
+  "subtipo": "",
+  "nt": 8,
+  "nacionalidad": "",
+  "autonomia": "480 km",
+  "carga": "20",
+  "coste": "48.250 Cr.",
+  "blindaje": 2,
+  "maniobrabilidad": 3,
+  "sensores": 1,
+  "tieneSensores": true,
+  "vel": 30,
+  "velMax": 120,
+  "mov": 0,
+  "tripulantes": "1",
+  "pasajeros": "1",
+  "escala": 2,
+  "modDano": 2,
+  "rd": 2,
+  "multAlcance": "x1",
+  "modDificultad": -1,
+  "sistemas": "Lleva un Persolink integrado.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Lleva un Persolink integrado.</p>",
+  "descripcion": "<p>Versión de las clásicas motocicletas que hace uso de tecnología gravitatoria. Todo un clásico en historias de ciencia ficción y de superhéroes.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 326–327. Puntos de integridad según la tabla: 8/6/4/2/2.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "9mQlHbf1pkFq5K1D",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Moto Gravitatoria",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-jet-fighter.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

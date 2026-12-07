@@ -1,0 +1,42 @@
+{
+ "_id": "3eFsraFkxrJZAozL",
+ "_key": "!items!3eFsraFkxrJZAozL",
+ "name": "Portal (NT 8)",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Un Portal es básicamente un programa que bloquea un camino y solo permite pasar a aquellos que indican el código correcto (o alguno de los códigos que se le han indicado como correctos).</p><p>Uso del Programa : El programa requiere realizar una Acción No Opuesta de Computadora contra dificultad 9 para ser ejecutado. Intentar romper el código para atravesar el Portal requiere la ejecución de un programa Rompecódigos si no se conoce ninguno de los códigos necesarios (para ver cómo se realiza esto consulta ese programa). Otra opción es atacarlo como si de un Muro se tratase, con exactamente el mismo funcionamiento.</p><p>Función : La Función del Portal es dejar pasar solo a aquellos que conozcan el código correcto y lo proporcionen. Si no se posee la Clave a efectos prácticos se comporta como un Muro, aunque es menos resistente que éste.</p><p><b>Procesos:</b> 4</p><p><b>Resistencia:</b> 8</p><p><b>Función:</b> El Portal solo deja pasar a quienes conocen la clave. Si no se conoce se comporta como un Muro de PD 3.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 148",
+  "categoria": "software",
+  "cantidad": 1,
+  "estorbo": 0.0,
+  "nt": "8",
+  "coste": "250 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "yQCfG9TuX81ua2wr",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

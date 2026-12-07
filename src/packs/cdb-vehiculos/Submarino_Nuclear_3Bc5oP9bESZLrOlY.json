@@ -1,0 +1,71 @@
+{
+ "_id": "3Bc5oP9bESZLrOlY",
+ "_key": "!actors!3Bc5oP9bESZLrOlY",
+ "name": "Submarino Nuclear",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-submarine.svg",
+ "system": {
+  "tipo": "submarino",
+  "subtipo": "",
+  "nt": 6,
+  "nacionalidad": "",
+  "autonomia": "1.540 km",
+  "carga": "15.000",
+  "coste": "39,141 MCr.",
+  "blindaje": 5,
+  "maniobrabilidad": 1,
+  "sensores": 2,
+  "tieneSensores": true,
+  "vel": 55,
+  "velMax": 220,
+  "mov": 0,
+  "tripulantes": "8-20",
+  "pasajeros": "1-1.000",
+  "escala": 13,
+  "modDano": 13,
+  "rd": 13,
+  "multAlcance": "x4",
+  "modDificultad": -6,
+  "sistemas": "Para ser manejado requiere un Piloto, un Navegador, un experto en Sensores y un Operador de Radio, aparte de 5 personas con las Habilidades Pilotar (Submarinos) y Oficio (Marinero). Lleva una Radio Militar, Sónar e Hidrófonos. No incluye armamento, debe adquirirse aparte.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Para ser manejado requiere un Piloto, un Navegador, un experto en Sensores y un Operador de Radio, aparte de 5 personas con las Habilidades Pilotar (Submarinos) y Oficio (Marinero). Lleva una Radio Militar, Sónar e Hidrófonos. No incluye armamento, debe adquirirse aparte.</p>",
+  "descripcion": "<p>Representa los modernos submarinos de la guerra fría, y posteriores. No lleva armamento, por lo que probablemente quieras añadirle unas cuantas cabezas nucleares.</p><ul><li>Notas</li></ul><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 316–317. Puntos de integridad según la tabla: 11/9/7/5/4.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "gu9voB79cIVh05ku",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Submarino Nuclear",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-submarine.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

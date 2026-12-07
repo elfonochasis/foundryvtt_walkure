@@ -1,0 +1,71 @@
+{
+ "_id": "XK2WZHHsUtLI9Nt0",
+ "_key": "!actors!XK2WZHHsUtLI9Nt0",
+ "name": "Lanzadera Espacial (NT 6)",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-battle-tank.svg",
+ "system": {
+  "tipo": "pesado",
+  "subtipo": "",
+  "nt": 6,
+  "nacionalidad": "",
+  "autonomia": "40.000 / 2 meses",
+  "carga": "1.000",
+  "coste": "15,53 MCr.",
+  "blindaje": 4,
+  "maniobrabilidad": 3,
+  "sensores": 2,
+  "tieneSensores": true,
+  "vel": 1000,
+  "velMax": 4000,
+  "mov": 0,
+  "tripulantes": "2",
+  "pasajeros": "30",
+  "escala": 10,
+  "modDano": 10,
+  "rd": 10,
+  "multAlcance": "x3",
+  "modDificultad": -5,
+  "sistemas": "Para ser pilotada requiere un Piloto / Navegador y un Copiloto / Operador de Comunicaciones. Es recomendable que tengan conocimientos de Ingeniería, Electrónica y Mecánica, pero no necesario. Lleva un Comunicador capaz de comunicaciones orbitales, pero no interplanetaria. Tiene los Dones Contramedidas Electrónicas 1, Geolocalizador (Extraplanetario) y Soporte Vital.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Para ser pilotada requiere un Piloto / Navegador y un Copiloto / Operador de Comunicaciones. Es recomendable que tengan conocimientos de Ingeniería, Electrónica y Mecánica, pero no necesario. Lleva un Comunicador capaz de comunicaciones orbitales, pero no interplanetaria. Tiene los Dones Contramedidas Electrónicas 1, Geolocalizador (Extraplanetario) y Soporte Vital.</p>",
+  "descripcion": "<p>Las hermanas mayores de los módulos espaciales. Usadas en vuelos orbitales principalmente, pero también por vuelos interplanetarios entre aquellos que tienen poco dinero.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 322–323. Puntos de integridad según la tabla: 10/8/6/4/3.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "gu9voB79cIVh05ku",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Lanzadera Espacial",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-battle-tank.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

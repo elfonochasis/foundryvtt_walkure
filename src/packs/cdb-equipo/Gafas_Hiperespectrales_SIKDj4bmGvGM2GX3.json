@@ -1,0 +1,42 @@
+{
+ "_id": "SIKDj4bmGvGM2GX3",
+ "_key": "!items!SIKDj4bmGvGM2GX3",
+ "name": "Gafas Hiperespectrales",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Las gafas hiperespectrales fusionan en un solo sistema un radar pasivo , un sistema de infrarrojos, un sistema de visión nocturna, y unos potentes sistemas de visión a distancia, coordinado todos por un potente ordenador, y presentan dicha información de manera conjunta de tal manera que el ojo humano pueda distinguirlo todo y ver mucho más de lo que normalmente vería. Por desgracia su elevado coste hace impracticable que sea usado por ejércitos, aunque si por grupos de operaciones especiales, mercenarios de alto nivel y servicios de seguridad (tanto públicos como privados). Alcance : 1 km. Don (Origen Tecnológico) : Infravisión, Membrana Ocular, Visión Nocturna (con la Modificación Absoluta Oscuridad) y Visión Telescópica. Energía : Tipo 3 (10 horas) o Fuente Externa. Estorbo : 0,1 cuando están en su funda. 0 si se llevan puestas. Coste : 35.000 Cr.</p><p><b>Habilidad:</b> Atención</p><p><b>Alcance:</b> 1 km</p><p><b>Don (origen tecnológico):</b> Infravisión, Membrana Ocular, Visión Nocturna (Modificación Absoluta Oscuridad) y Visión Telescópica</p><p><b>Energía:</b> Tipo 3 (10 horas) o Fuente Externa</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 176",
+  "categoria": "sensores",
+  "cantidad": 1,
+  "estorbo": 0.1,
+  "nt": "8",
+  "coste": "35.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "DsvB7euKQn3NaRKM",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

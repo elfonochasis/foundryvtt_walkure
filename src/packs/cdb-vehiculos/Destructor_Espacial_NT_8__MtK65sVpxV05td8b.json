@@ -1,0 +1,71 @@
+{
+ "_id": "MtK65sVpxV05td8b",
+ "_key": "!actors!MtK65sVpxV05td8b",
+ "name": "Destructor Espacial (NT 8)",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-spaceship.svg",
+ "system": {
+  "tipo": "astronave",
+  "subtipo": "",
+  "nt": 8,
+  "nacionalidad": "",
+  "autonomia": "60.000 / 1 año",
+  "carga": "50.000",
+  "coste": "133,36 MCr.",
+  "blindaje": 6,
+  "maniobrabilidad": 2,
+  "sensores": 3,
+  "tieneSensores": true,
+  "vel": 1500,
+  "velMax": 6000,
+  "mov": 0,
+  "tripulantes": "50",
+  "pasajeros": "1000",
+  "escala": 15,
+  "modDano": 15,
+  "rd": 19,
+  "multAlcance": "x5",
+  "modDificultad": -7,
+  "sistemas": "Lleva 10 Cañones de Plasma, 5 Cañones Gauss, 5 Cañones Láser, 100 Misiles Nucleares y 100 Misiles de Plasma incluidos en el Coste (Armas Montadas). Lleva un Comunicador Lumínico. Tiene los Dones Escudos 2 y Soporte Vital.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Lleva 10 Cañones de Plasma, 5 Cañones Gauss, 5 Cañones Láser, 100 Misiles Nucleares y 100 Misiles de Plasma incluidos en el Coste (Armas Montadas). Lleva un Comunicador Lumínico. Tiene los Dones Escudos 2 y Soporte Vital.</p>",
+  "descripcion": "<p>Del mismo tamaño que los Cruceros, los Destructores han sido diseñados y construidos para el combate, por lo que van cargado con armamento, desde armas diseñadas para atacar cazas hasta armas diseñadas contra otros destructores, y contra objetivos en planetas.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 326–327. Puntos de integridad según la tabla: 12/10/8/6/4.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "9mQlHbf1pkFq5K1D",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Destructor Espacial",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-spaceship.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

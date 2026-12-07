@@ -1,0 +1,42 @@
+{
+ "_id": "qgtmke24ws4iNBuY",
+ "_key": "!items!qgtmke24ws4iNBuY",
+ "name": "Vendas de Espray",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/medicina.svg",
+ "system": {
+  "descripcion": "<p>Se trata de un espray antiséptico que al ser pulverizado en una herida la limpia y la desinfecta. Por lo general es trasparente. Una lata de espray puede curar hasta 30 Puntos de Vida , pero requerirá tiradas de Primeros Auxilios o Ciencia (Medicina) (por sí solo no se considera equipo adecuado) para ser usada. Dicha lata se incluye en los Botiquines de Primeros Auxilios y en los Kit de Auxilio Médico, y la cantidad de PV que permite curar está ya añadida a estos. Estorbo : 0, 5. Coste : 20 Cr.</p><p><b>PV que puede curar:</b> 30</p><p><b>Notas:</b> Una lata contiene plastivendajes para curar hasta 30 Puntos de Vida, pero requerirá tiradas de Primeros Auxilios o Ciencia (Medicina). Por sí solo no se considera equipo adecuado</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 194",
+  "categoria": "medicina",
+  "cantidad": 1,
+  "estorbo": 0.5,
+  "nt": "7",
+  "coste": "20 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "sL8nZrzLu8eDay2j",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

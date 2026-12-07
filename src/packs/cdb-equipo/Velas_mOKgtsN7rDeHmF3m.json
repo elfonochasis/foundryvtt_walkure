@@ -1,0 +1,42 @@
+{
+ "_id": "mOKgtsN7rDeHmF3m",
+ "_key": "!items!mOKgtsN7rDeHmF3m",
+ "name": "Velas",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Una vela, sea de cera de abejas o de sebo. Dura 12 horas e ilumina hasta 2 metros. Alcance : 2 m. Estorbo : 0,1. Coste : 5 Cr.</p><p><b>Alcance:</b> 2 m</p><p><b>Notas:</b> Dura 12 horas e ilumina hasta 2 metros.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 253",
+  "categoria": "viaje y supervivencia",
+  "cantidad": 1,
+  "estorbo": 0.1,
+  "nt": "2",
+  "coste": "5 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "v7L6tHOtvDRstZ1N",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

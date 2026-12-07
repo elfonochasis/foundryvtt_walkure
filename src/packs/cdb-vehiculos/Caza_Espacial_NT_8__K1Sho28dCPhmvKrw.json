@@ -1,0 +1,71 @@
+{
+ "_id": "K1Sho28dCPhmvKrw",
+ "_key": "!actors!K1Sho28dCPhmvKrw",
+ "name": "Caza Espacial (NT 8)",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-interceptor-ship.svg",
+ "system": {
+  "tipo": "astronave",
+  "subtipo": "",
+  "nt": 8,
+  "nacionalidad": "",
+  "autonomia": "32.000 / 1 semana",
+  "carga": "200",
+  "coste": "2,6 MCr.",
+  "blindaje": 4,
+  "maniobrabilidad": 4,
+  "sensores": 4,
+  "tieneSensores": true,
+  "vel": 800,
+  "velMax": 3200,
+  "mov": 0,
+  "tripulantes": "2",
+  "pasajeros": "0",
+  "escala": 8,
+  "modDano": 8,
+  "rd": 10,
+  "multAlcance": "x2",
+  "modDificultad": -4,
+  "sistemas": "Para ser pilotada requiere un Piloto / Navegador y un Artillero / Operador de Comunicaciones. Lleva un Cañón de Plasma y 10 Misiles de Plasma incluidos en el Coste (Armas Montadas). Lleva un Comunicador Lumínico de igual alcance que el de NT 8. Tiene los Dones Escudos 2 y Soporte Vital.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Para ser pilotada requiere un Piloto / Navegador y un Artillero / Operador de Comunicaciones. Lleva un Cañón de Plasma y 10 Misiles de Plasma incluidos en el Coste (Armas Montadas). Lleva un Comunicador Lumínico de igual alcance que el de NT 8. Tiene los Dones Escudos 2 y Soporte Vital.</p>",
+  "descripcion": "<p>Los Cazas Espaciales son un vehículo muy típico en la ciencia-ficción. Este vehículo representa los primeros modelos de cazas diseñados para moverse por el espacio.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 326–327. Puntos de integridad según la tabla: 10/8/6/4/3.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "9mQlHbf1pkFq5K1D",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Caza Espacial",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-interceptor-ship.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

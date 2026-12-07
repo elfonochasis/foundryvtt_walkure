@@ -1,0 +1,42 @@
+{
+ "_id": "yf76MmJMjkyL6m8G",
+ "_key": "!items!yf76MmJMjkyL6m8G",
+ "name": "Bengala",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Bengala de fácil funcionamiento que ilumina 5 metros de radio durante media hora, y que sirve para ayudar a localizar gente que se ha perdido en un bosque, tanto como para señalar objetivos militares. Las Bengalas inician fuegos con gran facilidad. Alcance : 5 metros de radio. Energía : Combustión Interna (30 minutos). Estorbo : 0,06. Coste : 5 Cr.</p><p><b>Alcance:</b> 5 m de radio</p><p><b>Energía:</b> Combustión Interna (30 minutos)</p><p><b>Notas:</b> Ilumina 5 metros de radio durante media hora.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 255",
+  "categoria": "viaje y supervivencia",
+  "cantidad": 1,
+  "estorbo": 0.06,
+  "nt": "6",
+  "coste": "5 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "v7L6tHOtvDRstZ1N",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

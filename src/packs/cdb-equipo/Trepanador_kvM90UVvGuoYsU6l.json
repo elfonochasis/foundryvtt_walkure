@@ -1,0 +1,42 @@
+{
+ "_id": "kvM90UVvGuoYsU6l",
+ "_key": "!items!kvM90UVvGuoYsU6l",
+ "name": "Trepanador",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/medicina.svg",
+ "system": {
+  "descripcion": "<p>Realmente se realizan trepanaciones en NT 1 (de hecho los restos más antiguos con evidencias de trepanación son prehistóricos), pero no es hasta NT 2 que no se desarrolla el trepanador. La trepanación se desarrolla como método de curación para las heridas de armas contundentes a la cabeza. Permite realizar tiradas de Ciencia (Medicina) para curar estados de Herida Grave , Incapacitado y Moribundo de daño que se haya sufrido en la cabeza , pero se consideran tiradas Sin el equipo adecuado, pero con equipo , que se harán contra dificultad 11 . Estorbo : 0,1. Coste : 250 Cr.</p><p><b>Notas:</b> Permite realizar tiradas de Ciencia (Medicina) para realizar operaciones quirúrgicas en la cabeza, pero se consideran tiradas Sin el equipo adecuado, pero con equipo, que se harán contra dificultad 11</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 192",
+  "categoria": "medicina",
+  "cantidad": 1,
+  "estorbo": 0.1,
+  "nt": "2",
+  "coste": "250 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "sL8nZrzLu8eDay2j",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

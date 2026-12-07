@@ -1,0 +1,42 @@
+{
+ "_id": "Y3JHlx3V4OfHlj8O",
+ "_key": "!items!Y3JHlx3V4OfHlj8O",
+ "name": "Rastreador (NT 6)",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Este programa se utiliza para localizar en el mundo real a un Netrunner (por lo general a uno que se ha infiltrado, pero puede usarse sobre cualquiera).</p><p>Uso del Programa : El programa requiere realizar una Acción No Opuesta de Computadora contra dificultad Normal para ser ejecutado y programado con los parámetros adecuados, y se debe ejecutar sobre otro programa (o configurar para que siga a un programa que haga un tipo de acción concreta cuando lo vea). Una vez ha sido ejecutado rastreará al objetivo para localizar dónde se encuentra en el mundo real. Si el objetivo no utiliza el programa de Proxy será localizado en dos turnos. Si el objetivo utiliza un programa de Proxy para localizarlo se requiere superar una Acción Opuesta de Computadora o Potencia más el bono de Atención que proporcione el Rastreador contra Computadora o Potencia más el bono de Sigilo que proporcione el programa de Proxy que se está utilizando.</p><p>Función : Evitar que un programa de Rastreo sea capaz de encontrar al usuario o programa sobre el que ha sido ejecutado. Si falla la Acción Opuesta, el programa de Rastreo tiene éxito y localiza al usuario (en el mundo real) o localiza el ordenador desde el que se ha ejecutado el programa.</p><p><b>Procesos:</b> 4</p><p><b>Resistencia:</b> 1</p><p><b>Función:</b> Proporciona Atención +2 para detectar intrusos, un programa que ha sido ejecutado y rastrearlo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 144",
+  "categoria": "software",
+  "cantidad": 1,
+  "estorbo": 0.0,
+  "nt": "6",
+  "coste": "150 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "yQCfG9TuX81ua2wr",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

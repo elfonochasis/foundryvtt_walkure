@@ -1,0 +1,62 @@
+{
+ "_id": "82MuyoJRqJ6s8zZC",
+ "_key": "!items!82MuyoJRqJ6s8zZC",
+ "name": "Pistola 7.65 x 17 mm",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/arma.svg",
+ "system": {
+  "descripcion": "<p>Pistola que usa la munición de calibre 7,65 x 17 mm, también conocido como .32 ACP. o , e</p><p>- s - e a</p><p>5</p><p>x - - - d s s r</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 56",
+  "categoria": "corta",
+  "habilidad": "",
+  "dano": "3",
+  "alcance": "1/150/600",
+  "cdf": "3S,DT",
+  "cargador": "7",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 7,
+   "max": 7
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 0.7,
+  "nacionalidad": "",
+  "nt": "6",
+  "coste": "350 Cr.",
+  "notas": "",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Qr6IYZONSXTO5FYe",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

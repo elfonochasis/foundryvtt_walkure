@@ -1,0 +1,62 @@
+{
+ "_id": "A41KayZPcyzjmJ17",
+ "_key": "!items!A41KayZPcyzjmJ17",
+ "name": "Bayoneta (NT 4)",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/cuchillo.svg",
+ "system": {
+  "descripcion": "<p>Se trata de una especie de arma de filo creada para ser acoplada junto a mosquetes, rifles y similares, aumentando la dificultad de disparar, pero siendo la única arma que muchos soldados de infantería llevaban.</p><p><b>Notas:</b> Debe ir acoplada a un mosquete, fusil o rifle. -1 a Maniobras de Disparo con dicha arma. Si el daño realizado (tras restar la RD al Daño) es 2 o superior el daño aumenta en 1.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 52",
+  "categoria": "dosManos",
+  "habilidad": "",
+  "dano": "2",
+  "alcance": "",
+  "cdf": "1",
+  "cargador": "",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 0,
+   "max": 0
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 2,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 0.2,
+  "nacionalidad": "",
+  "nt": "4",
+  "coste": "25 Cr.",
+  "notas": "Debe ir acoplada a un mosquete, fusil o rifle. -1 a Maniobras de Disparo con dicha arma. Si el daño realizado (tras restar la RD al Daño) es 2 o superior el daño aumenta en 1.",
+  "danoFatiga": false,
+  "dosManos": true,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eGU0KIdKp08haTBB",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

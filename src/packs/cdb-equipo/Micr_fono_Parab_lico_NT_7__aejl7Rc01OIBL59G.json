@@ -1,0 +1,42 @@
+{
+ "_id": "aejl7Rc01OIBL59G",
+ "_key": "!items!aejl7Rc01OIBL59G",
+ "name": "Micrófono Parabólico (NT 7)",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Estos micrófonos son capaces de grabar sonido de una fuente concreta hasta 500 metros de distancia. Para operar correctamente el micrófono se usa la Habilidad Comunicaciones . Alcance : 500 m. Tiempo de Grabación (por Soporte Sólido Tipo 1) : 60 minutos que se graban en un aparato externo. Energía : Tipo 3 (1 mes). Estorbo : 0,8. Coste : 500 Cr. - l e - - n</p><p>-</p><p>- - - a o ) n - - a</p><p>- - - n</p><p><b>Alcance:</b> 500 m</p><p><b>Energía:</b> Tipo 3 (1 mes)</p><p><b>Notas:</b> Para operar correctamente el micrófono se usa la Habilidad Comunicaciones. Tiempo de Grabación (por Soporte Sólido Tipo 1): 600 minutos.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 228",
+  "categoria": "seguridad",
+  "cantidad": 1,
+  "estorbo": 0.8,
+  "nt": "7",
+  "coste": "500 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eeeAzxCRP8pjuhQG",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "_id": "QvVujYkaxukadLvl",
+ "_key": "!items!QvVujYkaxukadLvl",
+ "name": "Linternas Flotantes",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Las llamamos linternas por nombrarlas de alguna manera. Son pequeños globos de luz que flotan alrededor del usuario, dejándole las manos libres. Pueden iluminar con distintas intensidades (llegando hasta simular luz diurna en un radio de 10 metros), cambiar de color, programarse para repetir patrones, etc. pueden ser controladas con un pequeño mando o con cualquier sistema informático que lleve el portador para moverlas a voluntad. Dependiendo de la intensidad pueden iluminar 10 metros de radio con luz diurna o 100 metros con una tenue luminosidad. No pueden flotar más de 10 metros sobre el suelo. Energía : Tipo 4 (20 horas). Estorbo : 1. Coste : 2.000 Cr.</p><p><b>Energía:</b> Tipo 4 (20 horas)</p><p><b>Notas:</b> Dependiendo de la intensidad pueden iluminar 10 metros de radio con luz diurna o 100 metros con una tenue luminosidad. No pueden flotar más de 10 metros sobre el suelo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 258",
+  "categoria": "viaje y supervivencia",
+  "cantidad": 1,
+  "estorbo": 1.0,
+  "nt": "9",
+  "coste": "2.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "v7L6tHOtvDRstZ1N",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

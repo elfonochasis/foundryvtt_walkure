@@ -1,0 +1,42 @@
+{
+ "_id": "AGB1S4Y42G8clBhL",
+ "_key": "!items!AGB1S4Y42G8clBhL",
+ "name": "Microcámara Holográfica",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Versión miniaturizada de los Holograbadores de NT 7. Sirve para espionaje, aunque para obtener auténticas imágenes en 3D de lo que se quiere grabar es necesario colocar más de uno. Puede transmitir la grabación que hace hasta un Persolink que esté a menos de 500 metros. Tiempo de Grabación (por Holocristal Tipo 3) : 5 horas. Energía : Tipo 3 (10 horas). Estorbo : 0 . Coste : 400 Cr.</p><p><b>Imágenes / grabación:</b> 5 horas por holocristal</p><p><b>Energía:</b> Tipo 2 (10 horas)</p><p><b>Notas:</b> Puede transmitir la grabación que hace hasta un Persolink que esté a menos de 500 metros. Cada Holocristal Tipo 3 de 5 horas cuesta 10 Cr.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 123",
+  "categoria": "grabación",
+  "cantidad": 1,
+  "estorbo": 0.0,
+  "nt": "8",
+  "coste": "400 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "TLynhr08bUGKZtYK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "_id": "lbTQ1B45AWAXccu5",
+ "_key": "!actors!lbTQ1B45AWAXccu5",
+ "name": "Dirigible",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-zeppelin.svg",
+ "system": {
+  "tipo": "aeronave",
+  "subtipo": "",
+  "nt": 5,
+  "nacionalidad": "",
+  "autonomia": "No Aplicable",
+  "carga": "200",
+  "coste": "590.000 Cr.",
+  "blindaje": 3,
+  "maniobrabilidad": 2,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 45,
+  "velMax": 180,
+  "mov": 0,
+  "tripulantes": "2",
+  "pasajeros": "10",
+  "escala": 7,
+  "modDano": 7,
+  "rd": 7,
+  "multAlcance": "x2",
+  "modDificultad": -3,
+  "sistemas": "Con el globo hinchado el vehículo tiene Escala 10, pero dicho valor solo se usará para impactar al globo propiamente dicho, para el resto de cosas se considera Escala 6. Para ser manejado requiere 1 Piloto y un 1 Navegador.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Con el globo hinchado el vehículo tiene Escala 10, pero dicho valor solo se usará para impactar al globo propiamente dicho, para el resto de cosas se considera Escala 6. Para ser manejado requiere 1 Piloto y un 1 Navegador.</p>",
+  "descripcion": "<p>Este vehículo representa un dirigible diseñado para el viaje transatlántico, como el tristemente famoso Hindenburg, y se trata de un vehículo de lujo cuyos billetes solo los más pudientes se podían permitir. Con el globo hinchado el vehículo tiene Escala 10, pero dicho valor solo se usará para impactar al globo propiamente dicho, para el resto de cosas se considera Escala 6. Para ser tripulado requiere 1 Piloto y un 1 Navegador.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 308–309. Puntos de integridad según la tabla: 9/7/5/3/3.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "VxzZtyuky2LbX8N7",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Dirigible",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-zeppelin.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

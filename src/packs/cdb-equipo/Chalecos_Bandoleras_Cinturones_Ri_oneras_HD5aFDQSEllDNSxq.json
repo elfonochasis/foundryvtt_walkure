@@ -1,0 +1,42 @@
+{
+ "_id": "HD5aFDQSEllDNSxq",
+ "_key": "!items!HD5aFDQSEllDNSxq",
+ "name": "Chalecos, Bandoleras, Cinturones, Riñoneras, etc. (NT 2)",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Más resistentes que sus contrapartidas de NT 1, pueden llevar algo más de Estorbo. Todos los objetos que se guarden en cartucheras, bandoleras, riñoneras o chalecos se consideran a mano con respecto a utilizarlos en combate (cuesta 2 AC sacarlos en lugar de 3 AC). Coste : por cada 0,1 de Estorbo que pueda transportar cuesta 1 Cr., hasta un máximo de Estorbo 1,5.</p><p><b>Notas:</b> Por cada 0,1 de Estorbo que pueda transportar cuesta 1 Cr., hasta un máximo de Estorbo 1,5. Todos los objetos que se guarden en cartucheras, bandoleras, riñoneras o chalecos se consideran a mano con respecto a utilizarlos en combate (cuesta 2 AC sacarlos en lugar de 3 AC)</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 253",
+  "categoria": "viaje y supervivencia",
+  "cantidad": 1,
+  "estorbo": 0.0,
+  "nt": "2",
+  "coste": "Ver Notas Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "v7L6tHOtvDRstZ1N",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "_id": "4G2rDQxMRBYB2ZKV",
+ "_key": "!items!4G2rDQxMRBYB2ZKV",
+ "name": "Maza",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/cuchillo.svg",
+ "system": {
+  "descripcion": "<p>Originalmente la maza era poco más que una vara o garrote a la que se engarzaba una piedra, aunque no tardó en evolucionar y en convertirse en un arma muy efectiva. En este NT las más avanzadas que se crean son de Bronce, pero el cambio de material no mejora sus capacidades a nivel de reglas, sino que será la aparición de Mazas creadas específicamente para la guerra lo que le hará avanzar.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 50",
+  "categoria": "unaMano",
+  "habilidad": "",
+  "dano": "2",
+  "alcance": "",
+  "cdf": "1",
+  "cargador": "",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 0,
+   "max": 0
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 3,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 1.5,
+  "nacionalidad": "",
+  "nt": "1",
+  "coste": "50 Cr.",
+  "notas": "",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mWX083SbFbPFqmIb",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "_id": "40n1ptDqUTMyzD6R",
+ "_key": "!items!40n1ptDqUTMyzD6R",
+ "name": "Reproductores (NT 7)",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Estos programas permiten reproducir fotografías e imágenes, vídeo, holoimágenes, holopelículas, imágenes psiónicas o lo que sea apropiado para el NT utilizado. Uso del Programa : Ejecutar y hacer usos básicos de esta clase de programas tienen una dificultad 5, por lo que recomendamos que el DJ no haga tirar salvo que tenga especial importancia para la narración.</p><p>Función : Estos programas sirven para reproducir, puede que permitan editar algunas opciones, pero no se trata de programas de Edición. Permiten ver los archivos apropiados al NT y muy probablemente los de los Niveles Tecnológicos inferiores.</p><p><b>Procesos:</b> 0</p><p><b>Resistencia:</b> 1</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 146",
+  "categoria": "software",
+  "cantidad": 1,
+  "estorbo": 0.0,
+  "nt": "7",
+  "coste": "100 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "yQCfG9TuX81ua2wr",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

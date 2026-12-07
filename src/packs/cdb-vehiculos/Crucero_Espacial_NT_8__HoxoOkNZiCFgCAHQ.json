@@ -1,0 +1,71 @@
+{
+ "_id": "HoxoOkNZiCFgCAHQ",
+ "_key": "!actors!HoxoOkNZiCFgCAHQ",
+ "name": "Crucero Espacial (NT 8)",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-spaceship.svg",
+ "system": {
+  "tipo": "astronave",
+  "subtipo": "",
+  "nt": 8,
+  "nacionalidad": "",
+  "autonomia": "56.000 / 10 meses",
+  "carga": "30.000",
+  "coste": "90,739 MCr.",
+  "blindaje": 5,
+  "maniobrabilidad": 2,
+  "sensores": 3,
+  "tieneSensores": true,
+  "vel": 1400,
+  "velMax": 5600,
+  "mov": 0,
+  "tripulantes": "20",
+  "pasajeros": "500",
+  "escala": 14,
+  "modDano": 14,
+  "rd": 16,
+  "multAlcance": "x5",
+  "modDificultad": -7,
+  "sistemas": "Lleva 10 Cañones de Plasma, , 5 Cañones Gauss, 5 Cañones Láser, 50 Misiles Nucleares y 50 Misiles de Plasma incluidos en el Coste (Armas Montadas). Lleva un Comunicador Lumínico de igual alcance que el de NT 8. Tiene los Dones Escudos 2 y Soporte Vital.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Lleva 10 Cañones de Plasma, , 5 Cañones Gauss, 5 Cañones Láser, 50 Misiles Nucleares y 50 Misiles de Plasma incluidos en el Coste (Armas Montadas). Lleva un Comunicador Lumínico de igual alcance que el de NT 8. Tiene los Dones Escudos 2 y Soporte Vital.</p>",
+  "descripcion": "<p>Un Crucero es un vehículo espacial destinado principalmente al transporte de pasajeros (o de mercancías) a lo largo del sistema solar.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 326–327. Puntos de integridad según la tabla: 11/9/7/5/4.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "9mQlHbf1pkFq5K1D",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Crucero Espacial",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-spaceship.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "_id": "aHqphi4v8qqwbDKY",
+ "_key": "!items!aHqphi4v8qqwbDKY",
+ "name": "Kit de Barbero (NT 1)",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/medicina.svg",
+ "system": {
+  "descripcion": "<p>Contiene un cuchillo, una navaja de afeitar, una piedra de afilar y un cuenco de madera todo metido en una bolsa de piel. Permite realizar tiradas de Ciencia (Medicina) para realizar operaciones quirúrgicas (necesarias para curar los estados Herida Grave , Incapacitado y Moribundo ), pero se consideran tiradas Sin el equipo adecuado, pero con equipo , que se harán contra dificultad 11 . Estorbo : 1,5. Coste : 100 Cr.</p><p><b>Notas:</b> Permite realizar tiradas de Ciencia (Medicina) para realizar operaciones quirúrgicas, pero se consideran tiradas Sin el equipo adecuado, pero con equipo, que se harán contra dificultad 11</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 192",
+  "categoria": "medicina",
+  "cantidad": 1,
+  "estorbo": 1.5,
+  "nt": "1",
+  "coste": "100 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "sL8nZrzLu8eDay2j",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "_id": "NLXMsuFeoeukvq8Q",
+ "_key": "!items!NLXMsuFeoeukvq8Q",
+ "name": "Cerraduras Electrónicas (NT 7)",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>A partir de NT 7 las cerraduras, aunque tienen componentes mecánicos (para los que proporcionamos RD y Dureza por si se quieren romper) son, principalmente, objetos de alta tecnología, y se fuerzan con Electrónica . No es necesario insertar las electrollaves (piezas de plástico con un chip y un minúsculo transmisor de muy corto alcance) que usa, sino que o se pasan por un detector en la puerta, o directamente con solo llevarlas encima abren la puerta. Forzar las cerraduras electrónicas requiere una Acción No Opuesta de Electrónica contra dificultad de 7 para cerraduras de calidad baja , 9 para cerraduras de calidad media , y 11 a 15 para cerraduras de gran calidad . Pero para poder hacer dicha tirada el personaje debe tener la Habilidad Mecánica Entrenada . RD : 8. Dureza : 10. Energía : Tipo 2 (1 mes) o Fuente Externa. Estorbo : Las electrollaves tienen Estorbo 0,01. Coste : 200 Cr. las cerraduras de calidad baja, 400 Cr. las de calidad media y 800 a 2.000 Cr. las de gran calidad. 5 Cr. cada llave electrónica.</p><p><b>RD:</b> 8</p><p><b>Dureza:</b> 10</p><p><b>Energía:</b> Tipo 2 (1 mes) o Fuente Externa</p><p><b>Notas:</b> Forzar las cerraduras requiere una Acción No Opuesta de Electrónica contra dificultad de 7 para cerraduras de calidad baja, 9 para cerraduras de calidad media, y de 11 a 15 para cerraduras de gran calidad, y tener Mecánica Entrenada. Los Costes indican las 3 calidades.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 227",
+  "categoria": "seguridad",
+  "cantidad": 1,
+  "estorbo": 0.01,
+  "nt": "7",
+  "coste": "200 / 400 / de 800 a 2.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eeeAzxCRP8pjuhQG",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

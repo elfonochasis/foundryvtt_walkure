@@ -1,0 +1,62 @@
+{
+ "_id": "w78Gb7CvQJcbCQFE",
+ "_key": "!items!w78Gb7CvQJcbCQFE",
+ "name": "Ametralladora Pesada 6mm CaseLess",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
+ "system": {
+  "descripcion": "<p>Estas ametralladoras necesitan un trípode para ser usadas. Utiliza munición de 6 mm CaseLess que lleva en cintas de 250 proyectiles de Estorbo 2. La ametralladora tiene Estorbo 4,3.</p><p><b>Notas:</b> Utiliza munición sin casquillo. La munición va en cintas de 250 proyectiles sin casquillo. Debe usarse con un trípode.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 84",
+  "categoria": "pesada",
+  "habilidad": "",
+  "dano": "6",
+  "alcance": "10/2.000/2.500",
+  "cdf": "15A",
+  "cargador": "250",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 250,
+   "max": 250
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 6.3,
+  "nacionalidad": "",
+  "nt": "7",
+  "coste": "7.500 Cr.",
+  "notas": "Utiliza munición sin casquillo. La munición va en cintas de 250 proyectiles sin casquillo. Debe usarse con un trípode.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "zH23cQhLAs5njQjK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

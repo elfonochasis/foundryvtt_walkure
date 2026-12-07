@@ -1,0 +1,62 @@
+{
+ "_id": "xe7RgBeNelqOoBSf",
+ "_key": "!items!xe7RgBeNelqOoBSf",
+ "name": "Lanzacohetes Hale",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
+ "system": {
+  "descripcion": "<p>Creado en 1844 William Hale creó un tipo de lanzacohetes que se convirtió en un arma popular que fue copiada por muchos otros países. El lanzacohetes propiamente dicho podía ser transportado en un animal si se desmontaba, si no debía ponerse en algo con ruedas. Los cohetes, que valen 55 Cr. cada uno, tienen un Estorbo 10, por lo que necesitan una mula o un carro para ser transportados.</p><p><b>Notas:</b> Debe ir montado sobre ruedas para ser desplazado, o desmontarlo y cargarlo sobre un animal.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 82",
+  "categoria": "pesada",
+  "habilidad": "",
+  "dano": "4",
+  "alcance": "30/350/900",
+  "cdf": "1",
+  "cargador": "",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 0,
+   "max": 0
+  },
+  "energia": "",
+  "area": 2,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 0.0,
+  "nacionalidad": "",
+  "nt": "5",
+  "coste": "10.000 Cr.",
+  "notas": "Debe ir montado sobre ruedas para ser desplazado, o desmontarlo y cargarlo sobre un animal.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "zH23cQhLAs5njQjK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

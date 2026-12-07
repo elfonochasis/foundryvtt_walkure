@@ -1,0 +1,42 @@
+{
+ "_id": "WatpZK4okmIkdZM2",
+ "_key": "!items!WatpZK4okmIkdZM2",
+ "name": "Bases de Datos (NT 7)",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Las bases de datos contienen información (en el formato que sea) y los medios para acceder a ésta.</p><p>Uso del Programa : Ejecutar y hacer usos básicos de esta clase de programas tiene una dificultad 9 . De todas formas la dificultad aumenta con la complejidad de las tareas y la disponibilidad de lo que se busque, sobre todo si se quieren hacer con rapidez.</p><p>Función : Las bases de datos sirven para organizar información y facilitar su búsqueda. a o</p><p>- - o n</p><p>d</p><p>s y e</p><p>e</p><p>-</p><p>d y</p><p><b>Procesos:</b> 4</p><p><b>Resistencia:</b> 2</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 146",
+  "categoria": "software",
+  "cantidad": 1,
+  "estorbo": 0.0,
+  "nt": "7",
+  "coste": "150 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "yQCfG9TuX81ua2wr",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

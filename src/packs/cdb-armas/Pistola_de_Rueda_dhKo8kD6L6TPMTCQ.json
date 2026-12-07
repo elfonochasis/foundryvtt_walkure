@@ -1,0 +1,62 @@
+{
+ "_id": "dhKo8kD6L6TPMTCQ",
+ "_key": "!items!dhKo8kD6L6TPMTCQ",
+ "name": "Pistola de Rueda",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/fusil.svg",
+ "system": {
+  "descripcion": "<p>Las pistolas de llave de rueda son las primera que encienden ellas solas la pólvora, y emplea una rueda de acero para encenderla. Cuesta 2 AC sacar la munición (si se tiene en un lugar a mano, sino 3 AC o más) y 8 AC recargar el arma.</p><p><b>Notas:</b> 2 AC sacar munición y 8 AC recargar.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 63",
+  "categoria": "polvora",
+  "habilidad": "",
+  "dano": "2",
+  "alcance": "5/65/300",
+  "cdf": "1",
+  "cargador": "",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 0,
+   "max": 0
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 1.0,
+  "nacionalidad": "",
+  "nt": "4",
+  "coste": "180 Cr.",
+  "notas": "2 AC sacar munición y 8 AC recargar.",
+  "danoFatiga": false,
+  "dosManos": true,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "xjqqd9bZoEoSZo0D",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

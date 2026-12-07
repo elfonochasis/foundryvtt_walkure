@@ -1,0 +1,42 @@
+{
+ "_id": "W3cOdq6NbUfzlmDK",
+ "_key": "!items!W3cOdq6NbUfzlmDK",
+ "name": "Navegadores GPS (NT 6)",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Gracias a la red de satélites avanzados, es posible conocer de manera precisa la localización geográfica del usuario. El navegador permite además trazar un itinerario a seguir, o indicar puntos de interés hacia los que dirigirse. Estos dispositivos de localización pueden adoptar diferentes formas, desde muñequeras que se adaptan a los brazos, hasta pequeños dispositivos similares a teléfonos, o incluso estar insertados en gafas de realidad aumentada. Necesita una red de satélites para poder funcionar, y encontrarse en un lugar que haya sido mapeado. Si esas condiciones se cumplen, indica la posición exacta del GPS (si hay red de satélites), además si la zona en que se encuentra ha sido mapeada puede proporcionar mapas de ésta. Alcance : Planetario. Necesitan una red de satélites para funcionar. Energía : Tipo 3 (20 h) o Fuente Externa. Estorbo : 2, 1 o 0,5. Coste : 100 Cr. el de Estorbo 2, 250 Cr. el de Estorbo 1, 500 Cr. el de 0,5.</p><p><b>Alcance:</b> Planetario (satélites)</p><p><b>Energía:</b> Tipo 3 (20 h) o Fuente Externa</p><p><b>Notas:</b> Indica la posición exacta del GPS (si hay red de satélites), además si la zona en que se encuentra ha sido mapeada puede proporcionar mapas de ésta. Cada Estorbo tiene un Coste distinto.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 256",
+  "categoria": "viaje y supervivencia",
+  "cantidad": 1,
+  "estorbo": 3.0,
+  "nt": "6",
+  "coste": "100 / 250 / 500 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "v7L6tHOtvDRstZ1N",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

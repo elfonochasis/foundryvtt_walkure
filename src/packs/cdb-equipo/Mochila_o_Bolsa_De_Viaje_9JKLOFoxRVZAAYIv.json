@@ -1,0 +1,42 @@
+{
+ "_id": "9JKLOFoxRVZAAYIv",
+ "_key": "!items!9JKLOFoxRVZAAYIv",
+ "name": "Mochila o Bolsa De Viaje",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Estas mochilas tienen mejor manufactura que las de NT 2, y pueden llegar a ser más grandes, pudiendo transportar más peso que sus contrapartidas. Pese a todo las versiones de NT 2 (más baratas aunque más pequeñas) siguen en uso aún. Coste : por cada 0,1 de Estorbo que pueda transportar cuesta 2 Cr., hasta un máximo de Estorbo 25.</p><p><b>Notas:</b> Por cada 0,1 de Estorbo que pueda transportar cuesta 2 Cr., hasta un máximo de Estorbo 25. Las de NT 2 siguen en uso (son más baratas, pero pueden transportar menos).</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 254",
+  "categoria": "viaje y supervivencia",
+  "cantidad": 1,
+  "estorbo": 0.0,
+  "nt": "4",
+  "coste": "Ver Notas Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "v7L6tHOtvDRstZ1N",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

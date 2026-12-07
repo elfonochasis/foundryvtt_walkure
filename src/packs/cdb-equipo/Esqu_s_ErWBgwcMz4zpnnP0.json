@@ -1,0 +1,42 @@
+{
+ "_id": "ErWBgwcMz4zpnnP0",
+ "_key": "!items!ErWBgwcMz4zpnnP0",
+ "name": "Esquís",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Creados alrededor del año 5.000 a.C. permiten moverse por terreno helado. Cuesta arriba considera el terreno nevado como terreno difícil (cuesta el doble de MOV recorrer 1 metro), como sucede sin esquís, pero cuesta abajo permiten moverse al MOV. Además, permiten hacer tiradas de Agilidad para correr (como las que se hacen normalmente con Vigor, pero con agilidad) cuando se va cuesta abajo. Estorbo : 6 Coste : 200 Cr.</p><p><b>Notas:</b> Cuesta arriba considera el terreno nevado como terreno difícil (cuesta el doble de MOV recorrer 1 metro), como sucede sin esquís, pero cuesta abajo permiten moverse al MOV. Además, permiten hacer tiradas de Agilidad para correr (como las que se hacen normalmente con Vigor, pero con agilidad) cuando se va cuesta abajo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 252",
+  "categoria": "viaje y supervivencia",
+  "cantidad": 1,
+  "estorbo": 6.0,
+  "nt": "1",
+  "coste": "200 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "v7L6tHOtvDRstZ1N",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

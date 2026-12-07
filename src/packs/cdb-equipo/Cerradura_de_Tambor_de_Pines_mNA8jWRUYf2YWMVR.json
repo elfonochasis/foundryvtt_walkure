@@ -1,0 +1,42 @@
+{
+ "_id": "mNA8jWRUYf2YWMVR",
+ "_key": "!items!mNA8jWRUYf2YWMVR",
+ "name": "Cerradura de Tambor de Pines",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Supuestamente creada en el año 2.000 a.C. en Egipto, esta cerradura (en una versión mucho más pequeña y ligera) sigue en uso ahora mismo. Se trata de un cerrojo con aperturas horizontales al fondo en las que hay una serie de pines que son movidos únicamente por la llave adecuada abriendo así la puerta. Los griegos introducen una versión de esta cerradura que en lugar de presionar los pines al fondo los tiene de manera vertical y se presionan haciendo rotar la llave. Esta versión no tarde en expandirse. Forzar las cerraduras requiere una Acción No Opuesta de Mecánica contra dificultad de 7 para cerraduras de calidad baja , 9 para cerraduras de calidad media , y 11 para cerraduras de gran calidad . RD : 6. Dureza : 10. Estorbo : Las llaves tienen Estorbo 0,3. Coste : 50 Cr. las cerraduras de calidad baja, 100 Cr. las de calidad media y 200 Cr. las de gran calidad. 5 Cr. cada llave.</p><p><b>RD:</b> 6</p><p><b>Dureza:</b> 10</p><p><b>Notas:</b> Forzar las cerraduras requiere una Acción No Opuesta de Mecánica contra dificultad de 7 para cerraduras de calidad baja, 9 para cerraduras de calidad media, y 11 para cerraduras de gran calidad. Los Costes indican las 3 calidades. Las llaves tienen Estorbo 0,3.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 224",
+  "categoria": "seguridad",
+  "cantidad": 1,
+  "estorbo": 0.3,
+  "nt": "2",
+  "coste": "50 / 100 / 200 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eeeAzxCRP8pjuhQG",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

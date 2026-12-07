@@ -1,0 +1,62 @@
+{
+ "_id": "CqzxiMtAzBpWAVzN",
+ "_key": "!items!CqzxiMtAzBpWAVzN",
+ "name": "Rifle de Asalto 5,45 x 39 mm",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/fusil.svg",
+ "system": {
+  "descripcion": "<p>Rifle de asalto que lleva munición de 5,45 x 39 mm, munición desarrollada para sustituir a la munición 7,62 x 39 mm Puede llevar cargadores de 30 proyectiles (Estorbo 0,3), 60 proyectiles (Estorbo 0,5), 100 proyectiles (Estorbo 1). El Rifle de Asalto sin cargador tiene Estorbo 1,9.</p><p><b>Notas:</b> El Estorbo depende del Cargador que se lleve. Se le puede acoplar mira telescópica o sistema de apuntado laser (ambos hacen que si se realiza una maniobra de Apuntar se obtiene un +2 en lugar de un +1 y aumentan su Estorbo en 0,2).</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 73",
+  "categoria": "larga",
+  "habilidad": "",
+  "dano": "4",
+  "alcance": "2/800/1.500",
+  "cdf": "20A,3R",
+  "cargador": "30, 60 o 100",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 30,
+   "max": 30
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 2.2,
+  "nacionalidad": "",
+  "nt": "6",
+  "coste": "1.550 Cr.",
+  "notas": "El Estorbo depende del Cargador que se lleve. Se le puede acoplar mira telescópica o sistema de apuntado laser (ambos hacen que si se realiza una maniobra de Apuntar se obtiene un +2 en lugar de un +1 y aumentan su Estorbo en 0,2).",
+  "danoFatiga": false,
+  "dosManos": true,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Gr4b77zqG1c8GCZd",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

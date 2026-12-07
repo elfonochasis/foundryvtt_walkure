@@ -1,0 +1,62 @@
+{
+ "_id": "AfGnxhBNQ7XtlA9R",
+ "_key": "!items!AfGnxhBNQ7XtlA9R",
+ "name": "Rifle de Asalto 5,8 x 42 mm",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/fusil.svg",
+ "system": {
+  "descripcion": "<p>Rifle de asalto que usa la munición de calibre 5,8 x 42 mm, munición que fue especialmente diseñada para ser usada en armas automáticas. Puede llevar cargadores de 30 proyectiles (Estorbo 0,3), o de 75 proyectiles (Estorbo 0,8). El rifle de asalto sin cargador tiene Estorbo 2,5.</p><p><b>Notas:</b> El Estorbo depende del Cargador. Se le puede acoplar mira telescópica (si se realiza una maniobra de Apuntar se obtiene un +2 en lugar de un +1 y aumentan su Estorbo en 0,2).</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 74",
+  "categoria": "larga",
+  "habilidad": "",
+  "dano": "4",
+  "alcance": "5/600/1.200",
+  "cdf": "17A,3A",
+  "cargador": "30 o 75",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 30,
+   "max": 30
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 2.8,
+  "nacionalidad": "",
+  "nt": "6",
+  "coste": "",
+  "notas": "El Estorbo depende del Cargador. Se le puede acoplar mira telescópica (si se realiza una maniobra de Apuntar se obtiene un +2 en lugar de un +1 y aumentan su Estorbo en 0,2).",
+  "danoFatiga": false,
+  "dosManos": true,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Gr4b77zqG1c8GCZd",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

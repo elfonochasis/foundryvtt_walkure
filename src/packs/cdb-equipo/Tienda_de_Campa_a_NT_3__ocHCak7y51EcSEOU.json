@@ -1,0 +1,42 @@
+{
+ "_id": "ocHCak7y51EcSEOU",
+ "_key": "!items!ocHCak7y51EcSEOU",
+ "name": "Tienda de Campaña (NT 3)",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Estas tiendas de campañas están hechas de cuero endurecido en paneles enrollables, que permiten usar el mismo material que las Tiendas de Legionario, pero en tiendas más pequeñas. En esta tienda caben 2 personas. Para tiendas más grandes añadir 10 de Estorbo y 60 Cr. por cada persona adicional. Estorbo : 35. Coste : 200 Cr.</p><p><b>Notas:</b> En esta tienda caben 2 personas. Para tiendas más grandes añadir 10 de Estorbo y 60 Cr. por cada persona adicional.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 253",
+  "categoria": "viaje y supervivencia",
+  "cantidad": 1,
+  "estorbo": 35.0,
+  "nt": "3",
+  "coste": "200 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "v7L6tHOtvDRstZ1N",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

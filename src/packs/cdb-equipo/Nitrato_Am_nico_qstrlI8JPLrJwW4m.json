@@ -1,0 +1,42 @@
+{
+ "_id": "qstrlI8JPLrJwW4m",
+ "_key": "!items!qstrlI8JPLrJwW4m",
+ "name": "Nitrato Amónico",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/explosivo.svg",
+ "system": {
+  "descripcion": "<p>Mezcla de nitrato amónico con un fuel, por lo general diesel. Este tipo de explosivos no solo son muy comunes en la industria, sino que además son los más usados para atentados terroristas por todo el mundo, ya que pese a que son fáciles de detectar (por olor) son muy sencillos de fabricar por cualquier persona con un poco de conocimiento químico.</p><p><b>Estorbo 1 dano:</b> 0,4</p><p><b>Área:</b> Área 1 cada 4 Daño</p><p><b>Dificultad mínima:</b> 7</p><p><b>Coste cr 1 dano:</b> 25</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 93",
+  "categoria": "explosivo",
+  "cantidad": 1,
+  "estorbo": 0.4,
+  "nt": "6",
+  "coste": "25 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "STRLNLT9oR3jMHYT",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

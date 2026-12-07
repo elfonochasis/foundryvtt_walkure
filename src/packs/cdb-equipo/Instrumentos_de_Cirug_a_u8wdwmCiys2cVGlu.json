@@ -1,0 +1,42 @@
+{
+ "_id": "u8wdwmCiys2cVGlu",
+ "_key": "!items!u8wdwmCiys2cVGlu",
+ "name": "Instrumentos de Cirugía",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/medicina.svg",
+ "system": {
+  "descripcion": "<p>Se trata de un zurrón o mochila que contiene vendas de diversos tipos y tamaños, varios cuchillos, un escalpelo, un trepanador, varios fórceps, pequeñas tablillas de madera y cuerda para entablillar, agujas para carne, y otros instrumentos similares. Permite realizar tiradas de Ciencia (Medicina) para realizar operaciones quirúrgicas (necesarias para curar los estados Herida Grave , Incapacitado y Moribundo ), pero se consideran tiradas Sin el equipo adecuado, pero con equipo , que se harán contra dificultad 10 . Estorbo : 3. Coste : 1.000 Cr.</p><p><b>Notas:</b> Permite realizar tiradas de Ciencia (Medicina) para realizar operaciones quirúrgicas, pero se consideran tiradas Sin el equipo adecuado, pero con equipo, que se harán contra dificultad 10</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 192",
+  "categoria": "medicina",
+  "cantidad": 1,
+  "estorbo": 3.0,
+  "nt": "2",
+  "coste": "1.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "sL8nZrzLu8eDay2j",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "_id": "sYORE8yI3Erqphtd",
+ "_key": "!items!sYORE8yI3Erqphtd",
+ "name": "Chaleco Salvavidas",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Se trata del clásico chaleco salvavidas que se llevaba durante la segunda guerra mundial. Para los Chalecos Salvavidas actuales usa este mismo objeto, pero dale un Estorbo de 1,5 hinchado y 0,7 sin hinchar. Proporciona +2 al usar la Habilidad Nadar para mantenerse a flote, pero proporciona -1 al MOV que se tenga nadando. Estorbo : 2,5 hinchado, 0,7 sin hinchar. Coste : 45 Cr.</p><p><b>Notas:</b> Proporciona +2 a Nadar para mantenerse a flote, pero proporciona -1 al MOV que se tenga nadando. Estorbo 2,5 hinchado, 0,7 sin hinchar.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 255",
+  "categoria": "viaje y supervivencia",
+  "cantidad": 1,
+  "estorbo": 0.7,
+  "nt": "6",
+  "coste": "45 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "v7L6tHOtvDRstZ1N",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

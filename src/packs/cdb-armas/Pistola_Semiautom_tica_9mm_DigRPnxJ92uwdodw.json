@@ -1,0 +1,62 @@
+{
+ "_id": "DigRPnxJ92uwdodw",
+ "_key": "!items!DigRPnxJ92uwdodw",
+ "name": "Pistola Semiautomática 9mm",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/fusil.svg",
+ "system": {
+  "descripcion": "<p>La primera pistola semiautomática aparece en 1893, y es una de las últimas armas que se desarrollan en este NT, y aunque en la mayoría de partidas que se hagan en este NT no estará disponible , hemos querido incluirla en caso de que sea necesaria. Los cargadores de 9 proyectiles tienen Estorbo 0,2. La Pistola sin cargador tiene Estorbo 0,8.</p><p><b>Notas:</b> Se recarga como Arma Corta</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 63",
+  "categoria": "polvora",
+  "habilidad": "",
+  "dano": "2",
+  "alcance": "3/140/400",
+  "cdf": "3S,DT",
+  "cargador": "9",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 9,
+   "max": 9
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 1.0,
+  "nacionalidad": "",
+  "nt": "5",
+  "coste": "250 Cr.",
+  "notas": "Se recarga como Arma Corta",
+  "danoFatiga": false,
+  "dosManos": true,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "xjqqd9bZoEoSZo0D",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

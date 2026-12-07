@@ -1,0 +1,42 @@
+{
+ "_id": "zUl9bGZxhBXIDayT",
+ "_key": "!items!zUl9bGZxhBXIDayT",
+ "name": "Garfio de Escalada (NT 6)",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Se trata de un garfio diseñado para atarle una cuerda para lanzarlo y que se enganche a algo. Como máximo puede cargar 1 tonelada y se utiliza con la Habilidad Armas Arrojadizas contra dificultad determinada por el Alcance . Alcance : Vigor / Vigor x3 / Vigor x6. Estorbo : 1. Coste : 10 Cr.</p><p><b>Alcance:</b> Vigor / Vigor x3 / Vigor x6</p><p><b>Notas:</b> Como máximo puede cargar tonelada y se utiliza con la Habilidad Armas Arrojadizas contra dificultad determinada por el Alcance.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 256",
+  "categoria": "viaje y supervivencia",
+  "cantidad": 1,
+  "estorbo": 1.0,
+  "nt": "6",
+  "coste": "10 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "v7L6tHOtvDRstZ1N",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

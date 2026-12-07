@@ -1,0 +1,42 @@
+{
+ "_id": "JGLIHBsh2G9Y0zHF",
+ "_key": "!items!JGLIHBsh2G9Y0zHF",
+ "name": "Detector de Metales (NT 6)",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Un detector activo de metales es un palo de un metro aproximadamente con un disco en la punta y que en el lado en el que se coge tiene una entrada de jack para unos cascos que emiten sonidos al detectar un metal bajo tierra. Se usa con Sensores . Alcance : Detecta metales que estén hasta 7 metros bajo tierra. Energía : Tipo 3 (10 horas) o Fuente Externa. Estorbo : 2,5 . Coste : 100 Cr.</p><p><b>Habilidad:</b> Sensores</p><p><b>Alcance:</b> 7 m</p><p><b>Energía:</b> Tipo 3 (10 horas) o Fuente Externa</p><p><b>Notas:</b> Detecta metales bajo tierra</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 174",
+  "categoria": "sensores",
+  "cantidad": 1,
+  "estorbo": 2.5,
+  "nt": "6",
+  "coste": "100 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "DsvB7euKQn3NaRKM",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

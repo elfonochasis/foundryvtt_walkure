@@ -1,0 +1,42 @@
+{
+ "_id": "cdxMSHGRY4SpLdsW",
+ "_key": "!items!cdxMSHGRY4SpLdsW",
+ "name": "Tienda de Campaña (NT 1)",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Se trata de una tienda de campaña que puede estar formada por telas o por pieles, en todos los casos usando maderas o cañas para mantener en pie la estructura, y siempre con el objetivo de alejar los elementos y dar una cierta privacidad. En esta tienda se supone que caben 2 personas. Para tiendas más grandes añadir 15 de Estorbo y 100 Cr. por cada persona adicional. Estorbo : 50. Coste : 350 Cr.</p><p><b>Notas:</b> En esta tienda se supone que caben 2 personas. Para tiendas más grandes añadir 15 de Estorbo y 100 Cr. por cada persona adicional.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 252",
+  "categoria": "viaje y supervivencia",
+  "cantidad": 1,
+  "estorbo": 50.0,
+  "nt": "1",
+  "coste": "350 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "v7L6tHOtvDRstZ1N",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

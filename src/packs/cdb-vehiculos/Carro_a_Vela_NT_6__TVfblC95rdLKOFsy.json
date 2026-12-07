@@ -1,0 +1,71 @@
+{
+ "_id": "TVfblC95rdLKOFsy",
+ "_key": "!actors!TVfblC95rdLKOFsy",
+ "name": "Carro a Vela (NT 6)",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-sail.svg",
+ "system": {
+  "tipo": "ligero",
+  "subtipo": "",
+  "nt": 6,
+  "nacionalidad": "",
+  "autonomia": "No Aplicable",
+  "carga": "50",
+  "coste": "1.000 Cr.",
+  "blindaje": 0,
+  "maniobrabilidad": 2,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 30,
+  "velMax": 120,
+  "mov": 0,
+  "tripulantes": "1",
+  "pasajeros": "1",
+  "escala": 4,
+  "modDano": 4,
+  "rd": 4,
+  "multAlcance": "x1",
+  "modDificultad": -2,
+  "sistemas": "La VEL Máxima son aquellas que se pueden alcanzar sin que suponga dificultades muy elevadas para conducirlo. El vehículo puede ser mucho más rápido, pero en dichos casos se convierte en un vehículo muy difícil de conducir. Existen modelos con más Maniobrabilidad, pero son modelos de competición, y son mucho más caros.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>La VEL Máxima son aquellas que se pueden alcanzar sin que suponga dificultades muy elevadas para conducirlo. El vehículo puede ser mucho más rápido, pero en dichos casos se convierte en un vehículo muy difícil de conducir. Existen modelos con más Maniobrabilidad, pero son modelos de competición, y son mucho más caros.</p>",
+  "descripcion": "<p>Versión evolucionada de los carros a vela, más rápidos aunque algo menos resistente. La VEL Máxima es aquella que se puede alcanzar sin que suponga dificultades muy elevadas para conducirlo. El vehículo puede ser mucho más rápido, pero en dichos casos se convierte en un vehículo muy difícil de conducir.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 314–315. Puntos de integridad según la tabla: 6/4/2/0/1.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "gu9voB79cIVh05ku",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Carro a Vela",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-sail.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

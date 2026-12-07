@@ -1,0 +1,42 @@
+{
+ "_id": "JNucfRp4obNjsSRb",
+ "_key": "!items!JNucfRp4obNjsSRb",
+ "name": "Contenedores de Piel para Líquidos",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Se trata de una bota de piel o similar que contiene líquidos. Si se quiere transportar agua durante unos cuantos días sin que se ponga mala será necesario añadirle una décima parte de alcohol. El alcohol se conserva muy bien, aunque si pasa demasiado tiempo se acaba agriando. Estorbo : 1,2 por litro (0.2 vacía), máximo 6 para 5 litros (1 vacía). Coste : 35 Cr. por litro.</p><p><b>Notas:</b> Estorbo: 1,2 por litro (0.2 vacía), máximo 6 para 5 litros (1 vacía).</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 252",
+  "categoria": "viaje y supervivencia",
+  "cantidad": 1,
+  "estorbo": 0.0,
+  "nt": "1",
+  "coste": "35 / litro Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "v7L6tHOtvDRstZ1N",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

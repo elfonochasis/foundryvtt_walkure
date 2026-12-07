@@ -1,0 +1,42 @@
+{
+ "_id": "7yIpUoMbmtcFqiQn",
+ "_key": "!items!7yIpUoMbmtcFqiQn",
+ "name": "Cámara de Vídeo Analógica",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Las cámaras de vídeo analógicas graban en una banda magnética que se encuentra en soportes magnéticos extraíbles. Cantidad de imágenes (Soporte Magnético Tipo 1) : 60 minutos Energía : Tipo 3 (5 horas) o Fuente Externa. Estorbo : 2. Coste : 300 Cr. y 6 Cr. por soporte magnético.</p><p><b>Imágenes / grabación:</b> 60 min por cinta</p><p><b>Energía:</b> Tipo 3 (5 horas) o Fuente Externa</p><p><b>Notas:</b> Cinta magnética de 60 min es un Soporte Magnético Tipo 1 que cuesta 6 Cr.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 122",
+  "categoria": "grabación",
+  "cantidad": 1,
+  "estorbo": 2.0,
+  "nt": "6",
+  "coste": "300 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "TLynhr08bUGKZtYK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "_id": "DQMviJtNnRiRLTtK",
+ "_key": "!items!DQMviJtNnRiRLTtK",
+ "name": "Telégrafo",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/radio.svg",
+ "system": {
+  "descripcion": "<p>Los primeros telégrafos, como el creado por Francisco Salva Campillo, usaban baterías de muy mala calidad, pero abrieron el camino para que a partir de 1840 aparezcan las primeras redes de telegrafía. En julio de 1866 se unió vía cable de telégrafo a Europa con los EEUU. Los mensajes telegráficos van en código, por lo que es necesario acordar de antemano el código a usar, y la tirada de Comunicación sirve para comprobar lo bien que se codifica y descodifica el mensaje. Normalmente el código usado es el código Morse. Alcance : El Alcance del telégrafo depende directamente de la energía que se use para comunicar el mensaje a través del cable telegráfico. Una Batería Tipo 4 puede enviar un mensaje hasta 100 km de cable. Una Batería Tipo 5 o una Fuente Externa tienen alcance continental. Energía : Tipo 4 o Fuente Externa. Estorbo : 5 los que llevan una Batería Tipo 4. 75 para un telégrafo continental que requiere de una batería Tipo 5 o de una Fuente Externa para funcionar. Coste : 250 Cr. para un telégrafo con Batería Tipo 4, o 3.000 Cr. para un telégrafo continental (más el coste del cable, o el alquiler del acceso al mismo a la compañía propietaria).</p><p><b>Alcance:</b> 100 km / Continental</p><p><b>Energía:</b> Tipo 4 / Fuente Externa</p><p><b>Notas:</b> El primer valor de Alcance, Estorbo y Coste es usando una batería Tipo 4, y el segundo valor es el de una Fuente Externa.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 116",
+  "categoria": "comunicaciones",
+  "cantidad": 1,
+  "estorbo": 5.0,
+  "nt": "5",
+  "coste": "250 / 3.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "lKchL2vMpNV6s7R4",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "_id": "bGoNekz1ujFZWFQ7",
+ "_key": "!items!bGoNekz1ujFZWFQ7",
+ "name": "Programas de Edición (NT 10)",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Estos programas son los utilizados para la edición de sonido, vídeo, creación de efectos especiales, holografía, publicidad psiónica, y todo lo que incluya la manipulación de imágenes en movimiento (o sensación de éste) y de sonido.</p><p>Uso del Programa : Ejecutar y hacer usos básicos de esta clase de programas tiene una dificultad 9 . De todas formas la dificultad aumenta con la complejidad de las tareas, sobre todo si se quieren hacer con rapidez.</p><p>Función : Se trata de programas creados con la idea de manipular imágenes y sonidos con el objetivo de crear nuevas imágenes y sonidos, de montar películas, de crear efectos especiales, etc. La cantidad de programas de este estilo y de variedad en los mismos puede llegar a ser enorme. Como con los programas de diseño, cada programa se especializa en un tipo de tarea, pero suele tener herramientas de tareas relacionadas para facilitar el trabajo.</p><p><b>Procesos:</b> 10</p><p><b>Resistencia:</b> 5</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 152",
+  "categoria": "software",
+  "cantidad": 1,
+  "estorbo": 0.0,
+  "nt": "10",
+  "coste": "300 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "yQCfG9TuX81ua2wr",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

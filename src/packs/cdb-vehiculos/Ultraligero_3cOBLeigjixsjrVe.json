@@ -1,0 +1,71 @@
+{
+ "_id": "3cOBLeigjixsjrVe",
+ "_key": "!actors!3cOBLeigjixsjrVe",
+ "name": "Ultraligero",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-hang-glider.svg",
+ "system": {
+  "tipo": "aeronave",
+  "subtipo": "",
+  "nt": 6,
+  "nacionalidad": "",
+  "autonomia": "200 km",
+  "carga": "10",
+  "coste": "23.000 Cr.",
+  "blindaje": 1,
+  "maniobrabilidad": 3,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 25,
+  "velMax": 100,
+  "mov": 0,
+  "tripulantes": "1",
+  "pasajeros": "1",
+  "escala": 3,
+  "modDano": 3,
+  "rd": 3,
+  "multAlcance": "x1",
+  "modDificultad": -1,
+  "sistemas": "Para ser manejado requiere 1 Piloto / Navegador.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Para ser manejado requiere 1 Piloto / Navegador.</p>",
+  "descripcion": "<p>Este vehículo representa una avioneta con motor y asiento para dos personas, pero poco más. Son el método más barato de viajar por el aire, pero sin duda el menos seguro. Su uso está regulado, y para pilotar uno suele ser necesario pertenecer a alguna asociación de pilotos o similar y tener licencia.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 312–313. Puntos de integridad según la tabla: 7/5/3/1/2.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "gu9voB79cIVh05ku",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Ultraligero",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-hang-glider.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

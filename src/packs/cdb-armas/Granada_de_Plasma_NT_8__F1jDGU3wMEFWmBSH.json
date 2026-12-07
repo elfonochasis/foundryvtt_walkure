@@ -1,0 +1,62 @@
+{
+ "_id": "F1jDGU3wMEFWmBSH",
+ "_key": "!items!F1jDGU3wMEFWmBSH",
+ "name": "Granada de Plasma (NT 8)",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/granada.svg",
+ "system": {
+  "descripcion": "<p>Este tipo de granada es muy avanzada, y consta de una pequeña celda de combustible que al detonarse provoca una descarga toroide de energía calorífica altamente destructiva. El Daño que cause se considerará de Fuego, y además durante los siguientes 3 turnos todo aquello que haya sufrido Daño que sea susceptible de inflamar sufrirá la mitad del Daño original.</p><p><b>Alcance heroico:</b> 1/x4/x6</p><p><b>Notas:</b> El Daño que cause se considerará de Fuego, y además durante los siguientes 3 turnos todo aquello que haya sufrido Daño que sea susceptible de inflamar sufrirá la mitad del Daño original.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 45",
+  "categoria": "arrojadiza",
+  "habilidad": "",
+  "dano": "6",
+  "alcance": "x2/x2/x3",
+  "cdf": "1",
+  "cargador": "",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 0,
+   "max": 0
+  },
+  "energia": "",
+  "area": 3,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 0.6,
+  "nacionalidad": "",
+  "nt": "8",
+  "coste": "100 Cr.",
+  "notas": "El Daño que cause se considerará de Fuego, y además durante los siguientes 3 turnos todo aquello que haya sufrido Daño que sea susceptible de inflamar sufrirá la mitad del Daño original.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "gBtJ5Q3NsJPsuMX3",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

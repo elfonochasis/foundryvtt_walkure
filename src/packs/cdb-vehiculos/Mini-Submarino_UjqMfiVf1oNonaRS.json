@@ -1,0 +1,71 @@
+{
+ "_id": "UjqMfiVf1oNonaRS",
+ "_key": "!actors!UjqMfiVf1oNonaRS",
+ "name": "Mini-Submarino",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-submarine.svg",
+ "system": {
+  "tipo": "submarino",
+  "subtipo": "",
+  "nt": 6,
+  "nacionalidad": "",
+  "autonomia": "240 km",
+  "carga": "50",
+  "coste": "112.500 Cr.",
+  "blindaje": 3,
+  "maniobrabilidad": 3,
+  "sensores": 1,
+  "tieneSensores": true,
+  "vel": 15,
+  "velMax": 60,
+  "mov": 0,
+  "tripulantes": "1",
+  "pasajeros": "2",
+  "escala": 5,
+  "modDano": 5,
+  "rd": 5,
+  "multAlcance": "x1",
+  "modDificultad": -2,
+  "sistemas": "",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "",
+  "descripcion": "<p>Este vehículo representa un pequeño submarino de exploración científica. Autonomía Puntos de</p><ul><li>Integridad Carga (Estorbo) Coste (Cr.)</li></ul><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 316–317. Puntos de integridad según la tabla: 9/7/5/3/3.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "gu9voB79cIVh05ku",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Mini-Submarino",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-submarine.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

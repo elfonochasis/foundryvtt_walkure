@@ -1,0 +1,71 @@
+{
+ "_id": "z58x9g0Cf8C2yefo",
+ "_key": "!actors!z58x9g0Cf8C2yefo",
+ "name": "Híper-Tanque",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-battle-tank.svg",
+ "system": {
+  "tipo": "pesado",
+  "subtipo": "",
+  "nt": 10,
+  "nacionalidad": "",
+  "autonomia": "880 km",
+  "carga": "1.000",
+  "coste": "1,22 MCr.",
+  "blindaje": 4,
+  "maniobrabilidad": 1,
+  "sensores": 3,
+  "tieneSensores": true,
+  "vel": 55,
+  "velMax": 220,
+  "mov": 0,
+  "tripulantes": "3",
+  "pasajeros": "3",
+  "escala": 10,
+  "modDano": 10,
+  "rd": 14,
+  "multAlcance": "x3",
+  "modDificultad": -5,
+  "sistemas": "Requiere un Conductor / Operador de Radio, un Artillero y un Comandante / Navegador. Lleva un Cañón Desintegrador incluido en el Coste (Arma Montada). Lleva un Enlace de Comunicaciones Integrado. Tiene los Dones Soporte Vital y Escudos 3.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Requiere un Conductor / Operador de Radio, un Artillero y un Comandante / Navegador. Lleva un Cañón Desintegrador incluido en el Coste (Arma Montada). Lleva un Enlace de Comunicaciones Integrado. Tiene los Dones Soporte Vital y Escudos 3.</p>",
+  "descripcion": "<p>Los Híper-Tanques representan el mejor armamento de NT 10. Son el vehículo de tierra más poderoso, y quitando los vehículos espaciales, pueden resistir casi cualquier otro vehículo que le ataque.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 332–333. Puntos de integridad según la tabla: 10/8/6/4/3.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "qbtYgae5MyqVU8C3",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Híper-Tanque",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-battle-tank.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

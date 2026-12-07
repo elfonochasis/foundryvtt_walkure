@@ -1,0 +1,42 @@
+{
+ "_id": "m7dPH8bjJpeIIpOF",
+ "_key": "!items!m7dPH8bjJpeIIpOF",
+ "name": "TNT",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/explosivo.svg",
+ "system": {
+  "descripcion": "<p>El trinitrotolueno fue inventado en 1876 y se usó hasta pasada la segunda guerra mundial, usándose en la mayoría de armamento militar pesado de la época.</p><p><b>Estorbo 1 dano:</b> 1</p><p><b>Área:</b> Área 1 cada 4 Daño</p><p><b>Dificultad mínima:</b> 9</p><p><b>Coste cr 1 dano:</b> 10</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 93",
+  "categoria": "explosivo",
+  "cantidad": 1,
+  "estorbo": 1.0,
+  "nt": "5",
+  "coste": "10 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "STRLNLT9oR3jMHYT",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

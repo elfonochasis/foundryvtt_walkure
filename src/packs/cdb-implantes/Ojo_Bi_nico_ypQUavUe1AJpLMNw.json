@@ -1,0 +1,32 @@
+{
+ "_id": "ypQUavUe1AJpLMNw",
+ "_key": "!items!ypQUavUe1AJpLMNw",
+ "name": "Ojo Biónico",
+ "type": "implante",
+ "img": "systems/cdb-engine/assets/icons/implante.svg",
+ "system": {
+  "descripcion": "<p>La sustitución y mejora de órganos sensiti-</p><p>vos ha alcanzado un alto grado de perfeccio-</p><p>namiento en el campo de la oftalmología gra-</p><p>cias a los implantes de ojos biónicos. Además</p><p>de ser capaces de devolver la vista perdida a</p><p>un paciente, pueden mejorar la visión natural</p><p>con pequeños sensores implantados en la cór-</p><p>nea, de forma que sean capaces de identificar</p><p>fuentes caloríficas, mejorar la visión periféri-</p><p>ca o detectar hasta el más sutil movimiento</p><p>que se produzca a su alrededor.</p><p>Cada Ojo Biónico puede tener hasta 3 Do-</p><p>nes (o Talentos) de Origen Implante asocia-</p><p>dos de la lista que podrás encontrar más aba-</p><p>jo. Si en el Don no indica nada cuesta 3 AC</p><p>activar o desactivar los Dones asociados al</p><p>Ojo Biónico.</p><p>Coste (PD) : 2</p><p>Coste (Cr.) : 1.000 si es claramente visible</p><p>como implante, 5.000 si es indistinguible a</p><p>simple vista.</p><p>Coste (Humanidad) : 2</p><p>Talento al que da acceso : Sentidos Agu-</p><p>dos (Vista).</p><p>Dones a los que da acceso : Infravisión,</p><p>Membrana Ocular, Ojos Independientes,</p><p>Orientación Tecnológica, Visión Microscó-</p><p>pica, Visión Nocturna, Visión Periférica y</p><p>Visión Telescópica. - r D - e e</p><p>- - - a l - r - o</p><p>- - C l</p><p>e a</p><p>-</p><p>-</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 105",
+  "origen": "implante",
+  "costePD": 2,
+  "humanidad": 2,
+  "costeCr": "1.000 si es claramente visible como implante, 5.000 si es indistinguible a simple vista.",
+  "dones": "Infravisión, Membrana Ocular, Ojos Independientes, Orientación Tecnológica, Visión Microscópica, Visión Nocturna, Visión Periférica y Visión Telescópica. - r D - e e - - - a l - r - o - - C l e a - -",
+  "nt": "7"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "joejTXd3s33jwux9",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

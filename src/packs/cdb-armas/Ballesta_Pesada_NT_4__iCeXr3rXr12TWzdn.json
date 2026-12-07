@@ -1,0 +1,62 @@
+{
+ "_id": "iCeXr3rXr12TWzdn",
+ "_key": "!items!iCeXr3rXr12TWzdn",
+ "name": "Ballesta Pesada (NT 4)",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/arco.svg",
+ "system": {
+  "descripcion": "<p>Versión más potente de la ballesta. Hace más daño y llega más lejos, pero pesa más. Para utilizar esta ballesta se necesita Vigor Estorbo Coste</p><ul><li>(Cr.) Nt</li></ul><p>4 9.000 Ametralladora Giroestabilizada. Uti</p><ul><li>250 proyectiles en lugar d</li></ul><p>3,7 7.500 Ametralladora Giroestabilizada. Uti</p><ul><li>250 balas en lugar de l</li></ul><p>4,5 10.000 Ametralladora Giroestabilizada. Ut</p><ul><li>de 250 balas en lugar de los cargado car</li></ul><p>6,3 7.500 Utiliza munición sin casquillo. La m</p><p>6 6.500 Utiliza munición sin casquillo. La m</p><p>7 9.000 Utiliza munición sin casquillo. La m</p><p>1,8 9.500 Utiliza microcohetes Lancerjets com</p><ul><li>realizado una Maniobra de Apuntar,</li></ul><p>1,9 2.500 Utiliza g</p><p>2,8 3.500 Utili</p><p>0,6 500 El Daño, Estorbo y el Áre</p><p>0,7 800 El Daño, Estorbo y el Áre</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 86",
+  "categoria": "ballesta",
+  "habilidad": "",
+  "dano": "3",
+  "alcance": "3/150/300",
+  "cdf": "1",
+  "cargador": "1",
+  "fiabilidad": 0,
+  "acRecarga": "5",
+  "municion": {
+   "value": 1,
+   "max": 1
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 2,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 2.0,
+  "nacionalidad": "",
+  "nt": "4",
+  "coste": "700 Cr.",
+  "notas": "",
+  "danoFatiga": false,
+  "dosManos": true,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Sfvi74RTJpmDF1Sn",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

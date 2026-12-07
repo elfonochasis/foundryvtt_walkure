@@ -1,0 +1,42 @@
+{
+ "_id": "l8lOl4i0kg6wNqnf",
+ "_key": "!items!l8lOl4i0kg6wNqnf",
+ "name": "Micrófono Parabólico Láser",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Este micrófono envía un haz láser (invisible al ojo humano) a la boca de una persona y las distorsiones en dicho haz láser le permiten al usuario saber que está diciendo la persona a quien se apunta. Se puede utilizar con las Habilidades de Comunicaciones o Sensores . Alcance : 2 km. Tiempo de Grabación (por Holocristal Tipo 3) : miles de horas de audio (al no usarse para holografía en el holocristal cabe mucha más información). Energía : Tipo 3 (20 horas) o Fuente Externa. Estorbo : 1,1. Coste : 15.000 Cr.</p><p><b>Alcance:</b> 2 km</p><p><b>Energía:</b> Tipo 3 (20 horas) o Fuente Externa</p><p><b>Notas:</b> Para operar correctamente el micrófono se usa la Habilidad Comunicaciones o Sensores. Tiempo de Grabación ( Holocristal Tipo 3): miles de horas.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 229",
+  "categoria": "seguridad",
+  "cantidad": 1,
+  "estorbo": 1.1,
+  "nt": "8",
+  "coste": "15.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eeeAzxCRP8pjuhQG",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

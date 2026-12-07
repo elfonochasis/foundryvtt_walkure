@@ -1,0 +1,71 @@
+{
+ "_id": "m2b4rTtPrmT3Rk2C",
+ "_key": "!actors!m2b4rTtPrmT3Rk2C",
+ "name": "Mech Pesado",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-battle-mech.svg",
+ "system": {
+  "tipo": "andador",
+  "subtipo": "",
+  "nt": 8,
+  "nacionalidad": "",
+  "autonomia": "240 km",
+  "carga": "100",
+  "coste": "917.700 Cr.",
+  "blindaje": 4,
+  "maniobrabilidad": 3,
+  "sensores": 2,
+  "tieneSensores": true,
+  "vel": 0,
+  "velMax": 0,
+  "mov": 6,
+  "tripulantes": "1",
+  "pasajeros": "1",
+  "escala": 4,
+  "modDano": 4,
+  "rd": 4,
+  "multAlcance": "x1",
+  "modDificultad": -2,
+  "sistemas": "Lleva una Ametralladora Gauss incluida en el Coste (Arma Pesada). Lleva un Cañón Láser y 10 Misiles de Plasma incluidos en el Coste (Arma Montada). Lleva un Persolink integrado. Tiene el Don Escudos.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Lleva una Ametralladora Gauss incluida en el Coste (Arma Pesada). Lleva un Cañón Láser y 10 Misiles de Plasma incluidos en el Coste (Arma Montada). Lleva un Persolink integrado. Tiene el Don Escudos.</p>",
+  "descripcion": "<p>Del mismo tamaño que un mech explorador, pero mucho más resistente y armado (aunque más lento), este tipo de mech es uno de los más poderosos en su NT.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 326–327. Puntos de integridad según la tabla: 10/8/6/4/3.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "9mQlHbf1pkFq5K1D",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Mech Pesado",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-battle-mech.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

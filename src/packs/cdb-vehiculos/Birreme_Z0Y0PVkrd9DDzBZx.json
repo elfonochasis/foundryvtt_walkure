@@ -1,0 +1,71 @@
+{
+ "_id": "Z0Y0PVkrd9DDzBZx",
+ "_key": "!actors!Z0Y0PVkrd9DDzBZx",
+ "name": "Birreme",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-shooner-sailboat.svg",
+ "system": {
+  "tipo": "barco",
+  "subtipo": "",
+  "nt": 1,
+  "nacionalidad": "",
+  "autonomia": "",
+  "carga": "200",
+  "coste": "70.000 Cr.",
+  "blindaje": 2,
+  "maniobrabilidad": 2,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 20,
+  "velMax": 40,
+  "mov": 0,
+  "tripulantes": "5",
+  "pasajeros": "32",
+  "escala": 6,
+  "modDano": 6,
+  "rd": 6,
+  "multAlcance": "x1",
+  "modDificultad": -3,
+  "sistemas": "Para ser manejado requiere 1 Piloto, un Navegador y tres tripulantes con Oficio (Marinero). Los Pasajeros son realmente Remeros, 16 a cada lado, en dos filas de 8 remeros.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Para ser manejado requiere 1 Piloto, un Navegador y tres tripulantes con Oficio (Marinero). Los Pasajeros son realmente Remeros, 16 a cada lado, en dos filas de 8 remeros.</p>",
+  "descripcion": "<p>Los Birremes son una evolución a las galeras que se piensa que fue creada por los fenicios o por uno de los llamados Pueblos del Mar. La evolución que presentan sobre las galeras es una segunda fila de remos sobre la primera, lo que proporciona mayor tamaño al barco. Cuando se usaba para transporte los remeros eran esclavos, pero si se usa para labores militares los remeros son los propios soldados.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 304–305. Puntos de integridad según la tabla: 8/6/4/2/2.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "MRntcgOabzGSSSjj",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Birreme",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-shooner-sailboat.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

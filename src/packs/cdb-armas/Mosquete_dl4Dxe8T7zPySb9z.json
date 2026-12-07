@@ -1,0 +1,62 @@
+{
+ "_id": "dl4Dxe8T7zPySb9z",
+ "_key": "!items!dl4Dxe8T7zPySb9z",
+ "name": "Mosquete",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/fusil.svg",
+ "system": {
+  "descripcion": "<p>Arma de fuego de infantería que se carga por la parte frontal del cañón. Era tan grande y pesado que para apuntarlo de manera correcta se necesitaba una horquilla. Cuesta 2 AC sacar la munición (si se tiene en un lugar a mano, sino 3 AC o más) y 10 AC recargar el arma.</p><p><b>Notas:</b> 2 AC sacar munición y 10 AC recargar.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 63",
+  "categoria": "polvora",
+  "habilidad": "",
+  "dano": "3",
+  "alcance": "5/150/350",
+  "cdf": "1",
+  "cargador": "1",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 1,
+   "max": 1
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 2.0,
+  "nacionalidad": "",
+  "nt": "4",
+  "coste": "350 Cr.",
+  "notas": "2 AC sacar munición y 10 AC recargar.",
+  "danoFatiga": false,
+  "dosManos": true,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "xjqqd9bZoEoSZo0D",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

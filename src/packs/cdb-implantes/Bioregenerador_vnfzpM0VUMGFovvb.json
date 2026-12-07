@@ -1,0 +1,32 @@
+{
+ "_id": "vnfzpM0VUMGFovvb",
+ "_key": "!items!vnfzpM0VUMGFovvb",
+ "name": "Bioregenerador",
+ "type": "implante",
+ "img": "systems/cdb-engine/assets/icons/implante.svg",
+ "system": {
+  "descripcion": "<p>El conocido como Bioregenerador es uno de los Biomods más comunes, aunque su legalidad varía mucho dependiendo del país.</p><p>El Bioregenerador da acceso al Don Regeneración, de Origen Biomod. Coste (PD) : Solo se paga el Coste en PD del Don. Coste (Cr.) : Solo se paga el Coste en Créditos del Don. Coste (Humanidad) : Solo se paga el Coste en Humanidad del Don. Don al que da acceso : Regeneración.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 107",
+  "origen": "biomod",
+  "costePD": 0,
+  "humanidad": 0,
+  "costeCr": "Solo se paga el Coste en Créditos del Don.",
+  "dones": "Regeneración",
+  "nt": "8"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "BXUONYnM1fNsmGaA",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

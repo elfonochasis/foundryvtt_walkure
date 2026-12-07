@@ -1,0 +1,62 @@
+{
+ "_id": "LI0GouNq2daR7PxE",
+ "_key": "!items!LI0GouNq2daR7PxE",
+ "name": "Lanzacohetes Guiados",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
+ "system": {
+  "descripcion": "<p>Este tipo lanzacohetes dispara pequeños microcohetes llamados Lancerjets, que tienen la capacidad de modificar la trayectoria de manera limitada y condicionada por la velocidad del proyectil y el movimiento del objetivo o su situación, pero que es suficiente como para que se reciba un modificador de +1 al ataque como si se hubiese apuntado. En contrapartida, la primera maniobra de apuntar no proporciona dicho modificador. Cada Lancerjet tiene un Estorbo de 0,1, y el lanzacohetes sin munición tiene un Estorbo de 0,8.</p><p><b>Notas:</b> Utiliza microcohetes Lancerjets como munición. Se tiene un +1 a las tiradas como si se hubiese realizado una Maniobra de Apuntar, aunque si se hacen maniobras de Apuntar no se obtiene con este arma el primer +1.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 84",
+  "categoria": "pesada",
+  "habilidad": "",
+  "dano": "6",
+  "alcance": "3/500/1.500",
+  "cdf": "1S",
+  "cargador": "10",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 10,
+   "max": 10
+  },
+  "energia": "",
+  "area": 1,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 1.8,
+  "nacionalidad": "",
+  "nt": "7",
+  "coste": "9.500 Cr.",
+  "notas": "Utiliza microcohetes Lancerjets como munición. Se tiene un +1 a las tiradas como si se hubiese realizado una Maniobra de Apuntar, aunque si se hacen maniobras de Apuntar no se obtiene con este arma el primer +1.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "zH23cQhLAs5njQjK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

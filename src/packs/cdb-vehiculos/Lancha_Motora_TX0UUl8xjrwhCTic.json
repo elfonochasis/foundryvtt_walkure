@@ -1,0 +1,71 @@
+{
+ "_id": "TX0UUl8xjrwhCTic",
+ "_key": "!actors!TX0UUl8xjrwhCTic",
+ "name": "Lancha Motora",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-speed-boat.svg",
+ "system": {
+  "tipo": "barco",
+  "subtipo": "",
+  "nt": 6,
+  "nacionalidad": "",
+  "autonomia": "124 km",
+  "carga": "80",
+  "coste": "1.000 Cr.",
+  "blindaje": 0,
+  "maniobrabilidad": 1,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 8,
+  "velMax": 32,
+  "mov": 0,
+  "tripulantes": "1",
+  "pasajeros": "3",
+  "escala": 3,
+  "modDano": 3,
+  "rd": 1,
+  "multAlcance": "x1",
+  "modDificultad": -1,
+  "sistemas": "Para ser manejado requiere 1 Piloto.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Para ser manejado requiere 1 Piloto.</p>",
+  "descripcion": "<p>Una lancha motora tipo zodiac o similar, con capacidad con comodidad para 4 personas (pero que puede alojar muchas más) y con un motor fueraborda.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 314–315. Puntos de integridad según la tabla: 6/4/2/0/1.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "gu9voB79cIVh05ku",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Lancha Motora",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-speed-boat.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

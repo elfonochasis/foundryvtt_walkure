@@ -1,0 +1,71 @@
+{
+ "_id": "z2pg58lAIBSuOgTK",
+ "_key": "!actors!z2pg58lAIBSuOgTK",
+ "name": "Mono-Nave Espacial",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-spaceship.svg",
+ "system": {
+  "tipo": "astronave",
+  "subtipo": "",
+  "nt": 9,
+  "nacionalidad": "",
+  "autonomia": "28.000 / 6 meses",
+  "carga": "300",
+  "coste": "537.500 Cr.",
+  "blindaje": 3,
+  "maniobrabilidad": 4,
+  "sensores": 2,
+  "tieneSensores": true,
+  "vel": 700,
+  "velMax": 2800,
+  "mov": 0,
+  "tripulantes": "1",
+  "pasajeros": "1",
+  "escala": 7,
+  "modDano": 7,
+  "rd": 7,
+  "multAlcance": "x2",
+  "modDificultad": -3,
+  "sistemas": "Requiere un Piloto / Operador de Comunicaciones / Navegador. Lleva un Enlace de Comunicaciones integrado. Tiene los Dones Soporte Vital y Escudos.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Requiere un Piloto / Operador de Comunicaciones / Navegador. Lleva un Enlace de Comunicaciones integrado. Tiene los Dones Soporte Vital y Escudos.</p>",
+  "descripcion": "<p>Esta es la clásica nave espacial para una sola tripulante (y un pasajero) que permite viajar entre planetas, y entre sistemas solares si se le instalan motores hiperlumínicos.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 330–331. Puntos de integridad según la tabla: 9/7/5/3/3.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "xkfWDQEdfr8GVw8P",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Mono-Nave Espacial",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-spaceship.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "_id": "Yy10TIDYr72Xo4oV",
+ "_key": "!items!Yy10TIDYr72Xo4oV",
+ "name": "Arnés de Escalada y Rappel (NT 6)",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Sirve tanto como para escalar como para hacer rappel. Lleva considerables puntos de agarre y carabineros tanto para agarrar cuerdas como para enganchar materiales de escalada. Estorbo : 1. Coste : 75 Cr.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 255",
+  "categoria": "viaje y supervivencia",
+  "cantidad": 1,
+  "estorbo": 1.0,
+  "nt": "6",
+  "coste": "75 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "v7L6tHOtvDRstZ1N",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

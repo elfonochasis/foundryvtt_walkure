@@ -1,0 +1,32 @@
+{
+ "_id": "yG0UAwjWcLeQV3mV",
+ "_key": "!items!yG0UAwjWcLeQV3mV",
+ "name": "Oído Biónico",
+ "type": "implante",
+ "img": "systems/cdb-engine/assets/icons/implante.svg",
+ "system": {
+  "descripcion": "<p>Al igual que sucede con otros tipos de implantes, los receptores de audio se encuentran muy evolucionados dentro del campo de la nanotecnología. A través de pequeños dispositivos camuflados en el oído del paciente, se puede conseguir amplificar su campo de recepción de ondas sonaras, de forma que capten mensajes más allá del alcance habitual, o incluso ondas de radiofrecuencia que se emiten a tan baja frecuencia que son imperceptibles para el oído humano.</p><p>Este tipo de dispositivos ha obligado a mejorar, a su vez, las emisiones de transmisores de códigos, pues los convencionales han perdido su capacidad de emitir de manera confidencial.</p><p>Cada Oído Biónico puede tener hasta 3 Dones (o Talentos) de Origen Implante asociados de la lista que podrás encontrar más abajo. Si en el Don no indica nada cuesta 3 AC activar o desactivar los Dones asociados al Oído Biónico. Coste (PD) : 2 Coste (Cr.) : 1.000 si es claramente visible como implante, 5.000 si es indistinguible a simple vista. Coste (Humanidad) : 2 Talentos a los que da acceso : Equilibrio Perfecto, Sentidos Agudos (Oído). Dones a los que da acceso : Memoria Digital (sonido solo), Telecomunicación (Tecnológica), Sónar.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 103",
+  "origen": "implante",
+  "costePD": 2,
+  "humanidad": 2,
+  "costeCr": "1.000 si es claramente visible como implante, 5.000 si es indistinguible a simple vista.",
+  "dones": "Memoria Digital (sonido solo), Telecomunicación (Tecnológica), Sónar",
+  "nt": "7"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "joejTXd3s33jwux9",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

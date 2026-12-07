@@ -1,0 +1,71 @@
+{
+ "_id": "QEoiDnHzynGVDRWj",
+ "_key": "!actors!QEoiDnHzynGVDRWj",
+ "name": "Caza-Bombardero",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-jet-fighter.svg",
+ "system": {
+  "tipo": "aeronave",
+  "subtipo": "",
+  "nt": 7,
+  "nacionalidad": "",
+  "autonomia": "7.200 km",
+  "carga": "40",
+  "coste": "27,9 MCr.",
+  "blindaje": 4,
+  "maniobrabilidad": 3,
+  "sensores": 2,
+  "tieneSensores": true,
+  "vel": 900,
+  "velMax": 3600,
+  "mov": 0,
+  "tripulantes": "1",
+  "pasajeros": "0",
+  "escala": 8,
+  "modDano": 8,
+  "rd": 8,
+  "multAlcance": "x2",
+  "modDificultad": -4,
+  "sistemas": "El Piloto hace las veces de Artillero, Navegador y Operador de Radio. Lleva dos Ametralladoras Pesadas DM 11 incluidas en el Coste (Armas Pesadas). Lleva dos Cañones Automáticos de 40 mm incluidos en el Coste (Armas Montadas). Lleva 4 SRAAM, 4 MRAAM, 8 ATGM y 2 Misiles Nucleares (todas ellas como Armas Montadas e incluidas en el Coste). Lleva una Radio Militar y sistemas de conexión vía satélite. El asiento sobre el que va se considera un Paracaídas.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>El Piloto hace las veces de Artillero, Navegador y Operador de Radio. Lleva dos Ametralladoras Pesadas DM 11 incluidas en el Coste (Armas Pesadas). Lleva dos Cañones Automáticos de 40 mm incluidos en el Coste (Armas Montadas). Lleva 4 SRAAM, 4 MRAAM, 8 ATGM y 2 Misiles Nucleares (todas ellas como Armas Montadas e incluidas en el Coste). Lleva una Radio Militar y sistemas de conexión vía satélite. El asiento sobre el que va se considera un Paracaídas.</p>",
+  "descripcion": "<p>Se trata de un caza-bombardero moderno, diseñado tanto para combatir en el aire contra otros cazas como para bombardear todo tipo de localizaciones, pero no tiene las capacidades de un Caza Supersónico.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 320–321. Puntos de integridad según la tabla: 10/8/6/4/3.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "a06jD8m11cFEQcXI",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Caza-Bombardero",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-jet-fighter.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "_id": "19bJaaOJeIBEdUws",
+ "_key": "!items!19bJaaOJeIBEdUws",
+ "name": "Esposas Electrónicas (NT 8)",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Las Esposas Electrónicas son como las Esposas normales, solo que en lugar de llaves usan electrollaves (piezas de plástico con un chip y un minúsculo transmisor de muy corto alcance) con códigos concretos que son los que abren y cierran las esposas. Las Esposas Electrónicas proporcionan un -3 a la Acción si se colocan en las muñecas, o un -3 MOV si se colocan en los tobillos. Las esposas electrónicas usan Electrollaves. Forzarlas requiere una Acción No Opuesta de Electrónica contra dificultad 9 para esposas de calidad media , y 11 para esposas de gran calidad . Pero para poder hacer dicha tirada el personaje debe tener la Habilidad Mecánica Entrenada . RD : 8. Dureza : 20. Energía : Tipo 2 (1 mes) o Fuente Externa. Estorbo : 0,3. Las Electrollaves tienen Estorbo 0,01. Coste : 1.000 Cr. las esposas de calidad media y 2.000 Cr. las esposas de gran calidad.</p><p><b>RD:</b> 8</p><p><b>Dureza:</b> 20</p><p><b>Energía:</b> Tipo 2 (1 mes) o Fuente Externa</p><p><b>Notas:</b> Proporcionan un -3 a la Acción si se colocan en las muñecas, o un -3 MOV si se colocan en los tobillos. Forzar las esposas requiere una Acción No Opuesta de Electrónica contra dificultad de 9 para esposas de calidad media, y 11 para esposas de gran calidad, y tener Mecánica Entrenada. Los Costes indican las 2 calidades. Las electrollaves tienen Estorbo 0,01.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 228",
+  "categoria": "seguridad",
+  "cantidad": 1,
+  "estorbo": 0.3,
+  "nt": "8",
+  "coste": "1.000 / 2.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eeeAzxCRP8pjuhQG",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

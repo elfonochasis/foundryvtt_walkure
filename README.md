@@ -113,7 +113,7 @@ Todos los PNJ del bestiario y de las tropas de *Sturm und Drang*, los personajes
 
 ### Compendios de CdB Engine
 
-Con el texto del *Manual del Jugador* y el *Manual del Director de Juego* (CC BY-SA 4.0):
+Con el texto del *Manual del Jugador*, el *Manual del Director de Juego* y el *Manual de Equipo y Vehículos* (CC BY-SA 4.0):
 
 | Compendio | Contenido |
 |---|---|
@@ -124,6 +124,11 @@ Con el texto del *Manual del Jugador* y el *Manual del Director de Juego* (CC BY
 | Aspectos | 29 aspectos de ejemplo |
 | Plantillas | Plantillas raciales de fantasía y ciencia ficción y plantillas profesionales de NT 1 a 10 |
 | Bestiario del DJ | 161 animales, criaturas y PNJ humanoides |
+| Armamento | 321 armas de NT 1 a 10 por familias (arcos, arrojadizas, armas a 1 y 2 manos, cortas, cuerpo a cuerpo, pólvora, largas, pesadas, ballestas, minas y armas montadas) |
+| Protecciones | 87 armaduras, cascos, escudos, trajes ambientales y exoesqueletos |
+| Equipo | 692 objetos: munición, explosivos, comunicaciones, cámaras, ordenadores y programas, sensores, equipo médico, drogas y venenos, seguridad, viaje y supervivencia |
+| Implantes y biomods | 21 implantes y biomods con su coste en PD, créditos y Humanidad y los dones a los que dan acceso |
+| Vehículos | 131 vehículos de ejemplo de NT 1 a 10 (carros, barcos, aviones, mechs, astronaves…) con escala, blindaje y retrato |
 
 ### Compendios de Peacemaker
 

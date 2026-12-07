@@ -1,0 +1,71 @@
+{
+ "_id": "xm1Kz50sbMG2rh8a",
+ "_key": "!actors!xm1Kz50sbMG2rh8a",
+ "name": "Trineo",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-old-wagon.svg",
+ "system": {
+  "tipo": "ligero",
+  "subtipo": "",
+  "nt": 1,
+  "nacionalidad": "",
+  "autonomia": "",
+  "carga": "30",
+  "coste": "150 Cr.",
+  "blindaje": 1,
+  "maniobrabilidad": 4,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 15,
+  "velMax": 45,
+  "mov": 0,
+  "tripulantes": "1",
+  "pasajeros": "0",
+  "escala": 1,
+  "modDano": 1,
+  "rd": 1,
+  "multAlcance": "x1",
+  "modDificultad": 0,
+  "sistemas": "Requiere 6 perros o 1 persona.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Requiere 6 perros o 1 persona.</p>",
+  "descripcion": "<p>Los trineos han sido específicamente diseñados para ir por la nieve y por lo general usará perros para que tiren de él, aunque existen versiones para ser tiradas por personas, o para otros tipos de animales.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 304–305. Puntos de integridad según la tabla: 7/5/3/1/2.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "MRntcgOabzGSSSjj",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Trineo",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-old-wagon.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

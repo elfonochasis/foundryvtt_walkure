@@ -1,0 +1,42 @@
+{
+ "_id": "63JQrEusS3u0KtuD",
+ "_key": "!items!63JQrEusS3u0KtuD",
+ "name": "Cerraduras de Bombillo",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Versión que evoluciona a partir de la versión de Cerradura de Tambor de Guardas, y que es muy similar a las actuales cerraduras (aunque algo más grandes). Forzar las cerraduras requiere una Acción No Opuesta de Mecánica contra dificultad de 7 para cerraduras de calidad baja , 9 para cerraduras de calidad media , y 11 para cerraduras de gran calidad . RD : 6. Dureza : 12. Estorbo : Las llaves tienen Estorbo 0,05. Coste : 60 Cr. las cerraduras de calidad baja, 120 Cr. las de calidad media y 240 Cr. las de gran calidad. 5 Cr. cada llave. - - a s e s</p><p>l ,</p><p>, e e a</p><p>- y n d a -</p><p>d .</p><p><b>RD:</b> 6</p><p><b>Dureza:</b> 12</p><p><b>Notas:</b> Forzar las cerraduras requiere una Acción No Opuesta de Mecánica contra dificultad de 7 para cerraduras de calidad baja, 9 para cerraduras de calidad media, y 11 para cerraduras de gran calidad. Los Costes indican las 3 calidades. Las llaves tienen Estorbo 0,05.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 225",
+  "categoria": "seguridad",
+  "cantidad": 1,
+  "estorbo": 0.0,
+  "nt": "5",
+  "coste": "60 / 120 / 240 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eeeAzxCRP8pjuhQG",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

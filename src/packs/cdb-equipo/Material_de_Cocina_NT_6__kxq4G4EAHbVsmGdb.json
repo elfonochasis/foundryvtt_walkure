@@ -1,0 +1,42 @@
+{
+ "_id": "kxq4G4EAHbVsmGdb",
+ "_key": "!items!kxq4G4EAHbVsmGdb",
+ "name": "Material de Cocina (NT 6)",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Se trata de una olla, una sartén, un bol para mezclar cosas, cuatro platos y un pequeño mortero, así como cubiertos para 4 personas, todo ello diseñado para poder llevarse ocupando poco espacio. Tiene todo lo necesario para cocinar de viaje. El Material de Cocina permite usar la Habilidad Oficio (Cocinero) o Supervivencia para preparar una comida. Estorbo : 2. Coste : 30 Cr.</p><p><b>Notas:</b> El Material de Cocina permite usar la Habilidad Oficio (Cocinero) o Supervivencia para preparar una comida.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 256",
+  "categoria": "viaje y supervivencia",
+  "cantidad": 1,
+  "estorbo": 2.0,
+  "nt": "6",
+  "coste": "30 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "v7L6tHOtvDRstZ1N",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

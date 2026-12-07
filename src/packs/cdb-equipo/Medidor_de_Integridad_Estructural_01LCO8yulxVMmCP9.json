@@ -1,0 +1,42 @@
+{
+ "_id": "01LCO8yulxVMmCP9",
+ "_key": "!items!01LCO8yulxVMmCP9",
+ "name": "Medidor de Integridad Estructural",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Este aparato ha sido diseñado para medir la integridad estructural de edificios y todo tipo de construcciones. Desplegarlo correctamente alrededor de la construcción a analizar (usa 8 sensores de 1 metro que se ponen alrededor del perímetro a analizar) requiere una tirada de Sensores. Interpretar correctamente lo que detecta se hace con Ciencia (Ingeniería) o Demoliciones , dependiendo de si se quiere reparar el edificio o derrumbarlo. Energía : Tipo 3 (20 horas) o Fuente Externa. Estorbo : 10 . Coste : 7.500 Cr.</p><p><b>Habilidad:</b> Sensores y Ciencia (Ingeniería) o Demoliciones</p><p><b>Energía:</b> Tipo 3 (20 horas) o Fuente Externa</p><p><b>Notas:</b> Comprueba integridad estructural de edificios parar repararlos o derrumbarlos</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 175",
+  "categoria": "sensores",
+  "cantidad": 1,
+  "estorbo": 10.0,
+  "nt": "7",
+  "coste": "7.500 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "DsvB7euKQn3NaRKM",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

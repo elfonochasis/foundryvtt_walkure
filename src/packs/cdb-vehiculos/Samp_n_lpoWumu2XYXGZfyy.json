@@ -1,0 +1,71 @@
+{
+ "_id": "lpoWumu2XYXGZfyy",
+ "_key": "!actors!lpoWumu2XYXGZfyy",
+ "name": "Sampán",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-canoe.svg",
+ "system": {
+  "tipo": "barco",
+  "subtipo": "",
+  "nt": 1,
+  "nacionalidad": "",
+  "autonomia": "",
+  "carga": "40",
+  "coste": "900 Cr.",
+  "blindaje": 1,
+  "maniobrabilidad": 4,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 6,
+  "velMax": 24,
+  "mov": 0,
+  "tripulantes": "2",
+  "pasajeros": "0",
+  "escala": 1,
+  "modDano": 1,
+  "rd": 1,
+  "multAlcance": "x1",
+  "modDificultad": 0,
+  "sistemas": "Para ser manejado requiere 1 Piloto y un tripulante con Oficio (Marinero).",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Para ser manejado requiere 1 Piloto y un tripulante con Oficio (Marinero).</p>",
+  "descripcion": "<p>El sampán es un bote plano de diseño oriental para dos personas (con una zona en el medio destinada para transporte) que comúnmente se fabrica con tres planchas. Se trata de botes muy manejables y sencillos de usar. o s , . s -</p><p>o s e</p><p>- n o</p><p>s - , n - s - 0 -</p><p>- l -</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 304–305. Puntos de integridad según la tabla: 7/5/3/1/2.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "MRntcgOabzGSSSjj",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Sampán",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-canoe.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "_id": "2Qz18ZchU0o5H3LU",
+ "_key": "!items!2Qz18ZchU0o5H3LU",
+ "name": "Georadar",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Un Georadar, también conocido como Radar de Penetración Terrestre o GPR, es un sensor activo que usa radiación electromagnética y microondas que se emite hacia la tierra y con la que detecta las señales reflejadas que muestran objetos enterrados. Su principal uso es la localización de yacimientos y los usos arqueológicos, y de hecho es necesaria la Habilidad Ciencia (Forense) o Ciencia (Geología) para interpretar las señales que se obtienen por medio de la Habilidad Sensores al usar un Georadar. Alcance : 10 m. Energía : Tipo 4 (10 horas) o Fuente Externa. Estorbo : 15 . Coste : de 50.000 Cr.</p><p><b>Habilidad:</b> Sensores y Ciencia (Forense o Geología)</p><p><b>Alcance:</b> 10 m</p><p><b>Energía:</b> Tipo 4 (10 horas) o Fuente Externa</p><p><b>Notas:</b> Detecta las señales reflejadas que muestran objetos enterrados y mide su profundidad y composición.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 174",
+  "categoria": "sensores",
+  "cantidad": 1,
+  "estorbo": 15.0,
+  "nt": "6",
+  "coste": "50.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "DsvB7euKQn3NaRKM",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

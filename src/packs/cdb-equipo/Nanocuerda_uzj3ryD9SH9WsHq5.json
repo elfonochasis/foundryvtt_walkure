@@ -1,0 +1,42 @@
+{
+ "_id": "uzj3ryD9SH9WsHq5",
+ "_key": "!items!uzj3ryD9SH9WsHq5",
+ "name": "Nanocuerda",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>La nanocuerda está fabricada con nanofibras puede soportar hasta 50 toneladas de peso sin problema alguno. Asume el doble de Estorbo y coste por cada vez que se doble el peso que puede soportar. Estorbo : 0,05 cada metro. Coste : 500 Cr. cada metro.</p><p><b>Notas:</b> Puede soportar hasta 50 toneladas de peso sin problema alguno. Asume el doble de Estorbo y coste por cada vez que se doble el peso que puede soportar</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 258",
+  "categoria": "viaje y supervivencia",
+  "cantidad": 1,
+  "estorbo": 0.5,
+  "nt": "8",
+  "coste": "500 / metro Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "v7L6tHOtvDRstZ1N",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

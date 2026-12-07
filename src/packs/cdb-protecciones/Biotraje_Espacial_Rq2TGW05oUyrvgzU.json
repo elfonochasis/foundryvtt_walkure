@@ -1,0 +1,46 @@
+{
+ "_id": "Rq2TGW05oUyrvgzU",
+ "_key": "!items!Rq2TGW05oUyrvgzU",
+ "name": "Biotraje Espacial",
+ "type": "armadura",
+ "img": "systems/cdb-engine/assets/icons/armadura.svg",
+ "system": {
+  "descripcion": "<p>Versión avanzada del Nanotraje Espacial que combina esos materiales con el biocuero. El Biocuero es realmente una criatura semiviva, cuya piel no solo es extremadamente resistente, sino que además tiene una cierta capacidad regenerativa. Se “alimenta” del campo eléctrico del portador, pero a un nivel tan lento que no tiene efectos de juego. Además, debido a la capa de nanofibras se autorrepara inmediatamente (comienza en 3 segundos) al recibir daño a un ritmo de 1 punto de daño por segundo (10 puntos de daño por turno). El aire es reciclado por un Biomod (técnicamente un ser vivo que se alimenta de dióxido de carbono y lo transforma en oxígeno y que en este caso está unido simbióticamente al Biocuero). Proporciona el Don Sobrevives en el Vacío indefinidamente, pero el resto de funciones se apagan tras las 300 horas que duran las baterías del traje</p><p><b>RD:</b> 9</p><p><b>Notas:</b> Proporciona los Dones Sobrevives en el Vacío (indefinidamente), y Telecomunicación (Tecnológica; durante 300h), ambos con Origen Tecnológico. Pueden añadirse más Dones, aumentando el Coste, y estarán limitados a 300h de uso.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 34",
+  "rd": 9,
+  "rdLaser": 0,
+  "ac": 0,
+  "estorbo": 2.0,
+  "autonomia": "Tipo 3 (300 Horas)",
+  "cobertura": "completo",
+  "nt": "9",
+  "coste": "15.000 Cr.",
+  "notas": "Proporciona los Dones Sobrevives en el Vacío (indefinidamente), y Telecomunicación (Tecnológica; durante 300h), ambos con Origen Tecnológico. Pueden añadirse más Dones, aumentando el Coste, y estarán limitados a 300h de uso.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "tNDxKkDhpfpdmP7F",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

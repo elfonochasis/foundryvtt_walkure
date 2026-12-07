@@ -1,0 +1,42 @@
+{
+ "_id": "omhTlHLOvJR7KUl9",
+ "_key": "!items!omhTlHLOvJR7KUl9",
+ "name": "Patín de Acero",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Creados a en el 1.300 d.C. y al estar hechas de acero las hojas de los Esquís son capaces de agarrarse al hielo, facilitando enormemente desplazarse por él. Permiten hacer tiradas de Agilidad para correr (como las que se hacen normalmente con Vigor, pero con agilidad) cuando se va sobre hielo. Sobre nieve se consideran como unas Botas para Nieve de NT 1. Estorbo : 3. Coste : 150 Cr.</p><p><b>Notas:</b> Permiten hacer tiradas de Agilidad para correr (como las que se hacen normalmente con Vigor, pero con agilidad) cuando se va sobre hielo. Sobre nieve se consideran como unas Botas para Nieve de NT 1.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 253",
+  "categoria": "viaje y supervivencia",
+  "cantidad": 1,
+  "estorbo": 3.0,
+  "nt": "3",
+  "coste": "150 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "v7L6tHOtvDRstZ1N",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

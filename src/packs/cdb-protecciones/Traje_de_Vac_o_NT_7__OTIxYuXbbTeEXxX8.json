@@ -1,0 +1,46 @@
+{
+ "_id": "OTIxYuXbbTeEXxX8",
+ "_key": "!items!OTIxYuXbbTeEXxX8",
+ "name": "Traje de Vacío (NT 7)",
+ "type": "armadura",
+ "img": "systems/cdb-engine/assets/icons/armadura.svg",
+ "system": {
+  "descripcion": "<p>Consiste en un traje cerrado herméticamente que suministra oxígeno a su portador y lo protege contra cambios bruscos de presión atmosférica, calor, frío y diferentes tipos de radiación. Además permite a su ocupante moverse con cierta libertad y autonomía. Se utiliza básicamente en misiones tripuladas al espacio y también en vuelos donde se alcanzan altas velocidades.</p><p>Este traje suele estar compuesto por capas de diferentes tejidos, y resulta menos aparatoso que el de NT 6. Incluye un sistema de soporte vital y un sistema de control remoto de las constantes vitales del portador. El traje permite sobrevivir en el vacío espacial durante 100 horas, momento en que se acaban el oxígeno y las baterías del traje.</p><p><b>RD:</b> 3</p><p><b>Notas:</b> Cubre todo el cuerpo. Proporciona los Dones Sobrevives en el Vacío, y Telecomunicación (Tecnológica), ambos con Origen Tecnológico, aunque solo por un período limitado de tiempo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 33",
+  "rd": 3,
+  "rdLaser": 0,
+  "ac": -1,
+  "estorbo": 4.0,
+  "autonomia": "Tipo 3 (100 horas)",
+  "cobertura": "completo",
+  "nt": "7",
+  "coste": "13.000 Cr.",
+  "notas": "Cubre todo el cuerpo. Proporciona los Dones Sobrevives en el Vacío, y Telecomunicación (Tecnológica), ambos con Origen Tecnológico, aunque solo por un período limitado de tiempo.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "tNDxKkDhpfpdmP7F",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

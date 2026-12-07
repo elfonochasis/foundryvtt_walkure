@@ -1,0 +1,71 @@
+{
+ "_id": "iG9mTqwL977AGdtc",
+ "_key": "!actors!iG9mTqwL977AGdtc",
+ "name": "Planeador (NT 6)",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-hang-glider.svg",
+ "system": {
+  "tipo": "aeronave",
+  "subtipo": "",
+  "nt": 6,
+  "nacionalidad": "",
+  "autonomia": "No Aplicable",
+  "carga": "4",
+  "coste": "16.000 Cr.",
+  "blindaje": 1,
+  "maniobrabilidad": 3,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 15,
+  "velMax": 60,
+  "mov": 0,
+  "tripulantes": "1",
+  "pasajeros": "0",
+  "escala": 1,
+  "modDano": 1,
+  "rd": 1,
+  "multAlcance": "x1",
+  "modDificultad": 0,
+  "sistemas": "Para ser manejado requiere 1 Piloto / Navegador.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Para ser manejado requiere 1 Piloto / Navegador.</p>",
+  "descripcion": "<p>Herederos de los diseños y principios expuestos por Otto Lilienthal los primeros planeadores eran más una atracción y un deporte que otra cosa. Requieren de otro avión que remolque de ellos y los eleve, o lanzarse de un lugar elevado, pero al no tener motor son completamente silenciosos, lo que les puede hacer muy útiles en ciertas situaciones.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 312–313. Puntos de integridad según la tabla: 7/5/3/1/2.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "gu9voB79cIVh05ku",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Planeador",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-hang-glider.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

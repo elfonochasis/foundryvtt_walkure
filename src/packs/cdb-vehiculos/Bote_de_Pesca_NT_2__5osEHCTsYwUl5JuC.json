@@ -1,0 +1,71 @@
+{
+ "_id": "5osEHCTsYwUl5JuC",
+ "_key": "!actors!5osEHCTsYwUl5JuC",
+ "name": "Bote de Pesca (NT 2)",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-fishing-boat.svg",
+ "system": {
+  "tipo": "barco",
+  "subtipo": "",
+  "nt": 2,
+  "nacionalidad": "",
+  "autonomia": "",
+  "carga": "40",
+  "coste": "2.000 Cr.",
+  "blindaje": 1,
+  "maniobrabilidad": 2,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 8,
+  "velMax": 32,
+  "mov": 0,
+  "tripulantes": "2",
+  "pasajeros": "2",
+  "escala": 3,
+  "modDano": 3,
+  "rd": 3,
+  "multAlcance": "x1",
+  "modDificultad": -1,
+  "sistemas": "Para ser manejado requiere 1 Piloto y un tripulante con Oficio (Marinero). Puede llevar hasta Estorbo 80 si no lleva pasajeros.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Para ser manejado requiere 1 Piloto y un tripulante con Oficio (Marinero). Puede llevar hasta Estorbo 80 si no lleva pasajeros.</p>",
+  "descripcion": "<p>Una pequeña embarcación de remos, aunque con una pequeña vela. Es el vehículo acuático más común para pescar en zonas costeras durante siglos. El ejemplo que mostramos es para dos tripulantes y dos pasajeros, así como algo de carga (o el doble de carga si no se llevan pasajeros).</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 304–305. Puntos de integridad según la tabla: 7/5/3/1/2.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "znXCQ2wqiWNwsFBB",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Bote de Pesca",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-fishing-boat.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

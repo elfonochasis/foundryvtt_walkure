@@ -1,0 +1,42 @@
+{
+ "_id": "EI2OC2aJKLmGGgUF",
+ "_key": "!items!EI2OC2aJKLmGGgUF",
+ "name": "Bioescáner",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/medicina.svg",
+ "system": {
+  "descripcion": "<p>El sueño de todo médico. Se trata de un escáner médico multipropósito que puede detectar deformaciones genéricas, heridas internas, implantes, venenos y toxinas, etc. Esta información es conseguida de manera no invasiva, simplemente pasando el Bioescáner a 5 cm del cuerpo para obtener los datos (5 AC para hacer la lectura y otras 5 AC para interpretarla, aunque con problemas muy graves o extraños puede necesitarse mucho tiempo). Proporciona un +1 al realizar tiradas de Ciencia (Biología) , Ciencia (Medicina) y Ciencia (Xenología) para diagnosticar un problema médico (herida, enfermedad, etc.). Energía : Tipo 3 (50 horas). Estorbo : 1,2. Coste : 1.000 Cr.</p><p><b>Energía:</b> Tipo 3 (50 horas)</p><p><b>Notas:</b> Proporciona un +1 al realizar tiradas de Ciencia (Biología, Medicina y Xenología) para diagnosticar un problema médico</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 194",
+  "categoria": "medicina",
+  "cantidad": 1,
+  "estorbo": 1.2,
+  "nt": "8",
+  "coste": "1.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "sL8nZrzLu8eDay2j",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

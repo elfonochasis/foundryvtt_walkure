@@ -1,0 +1,42 @@
+{
+ "_id": "42zJIGeuusE1eBt2",
+ "_key": "!items!42zJIGeuusE1eBt2",
+ "name": "Botas Gravitatorias (NT 10)",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Versión de NT 10 de las Botas Gravitatorias. Dones (Origen Tecnológico) : Volar 2. Energía : Tipo 3 (10 horas). Estorbo : 3. Coste : 50.000 Cr</p><p><b>Energía:</b> Tipo 3 (10 horas)</p><p><b>Notas:</b> Dones (Origen Tecnológico): Volar 2.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 259",
+  "categoria": "viaje y supervivencia",
+  "cantidad": 1,
+  "estorbo": 3.0,
+  "nt": "10",
+  "coste": "50.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "v7L6tHOtvDRstZ1N",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

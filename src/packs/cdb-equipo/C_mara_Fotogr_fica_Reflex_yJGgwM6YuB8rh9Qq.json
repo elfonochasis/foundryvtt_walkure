@@ -1,0 +1,42 @@
+{
+ "_id": "yJGgwM6YuB8rh9Qq",
+ "_key": "!items!yJGgwM6YuB8rh9Qq",
+ "name": "Cámara Fotográfica Reflex",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Disponible por primera vez en 1931 (NT 5, realmente), aunque son modelos extremadamente caros. Aparte de la posibilidad de intercambiar lentes y diversos mecanismos que se incluirán con el tiempo (como gran variedad de velocidades, pre-visualizado de imágenes, correcciones de color, etc.) uno de sus más importantes características al ser presentada es que no tenía el llamado error de paralelaje, ya que el visor era el propio objetivo. Cantidad de imágenes (Soporte Magnético Tipo 1) : 36 por carrete de fotos. Estorbo : 1,5. Coste : 800 Cr., y 20 Cr. por carrete y revelado.</p><p><b>Imágenes / grabación:</b> 36 imágenes por carrete</p><p><b>Notas:</b> Cada carrete (Soporte Magnético Tipo 1) cuesta 20 Cr. (revelado incluido).</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 122",
+  "categoria": "grabación",
+  "cantidad": 1,
+  "estorbo": 1.5,
+  "nt": "6",
+  "coste": "800 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "TLynhr08bUGKZtYK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

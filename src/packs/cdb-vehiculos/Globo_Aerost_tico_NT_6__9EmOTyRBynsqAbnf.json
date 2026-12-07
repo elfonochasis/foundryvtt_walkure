@@ -1,0 +1,71 @@
+{
+ "_id": "9EmOTyRBynsqAbnf",
+ "_key": "!actors!9EmOTyRBynsqAbnf",
+ "name": "Globo Aerostático (NT 6)",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-air-balloon.svg",
+ "system": {
+  "tipo": "aeronave",
+  "subtipo": "",
+  "nt": 6,
+  "nacionalidad": "",
+  "autonomia": "No Aplicable",
+  "carga": "20",
+  "coste": "15.000 Cr.",
+  "blindaje": 1,
+  "maniobrabilidad": 2,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 15,
+  "velMax": 60,
+  "mov": 0,
+  "tripulantes": "1",
+  "pasajeros": "5",
+  "escala": 3,
+  "modDano": 3,
+  "rd": 3,
+  "multAlcance": "x1",
+  "modDificultad": -1,
+  "sistemas": "Con el globo hinchado el vehículo tiene Escala 6, pero dicho valor solo se usará para impactar al globo propiamente dicho, para el resto de cosas se considera Escala 3. Para ser tripulado requiere 1 Piloto / Navegador.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Con el globo hinchado el vehículo tiene Escala 6, pero dicho valor solo se usará para impactar al globo propiamente dicho, para el resto de cosas se considera Escala 3. Para ser tripulado requiere 1 Piloto / Navegador.</p>",
+  "descripcion": "<p>Este vehículo representa a uno de los más comunes globos aerostáticos que se pueden encontrar, no muy distintos de los actuales (los materiales han cambiado, pero el principio bajo el que se mueve es el mismo). Con el globo hinchado el vehículo tiene Escala 6, pero dicho valor solo se usará para impactar al globo propiamente dicho, para el resto de cosas se considera Escala 2. Para ser tripulado requiere 1 Piloto / Navegador.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 312–313. Puntos de integridad según la tabla: 7/5/3/1/2.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "gu9voB79cIVh05ku",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Globo Aerostático",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-air-balloon.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "_id": "ExHs7k6BJ922BRAz",
+ "_key": "!actors!ExHs7k6BJ922BRAz",
+ "name": "Dron",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-delivery-drone.svg",
+ "system": {
+  "tipo": "aeronave",
+  "subtipo": "",
+  "nt": 6,
+  "nacionalidad": "",
+  "autonomia": "2.400 km",
+  "carga": "100",
+  "coste": "544.500 Cr.",
+  "blindaje": 2,
+  "maniobrabilidad": 2,
+  "sensores": 2,
+  "tieneSensores": true,
+  "vel": 100,
+  "velMax": 600,
+  "mov": 0,
+  "tripulantes": "0 (Remoto)",
+  "pasajeros": "0",
+  "escala": 5,
+  "modDano": 5,
+  "rd": 5,
+  "multAlcance": "x1",
+  "modDificultad": -2,
+  "sistemas": "Se trata de un vehículo con la Limitación Dron (se controla de manera remota, y la Habilidad Armas Montadas del usuario no puede superar los niveles marcados por el vehículo): Habilidad Armas Montadas 2. Puede llevar hasta Estorbo 100 en Bombas (que restan Estorbo a la Carga). Lleva 6 MRAAM (como Armas Montadas e incluidas en el Coste).",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Se trata de un vehículo con la Limitación Dron (se controla de manera remota, y la Habilidad Armas Montadas del usuario no puede superar los niveles marcados por el vehículo): Habilidad Armas Montadas 2. Puede llevar hasta Estorbo 100 en Bombas (que restan Estorbo a la Carga). Lleva 6 MRAAM (como Armas Montadas e incluidas en el Coste).</p>",
+  "descripcion": "<p>Este vehículo representa los drones que se están usando ahora mismo por varios ejércitos en el mundo. El modelo que presentamos lleva 6 MRAAM, pero tiene 100 de Estorbo para añadir otro tipo de bombas o misiles, según sea necesario. Tiene la Limitación Dron, que hace que se controle de manera remota, y la Habilidad Armas Montadas del usuario no puede superar el nivel marcado por el vehículo.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 312–313. Puntos de integridad según la tabla: 8/6/4/2/2.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "gu9voB79cIVh05ku",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Dron",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-delivery-drone.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

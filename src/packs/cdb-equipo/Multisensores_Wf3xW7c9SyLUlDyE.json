@@ -1,0 +1,42 @@
+{
+ "_id": "Wf3xW7c9SyLUlDyE",
+ "_key": "!items!Wf3xW7c9SyLUlDyE",
+ "name": "Multisensores",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Los Multisensores son la evolución de los Multidetectores, y contienen potentes sensores pasivos y activos capaces de detectar y analizar todo tipo de fenómenos electromagnéticos, subespaciales, químicos, biológicos, meteorológicos y geológicos, así como analizar sustancias de todo tipo. Contienen considerable información sobre cientos de temas asociados, y también contienen comunicadores subespaciales que les permiten transmitir y recibir datos de otros aparatos, redes de datos, etc. Un personaje puede utilizar un Multisensor para analizar todo tipo de entorno peligroso (cómo gases o toxinas), analizar un trozo de terreno o la composición de un objeto, identificar a una forma de vida, predecir el clima o rastrear fluctuaciones de energía. Un análisis simple requiere un turno o dos, un análisis completo puede requerir una hora y conexión a el ordenador de una nave (o similar). Usar un Multisensor requiere una tirada de Sensores . Interpretar los datos que se obtengan requerirá una tirada de la Habilidad pertinente: Ciencia (Biología) , Ciencia (Física), Ciencia (Forense), Ciencia (Genética), Ciencia (Geología), Ciencia (Informática), Ciencia (Ingeniería), Ciencia (Matemáticas), Ciencia (Medicina), Ciencia (Química), Ciencia (Robótica) o Ciencia (Xenología) . A efectos prácticos usar un Multisensor se considera como llevar consigo un laboratorio considerablemente preparado: no proporciona bonos, pero permite cualquier tirada científica cuya dificultad no sea igual o superior a 17, tiradas que en circunstancias normales solo se harían con acceso a un laboratorio muy bien preparado . Alcance comunicación : 500 km. Planetario o Interplanetario si accede a una red de comunicaciones de las características necesarias. Alcance sensores : 500 metros en todas las direcciones. Dispositivos de Almacenamiento : Cristales de Datos Tipo 3. Energía : Tipo 3 (30 horas) o Fuente Externa. Estorbo : 0,5. Coste : 25.000.</p><p><b>Habilidad:</b> Sensores y Todas las Ciencias</p><p><b>Alcance:</b> Comunicación: 500 km. Sensores: 500 m</p><p><b>Energía:</b> Tipo 3 (30 horas) o Fuente Externa</p><p><b>Notas:</b> Usa Cristales de Datos Tipo 3 de 1 Cr. Permite hacer tiradas de cualquier Habilidad de Ciencia hasta dificultad 17 como en un laboratorio</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 176",
+  "categoria": "sensores",
+  "cantidad": 1,
+  "estorbo": 0.5,
+  "nt": "9",
+  "coste": "25.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "DsvB7euKQn3NaRKM",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

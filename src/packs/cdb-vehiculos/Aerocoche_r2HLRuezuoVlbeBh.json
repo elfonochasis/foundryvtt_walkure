@@ -1,0 +1,71 @@
+{
+ "_id": "r2HLRuezuoVlbeBh",
+ "_key": "!actors!r2HLRuezuoVlbeBh",
+ "name": "Aerocoche",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-aero-bike.svg",
+ "system": {
+  "tipo": "aeronave",
+  "subtipo": "",
+  "nt": 7,
+  "nacionalidad": "",
+  "autonomia": "1.200 km",
+  "carga": "50",
+  "coste": "52.500 Cr.",
+  "blindaje": 2,
+  "maniobrabilidad": 3,
+  "sensores": 0,
+  "tieneSensores": true,
+  "vel": 75,
+  "velMax": 300,
+  "mov": 0,
+  "tripulantes": "1",
+  "pasajeros": "3",
+  "escala": 5,
+  "modDano": 5,
+  "rd": 5,
+  "multAlcance": "x1",
+  "modDificultad": -2,
+  "sistemas": "El Piloto hace las veces de Navegador y Operador de Radio. Lleva un sistema de comunicación vía satélite.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>El Piloto hace las veces de Navegador y Operador de Radio. Lleva un sistema de comunicación vía satélite.</p>",
+  "descripcion": "<p>Los aerocoches son vehículos voladores en forma de coche que usa ventiladores de flujo guiado para elevarse y controlar sus movimientos en el aire, si bien es cierto que sus capacidades son inferiores a los vehículos gravitatorios que se popularizarán en NT 8. Si bien estas tecnologías ya se conocen y se usan en NT 6, no será hasta NT 7 que no aparecerán materiales que facilitarán un boom en la creación de esta clase de vehículos.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 320–321. Puntos de integridad según la tabla: 8/6/4/2/2.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "a06jD8m11cFEQcXI",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Aerocoche",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-aero-bike.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

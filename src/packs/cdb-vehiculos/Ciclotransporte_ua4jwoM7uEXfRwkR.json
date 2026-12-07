@@ -1,0 +1,71 @@
+{
+ "_id": "ua4jwoM7uEXfRwkR",
+ "_key": "!actors!ua4jwoM7uEXfRwkR",
+ "name": "Ciclotransporte",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-city-car.svg",
+ "system": {
+  "tipo": "ligero",
+  "subtipo": "",
+  "nt": 7,
+  "nacionalidad": "",
+  "autonomia": "320 km",
+  "carga": "30",
+  "coste": "8.000 Cr.",
+  "blindaje": 1,
+  "maniobrabilidad": 3,
+  "sensores": 0,
+  "tieneSensores": true,
+  "vel": 20,
+  "velMax": 80,
+  "mov": 0,
+  "tripulantes": "1",
+  "pasajeros": "1",
+  "escala": 2,
+  "modDano": 2,
+  "rd": 2,
+  "multAlcance": "x1",
+  "modDificultad": -1,
+  "sistemas": "Tiene el Don Geolocalizador.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Tiene el Don Geolocalizador.</p>",
+  "descripcion": "<p>Un ciclotransporte es un vehículo que tiene una única rueda enorme alrededor de los asientos donde van el piloto y su pasajero. Es un vehículo poco probable, pero cuyo diseño ha aparecido en muchas ocasiones, por eso lo incluimos.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 322–323. Puntos de integridad según la tabla: 7/5/3/1/2.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "a06jD8m11cFEQcXI",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Ciclotransporte",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-city-car.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

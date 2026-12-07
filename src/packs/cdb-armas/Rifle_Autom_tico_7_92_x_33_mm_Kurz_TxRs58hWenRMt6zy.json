@@ -1,0 +1,62 @@
+{
+ "_id": "TxRs58hWenRMt6zy",
+ "_key": "!items!TxRs58hWenRMt6zy",
+ "name": "Rifle Automático 7,92 x 33 mm Kurz",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/fusil.svg",
+ "system": {
+  "descripcion": "<p>Rifle automático que lleva munición 7,92 x 33 mm Kurz, también conocida como .30 Carbine. Los cargadores de 15 proyectiles tienen Estorbo 0,3. El rifle automático sin cargador tiene Estorbo 2,3. e - a</p><p>s . a</p><p>s . -</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 73",
+  "categoria": "larga",
+  "habilidad": "",
+  "dano": "4",
+  "alcance": "3/600/1.200",
+  "cdf": "3S",
+  "cargador": "15",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 15,
+   "max": 15
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 2.6,
+  "nacionalidad": "",
+  "nt": "6",
+  "coste": "600 Cr.",
+  "notas": "",
+  "danoFatiga": false,
+  "dosManos": true,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Gr4b77zqG1c8GCZd",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

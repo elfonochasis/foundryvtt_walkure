@@ -1,0 +1,71 @@
+{
+ "_id": "H1iHuqqmBkpjJVPN",
+ "_key": "!actors!H1iHuqqmBkpjJVPN",
+ "name": "Deportivo de Lujo",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-race-car.svg",
+ "system": {
+  "tipo": "ligero",
+  "subtipo": "",
+  "nt": 6,
+  "nacionalidad": "",
+  "autonomia": "825 km",
+  "carga": "50",
+  "coste": "34.000 Cr.",
+  "blindaje": 2,
+  "maniobrabilidad": 3,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 55,
+  "velMax": 275,
+  "mov": 0,
+  "tripulantes": "1",
+  "pasajeros": "3",
+  "escala": 5,
+  "modDano": 5,
+  "rd": 5,
+  "multAlcance": "x1",
+  "modDificultad": -2,
+  "sistemas": "Tiene un GPS, reproductores de vídeo y audio, así como sistemas de Resistencia al Calor o al Frío, asientos de piel, y otros lujos variados.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Tiene un GPS, reproductores de vídeo y audio, así como sistemas de Resistencia al Calor o al Frío, asientos de piel, y otros lujos variados.</p>",
+  "descripcion": "<p>Este vehículo representa el clásico deportivo de lujo de una marca que supone prestigio para quien lo tenga, por lo menos en la sociedad que vivimos.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 314–315. Puntos de integridad según la tabla: 8/6/4/2/2.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "gu9voB79cIVh05ku",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Deportivo de Lujo",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-race-car.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "_id": "ZyjU3gamsoj4x0ZO",
+ "_key": "!items!ZyjU3gamsoj4x0ZO",
+ "name": "Kit de Auxilio Médico (NT 7)",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/medicina.svg",
+ "system": {
+  "descripcion": "<p>Se trata de una mochila que contiene un Biomonitor, una caja de Plastivendajes, una lata de Vendas de Espray, antibióticos, analgésicos, tijeras, guantes, un desfibrilador, máscara de oxígeno (o gas apropiado), y medicinas varias con un hipospray. Permite realizar tiradas de Primeros Auxilios considerando que se utiliza un botiquín estándar. También lleva herramientas de cirugía (escalpelos, fórceps, suturas, etc.), gracias a las que puede realizar tiradas de Ciencia (Biología, Medicina o Xenología) para realizar operaciones quirúrgicas (necesarias para curar los estados Herida Grave , Incapacitado y Moribundo ), pero se consideran tiradas Sin el equipo adecuado, pero con equipo , que se harán contra dificultad 9 . Proporciona un +1 al realizar tiradas de Primeros Auxilios para tratar una parada cardiorrespiratoria, y un +2 si se usan las Habilidades Ciencia (Biología) y Ciencia (Medicina) . Permite tratar (en total) hasta 80 Puntos de Vida . Energía : Tipo 3 (50 usos) o Fuente Externa. Estorbo : 5. Coste : 2.000 Cr.</p><p><b>PV que puede curar:</b> 80</p><p><b>Energía:</b> Tipo 3 (50 usos) o Fuente Externa</p><p><b>Notas:</b> Permite realizar tiradas de Primeros Auxilios considerando que se utiliza un botiquín estándar. Permite realizar tiradas de Ciencia (Biología, Medicina y Xenología) para realizar operaciones quirúrgicas, pero se consideran tiradas Sin el equipo adecuado, pero con equipo, que se harán contra dificultad 9. Proporciona un +1 al realizar tiradas de Primeros Auxilios para tratar una parada cardiorrespiratoria, y un +2 si se usan las Habilidades Ciencia (Biología) y Ciencia (Medicina).</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 193",
+  "categoria": "medicina",
+  "cantidad": 1,
+  "estorbo": 5.0,
+  "nt": "7",
+  "coste": "2.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "sL8nZrzLu8eDay2j",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

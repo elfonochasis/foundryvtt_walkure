@@ -1,0 +1,62 @@
+{
+ "_id": "5YfRUi71gtQrdgfC",
+ "_key": "!items!5YfRUi71gtQrdgfC",
+ "name": "Ametralladora Giroestabilizada DM 11",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
+ "system": {
+  "descripcion": "<p>Estas armas tienen un giroestabilizador que facilita transportarlas, pero aun así reducen las Acciones de Combate en 1 y el Movimiento de su portador en 2. Utiliza munición de 6 mm DM11, que tienen mucho menos alcance que los CaseLess y los 6mmBK, pero tienen mayor poder de penetración, aunque la ametralladora es más pesada que sus contrapartidas. Lleva en un cargador de 99 proyectiles de Estorbo 1. La ametralladora giroestabilizada tiene Estorbo 3,5.</p><p><b>AC:</b> -1</p><p><b>Notas:</b> Ametralladora Giroestabilizada. Utiliza munición sin casquillo. -2 MOV. Puede llevar cintas de 250 balas en lugar de los cargadores de 99 proyectiles sin casquillo. El Estorbo depende del cargador o cinta que se lleve.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 84",
+  "categoria": "pesada",
+  "habilidad": "",
+  "dano": "7",
+  "alcance": "5/500/800",
+  "cdf": "20A",
+  "cargador": "99",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 99,
+   "max": 99
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": -1,
+  "costeAC": 0,
+  "estorbo": 4.5,
+  "nacionalidad": "",
+  "nt": "7",
+  "coste": "10.000 Cr.",
+  "notas": "Ametralladora Giroestabilizada. Utiliza munición sin casquillo. -2 MOV. Puede llevar cintas de 250 balas en lugar de los cargadores de 99 proyectiles sin casquillo. El Estorbo depende del cargador o cinta que se lleve.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "zH23cQhLAs5njQjK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

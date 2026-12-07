@@ -1,0 +1,42 @@
+{
+ "_id": "MqYVXf7rmGra1rm1",
+ "_key": "!items!MqYVXf7rmGra1rm1",
+ "name": "Mechero de Cordel",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>La aparición de los mecheros facilita mucho encender un fuego. Este en concreto representa un mechero que prende fuego un cordel que es lo que se utiliza para encender el fuego propiamente dicho. Permiten encender fuegos en 1 minuto (si se tienen hierbas o maderas secas) sin realizar tiradas de Supervivencia. Estorbo : 0,1. Coste : 20 Cr.</p><p><b>Notas:</b> Permiten encender fuegos en 1 minuto (si se tienen hierbas o maderas secas) sin realizar tiradas de Supervivencia.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 255",
+  "categoria": "viaje y supervivencia",
+  "cantidad": 1,
+  "estorbo": 0.1,
+  "nt": "5",
+  "coste": "20 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "v7L6tHOtvDRstZ1N",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

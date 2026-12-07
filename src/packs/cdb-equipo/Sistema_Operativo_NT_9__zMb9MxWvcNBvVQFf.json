@@ -1,0 +1,42 @@
+{
+ "_id": "zMb9MxWvcNBvVQFf",
+ "_key": "!items!zMb9MxWvcNBvVQFf",
+ "name": "Sistema Operativo (NT 9)",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Los Sistemas Operativos son programas destinados a gestionar el hardware de un ordenador (y de todo lo que lleve microprocesadores, vaya), para permitir la interacción con el usuario y gestionar eficazmente los recursos de la máquina. Un ordenador no puede funcionar sin Sistema Operativo . Uso del Programa : El programa se ejecuta automáticamente al encender la máquina. Las dificultades de uso dependerán de lo que se quiera hacer.</p><p>Función : Permitir usar la máquina y gestionar sus recursos: archivos, memoria o lo que sea; todos los recursos son, teóricamente, administrables a través del Sistema Operativo, otra cosa es que se sepa hacer o que el Sistema Operativo lo permita realmente (que dependerá del Nivel Legal de la sociedad, entre otras cosas).</p><p><b>Procesos:</b> 0</p><p><b>Resistencia:</b> 6</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 150",
+  "categoria": "software",
+  "cantidad": 1,
+  "estorbo": 0.0,
+  "nt": "9",
+  "coste": "150 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "yQCfG9TuX81ua2wr",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

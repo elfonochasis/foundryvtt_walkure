@@ -1,0 +1,62 @@
+{
+ "_id": "kgQb4A0C1mIQZh41",
+ "_key": "!items!kgQb4A0C1mIQZh41",
+ "name": "Ametralladora Gauss",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
+ "system": {
+  "descripcion": "<p>Las armas Gauss utilizan campos electromagnéticos para acelerar los proyectiles a velocidades muy elevadas, lo que proporciona mayor precisión y daño, y evita el molesto retroceso. Esta ametralladora utiliza munición gauss de 4mm en cargadores de 1.000 proyectiles; pero necesitan una célula de energía Tipo 4 para disparar, y como ésta proporciona energía para 4.000 disparos cada 4 cargadores utilizados hay que cambiar también la batería. Los cargadores de 1.000 proyectiles tienen Estorbo 5. La ametralladora gauss sin cargador tiene Estorbo 6,5. La batería Tipo 4 que usa es de Estorbo 0,5 y cada batería cuesta 100 Cr.</p><p><b>Notas:</b> Utiliza munición gauss de 4mm en cartuchos de 1000 balas. Utiliza una célula de energía Normal (dura 1 cargador).</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 84",
+  "categoria": "pesada",
+  "habilidad": "",
+  "dano": "7",
+  "alcance": "5/1.000/2.500",
+  "cdf": "20A,3R",
+  "cargador": "1000",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 1000,
+   "max": 1000
+  },
+  "energia": "Tipo 4 (4000 disparos)",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 6.5,
+  "nacionalidad": "",
+  "nt": "8",
+  "coste": "8.000 Cr.",
+  "notas": "Utiliza munición gauss de 4mm en cartuchos de 1000 balas. Utiliza una célula de energía Normal (dura 1 cargador).",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "zH23cQhLAs5njQjK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "_id": "2WnNI4qyFA3iNouv",
+ "_key": "!items!2WnNI4qyFA3iNouv",
+ "name": "Sistema de Vuelo",
+ "type": "implante",
+ "img": "systems/cdb-engine/assets/icons/implante.svg",
+ "system": {
+  "descripcion": "<p>El Sistema de Vuelo no es un Implante al uso, sino que supone cambiar todos los huesos, músculos, piel e incluso la sangre de la persona que quiere este Implante. Aquellos que lo tienen pueden volar por la superficie de un planeta de un rango de gravedad concreto que se define al adquirir el implante. Los cambios que hace este implante al cuerpo son tan extensivos que solo se puede combinar con Visión Biónica, Oídos Biónicos e Implantes Cerebrales, pero no con otros Implantes o Biomods.</p><p>El Sistema de Vuelo da acceso a 1 Don de</p><p>Origen Implante asociado de la lista que po-</p><p>drás encontrar más abajo. Si en el Don no</p><p>indica nada cuesta 3 AC activar o desactivar</p><p>el Don asociado.</p><p>Coste (PD) : Solo se paga el Coste en PD</p><p>del Don.</p><p>Coste (Cr.) : Solo se paga el Coste en Cré-</p><p>ditos del Don.</p><p>Coste (Humanidad) : Solo se paga el Coste</p><p>en Humanidad del Don.</p><p>Don al que da acceso : Escoge uno de entre</p><p>Volar 1 o Volar 2.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 105",
+  "origen": "implante",
+  "costePD": 0,
+  "humanidad": 0,
+  "costeCr": "Solo se paga el Coste en Créditos del Don.",
+  "dones": "Escoge uno de entre Volar 1 o Volar 2",
+  "nt": "7"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "joejTXd3s33jwux9",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

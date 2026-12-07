@@ -1,0 +1,62 @@
+{
+ "_id": "sYpqCFK4SeI18A9n",
+ "_key": "!items!sYpqCFK4SeI18A9n",
+ "name": "Rifle Lanzallamas",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/fusil.svg",
+ "system": {
+  "descripcion": "<p>Este rifle es capaz de disparar un líquido inflamable que lleva en botes, aunque tiene un alcance muy reducido, y cuando más lejos esté el objetivo menos daño hace. Cada bote tiene Estorbo 0,8 y cuesta 100 Cr. El rifle sin bote tiene Estorbo 1,2.</p><p><b>Notas:</b> El líquido inflamable está más concentrado, pudiendo realizar 15 disparos. El Daño se reduce en 1 por cada 5 metros de distancia del objetivo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 75",
+  "categoria": "larga",
+  "habilidad": "",
+  "dano": "5",
+  "alcance": "1/15/25",
+  "cdf": "2S",
+  "cargador": "15",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 15,
+   "max": 15
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 2.0,
+  "nacionalidad": "",
+  "nt": "7",
+  "coste": "1.000 Cr.",
+  "notas": "El líquido inflamable está más concentrado, pudiendo realizar 15 disparos. El Daño se reduce en 1 por cada 5 metros de distancia del objetivo.",
+  "danoFatiga": false,
+  "dosManos": true,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Gr4b77zqG1c8GCZd",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "_id": "5Si1szuMRPA72vcC",
+ "_key": "!items!5Si1szuMRPA72vcC",
+ "name": "Rifle de Pulsos",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/fusil.svg",
+ "system": {
+  "descripcion": "<p>Los rifles de pulsos son la versión anterior a los blaster. Como aquellos, son aceleradores de partículas, pero son mucho menos efectivos. Aun así las heridas de los rifles de pulsos también cauterizan solas. No utilizan munición, sino que funcionan a base de células de energía Tipo 3 , que proporcionan energía para 50 disparos.</p><p><b>Notas:</b> Puede hacer daño normal o de Fatiga (cambiar cuesta 1 AC). Se le puede acoplar mira telescópica (si se realiza una maniobra de Apuntar se obtiene un +2 en lugar de un +1 y aumentan su Estorbo en 0,2).</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 76",
+  "categoria": "larga",
+  "habilidad": "",
+  "dano": "6",
+  "alcance": "5/1.000/3.000",
+  "cdf": "10A,3R",
+  "cargador": "",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 0,
+   "max": 0
+  },
+  "energia": "Tipo 3 / 50 disparos",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 2.6,
+  "nacionalidad": "",
+  "nt": "8",
+  "coste": "10.000 Cr.",
+  "notas": "Puede hacer daño normal o de Fatiga (cambiar cuesta 1 AC). Se le puede acoplar mira telescópica (si se realiza una maniobra de Apuntar se obtiene un +2 en lugar de un +1 y aumentan su Estorbo en 0,2).",
+  "danoFatiga": false,
+  "dosManos": true,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Gr4b77zqG1c8GCZd",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

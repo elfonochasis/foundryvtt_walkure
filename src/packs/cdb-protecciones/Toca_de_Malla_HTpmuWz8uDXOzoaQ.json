@@ -1,0 +1,46 @@
+{
+ "_id": "HTpmuWz8uDXOzoaQ",
+ "_key": "!items!HTpmuWz8uDXOzoaQ",
+ "name": "Toca de Malla",
+ "type": "armadura",
+ "img": "systems/cdb-engine/assets/icons/armadura.svg",
+ "system": {
+  "descripcion": "<p>La Toca de Malla es una armadura de tipo Cota de Malla diseñada para proteger cabeza y cuello, y que por lo general se combina con la propia Cota de Malla.</p><p><b>RD:</b> 1</p><p><b>Notas:</b> Cubre la Cabeza y el Cuello</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 28",
+  "rd": 1,
+  "rdLaser": 0,
+  "ac": 0,
+  "estorbo": 0.4,
+  "autonomia": "",
+  "cobertura": "completo",
+  "nt": "3",
+  "coste": "200 Cr.",
+  "notas": "Cubre la Cabeza y el Cuello",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "5QoG5rRRnmi8QLgq",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

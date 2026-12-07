@@ -1,0 +1,62 @@
+{
+ "_id": "vjp2ucmlUjWAs7ak",
+ "_key": "!items!vjp2ucmlUjWAs7ak",
+ "name": "Granada Electromagnética Tipo 2",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/granada.svg",
+ "system": {
+  "descripcion": "<p>Esta granada libera una importante cantidad de energía electromagnética que inutiliza total o parcialmente el equipo eléctrico dentro de su radio de acción. Solo afecta aparatos eléctricos que estén encendidos. Si estos aparatos son de uso militar (o están diseñados con apantallamiento de nivel militar) podrán aplicar su RD al ataque, si no lo son y están encendidos se verán dañados por la granada (entre otras cosas porque no tienen RD que aplicar).</p><p><b>Alcance heroico:</b> 1/x3/x6</p><p><b>Notas:</b> Esta granada solo afecta aparatos eléctricos que estén encendidos. Si estos aparatos son de uso militar podrán aplicar su RD al ataque, si no lo son y están encendidos se verán dañados por la granada.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 45",
+  "categoria": "arrojadiza",
+  "habilidad": "",
+  "dano": "6",
+  "alcance": "x2/x1/x3",
+  "cdf": "1",
+  "cargador": "",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 0,
+   "max": 0
+  },
+  "energia": "",
+  "area": 2,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 1.0,
+  "nacionalidad": "",
+  "nt": "7",
+  "coste": "100 Cr.",
+  "notas": "Esta granada solo afecta aparatos eléctricos que estén encendidos. Si estos aparatos son de uso militar podrán aplicar su RD al ataque, si no lo son y están encendidos se verán dañados por la granada.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "gBtJ5Q3NsJPsuMX3",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

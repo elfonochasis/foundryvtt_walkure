@@ -1,0 +1,46 @@
+{
+ "_id": "EMpFrPuIjY58uinu",
+ "_key": "!items!EMpFrPuIjY58uinu",
+ "name": "Escudo de Plasma Vehicular",
+ "type": "armadura",
+ "img": "systems/cdb-engine/assets/icons/armadura.svg",
+ "system": {
+  "descripcion": "<p><b>RD:</b> 12</p><p><b>Notas:</b> Usa las Reglas de Escudos, que puedes encontrar en el Capítulo 10: Vehículos, Naves y Bases.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 29",
+  "rd": 12,
+  "rdLaser": 0,
+  "ac": 0,
+  "estorbo": 0.0,
+  "autonomia": "Tipo 4 (50 horas)",
+  "cobertura": "completo",
+  "nt": "8",
+  "coste": "50.000 Cr.",
+  "notas": "Usa las Reglas de Escudos, que puedes encontrar en el Capítulo 10: Vehículos, Naves y Bases.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "5QoG5rRRnmi8QLgq",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

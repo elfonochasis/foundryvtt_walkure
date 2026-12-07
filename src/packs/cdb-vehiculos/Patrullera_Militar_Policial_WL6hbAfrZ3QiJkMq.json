@@ -1,0 +1,71 @@
+{
+ "_id": "WL6hbAfrZ3QiJkMq",
+ "_key": "!actors!WL6hbAfrZ3QiJkMq",
+ "name": "Patrullera Militar / Policial",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-speed-boat.svg",
+ "system": {
+  "tipo": "barco",
+  "subtipo": "",
+  "nt": 6,
+  "nacionalidad": "",
+  "autonomia": "960 km",
+  "carga": "400",
+  "coste": "230.000 Cr.",
+  "blindaje": 2,
+  "maniobrabilidad": 2,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 30,
+  "velMax": 240,
+  "mov": 0,
+  "tripulantes": "4",
+  "pasajeros": "4",
+  "escala": 5,
+  "modDano": 5,
+  "rd": 5,
+  "multAlcance": "x1",
+  "modDificultad": -2,
+  "sistemas": "Para ser manejado requiere 1 Piloto, dos Artilleros y 1 tripulante con Oficio (Marinero). Lleva dos Ametralladoras Pesadas 12,7 x 108 mm incluidas en el Coste (Arma Pesada).Lleva una Radio y sistemas de conexión vía satélite.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Para ser manejado requiere 1 Piloto, dos Artilleros y 1 tripulante con Oficio (Marinero). Lleva dos Ametralladoras Pesadas 12,7 x 108 mm incluidas en el Coste (Arma Pesada).Lleva una Radio y sistemas de conexión vía satélite.</p>",
+  "descripcion": "<p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 314–315. Puntos de integridad según la tabla: 8/6/4/2/2.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "gu9voB79cIVh05ku",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Patrullera Militar / Policial",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-speed-boat.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

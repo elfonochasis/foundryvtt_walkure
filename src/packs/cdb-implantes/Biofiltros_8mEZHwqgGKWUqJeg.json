@@ -1,0 +1,32 @@
+{
+ "_id": "8mEZHwqgGKWUqJeg",
+ "_key": "!items!8mEZHwqgGKWUqJeg",
+ "name": "Biofiltros",
+ "type": "implante",
+ "img": "systems/cdb-engine/assets/icons/implante.svg",
+ "system": {
+  "descripcion": "<p>Diseñados para dotar al cuerpo humano de la capacidad de resistir toxinas y venenos, los Biofiltros son criaturas que se implantan sustituyendo órganos concretos del cuerpo humano y que suplantan el trabajo de esos órganos, mejorando sus propiedades.</p><p>Los Biofiltros permiten adquirir hasta 3 de los Dones de Origen Biomod asociados de la lista que podrás encontrar más abajo. Si en el Don no indica nada cuesta 3 AC activar o desactivar el Don asociado a los Biofiltros. Coste (PD) : 3 Coste (Cr.) : 1.500 si es claramente visible como implante, 7.500 si es indistinguible a simple vista. Coste (Humanidad) : 3 Dones a los que da acceso : Consumo Disminuido, Estómago de Acero, Filtros, Resistencia a (Veneno) o Resistencia a (Enfermedades).</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 106",
+  "origen": "biomod",
+  "costePD": 3,
+  "humanidad": 3,
+  "costeCr": "1.500 si es claramente visible como implante, 7.500 si es indistinguible a simple vista.",
+  "dones": "Consumo Disminuido, Estómago de Acero, Filtros, Resistencia a (Veneno) o Resistencia a (Enfermedades)",
+  "nt": "8"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "BXUONYnM1fNsmGaA",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

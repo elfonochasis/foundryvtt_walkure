@@ -1,0 +1,42 @@
+{
+ "_id": "bSI1F4WaEjyOrQQ3",
+ "_key": "!items!bSI1F4WaEjyOrQQ3",
+ "name": "Detectores de Seguridad",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Esta pieza de equipo representa todos los distintos tipos de detectores estáticos de seguridad que existen ahora mismo, sea unos detectores de metales para evitar que alguien entre con armas en un lugar, o sea detectores de rayos x que permiten ver el interior del equipaje. Cada máquina estará hecha para detectar algo en concreto que debe ser introducido dentro de la máquina, y permite usar tiradas de Sensores para detectar lo que sea que busque sin tener que registrar de manera extensiva a las personas que acceden a través de ella. Energía : Fuente Externa. Estorbo : 500. Coste : 50.000 Cr.</p><p><b>Energía:</b> Fuente Externa</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 226",
+  "categoria": "seguridad",
+  "cantidad": 1,
+  "estorbo": 500.0,
+  "nt": "6",
+  "coste": "50.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eeeAzxCRP8pjuhQG",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "_id": "7ie3AvjzRdO5J0jB",
+ "_key": "!items!7ie3AvjzRdO5J0jB",
+ "name": "Arma de Asta",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/cuchillo.svg",
+ "system": {
+  "descripcion": "<p>La Lanza evoluciona en muchos tipos de armas, conocidas como Armas de Asta, y que tienen usos y estilos muy distintos, pero las representamos con esta arma. El DJ debería sentirse libre de modificarla si cree que las armas de asta deberían tener una representación más variada en su campaña.</p><p><b>Notas:</b> Alcance 3 metros. Para con ella cuesta 2 AC más.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 52",
+  "categoria": "dosManos",
+  "habilidad": "",
+  "dano": "3",
+  "alcance": "",
+  "cdf": "1",
+  "cargador": "",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 0,
+   "max": 0
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 3,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 3.5,
+  "nacionalidad": "",
+  "nt": "3",
+  "coste": "120 Cr.",
+  "notas": "Alcance 3 metros. Para con ella cuesta 2 AC más.",
+  "danoFatiga": false,
+  "dosManos": true,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eGU0KIdKp08haTBB",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

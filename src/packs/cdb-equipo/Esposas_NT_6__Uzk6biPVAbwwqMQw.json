@@ -1,0 +1,42 @@
+{
+ "_id": "Uzk6biPVAbwwqMQw",
+ "_key": "!items!Uzk6biPVAbwwqMQw",
+ "name": "Esposas (NT 6)",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Las Esposas proporcionan un -2 a la Acción si se ponen en las muñecas, o un -2 MOV si se colocan en los tobillos. Las Esposas se cierran con llave. Forzarlas requiere una Acción No Opuesta de Mecánica contra dificultad 9 para esposas de calidad media , y 11 para esposas de gran calidad . RD : 8. Dureza : 15. Estorbo : 0,3. Coste : 50 Cr. las esposas de calidad media y 150 Cr. las esposas de gran calidad.</p><p><b>RD:</b> 8</p><p><b>Dureza:</b> 15</p><p><b>Notas:</b> Proporcionan un -2 a la Acción si se colocan en las muñecas, o un -2 MOV si se colocan en los tobillos. Forzar las esposas requiere una Acción No Opuesta de Mecánica contra dificultad de 9 para esposas de calidad media, y 11 para esposas de gran calidad. Los Costes indican las 2 calidades.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 226",
+  "categoria": "seguridad",
+  "cantidad": 1,
+  "estorbo": 0.3,
+  "nt": "6",
+  "coste": "50 / 150 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eeeAzxCRP8pjuhQG",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

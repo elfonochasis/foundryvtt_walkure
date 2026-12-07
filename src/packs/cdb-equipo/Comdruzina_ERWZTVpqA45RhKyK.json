@@ -1,0 +1,42 @@
+{
+ "_id": "ERWZTVpqA45RhKyK",
+ "_key": "!items!ERWZTVpqA45RhKyK",
+ "name": "Comdruzina",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/medicina.svg",
+ "system": {
+  "descripcion": "<p><b>Dificultad (habilidad):</b> 9 (Vigor)</p><p><b>Efecto superando la tirada:</b> +1 AC</p><p><b>Duración superando la tirada:</b> 2 horas</p><p><b>Efecto fallando la tirada:</b> +3 AC</p><p><b>Duración fallando la tirada:</b> 30 minutos</p><p><b>Notas:</b> Solo afecta si se ingiere o se inyecta</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 200",
+  "categoria": "drogas",
+  "cantidad": 1,
+  "estorbo": 0.0,
+  "nt": "8",
+  "coste": "45 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "9j15fy221xy2PHXE",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

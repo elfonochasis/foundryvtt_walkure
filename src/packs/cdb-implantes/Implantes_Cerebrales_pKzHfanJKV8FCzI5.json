@@ -1,0 +1,32 @@
+{
+ "_id": "pKzHfanJKV8FCzI5",
+ "_key": "!items!pKzHfanJKV8FCzI5",
+ "name": "Implantes Cerebrales",
+ "type": "implante",
+ "img": "systems/cdb-engine/assets/icons/implante.svg",
+ "system": {
+  "descripcion": "<p>De todos los Implantes existentes los más peligrosos de realizar son los conocidos como Implantes Cerebrales, ya que afectan a zonas especialmente dedicadas del cuerpo humano, y un error en su colocación suele ser fatal, por eso mismo es raro ver esta clase de implantes en los mercados negros, y cuando los hay, implantarlos suele ser muy caro.</p><ul><li>C t t P M t c</li></ul><p>Los Implantes Cerebrales están altamente regulados, incluso en los Estados Unidos y otros países democráticos, sobre todo para evitar la existencia de Implantes Cerebrales que incluyan la Limitación Reprogramable que puedan ser usados para reprogramar y tomar control de una persona y convertirlo en alguna clase de criminal, o peor.</p><p>Cada Implante Cerebral puede tener hasta 3 Dones de Origen Implante asociados de la lista que podrás encontrar más abajo. Si en el Don no indica nada cuesta 3 AC activar o desactivar los Dones asociados al Implante Cerebral. Coste (PD) : 4 Coste (Cr.) : 2.000 Coste (Humanidad) : 8 Talentos a los que da acceso : Concentrado, Conductor de Alta Velocidad, Conductor Militar, Equilibrio Perfecto, Esquiva Intuitiva, Piloto de Combate, Piloto de Pruebas, Puntería Zen. Dones a los que da acceso : Cronómetro Perfecto, Detectar (Elemento), Dios en la Máquina, Interfaz Neuronal, Memoria Digital, No Duerme, Ojos Independientes, Telecomunicación (Tecnológica).</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 100",
+  "origen": "implante",
+  "costePD": 4,
+  "humanidad": 8,
+  "costeCr": "2.000",
+  "dones": "Cronómetro Perfecto, Detectar (Elemento), Dios en la Máquina, Interfaz Neuronal, Memoria Digital, No Duerme, Ojos Independientes, Telecomunicación (Tecnológica)",
+  "nt": "7"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "joejTXd3s33jwux9",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

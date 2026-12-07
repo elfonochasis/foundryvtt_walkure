@@ -1,0 +1,46 @@
+{
+ "_id": "f3lHaEPL6A7ZTxu3",
+ "_key": "!items!f3lHaEPL6A7ZTxu3",
+ "name": "Traje Espacial de Telas Inteligentes",
+ "type": "armadura",
+ "img": "systems/cdb-engine/assets/icons/armadura.svg",
+ "system": {
+  "descripcion": "<p>Versión avanzada del Biotraje Espacial que combina el biocuero con Telas Inteligentes. No solo se autorrepara inmediatamente (comienza en 1 segundo) al recibir daño a un ritmo de 5 puntos de daño por segundo (50 puntos de daño por turno), sino que puede cambiar de forma, teniendo la apariencia del traje espacial o la de una prenda de vestir (de ejecutivo, de sport, etc. tiene solo una forma adicional que se elige al comprar el Traje). Se necesita 1 Acción Mental (3AC) para cambiar de forma y en la apariencia de “traje” protege solo la mitad.</p><p><b>RD:</b> 10 (5)</p><p><b>Notas:</b> Cubre todo el cuerpo. Proporciona los Dones Sobrevives en el Vacío (indefinidamente), y Telecomunicación (Tecnológica; durante 900h), ambos con Origen Tecnológico. Pueden añadirse más Dones, aumentando el Coste, y estarán limitados a 900h de uso.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 34",
+  "rd": 10,
+  "rdLaser": 0,
+  "ac": 0,
+  "estorbo": 2.0,
+  "autonomia": "Tipo 3 (900 Horas)",
+  "cobertura": "completo",
+  "nt": "10",
+  "coste": "20.000 Cr.",
+  "notas": "Cubre todo el cuerpo. Proporciona los Dones Sobrevives en el Vacío (indefinidamente), y Telecomunicación (Tecnológica; durante 900h), ambos con Origen Tecnológico. Pueden añadirse más Dones, aumentando el Coste, y estarán limitados a 900h de uso.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "tNDxKkDhpfpdmP7F",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

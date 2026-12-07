@@ -1,0 +1,46 @@
+{
+ "_id": "Ezaa28N2iXvLnn61",
+ "_key": "!items!Ezaa28N2iXvLnn61",
+ "name": "Peto de Acero",
+ "type": "armadura",
+ "img": "systems/cdb-engine/assets/icons/armadura.svg",
+ "system": {
+  "descripcion": "<p>Estos eran las armaduras que llevaba la caballería pesada hasta la 1ª Guerra Mundial. Se trata de un peto de acero que cubre el torso y que tiene un acolchado de cuero.</p><p><b>RD:</b> 3</p><p><b>Notas:</b> Solo cubre el torso.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 25",
+  "rd": 3,
+  "rdLaser": 0,
+  "ac": -2,
+  "estorbo": 5.0,
+  "autonomia": "",
+  "cobertura": "torso",
+  "nt": "5",
+  "coste": "300 Cr.",
+  "notas": "Solo cubre el torso.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "rT8iV0slCAW3ldQJ",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

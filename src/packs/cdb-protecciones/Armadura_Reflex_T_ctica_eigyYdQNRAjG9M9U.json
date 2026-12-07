@@ -1,0 +1,46 @@
+{
+ "_id": "eigyYdQNRAjG9M9U",
+ "_key": "!items!eigyYdQNRAjG9M9U",
+ "name": "Armadura Reflex Táctica",
+ "type": "armadura",
+ "img": "systems/cdb-engine/assets/icons/armadura.svg",
+ "system": {
+  "descripcion": "<p>Versión militar de la Armadura Reflex. Aquel que lleve una puesta es fácilmente identificable. Es la armadura que llevan la mayoría de soldados de unidades militares hasta la aparición de las Nanofibras, que las sustituirán.</p><p><b>RD:</b> 5</p><p><b>Notas:</b> Cubre todo el cuerpo menos la cabeza.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 25",
+  "rd": 5,
+  "rdLaser": 0,
+  "ac": -2,
+  "estorbo": 7.0,
+  "autonomia": "",
+  "cobertura": "completo",
+  "nt": "7",
+  "coste": "1.200 Cr.",
+  "notas": "Cubre todo el cuerpo menos la cabeza.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "rT8iV0slCAW3ldQJ",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "_id": "nUe47qIbwhlPoDqz",
+ "_key": "!items!nUe47qIbwhlPoDqz",
+ "name": "Caja Fuerte (NT 2)",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Las Cajas Fuertes son versiones reforzadas con láminas de metal de los Baúles o Cofres, y que como aquellos usan una cerradura del NT en que son fabricados. No entramos a considerar el Estorbo que puede caber dentro de ellos, pues este será muy variado, sino que consideramos la RD y la Dureza que proporcionan, en caso de que alguien quiera romper uno. RD : 8. Dureza : 15. Coste : Cada 1 de Estorbo que pueda tener cuesta 500 Cr. y - s e</p><p>a - n</p><p>l - a</p><p>l a - a</p><p><b>RD:</b> 8</p><p><b>Dureza:</b> 15</p><p><b>Notas:</b> Cada 1 de Estorbo que pueda llevar el Baúl o Cofre cuesta 500 Cr.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 224",
+  "categoria": "seguridad",
+  "cantidad": 1,
+  "estorbo": 0.0,
+  "nt": "2",
+  "coste": "Ver Notas Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eeeAzxCRP8pjuhQG",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

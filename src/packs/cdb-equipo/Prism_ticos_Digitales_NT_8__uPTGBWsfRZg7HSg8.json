@@ -1,0 +1,42 @@
+{
+ "_id": "uPTGBWsfRZg7HSg8",
+ "_key": "!items!uPTGBWsfRZg7HSg8",
+ "name": "Prismáticos Digitales (NT 8)",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Versión de los Prismáticos Digitales de NT 8. Mejoran el alcance de la vista, enfocan mejor que un ojo humano, y son muy ligeros, pero siguen requiriendo de las 2 manos para ser manejados. Al ser tan avanzados se utilizan con Sensores en lugar de Atención , por lo que estos Binoculares permiten hacer Tiradas de Sensores en lugar de Atención dentro de su Alcance siempre que dichas tiradas sean por algo que afecte a la visión, y se harán las tiradas como si se estuviera a escasos metros. Alcance : 8 km. Energía : Tipo 3 (10 horas). Estorbo : 0,3. Coste : 5.000.</p><p><b>Habilidad:</b> Sensores</p><p><b>Alcance:</b> 8 km</p><p><b>Energía:</b> Tipo 3 (10 horas)</p><p><b>Notas:</b> Permiten hacer Tiradas de Sensores en lugar de Atención dentro de su Alcance siempre que dichas tiradas sean por algo que afecte a la visión</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 176",
+  "categoria": "sensores",
+  "cantidad": 1,
+  "estorbo": 0.3,
+  "nt": "8",
+  "coste": "5.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "DsvB7euKQn3NaRKM",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

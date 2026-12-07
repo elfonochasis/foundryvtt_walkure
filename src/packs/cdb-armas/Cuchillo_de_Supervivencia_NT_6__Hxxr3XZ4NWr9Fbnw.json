@@ -1,0 +1,62 @@
+{
+ "_id": "Hxxr3XZ4NWr9Fbnw",
+ "_key": "!items!Hxxr3XZ4NWr9Fbnw",
+ "name": "Cuchillo de Supervivencia (NT 6)",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/cuchillo.svg",
+ "system": {
+  "descripcion": "<p>Versión moderna de los cuchillos de supervivencia, en los que no solo el filo está mejorado, sino que incluye en el pomo un compartimento donde lleva cuerda de pescar, un anzuelo y herramientas plegables. Permite utilizar la Habilidad de Supervivencia sin negativos en aquellas circunstancias en las que el DJ considere que las herramientas son suficiente para lo que quiere hacer.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 61",
+  "categoria": "cac",
+  "habilidad": "",
+  "dano": "2",
+  "alcance": "",
+  "cdf": "1",
+  "cargador": "",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 0,
+   "max": 0
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 0.5,
+  "nacionalidad": "",
+  "nt": "6",
+  "coste": "50 Cr.",
+  "notas": "",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "6CYGqnfOGH8CQL0f",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "_id": "0gwPTTJ42LUHTsXM",
+ "_key": "!items!0gwPTTJ42LUHTsXM",
+ "name": "Traje NBQ (NT 8)",
+ "type": "armadura",
+ "img": "systems/cdb-engine/assets/icons/armadura.svg",
+ "system": {
+  "descripcion": "<p>Se trata de un traje completamente aislado del exterior que se lleva como protección de materiales peligrosos (radiación, tóxicos, etc.). Incluye un sistema de soporte vital que dura 100 horas. Proporciona también algo de protección, pero no se trata de una armadura, sino de un traje.</p><p><b>RD:</b> 3</p><p><b>Notas:</b> Cubre todo el cuerpo. Proporciona 3 niveles del Don de Origen Tecnológico Resistencia a (por lo general a las Enfermedades, a la Radiación y al Veneno, aunque existen muchas variantes), aunque solo por un período limitado de tiempo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 33",
+  "rd": 3,
+  "rdLaser": 0,
+  "ac": 0,
+  "estorbo": 4.0,
+  "autonomia": "Tipo 2 (100 horas)",
+  "cobertura": "completo",
+  "nt": "8",
+  "coste": "12.500 Cr.",
+  "notas": "Cubre todo el cuerpo. Proporciona 3 niveles del Don de Origen Tecnológico Resistencia a (por lo general a las Enfermedades, a la Radiación y al Veneno, aunque existen muchas variantes), aunque solo por un período limitado de tiempo.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "tNDxKkDhpfpdmP7F",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

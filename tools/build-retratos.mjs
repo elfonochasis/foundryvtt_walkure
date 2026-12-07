@@ -3,7 +3,7 @@
 import fs from "fs";
 import path from "path";
 import { createRequire } from "module";
-import { GENERICOS, BESTIARIO, TROPAS_SUD, iconoVehiculo, retratoPM } from "./retratos.config.mjs";
+import { GENERICOS, BESTIARIO, TROPAS_SUD, iconoVehiculo, iconoVehiculoCdB, retratoPM } from "./retratos.config.mjs";
 const require = createRequire(import.meta.url);
 const icons = require("@iconify-json/game-icons/icons.json").icons;
 const autores = JSON.parse(fs.readFileSync(new URL("./game-icons-autores.json", import.meta.url)));
@@ -78,6 +78,11 @@ const retratoVehiculo = d => {
   return `systems/cdb-engine/assets/retratos/vehiculo-${id}.svg`;
 };
 actualizar("wk-vehiculos", retratoVehiculo);
+actualizar("cdb-vehiculos", d => {
+  const id = iconoVehiculoCdB(d.system.tipo, d.system.nt, d.name, d.system);
+  if (!vehiculos.has(id)) { escribir("vehiculo-" + id, [id]); vehiculos.add(id); }
+  return `systems/cdb-engine/assets/retratos/vehiculo-${id}.svg`;
+});
 actualizar("sud-vehiculos", retratoVehiculo);
 
 // Créditos (CC BY 3.0 exige atribución)

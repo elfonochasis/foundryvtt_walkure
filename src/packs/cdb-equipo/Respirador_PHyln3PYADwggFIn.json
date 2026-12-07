@@ -1,0 +1,42 @@
+{
+ "_id": "PHyln3PYADwggFIn",
+ "_key": "!items!PHyln3PYADwggFIn",
+ "name": "Respirador",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/medicina.svg",
+ "system": {
+  "descripcion": "<p>Esta máquina respira por la persona a quien se le coloca, forzándole a respirar con un número apropiado de inhalaciones y exhalaciones por minuto, permitiendo al médico centrarse en otros problemas que tenga el paciente.. Energía : Fuente Externa. Estorbo : 25 . Coste : 5.000 Cr.</p><p><b>Energía:</b> Fuente Externa</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 193",
+  "categoria": "medicina",
+  "cantidad": 1,
+  "estorbo": 25.0,
+  "nt": "6",
+  "coste": "5.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "sL8nZrzLu8eDay2j",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "_id": "82aC7xU1QOo2oqzK",
+ "_key": "!items!82aC7xU1QOo2oqzK",
+ "name": "Armadura de Telas Inteligentes",
+ "type": "armadura",
+ "img": "systems/cdb-engine/assets/icons/armadura.svg",
+ "system": {
+  "descripcion": "<p>Esta armadura es la mejor existente en todos los Niveles Tecnológicos. No solo se adapta al tipo de ataque que sufre, sino que puede cambiar de forma, teniendo la apariencia de una armadura que cubre todo el cuerpo o la de un traje (de ejecutivo, de sport, etc. tiene solo una forma adicional que se elige al comprar la Armadura). Se necesita 1 Acción Mental (3AC) para cambiar de forma y en la apariencia de “traje” protege solo la mitad.</p><p><b>RD:</b> 10 (5)</p><p><b>Notas:</b> Tiene 2 formas: armadura (FD 10) y traje (FD 5). Cubre todo el cuerpo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 25",
+  "rd": 10,
+  "rdLaser": 0,
+  "ac": 0,
+  "estorbo": 2.0,
+  "autonomia": "",
+  "cobertura": "completo",
+  "nt": "10",
+  "coste": "4.000 Cr.",
+  "notas": "Tiene 2 formas: armadura (FD 10) y traje (FD 5). Cubre todo el cuerpo.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "rT8iV0slCAW3ldQJ",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

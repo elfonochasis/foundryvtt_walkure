@@ -1,0 +1,42 @@
+{
+ "_id": "yRkDdz60cfPjVATw",
+ "_key": "!items!yRkDdz60cfPjVATw",
+ "name": "Soplete (NT 5)",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Herramienta de combustión que aparte de sus muchos usos legales se puede usar para abrir cajas fuertes y similares. Utiliza un combustible líquido introducido en un soporte recargable unido a un mechero. Para utilizar un soplete para abrir un agujero en una caja fuerte, cortar unas cadenas, esposas o similares actos delictivos será necesario superar una tirada de Mecánica de la misma dificultad que si se estuviese forzando, aunque el Soplete permite usar la Habilidad de Delito en lugar de la de Mecánica si el personaje lo prefiere. Energía : Combustible Líquido (2 horas por depósito). Estorbo : 2. Coste : 500 Cr. Rellenar el depósito de combustible costaba 1 Cr.</p><p><b>Energía:</b> Combustible Líquido (2 horas)</p><p><b>Notas:</b> Se pueden usar las Habilidades de Mecánica o Delito para usar el soplete.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 225",
+  "categoria": "seguridad",
+  "cantidad": 1,
+  "estorbo": 2.0,
+  "nt": "5",
+  "coste": "500 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eeeAzxCRP8pjuhQG",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

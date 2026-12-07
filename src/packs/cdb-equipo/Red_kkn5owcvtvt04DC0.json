@@ -1,0 +1,42 @@
+{
+ "_id": "kkn5owcvtvt04DC0",
+ "_key": "!items!kkn5owcvtvt04DC0",
+ "name": "Red",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Las redes son objetos hechos de cuerda trenzada con el objetivo de atrapar a aquella persona o personas a quienes se le lance. Muchos juegos consideran las redes armas, aunque, como puedes comprobar, nosotros las consideramos un objeto, ya que no están diseñadas para causar daño. La Red permite realizar la maniobra Agarrón a quien se encuentre dentro de ella. El tamaño y peso de la Red indica el nivel de la Habilidad que proporciona dicha Red para hacer la maniobra Agarrón . La Red no causa daño. RD : 4 las de Estorbo 3, 6 las de Estorbo 6 y 8 las de Estorbo 9. Dureza : 3 las de Estorbo 3, 5 las de Estorbo 6 y 7 las de Estorbo 9. Estorbo : 3 las redes que hacen Agarrón a +1, 6 las redes que hacen Agarrón a +2, 9 las redes que hacen Agarrón a +3. Coste : 20 Cr. las de Estorbo 3, 30 Cr. las de Estorbo 6 y 40 Cr. las de Estorbo 9</p><p><b>RD:</b> 4/6/8</p><p><b>Dureza:</b> 3/5/9</p><p><b>Notas:</b> El Estorbo de la Red indica el nivel de la Habilidad que proporciona dicha Red para hacer la Maniobra de Agarrón: 3 las redes que hacen Agarrones a +1, 6 las redes que hacen Agarrones a +2, 9 las redes que hacen Agarrones a +3, La RD, la Dureza y el Coste son para cada uno de los 3 Estorbos.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 224",
+  "categoria": "seguridad",
+  "cantidad": 1,
+  "estorbo": 3.0,
+  "nt": "1",
+  "coste": "20/30/40 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eeeAzxCRP8pjuhQG",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

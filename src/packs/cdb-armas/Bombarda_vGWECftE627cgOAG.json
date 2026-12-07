@@ -1,0 +1,62 @@
+{
+ "_id": "vGWECftE627cgOAG",
+ "_key": "!items!vGWECftE627cgOAG",
+ "name": "Bombarda",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
+ "system": {
+  "descripcion": "<p>La bombarda es considerada el arma de fuego portátil más antigua. Es una pieza de artillería que será el percusor del cañón. Es tan pesado que necesita dos personas para manejarlo, y un vehículo para ser movido. Y debido a lo primitivo del sistema, un uso inadecuado puede acabar fácilmente con las vidas de los dos usuarios que necesita. Recargar una bombarda requiere 36 AC entre los dos operarios.</p><p><b>Notas:</b> Debe ir montado sobre vehículo o similar para ser desplazado. Son necesarias 2 personas para manejarlo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 82",
+  "categoria": "pesada",
+  "habilidad": "",
+  "dano": "6",
+  "alcance": "30/400/700",
+  "cdf": "1",
+  "cargador": "",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 0,
+   "max": 0
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 0.0,
+  "nacionalidad": "",
+  "nt": "3",
+  "coste": "20.000 Cr.",
+  "notas": "Debe ir montado sobre vehículo o similar para ser desplazado. Son necesarias 2 personas para manejarlo.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "zH23cQhLAs5njQjK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

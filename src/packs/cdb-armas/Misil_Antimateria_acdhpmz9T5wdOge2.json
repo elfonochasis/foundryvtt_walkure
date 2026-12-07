@@ -1,0 +1,62 @@
+{
+ "_id": "acdhpmz9T5wdOge2",
+ "_key": "!items!acdhpmz9T5wdOge2",
+ "name": "Misil Antimateria",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
+ "system": {
+  "descripcion": "<p>Los Misiles Antimateria usan campos gravitatorios para acelerar proyectiles de antimateria a velocidades superiores a las de la luz. El Daño que cause se considerará Eléctrico y de Radiación y puede ser regulado desde +1 hasta el daño máximo del proyectil más el bono o penalizador por EV.</p><p><b>Notas:</b> Ignora la RD de todo lo que haya en el Área de efecto.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 299",
+  "categoria": "montada",
+  "habilidad": "",
+  "dano": "23",
+  "alcance": "30km/3.000km/10.000km",
+  "cdf": "1S",
+  "cargador": "",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 0,
+   "max": 0
+  },
+  "energia": "",
+  "area": 300,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 46.0,
+  "nacionalidad": "",
+  "nt": "9",
+  "coste": "200.000 Cr.",
+  "notas": "Ignora la RD de todo lo que haya en el Área de efecto.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": true,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "MOMThcfUNg19FaUO",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

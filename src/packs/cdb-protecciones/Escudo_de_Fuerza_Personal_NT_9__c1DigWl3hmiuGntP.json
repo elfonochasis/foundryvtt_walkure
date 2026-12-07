@@ -1,0 +1,46 @@
+{
+ "_id": "c1DigWl3hmiuGntP",
+ "_key": "!items!c1DigWl3hmiuGntP",
+ "name": "Escudo de Fuerza Personal (NT 9)",
+ "type": "armadura",
+ "img": "systems/cdb-engine/assets/icons/armadura.svg",
+ "system": {
+  "descripcion": "<p>Versión más avanzada de los Escudos de Fuerza de NT 9, miniaturizados hasta el extremo, y que pueden ser llevados por cualquiera sin que nadie se dé cuenta hasta que el portador sea atacado. a) Energía (Autonomía) Coste</p><ul><li>(Cr.) Notas</li></ul><p>Tipo 3 (10</p><ul><li>horas) 25.000 Usa las Reglas de Escudos, que puedes encontrar en el Capítulo 10: Vehículos, Naves y Bases.</li></ul><p>Tipo 4 (50</p><ul><li>horas) 50.000 Usa las Reglas de Escudos, que puedes encontrar en el Capítulo 10: Vehículos, Naves y Bases.</li></ul><p><b>RD:</b> 10</p><p><b>Notas:</b> Usa las Reglas de Escudos, que puedes encontrar en el Capítulo 10: Vehículos, Naves y Bases.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 29",
+  "rd": 10,
+  "rdLaser": 0,
+  "ac": 0,
+  "estorbo": 2.0,
+  "autonomia": "Tipo 3 (10 horas)",
+  "cobertura": "completo",
+  "nt": "9",
+  "coste": "15.000 Cr.",
+  "notas": "Usa las Reglas de Escudos, que puedes encontrar en el Capítulo 10: Vehículos, Naves y Bases.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "5QoG5rRRnmi8QLgq",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

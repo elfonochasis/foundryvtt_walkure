@@ -1,0 +1,62 @@
+{
+ "_id": "b9UsTXerO1z0AlyZ",
+ "_key": "!items!b9UsTXerO1z0AlyZ",
+ "name": "Ametralladora 7,92 x 33 Kurz",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
+ "system": {
+  "descripcion": "<p>Esta ametralladora usa municiones del calibre 7,92 x 33 mm, también conocido como .30 Carbine. El cargador de 200 proyectiles tiene Estorbo 2,5. La ametralladora sin cargador tiene Estorbo 3,5.</p><p><b>Notas:</b> La munición va en cintas de 200 proyectiles.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 82",
+  "categoria": "pesada",
+  "habilidad": "",
+  "dano": "5",
+  "alcance": "5/800/1.800",
+  "cdf": "20A",
+  "cargador": "200",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 200,
+   "max": 200
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 6.0,
+  "nacionalidad": "",
+  "nt": "6",
+  "coste": "7.000 Cr.",
+  "notas": "La munición va en cintas de 200 proyectiles.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "zH23cQhLAs5njQjK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

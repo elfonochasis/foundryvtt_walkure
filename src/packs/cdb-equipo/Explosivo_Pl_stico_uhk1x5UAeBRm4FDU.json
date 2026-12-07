@@ -1,0 +1,42 @@
+{
+ "_id": "uhk1x5UAeBRm4FDU",
+ "_key": "!items!uhk1x5UAeBRm4FDU",
+ "name": "Explosivo Plástico",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/explosivo.svg",
+ "system": {
+  "descripcion": "<p>Consiste en un tipo especial de material explosivo muy suave y maleable –incluso con las manos–, por lo que puede ser utilizado en un rango mayor de temperatura que los explosivos convencionales. Al ser flexible, resulta especialmente útil para voladuras controladas de puntos específicos.</p><p><b>Estorbo 1 dano:</b> 0,6</p><p><b>Área:</b> Área 1 cada 3 Daño</p><p><b>Dificultad mínima:</b> 5</p><p><b>Coste cr 1 dano:</b> 30</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 93",
+  "categoria": "explosivo",
+  "cantidad": 1,
+  "estorbo": 0.6,
+  "nt": "6",
+  "coste": "30 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "STRLNLT9oR3jMHYT",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

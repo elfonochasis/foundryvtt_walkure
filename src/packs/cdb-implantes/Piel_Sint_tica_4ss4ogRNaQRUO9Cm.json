@@ -1,0 +1,32 @@
+{
+ "_id": "4ss4ogRNaQRUO9Cm",
+ "_key": "!items!4ss4ogRNaQRUO9Cm",
+ "name": "Piel Sintética",
+ "type": "implante",
+ "img": "systems/cdb-engine/assets/icons/implante.svg",
+ "system": {
+  "descripcion": "<p>Gracias al importante avance que ha supuesto la biotecnología, se ha conseguido reproducir en laboratorio piel sintética capaz de fusionarse con la piel humana. Mediante injertos se ha logrado regenerar piel muerta o dañada en diferentes lesiones. Sus aplicaciones médicas son innumerables, aunque en la actualidad se trabaja en la mejora de su eficacia mediante la combinación de elementos cada vez más resistentes, de forma que resulte más dura que la piel humana convencional, capaz de permanecer más tiempo expuesto a elementos nocivos, como el fuego o el frío, entre otras capacidades sobrehumanas.</p><p>La Piel Sintética permite adquirir 1 de los Dones de Origen Biomod asociados de la lista que podrás encontrar más abajo. Solo se puede tener 1 Piel Sintética. Si en el Don no indica nada cuesta 3 AC activar o desactivar el Don asociado a la Piel Sintética. Coste (PD) : 1 Coste (Cr.) : 500 Coste (Humanidad) : 1 Talento al que da acceso : Dones a los que da acceso : Adherencia, Camaleón, Metamorfo, Resistencia a (Calor, Daño Físico, Electricidad, Frío, Fuego o Radiación) y Telecomunicación (Pigmentación).</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 107",
+  "origen": "biomod",
+  "costePD": 1,
+  "humanidad": 1,
+  "costeCr": "500",
+  "dones": "Adherencia, Camaleón, Metamorfo, Resistencia a (Calor, Daño Físico, Electricidad, Frío, Fuego o Radiación) y Telecomunicación (Pigmentación)",
+  "nt": "8"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "BXUONYnM1fNsmGaA",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

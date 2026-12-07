@@ -1,0 +1,42 @@
+{
+ "_id": "wMUD2pnSAtME1y9X",
+ "_key": "!items!wMUD2pnSAtME1y9X",
+ "name": "Radar",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Los Radar son un tipo de sensores activos que tienen la capacidad de emitir ondas de radio o microondas y analizar la señal de retorno. Para operar un radar se deben hacer tiradas de la Habilidad Sensores , tal como indica en la descripción del Don. El uso del radar no implica gastar Fatiga. Alcance : 200 km. Don (Origen Tecnológico) : Radar. Energía : Fuente Externa. Estorbo : 250 . Coste : de 130.000 Cr.</p><p><b>Habilidad:</b> Sensores</p><p><b>Alcance:</b> 200 km</p><p><b>Energía:</b> Fuente Externa</p><p><b>Notas:</b> El uso del radar no implica gastar Fatiga</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 174",
+  "categoria": "sensores",
+  "cantidad": 1,
+  "estorbo": 250.0,
+  "nt": "6",
+  "coste": "130.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "DsvB7euKQn3NaRKM",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

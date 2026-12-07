@@ -1,0 +1,71 @@
+{
+ "_id": "xxIQBhPFOy9yZzz3",
+ "_key": "!actors!xxIQBhPFOy9yZzz3",
+ "name": "Monotransporte",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-city-car.svg",
+ "system": {
+  "tipo": "ligero",
+  "subtipo": "",
+  "nt": 7,
+  "nacionalidad": "",
+  "autonomia": "240 km",
+  "carga": "15",
+  "coste": "3.000 Cr.",
+  "blindaje": 1,
+  "maniobrabilidad": 3,
+  "sensores": 0,
+  "tieneSensores": true,
+  "vel": 15,
+  "velMax": 60,
+  "mov": 0,
+  "tripulantes": "1",
+  "pasajeros": "0",
+  "escala": 1,
+  "modDano": 1,
+  "rd": 1,
+  "multAlcance": "x1",
+  "modDificultad": 0,
+  "sistemas": "Tiene el Don Geolocalizador.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Tiene el Don Geolocalizador.</p>",
+  "descripcion": "<p>El monotransporte aparece realmente en NT 6, pero no será hasta NT 7 cuando dichos vehículos se harán más comunes, o por lo menos en la vida real no los vemos, pero si han aparecido en algunas películas y novelas futuristas. Si se quieren diseñar versiones de NT 6 serán o menos resistentes o menos maniobrables.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 322–323. Puntos de integridad según la tabla: 7/5/3/1/2.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "a06jD8m11cFEQcXI",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Monotransporte",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-city-car.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

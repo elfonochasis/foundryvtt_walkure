@@ -1,0 +1,62 @@
+{
+ "_id": "5gxHFVm9HB9b2bUC",
+ "_key": "!items!5gxHFVm9HB9b2bUC",
+ "name": "Pistola DM11",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/arma.svg",
+ "system": {
+  "descripcion": "<p>Pistola que usa municiones sin casquillo DM11, que tienen mucho menos alcance que los CaseLess y los 6mmBK, pero tienen mayor poder de penetración. Los cargadores de 30 proyectiles tienen Estorbo 0,3. La pistola sin cargador tiene Estorbo 0,7.</p><p><b>Notas:</b> Utiliza munición sin casquillo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 56",
+  "categoria": "corta",
+  "habilidad": "",
+  "dano": "4",
+  "alcance": "1/100/400",
+  "cdf": "3S,DT",
+  "cargador": "30",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 30,
+   "max": 30
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 1.0,
+  "nacionalidad": "",
+  "nt": "7",
+  "coste": "1.000 Cr.",
+  "notas": "Utiliza munición sin casquillo.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Qr6IYZONSXTO5FYe",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

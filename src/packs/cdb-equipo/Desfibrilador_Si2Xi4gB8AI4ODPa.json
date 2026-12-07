@@ -1,0 +1,42 @@
+{
+ "_id": "Si2Xi4gB8AI4ODPa",
+ "_key": "!items!Si2Xi4gB8AI4ODPa",
+ "name": "Desfibrilador",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/medicina.svg",
+ "system": {
+  "descripcion": "<p>Aparato diseñado para diagnosticar y tratar paradas cardiorrespiratorias. Emite un pulso de corriente eléctrica que permite al corazón retomar el ritmo normal. Proporciona un +1 al realizar tiradas de Primeros Auxilios para tratar una parada cardiorrespiratoria, y un +2 si se usan las Habilidades Ciencia (Biología) y Ciencia (Medicina) . Energía : Tipo 3 (30 usos) o Fuente Externa. Estorbo : 1,5 . Coste : 1.500 Cr.</p><p><b>Energía:</b> Tipop 3 (30 usos) o Fuente Externa</p><p><b>Notas:</b> Proporciona un +1 al realizar tiradas de Primeros Auxilios para tratar una parada cardiorrespiratoria, y un +2 si se usan las Habilidades Ciencia (Biología) y Ciencia (Medicina).</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 193",
+  "categoria": "medicina",
+  "cantidad": 1,
+  "estorbo": 1.5,
+  "nt": "6",
+  "coste": "1.500 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "sL8nZrzLu8eDay2j",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

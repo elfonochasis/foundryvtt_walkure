@@ -1,0 +1,42 @@
+{
+ "_id": "QJNvgqwkkBhrpMvt",
+ "_key": "!items!QJNvgqwkkBhrpMvt",
+ "name": "Verificador",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Versión avanzada del polígrafo de NT 6. Es un aparato muy ligero, y fácil de transporta. Permite indicar a su operador si la persona que se somete al verificador dice la verdad o no. Las pruebas de verificación duran lo que las preguntas en sí mismas, y requieren una Acción Opuesta de Ciencia (Medicina) contra la Habilidad de Engañar de la persona que se somete al verificador, si esta intenta encubrir mentiras, aunque el operador del verificador tiene un +1 a su tirada de Ciencia (Medicina) o Conocimientos (Psicología) . Energía : Fuente Externa. Estorbo : 2. Coste : 2.000 Cr.</p><p><b>Energía:</b> Fuente Externa</p><p><b>Notas:</b> Las pruebas de verificación requieren una Acción Opuesta de Ciencia (Medicina) contra Engañar, si el sujeto intenta encubrir mentiras, aunque el operador del verificador tiene un +1 a su tirada de Ciencia (Medicina) o Conocimientos (Psicología).</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 228",
+  "categoria": "seguridad",
+  "cantidad": 1,
+  "estorbo": 2.0,
+  "nt": "7",
+  "coste": "2.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eeeAzxCRP8pjuhQG",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

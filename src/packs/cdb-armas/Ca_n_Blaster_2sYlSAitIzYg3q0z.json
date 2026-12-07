@@ -1,0 +1,62 @@
+{
+ "_id": "2sYlSAitIzYg3q0z",
+ "_key": "!items!2sYlSAitIzYg3q0z",
+ "name": "Cañón Blaster",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
+ "system": {
+  "descripcion": "<p>Los Cañones Blaster son aceleradores de partículas en los que un campo electromagnético acelera partículas ionizadas a velocidades cercanas a la de la luz y las dispara en forma de rayo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 298",
+  "categoria": "montada",
+  "habilidad": "",
+  "dano": "13",
+  "alcance": "100/20km/100km",
+  "cdf": "3S",
+  "cargador": "",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 0,
+   "max": 0
+  },
+  "energia": "Fuente Externa",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 26.0,
+  "nacionalidad": "",
+  "nt": "9",
+  "coste": "200.000 Cr.",
+  "notas": "",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": true,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "MOMThcfUNg19FaUO",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "_id": "x0Kmpq4lYj4C2S7p",
+ "_key": "!items!x0Kmpq4lYj4C2S7p",
+ "name": "Gafas Prismáticas Autoenfocables (NT 9)",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Pequeñas gafas que se auto-enfocan según hacia donde dirija el usuario la mirada. Pese a ser tan avanzados el control es tan intuitivo que permite hacer Tiradas de Atención dentro de su Alcance siempre que dichas tiradas sean por algo que afecte a la visión, y se harán las tiradas como si se estuviera a escasos metros. Además las gafas protegen a su portador de todo tipo de flashes de luz repentinos y le permiten apuntar objetivos como si de una mira telescópica se tratase. Alcance : 32 Km. Dones (Origen Tecnológico) : Membrana Ocular, Visión Telescópica. Energía : Tipo 3 (10 horas). Estorbo : 0,1. Coste : 14.000.</p><p><b>Alcance:</b> 32 km</p><p><b>Energía:</b> Tipo 3 (10 horas)</p><p><b>Notas:</b> Dones (Origen Tecnológico): Membrana Ocular, Visión Telescópica. Permiten hacer Tiradas de Atención dentro de su Alcance siempre que dichas tiradas sean por algo que afecte a la visión</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 258",
+  "categoria": "viaje y supervivencia",
+  "cantidad": 1,
+  "estorbo": 0.1,
+  "nt": "9",
+  "coste": "14.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "v7L6tHOtvDRstZ1N",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

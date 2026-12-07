@@ -1,0 +1,42 @@
+{
+ "_id": "4KmAkHozKmSSoIJq",
+ "_key": "!items!4KmAkHozKmSSoIJq",
+ "name": "Inhibidor Neural",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/medicina.svg",
+ "system": {
+  "descripcion": "<p>Un Inhibidor Neural tiene forma de un collar metálico circular que cuando se le coloca a una persona la paraliza por completo (aunque para colocárselo a una persona que no quiere que se le coloque hay que inmovilizarlo de alguna manera de antemano). Este aparato será considerado ilegal en muchos lugares, y solo estará permitido su uso a fuerzas de seguridad oficiales. Cuando se le coloca a una persona esta debe realizar una tirada de Vigor contra Dificultad 13 . Quien falle dicha tirada quedará paralizado de forma inmediata. Energía : Tipo 3 (20 horas) o Fuente Externa. Estorbo : 2. Coste : 50.000 Cr.</p><p><b>Energía:</b> Tipo 3 (20 horas) o Fuente Externa</p><p><b>Notas:</b> Cuando se le coloca a una persona esta debe realizar una tirada de Vigor contra Dificultad 13. Quien falle dicha tirada quedará paralizado de forma inmediata.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 194",
+  "categoria": "medicina",
+  "cantidad": 1,
+  "estorbo": 2.0,
+  "nt": "8",
+  "coste": "50.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "sL8nZrzLu8eDay2j",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

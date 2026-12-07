@@ -1,0 +1,62 @@
+{
+ "_id": "VA7kDnyNf2nXkAxT",
+ "_key": "!items!VA7kDnyNf2nXkAxT",
+ "name": "Boleadoras",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/granada.svg",
+ "system": {
+  "descripcion": "<p>Consta de dos o tres bolas, piedras muy duras pulidas en forma casi esférica o muy raramente erizadas que se encuentran unidas por tiras de cuero y se usan tanto para hacer daño como para atacar a enemigos. Se pueden usar para intentar capturar al objetivo (si impactan efectivamente se puede, en lugar de hacer daño , usar el Daño causado como sustituto de Pelea en una Maniobra de Presa contra él objetivo) o para hacer daño, aunque hay que declarar que se quiere hacer antes de atacar con ellas.</p><p><b>Alcance heroico:</b> 2/x4/x7</p><p><b>Notas:</b> Si impactan efectivamente se puede usar el Daño causado como sustituto de Pelea en una Presa contra el objetivo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 44",
+  "categoria": "arrojadiza",
+  "habilidad": "",
+  "dano": "1",
+  "alcance": "x3/x2/x4",
+  "cdf": "1",
+  "cargador": "",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 0,
+   "max": 0
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 0.5,
+  "nacionalidad": "",
+  "nt": "1",
+  "coste": "30 Cr.",
+  "notas": "Si impactan efectivamente se puede usar el Daño causado como sustituto de Pelea en una Presa contra el objetivo.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "gBtJ5Q3NsJPsuMX3",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

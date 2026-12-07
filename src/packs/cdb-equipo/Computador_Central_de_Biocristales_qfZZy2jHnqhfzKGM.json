@@ -1,0 +1,42 @@
+{
+ "_id": "qfZZy2jHnqhfzKGM",
+ "_key": "!items!qfZZy2jHnqhfzKGM",
+ "name": "Computador Central de Biocristales",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Versión de NT 7 del Computador Central. Dispositivos de Almacenamiento : Soportes Sólidos Tipo 1 a 4. Energía : Tipo 5 (15 horas) o Fuente Externa. Estorbo : 40. Coste : 100.000 Cr.</p><p><b>Potencia:</b> 7</p><p><b>Procesos:</b> 73</p><p><b>Almacenamiento:</b> Cristales de Datos Tipo 3 a 7</p><p><b>Energía:</b> Tipo 5 (30 horas) o Fuente Externa</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 137",
+  "categoria": "informática",
+  "cantidad": 1,
+  "estorbo": 50.0,
+  "nt": "9",
+  "coste": "500.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "C8YoxGzm4ijk8Rg3",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

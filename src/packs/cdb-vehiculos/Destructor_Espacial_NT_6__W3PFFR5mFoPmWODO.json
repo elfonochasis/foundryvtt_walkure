@@ -1,0 +1,71 @@
+{
+ "_id": "W3PFFR5mFoPmWODO",
+ "_key": "!actors!W3PFFR5mFoPmWODO",
+ "name": "Destructor Espacial (NT 6)",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-battle-tank.svg",
+ "system": {
+  "tipo": "pesado",
+  "subtipo": "",
+  "nt": 6,
+  "nacionalidad": "",
+  "autonomia": "56.000 / 1 año",
+  "carga": "20.000",
+  "coste": "639,93 MCr.",
+  "blindaje": 5,
+  "maniobrabilidad": 2,
+  "sensores": 3,
+  "tieneSensores": true,
+  "vel": 1400,
+  "velMax": 5600,
+  "mov": 0,
+  "tripulantes": "40",
+  "pasajeros": "200",
+  "escala": 14,
+  "modDano": 14,
+  "rd": 18,
+  "multAlcance": "x5",
+  "modDificultad": -7,
+  "sistemas": "Lleva 100 Misiles Nucleares (como Armas Montadas e incluidos en el Coste). Lleva un Comunicador Interplanetario de Microondas de NT 7 (como el de NT 6, pero con Estorbo 200). Tiene los Dones Contramedidas Electrónicas 1, Geolocalizador (Extraplanetario) y Soporte Vital.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Lleva 100 Misiles Nucleares (como Armas Montadas e incluidos en el Coste). Lleva un Comunicador Interplanetario de Microondas de NT 7 (como el de NT 6, pero con Estorbo 200). Tiene los Dones Contramedidas Electrónicas 1, Geolocalizador (Extraplanetario) y Soporte Vital.</p>",
+  "descripcion": "<p>Del mismo tamaño que los Cruceros, los Destructores han sido diseñados y construidos para el combate, por lo que van cargado con armamento, desde armas diseñadas para atacar cazas hasta armas diseñadas contra otros destructores, y contra objetivos en planetas.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 322–323. Puntos de integridad según la tabla: 11/9/7/5/4.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "gu9voB79cIVh05ku",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Destructor Espacial",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-battle-tank.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

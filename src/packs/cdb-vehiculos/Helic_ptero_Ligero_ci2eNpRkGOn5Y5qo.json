@@ -1,0 +1,71 @@
+{
+ "_id": "ci2eNpRkGOn5Y5qo",
+ "_key": "!actors!ci2eNpRkGOn5Y5qo",
+ "name": "Helicóptero Ligero",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-helicopter.svg",
+ "system": {
+  "tipo": "aeronave",
+  "subtipo": "",
+  "nt": 6,
+  "nacionalidad": "",
+  "autonomia": "600 km",
+  "carga": "40",
+  "coste": "490.000 Cr.",
+  "blindaje": 1,
+  "maniobrabilidad": 3,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 75,
+  "velMax": 300,
+  "mov": 0,
+  "tripulantes": "1",
+  "pasajeros": "3",
+  "escala": 5,
+  "modDano": 5,
+  "rd": 5,
+  "multAlcance": "x1",
+  "modDificultad": -2,
+  "sistemas": "El Piloto hace las veces de Artillero, Navegador y Operador de Radio. Lleva un Cañón Automático de 25 x 137 mm incluido en el Coste (Arma Montada). Lleva una Radio Militar y sistemas de conexión vía satélite. El asiento sobre el que va se considera un Paracaídas.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>El Piloto hace las veces de Artillero, Navegador y Operador de Radio. Lleva un Cañón Automático de 25 x 137 mm incluido en el Coste (Arma Montada). Lleva una Radio Militar y sistemas de conexión vía satélite. El asiento sobre el que va se considera un Paracaídas.</p>",
+  "descripcion": "<p>Este vehículo representa un helicóptero pequeño y ligero, con menos autonomía, armamento y capacidad de carga que su contrapartida, pero que necesita mucho menos espacio para maniobrar y aterrizar, lo que en ciertas circunstancias no solo es una ventaja, sino una necesidad.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 312–313. Puntos de integridad según la tabla: 7/5/3/1/2.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "gu9voB79cIVh05ku",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Helicóptero Ligero",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-helicopter.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

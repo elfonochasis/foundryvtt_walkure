@@ -1,0 +1,71 @@
+{
+ "_id": "bcrsX3hsEkJGcoES",
+ "_key": "!actors!bcrsX3hsEkJGcoES",
+ "name": "Carruaje de Guerra",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-cartwheel.svg",
+ "system": {
+  "tipo": "pesado",
+  "subtipo": "",
+  "nt": 3,
+  "nacionalidad": "",
+  "autonomia": "",
+  "carga": "30",
+  "coste": "8.000 Cr.",
+  "blindaje": 2,
+  "maniobrabilidad": 2,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 10,
+  "velMax": 40,
+  "mov": 0,
+  "tripulantes": "1",
+  "pasajeros": "2",
+  "escala": 4,
+  "modDano": 4,
+  "rd": 6,
+  "multAlcance": "x1",
+  "modDificultad": -2,
+  "sistemas": "Requiere 4 animales de tiro (caballos habitualmente). Don Super-Resistencia (aplicado)",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Requiere 4 animales de tiro (caballos habitualmente). Don Super-Resistencia (aplicado)</p>",
+  "descripcion": "<p>Versión del Vagón reforzado para entrar en combate, o para el transporte de personas de alta alcurnia, sean nobles o religiosos.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 304–305. Puntos de integridad según la tabla: 8/6/4/2/2.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "7yYHG7OeQUYjXovP",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Carruaje de Guerra",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-cartwheel.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

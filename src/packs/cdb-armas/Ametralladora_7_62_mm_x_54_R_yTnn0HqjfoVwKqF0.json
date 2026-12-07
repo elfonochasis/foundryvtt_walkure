@@ -1,0 +1,62 @@
+{
+ "_id": "yTnn0HqjfoVwKqF0",
+ "_key": "!items!yTnn0HqjfoVwKqF0",
+ "name": "Ametralladora 7,62 mm x 54 R",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
+ "system": {
+  "descripcion": "<p>Este arma representa los primeros modelos de ametralladora que aparecieron en la historia. Se encasquilla con una tirada de 3 o - en los dados. Requiere una Tirada de Mecánica dificultad 7 para desencasquillarla (3 AC).</p><p><b>Notas:</b> La munición va en cintas de 100 o 200 proyectiles. El Estorbo depende la cinta que se lleve.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 82",
+  "categoria": "pesada",
+  "habilidad": "",
+  "dano": "4",
+  "alcance": "10/1.500/2.000",
+  "cdf": "17A",
+  "cargador": "100 o 200",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 100,
+   "max": 100
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 4.0,
+  "nacionalidad": "",
+  "nt": "6",
+  "coste": "2.500 Cr.",
+  "notas": "La munición va en cintas de 100 o 200 proyectiles. El Estorbo depende la cinta que se lleve.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "zH23cQhLAs5njQjK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

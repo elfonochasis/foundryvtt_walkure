@@ -1,0 +1,32 @@
+{
+ "_id": "sbeTzTIlWG9et1gb",
+ "_key": "!items!sbeTzTIlWG9et1gb",
+ "name": "Bioalas",
+ "type": "implante",
+ "img": "systems/cdb-engine/assets/icons/implante.svg",
+ "system": {
+  "descripcion": "<p>Existen muchos modelos de Bioalas, desde las que permiten planear, a las que directamente permite volar.</p><p>Las Bioalas permiten adquirir 1 de los Dones de Origen Biomod asociados de la lista que podrás encontrar más abajo. Si en el Don no indica nada cuesta 3 AC activar o desactivar el Don asociado a la Piel Sintética. Coste (PD) : Solo se paga el Coste en PD del Don. Coste (Cr.) : Solo se paga el Coste en Créditos del Don. Coste (Humanidad) : Solo se paga el Coste en Humanidad del Don. Don al que da acceso : Escoge uno de entre Caída de Pluma, Volar 1 o Volar 2.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 106",
+  "origen": "biomod",
+  "costePD": 0,
+  "humanidad": 0,
+  "costeCr": "Solo se paga el Coste en Créditos del Don.",
+  "dones": "Escoge uno de entre Caída de Pluma, Volar 1 o Volar 2",
+  "nt": "8"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "BXUONYnM1fNsmGaA",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

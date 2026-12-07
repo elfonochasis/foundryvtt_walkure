@@ -1,0 +1,42 @@
+{
+ "_id": "vXY0c8CGdUJqO0zi",
+ "_key": "!items!vXY0c8CGdUJqO0zi",
+ "name": "Nano- Rastreador",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Este rastreador es un nanobot capaz de cambiar de lugar y adaptarse a las circunstancias (como por ejemplo si se le coloca en una pieza de ropa que el objetivo se quita y deja por ahí) para seguir mejor a su objetivo, pero debe proporcionársele de antemano al nanobot toda una serie de datos (como ADN y similares) sobre el objetivo. Tiene un sistema de comunicación de solo 10 kilómetros, pero si hay una red abierta de comunicaciones a la que conectarse tiene alcance planetario. Alcance : 10 km, o planetario si hay una red de satélites y se puede acceder a esta. Energía : Tipo 1 (20 horas). Estorbo : 0. Coste : 5.000 Cr.</p><p><b>Alcance:</b> 10 km</p><p><b>Energía:</b> Tipo 1 (20 horas)</p><p><b>Notas:</b> Tiene un sistema de comunicación de solo 10 kilómetros, pero si hay una red abierta de comunicaciones a la que conectarse tiene alcance planetario</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 229",
+  "categoria": "seguridad",
+  "cantidad": 1,
+  "estorbo": 0.0,
+  "nt": "8",
+  "coste": "5.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eeeAzxCRP8pjuhQG",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

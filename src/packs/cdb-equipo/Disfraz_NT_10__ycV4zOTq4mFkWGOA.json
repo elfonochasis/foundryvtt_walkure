@@ -1,0 +1,42 @@
+{
+ "_id": "ycV4zOTq4mFkWGOA",
+ "_key": "!items!ycV4zOTq4mFkWGOA",
+ "name": "Disfraz (NT 10)",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Los programas de Disfraz se colocan “sobre” otro programa, y tienen la capacidad de hacer creer a los programas o usuarios que examinen al programa al que disfraza que es un programa autorizado o que tiene una apariencia distinta de la que realmente tiene. En definitiva su objetivo es hacer creer a los otros programas que el programa al que disfraza puede estar donde está.</p><p>Uso del Programa : El programa requiere realizar una Acción No Opuesta de Computadora contra dificultad 9 para ser ejecutado y programado con los parámetros adecuados. Una vez ha sido ejecutado cubre al objetivo (sea el programa que sea) hasta que sea desactivado por el usuario o eliminado (un usuario que detecte que es un programa de Disfraz puede eliminalo para que otros usuarios vean lo que hay bajo el Disfraz).</p><p><b>Procesos:</b> 10</p><p><b>Resistencia:</b> 10</p><p><b>Función:</b> Proporciona Sigilo +4 para hacer que un programa parezca otro.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 152",
+  "categoria": "software",
+  "cantidad": 1,
+  "estorbo": 0.0,
+  "nt": "10",
+  "coste": "1.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "yQCfG9TuX81ua2wr",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

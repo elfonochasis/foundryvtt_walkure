@@ -415,6 +415,61 @@
       }
     },
     {
+      "name": "cdb-armas",
+      "label": "CdB — Armamento",
+      "path": "packs/cdb-armas",
+      "type": "Item",
+      "system": "cdb-engine",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "cdb-protecciones",
+      "label": "CdB — Protecciones",
+      "path": "packs/cdb-protecciones",
+      "type": "Item",
+      "system": "cdb-engine",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "cdb-equipo",
+      "label": "CdB — Equipo",
+      "path": "packs/cdb-equipo",
+      "type": "Item",
+      "system": "cdb-engine",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "cdb-implantes",
+      "label": "CdB — Implantes y biomods",
+      "path": "packs/cdb-implantes",
+      "type": "Item",
+      "system": "cdb-engine",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "cdb-vehiculos",
+      "label": "CdB — Vehículos",
+      "path": "packs/cdb-vehiculos",
+      "type": "Actor",
+      "system": "cdb-engine",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
       "name": "pm-reglas",
       "label": "Peacemaker — Reglas y guía",
       "path": "packs/pm-reglas",
@@ -508,14 +563,41 @@
       "name": "CdB Engine",
       "sorting": "m",
       "color": "#2f3e46",
-      "packs": [
-        "cdb-habilidades",
-        "cdb-talentos",
-        "cdb-dones",
-        "cdb-limitaciones",
-        "cdb-aspectos",
-        "cdb-plantillas",
-        "cdb-bestiario"
+      "packs": [],
+      "folders": [
+        {
+          "name": "Personajes",
+          "sorting": "m",
+          "color": "#3a4a52",
+          "packs": [
+            "cdb-habilidades",
+            "cdb-talentos",
+            "cdb-dones",
+            "cdb-limitaciones",
+            "cdb-aspectos",
+            "cdb-plantillas",
+            "cdb-implantes"
+          ]
+        },
+        {
+          "name": "Equipo",
+          "sorting": "m",
+          "color": "#3f4a3a",
+          "packs": [
+            "cdb-armas",
+            "cdb-protecciones",
+            "cdb-equipo"
+          ]
+        },
+        {
+          "name": "Criaturas y vehículos",
+          "sorting": "m",
+          "color": "#4a3a3a",
+          "packs": [
+            "cdb-bestiario",
+            "cdb-vehiculos"
+          ]
+        }
       ]
     },
     {

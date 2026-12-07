@@ -1,0 +1,42 @@
+{
+ "_id": "eYKe7GRglRGTU3oi",
+ "_key": "!items!eYKe7GRglRGTU3oi",
+ "name": "Proxy (NT 9)",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Este programa se utiliza para evitar que la localización en el mundo real de un Netrunner sea descubierta por un programa de Rastreo.</p><p>El Proxy es por definición un programa automatizado, lo que ya se encuentra reflejado en sus Procesos . a n o - e o e</p><p>r r e o - o</p><p>a n o n n a o -</p><p>-</p><p>- Uso del Programa : El programa requiere realizar una Acción No Opuesta de Computadora contra dificultad 9 para ser ejecutado y programado con los parámetros adecuados. Una vez ha sido ejecutado, si un programa de Rastreo se ejecuta sobre el objetivo del Proxy éste interviene para impedir que el Rastreo se complete.</p><p>Para evitar que un programa de Rastreo localice al usuario se requiere superar una Acción Opuesta de Sigilo (usando el bono de Sigilo que proporcione el programa Proxy dependiendo de su NT) contra la Atención que proporcione el programa de Rastreo que se está utilizando.</p><p>Función : Evitar que un programa de Rastreo sea capaz de encontrar al usuario o programa sobre el que ha sido ejecutado. Si falla la Acción Opuesta, el programa de Rastreo tiene éxito y localiza al usuario en el mundo real (o localiza por lo menos el ordenador desde el que se ha ejecutado el programa).</p><p><b>Procesos:</b> 16</p><p><b>Resistencia:</b> 5</p><p><b>Función:</b> Proporciona Sigilo +3 para despistar un programa Rastreador.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 150",
+  "categoria": "software",
+  "cantidad": 1,
+  "estorbo": 0.0,
+  "nt": "9",
+  "coste": "800 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "yQCfG9TuX81ua2wr",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

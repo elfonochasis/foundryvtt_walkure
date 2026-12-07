@@ -1,0 +1,42 @@
+{
+ "_id": "NEvmYpQOHcrx1Rtz",
+ "_key": "!items!NEvmYpQOHcrx1Rtz",
+ "name": "Bridas",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Las Bridas son cintas de nailon que originalmente se empleaban para unir cables, pero está siendo usada cada vez con más frecuencia por fuerzas de seguridad debido a su bajo coste, facilidad de transporte, etc. Las Bridas proporcionan un -2 a la Acción si se ponen en las muñecas, o un -2 MOV si se colocan en los tobillos. Las Bridas no se cierran con llave. Romperlas requiere una Acción No Opuesta de 3 AC de Agilidad contra dificultad 5 siempre que se disponga de un cuchillo o contra dificultad 3 si se usan tijeras (y si no se trata de una escena de acción o similar no es necesario tirar). Para quien lleve unas Bridas puestas, si tiene acceso a algo cortante podrá intentar cortarlo, pero sin olvidar los negativos que proporcionan las Bridas. Estorbo : 0,001. Coste : 1 Cr. cada 10 (Estorbo 0,01).</p><p><b>Notas:</b> Proporcionan un -2 a la Acción si se ponen en las muñecas, o un -2 MOV si se colocan en los tobillos. Romperlas requiere una Acción No Opuesta de 3 AC de Agilidad contra dificultad 5 siempre que se disponga de un cuchillo o contra dificultad 3 si se usan tijeras. El Coste y el Estorbo es por 10 bridas.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 225",
+  "categoria": "seguridad",
+  "cantidad": 1,
+  "estorbo": 0.01,
+  "nt": "6",
+  "coste": "1 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eeeAzxCRP8pjuhQG",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

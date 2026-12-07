@@ -1,0 +1,62 @@
+{
+ "_id": "kdEUnkYdlgyRnBYp",
+ "_key": "!items!kdEUnkYdlgyRnBYp",
+ "name": "Estoque (NT 6)",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/cuchillo.svg",
+ "system": {
+  "descripcion": "<p>También conocida como espada ropera, el estoque surge en el Renacimiento en España y es una espada larga, de hoja recta y fina, y que se usa en muchas ocasiones como complemento a la ropa (de ahí el nombre ropera). No es un arma tan fina como un florete, pero es un arma de duelo y parar con ella cuesta 1 AC menos que con otras armas.</p><p><b>Notas:</b> Parar con el estoque cuesta 1 AC menos.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 61",
+  "categoria": "cac",
+  "habilidad": "",
+  "dano": "3",
+  "alcance": "",
+  "cdf": "1",
+  "cargador": "",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 0,
+   "max": 0
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 1.0,
+  "nacionalidad": "",
+  "nt": "6",
+  "coste": "600 Cr.",
+  "notas": "Parar con el estoque cuesta 1 AC menos.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "6CYGqnfOGH8CQL0f",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

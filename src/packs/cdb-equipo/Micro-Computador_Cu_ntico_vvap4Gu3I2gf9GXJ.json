@@ -1,0 +1,42 @@
+{
+ "_id": "vvap4Gu3I2gf9GXJ",
+ "_key": "!items!vvap4Gu3I2gf9GXJ",
+ "name": "Micro-Computador Cuántico",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p><b>Potencia:</b> 6</p><p><b>Procesos:</b> 80</p><p><b>Almacenamiento:</b> Soporte Cuántico Tipo 5 a 7</p><p><b>Energía:</b> Tipo 6 (100 horas) o Fuente Externa</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 138",
+  "categoria": "informática",
+  "cantidad": 1,
+  "estorbo": 100.0,
+  "nt": "10",
+  "coste": "50.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "C8YoxGzm4ijk8Rg3",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "_id": "jw3EZ65KfvVlUIAp",
+ "_key": "!actors!jw3EZ65KfvVlUIAp",
+ "name": "Súper-Tanque",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-battle-tank.svg",
+ "system": {
+  "tipo": "pesado",
+  "subtipo": "",
+  "nt": 9,
+  "nacionalidad": "",
+  "autonomia": "560 km",
+  "carga": "500",
+  "coste": "1,03 MCr.",
+  "blindaje": 4,
+  "maniobrabilidad": 2,
+  "sensores": 2,
+  "tieneSensores": true,
+  "vel": 35,
+  "velMax": 140,
+  "mov": 0,
+  "tripulantes": "4",
+  "pasajeros": "2",
+  "escala": 9,
+  "modDano": 9,
+  "rd": 9,
+  "multAlcance": "x2",
+  "modDificultad": -4,
+  "sistemas": "Requiere un Conductor, un Copiloto / Operador de Radio, un Artilleros y un Comandante / Artillero / Navegador. Lleva una Ametralladora Pesada de Pulsos incluida en el Coste (Arma Pesada). Lleva un Cañón Phaser incluido en el Coste (Arma Montada). Lleva un Enlace de Comunicaciones Integrado. Tiene el Don Escudos.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Requiere un Conductor, un Copiloto / Operador de Radio, un Artilleros y un Comandante / Artillero / Navegador. Lleva una Ametralladora Pesada de Pulsos incluida en el Coste (Arma Pesada). Lleva un Cañón Phaser incluido en el Coste (Arma Montada). Lleva un Enlace de Comunicaciones Integrado. Tiene el Don Escudos.</p>",
+  "descripcion": "<p>Así es como hemos querido llamar los tanques de NT 9, suponiendo que ese tipo de vehículos sigan siendo usados. Se trata de un vehículo de gran poder destructivo y gran resistencia.</p><ul><li>Notas</li></ul><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 330–331. Puntos de integridad según la tabla: 10/8/6/4/3.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "xkfWDQEdfr8GVw8P",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Súper-Tanque",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-battle-tank.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "_id": "R9zY9xj8jeX8vZpS",
+ "_key": "!actors!R9zY9xj8jeX8vZpS",
+ "name": "Diligencia (NT 4)",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-old-wagon.svg",
+ "system": {
+  "tipo": "ligero",
+  "subtipo": "",
+  "nt": 4,
+  "nacionalidad": "",
+  "autonomia": "",
+  "carga": "80",
+  "coste": "6.100 Cr.",
+  "blindaje": 2,
+  "maniobrabilidad": 2,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 20,
+  "velMax": 80,
+  "mov": 0,
+  "tripulantes": "1",
+  "pasajeros": "6",
+  "escala": 4,
+  "modDano": 4,
+  "rd": 4,
+  "multAlcance": "x1",
+  "modDificultad": -2,
+  "sistemas": "Requiere 4 animales de tiro. Por cada uno que pierda reduce su VEL en 5 y su VEL Máxima en 20.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Requiere 4 animales de tiro. Por cada uno que pierda reduce su VEL en 5 y su VEL Máxima en 20.</p>",
+  "descripcion": "<p>Versión más avanzada y mucho mejor diseñada de los Vagones de NT 3. Se convertirá con rapidez en el vehículo favorito de todas las personas pudientes.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 304–305. Puntos de integridad según la tabla: 8/6/4/2/2.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "FGBrBYasSqCgbGaS",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Diligencia",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-old-wagon.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

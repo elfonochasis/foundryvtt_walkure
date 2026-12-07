@@ -1,0 +1,71 @@
+{
+ "_id": "Yoryrlc8Acg7Fc5Z",
+ "_key": "!actors!Yoryrlc8Acg7Fc5Z",
+ "name": "Híper-Destructor Espacial",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-spaceship.svg",
+ "system": {
+  "tipo": "astronave",
+  "subtipo": "",
+  "nt": 10,
+  "nacionalidad": "",
+  "autonomia": "68.000 / 1 año",
+  "carga": "100.000",
+  "coste": "371,9 MCr.",
+  "blindaje": 7,
+  "maniobrabilidad": 1,
+  "sensores": 4,
+  "tieneSensores": true,
+  "vel": 1700,
+  "velMax": 6800,
+  "mov": 0,
+  "tripulantes": "200",
+  "pasajeros": "5.000",
+  "escala": 17,
+  "modDano": 17,
+  "rd": 23,
+  "multAlcance": "x6",
+  "modDificultad": -8,
+  "sistemas": "Lleva 50 Cañones Desintegradores y 100 Misiles Cuánticos incluidos en el Coste (Armas Montadas). Lleva un Comunicador Lumínico integrado. Tiene los dones Soporte Vital u Escudos 3",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Lleva 50 Cañones Desintegradores y 100 Misiles Cuánticos incluidos en el Coste (Armas Montadas). Lleva un Comunicador Lumínico integrado. Tiene los dones Soporte Vital u Escudos 3</p>",
+  "descripcion": "<p>El vehículos espacial más poderosos en combate, con la posible excepción de las Estaciones de Batalla Móviles.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 332–333. Puntos de integridad según la tabla: 13/11/9/7/5.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "qbtYgae5MyqVU8C3",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Híper-Destructor Espacial",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-spaceship.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

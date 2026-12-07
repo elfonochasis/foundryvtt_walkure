@@ -1,0 +1,42 @@
+{
+ "_id": "867OMmuI3pp8X0h8",
+ "_key": "!items!867OMmuI3pp8X0h8",
+ "name": "Hábitat de Bioplástico",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Similar a una Tienda de Campaña de Nanofibra, pero al usar bioplástico diseñado para usar el dióxido de carbono de sus ocupantes para producir oxígeno y, de destilar su orina para obtener agua se obtiene un hábitat mucho más duradero. Aun así requiere células de energía para otras funciones. Ha sido fabricada con la intención de mantener una presión interior de 1 Atmósfera y Gravedad 1, y es capaz de inflarse en el vacío. Incluye una pequeña sala presurizadora para facilitar la entrada y salida. En esta tienda caben 2 personas. Para tiendas más grandes añadir 5 de Estorbo y 15.000 Cr. por cada persona adicional. Dones (Origen Tecnológico) : Sobrevives en el Vacío. Energía : Tipo 5 (1 mes) o Fuente Externa. Estorbo : 15. Coste : 50.000 Cr. - z e - e - -</p><p>- r a s a a 1 e - n s</p><p><b>Energía:</b> Tipo 5 (1 mes) o Fuente Externa</p><p><b>Notas:</b> Dones (Origen Tecnológico): Sobrevives en el Vacío. Ha sido fabricada con la intención de mantener una presión interior de 1 Atmósfera y Gravedad 1, y es capaz de inflarse en el vacío. Incluye una pequeña sala presurizadora para facilitar la entrada y salida. En esta tienda caben 2 personas. Para tiendas más grandes añadir 5 de Estorbo y 15.000 Cr. por cada persona adicional.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 258",
+  "categoria": "viaje y supervivencia",
+  "cantidad": 1,
+  "estorbo": 15.0,
+  "nt": "9",
+  "coste": "50.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "v7L6tHOtvDRstZ1N",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

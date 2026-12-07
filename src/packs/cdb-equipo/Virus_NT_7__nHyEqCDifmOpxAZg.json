@@ -1,0 +1,42 @@
+{
+ "_id": "nHyEqCDifmOpxAZg",
+ "_key": "!items!nHyEqCDifmOpxAZg",
+ "name": "Virus (NT 7)",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Un Virus es una versión de los programas de Ataque, pero, a diferencia de éstos en lugar de hacer un solo ataque éste persiste hasta que el virus sea destruido.</p><p>Uso del Programa : El programa requiere realizar una Acción No Opuesta de Computadora contra dificultad 11 para ser ejecutado ( 13 si se ejecuta para que funcione de forma automatizada).</p><p>Una vez ejecutado, para atacar a otro programa se realizan Acciones Opuestas de Computadora del atacante (incluso si es un programa automatizado) contra la Computadora o Potencia (si es un sistema automatizado) del objetivo.</p><p>Función : Destruir un programa. El Daño Digital que se le haga se le resta a la Resistencia del programa, si llega a 0 éste es destruido (pudiendo alertar a los controladores del sistema a voluntad del DJ). El Daño Digital que haga en el primer ataque se repetirá automáticamente cada turno, hasta que el objetivo muera o el Virus sea destruido, lo que suceda primero . El virus no tiene límite a la cantidad de programas puede infectar.</p><p><b>Procesos:</b> 6</p><p><b>Resistencia:</b> 4</p><p><b>Función:</b> Realiza un ataque de Daño Digital 3 + Grado de Éxito contra un programa. El Daño Digital se repite todos los turnos.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 146",
+  "categoria": "software",
+  "cantidad": 1,
+  "estorbo": 0.0,
+  "nt": "7",
+  "coste": "2.500 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "yQCfG9TuX81ua2wr",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

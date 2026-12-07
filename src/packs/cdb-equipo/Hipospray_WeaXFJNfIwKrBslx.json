@@ -1,0 +1,42 @@
+{
+ "_id": "WeaXFJNfIwKrBslx",
+ "_key": "!items!WeaXFJNfIwKrBslx",
+ "name": "Hipospray",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/medicina.svg",
+ "system": {
+  "descripcion": "<p>La evolución de las jeringuillas hipodérmicas, son aparatos médicos diseñados para introducir líquidos en el cuerpo. Los hipostprays no dejan signos de entrada (salvo que se observe con ciertos aparatos), ya que la transferencia de fluidos es a nivel molecular. Estorbo : 0,1 (0,5 en caja contenedora con botes para 5 sustancias distintas). Coste : 100 Cr.</p><p><b>Notas:</b> Estorbo 0,5 en caja contenedora con botes para 5 sustancias</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 193",
+  "categoria": "medicina",
+  "cantidad": 1,
+  "estorbo": 0.1,
+  "nt": "7",
+  "coste": "100 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "sL8nZrzLu8eDay2j",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

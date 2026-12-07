@@ -1,0 +1,62 @@
+{
+ "_id": "waEtbmsAeJbQCzDY",
+ "_key": "!items!waEtbmsAeJbQCzDY",
+ "name": "Escudo Rodela",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/cuchillo.svg",
+ "system": {
+  "descripcion": "<p>Este tipo de escudo es el más pequeño que existe, y por lo general está hecho de capas de piel reforzadas con bronce (hierro o acero, dependiendo de la época). Realizar una parada con un escudo rodela cuesta 1 AC menos de lo habitual, pero está diseñado únicamente para llevarse en la mano torpe. Se puede usar con Armas a 2 Manos.</p><p><b>Notas:</b> Parar con un Escudo Rodela cuesta 1 AC menos.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 50",
+  "categoria": "unaMano",
+  "habilidad": "",
+  "dano": "0",
+  "alcance": "",
+  "cdf": "1",
+  "cargador": "",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 0,
+   "max": 0
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 0.5,
+  "nacionalidad": "",
+  "nt": "1",
+  "coste": "30 Cr.",
+  "notas": "Parar con un Escudo Rodela cuesta 1 AC menos.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "mWX083SbFbPFqmIb",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "_id": "t0bt5lKZ47Gny2bW",
+ "_key": "!actors!t0bt5lKZ47Gny2bW",
+ "name": "Coche Pequeño",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-city-car.svg",
+ "system": {
+  "tipo": "ligero",
+  "subtipo": "",
+  "nt": 6,
+  "nacionalidad": "",
+  "autonomia": "640 km",
+  "carga": "75",
+  "coste": "7.850 Cr.",
+  "blindaje": 2,
+  "maniobrabilidad": 2,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 40,
+  "velMax": 160,
+  "mov": 0,
+  "tripulantes": "1",
+  "pasajeros": "4",
+  "escala": 4,
+  "modDano": 4,
+  "rd": 4,
+  "multAlcance": "x1",
+  "modDificultad": -2,
+  "sistemas": "Es posible añadirle equipo variado como un GPS, reproductores de vídeo (el de audio viene de serie), sistemas de Resistencia al Calor o al Frío, etc.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Es posible añadirle equipo variado como un GPS, reproductores de vídeo (el de audio viene de serie), sistemas de Resistencia al Calor o al Frío, etc.</p>",
+  "descripcion": "<p>En este coche caben tantas personas como en un coche familiar, pero irán más apretadas, y podrán llevar menos equipaje.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 314–315. Puntos de integridad según la tabla: 8/6/4/2/2.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "gu9voB79cIVh05ku",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Coche Pequeño",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-city-car.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "_id": "BGgiflykpaPDB54W",
+ "_key": "!items!BGgiflykpaPDB54W",
+ "name": "Jetpack (NT 6)",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Aunque se desarrolla a finales de NT 6 no es hasta NT 7 que no se desarrollarán modelos comercialmente viables. Es un sistema de propulsión personal, que permite al usuario volar y desplazarse a buena velocidad. La autonomía de estos aparatos es limitada. Don (Origen Tecnológico) : Volar 1 (MOV 6). Energía : Tipo 4 (2 horas). Estorbo : 9. Coste : 25.000 Cr.</p><p><b>Energía:</b> Tipo 4 (2 horas)</p><p><b>Notas:</b> Don (Origen Tecnológico): Volar 1.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 256",
+  "categoria": "viaje y supervivencia",
+  "cantidad": 1,
+  "estorbo": 9.0,
+  "nt": "6",
+  "coste": "25.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "v7L6tHOtvDRstZ1N",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

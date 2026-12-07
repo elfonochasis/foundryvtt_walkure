@@ -1,0 +1,71 @@
+{
+ "_id": "vTnDLQmkwmxHQOcU",
+ "_key": "!actors!vTnDLQmkwmxHQOcU",
+ "name": "Kayak",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-canoe.svg",
+ "system": {
+  "tipo": "barco",
+  "subtipo": "",
+  "nt": 1,
+  "nacionalidad": "",
+  "autonomia": "",
+  "carga": "20",
+  "coste": "375 Cr.",
+  "blindaje": 1,
+  "maniobrabilidad": 3,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 6,
+  "velMax": 24,
+  "mov": 0,
+  "tripulantes": "1",
+  "pasajeros": "0",
+  "escala": 1,
+  "modDano": 1,
+  "rd": 1,
+  "multAlcance": "x1",
+  "modDificultad": 0,
+  "sistemas": "Para ser manejado requiere 1 Piloto que debe tener también el Oficio (Marinero).",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Para ser manejado requiere 1 Piloto que debe tener también el Oficio (Marinero).</p>",
+  "descripcion": "<p>Diversas tribus a lo largo del mundo han desarrollado botes de piel diseñados para una sola persona, simplemente el kayak es el diseño que ha alcanzado mayor popularidad pero existen también diseños oblongos, redondos o alargados. Todos ellos tienen en común que usan maderas para crear una ligera estructura sobre la que se estiran pieles que luego se sellan con alquitrán (o sustancia similar) y que suelen tener Estorbo 10 fuera del agua lo que posibilita su transporte por tierras secas y las convierte en ideales para navegar ríos montañosos.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 304–305. Puntos de integridad según la tabla: 7/5/3/1/2.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "MRntcgOabzGSSSjj",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Kayak",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-canoe.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

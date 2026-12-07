@@ -1,0 +1,46 @@
+{
+ "_id": "VXe3Q8OB1oJZnjOo",
+ "_key": "!items!VXe3Q8OB1oJZnjOo",
+ "name": "Traje NBQ de Telas Inteligentes",
+ "type": "armadura",
+ "img": "systems/cdb-engine/assets/icons/armadura.svg",
+ "system": {
+  "descripcion": "<p>Se trata de un traje completamente aislado del exterior que se lleva como protección de materiales peligrosos (radiación, tóxicos, etc.). Incluye un sistema de soporte vital que</p><ul><li>Tipo de</li></ul><p>Armadura RD AC Estorbo</p><ul><li>(1/2 puesta) Energía (Autonom</li></ul><p><b>RD:</b> 6</p><p><b>Notas:</b> Cubre todo el cuerpo. Proporciona 3 niveles del Don de Origen Tecnológico Resistencia a (por lo general a las Enfermedades, a la Radiación y al Veneno, aunque existen muchas variantes), aunque solo por un período limitado de tiempo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 34",
+  "rd": 6,
+  "rdLaser": 0,
+  "ac": 0,
+  "estorbo": 2.0,
+  "autonomia": "Tipo 3 (600 Horas)",
+  "cobertura": "completo",
+  "nt": "10",
+  "coste": "17.000 Cr.",
+  "notas": "Cubre todo el cuerpo. Proporciona 3 niveles del Don de Origen Tecnológico Resistencia a (por lo general a las Enfermedades, a la Radiación y al Veneno, aunque existen muchas variantes), aunque solo por un período limitado de tiempo.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "tNDxKkDhpfpdmP7F",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

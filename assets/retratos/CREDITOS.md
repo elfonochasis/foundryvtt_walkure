@@ -3,6 +3,8 @@
 Los retratos combinan iconos de [game-icons.net](https://game-icons.net) con un marco de expediente propio.
 Iconos bajo licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); se han recoloreado y compuesto.
 
+- `aero-bike` — Delapouite
+- `air-balloon` — Delapouite
 - `airplane` — Skoll
 - `allied-star` — Skoll
 - `anchor` — Lorc
@@ -15,31 +17,40 @@ Iconos bajo licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); 
 - `bayonet` — Skoll
 - `bear-head` — Delapouite
 - `billed-cap` — Delapouite
+- `biplane` — Quoting
 - `bison` — Delapouite
 - `boar` — Caro Asercion
+- `boat-horizon` — Delapouite
 - `bomber` — Lord Berandas
 - `bowie-knife` — Lorc / Skoll
 - `brain` — Lorc
 - `brodie-helmet` — Skoll
 - `bundle-grenade` — Skoll
 - `butterfly-knife` — Delapouite / Skoll
+- `canoe` — Delapouite
 - `captain-hat-profile` — Delapouite
 - `cargo-crate` — Delapouite
+- `cargo-ship` — Delapouite
+- `cartwheel` — Lorc
 - `city-car` — Delapouite
+- `commercial-airplane` — Delapouite
 - `croc-jaws` — Lorc
 - `crossed-pistols` — Lorc
 - `crosshair` — badges / Delapouite
 - `crow-dive` — Lorc
 - `cyber-eye` — Delapouite
 - `cyborg-face` — Delapouite
+- `delivery-drone` — Delapouite
 - `diving-helmet` — Delapouite
 - `dna2` — Lorc
 - `doctor-face` — Lorc
 - `donkey` — Skoll
 - `dragon-head` — Faithtoken / Lorc
+- `dutch-bike` — Delapouite
 - `eagle-head` — Delapouite
 - `feather` — Lorc
 - `fedora` — Lorc
+- `fishing-boat` — Delapouite
 - `fist` — Lorc / Skoll
 - `flying-flag` — Lorc
 - `full-motorcycle-helmet` — Delapouite
@@ -48,10 +59,12 @@ Iconos bajo licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); 
 - `gun-rose` — Delapouite
 - `hammer-sickle` — Delapouite
 - `handcuffs` — Lorc
+- `hang-glider` — Delapouite / Skoll
 - `hawk-emblem` — Lorc
 - `helicopter` — Delapouite
 - `horse-head` — Delapouite / Lorc
 - `horseshoe` — Delapouite
+- `interceptor-ship` — Delapouite
 - `jeep` — Delapouite / Skoll
 - `jet-fighter` — Delapouite
 - `katana` — Delapouite
@@ -65,6 +78,7 @@ Iconos bajo licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); 
 - `money-stack` — Delapouite
 - `mountain-climbing` — Caro Asercion
 - `ninja-mask` — Lorc
+- `old-wagon` — Delapouite
 - `parachute` — Lorc
 - `pistol-gun` — John Colburn
 - `plague-doctor-profile` — Delapouite
@@ -72,19 +86,26 @@ Iconos bajo licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); 
 - `police-badge` — Andy Meneely
 - `police-officer-head` — Delapouite
 - `race-car` — Skoll
+- `raft` — Delapouite
 - `rattlesnake` — Delapouite
 - `rifle` — Sbed
 - `robber` — Delapouite
 - `robber-mask` — Delapouite
 - `robot-golem` — Lorc
+- `rocket` — Lorc
+- `sail` — Delapouite
 - `samurai-helmet` — Delapouite
 - `scales` — Lorc
 - `scorpion` — Lorc
+- `shooner-sailboat` — Pierre Leducq
 - `sitting-dog` — Delapouite
+- `skateboard` — Delapouite
 - `snake` — Lorc
+- `space-needle` — Delapouite
 - `space-shuttle` — Delapouite
 - `space-suit` — Lorc
 - `spaceship` — Delapouite
+- `speed-boat` — Delapouite
 - `spider-face` — Carl Olsen
 - `spy` — Delapouite
 - `stahlhelm` — Skoll
@@ -103,3 +124,4 @@ Iconos bajo licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); 
 - `war-bonnet` — Delapouite
 - `western-hat` — Delapouite
 - `wolf-head` — Lorc
+- `zeppelin` — Skoll

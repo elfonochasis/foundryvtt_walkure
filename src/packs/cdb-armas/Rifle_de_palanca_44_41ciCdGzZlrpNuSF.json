@@ -1,0 +1,62 @@
+{
+ "_id": "41ciCdGzZlrpNuSF",
+ "_key": "!items!41ciCdGzZlrpNuSF",
+ "name": "Rifle de palanca .44",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/fusil.svg",
+ "system": {
+  "descripcion": "<p>Un rifle de palanca emplea una palanca situada alrededor del guardamonte (y por lo general unida a éste), para introducir un nuevo cartucho en la recámara del cañón cuando ésta es accionada. Tiene mayor cadencia de fuego que un fusil de cerrojo, poro no sustituyo a este como arma en los ejércitos de la época por lo rápido en que se desarrollaron modelos mejores. Sin embargo su uso ha sido muy extendido entre cazadores, y sobre todo, debido a que usarlo queda mejor en imagen qse ha convertido en uno de los rifles más usados por Hollywood. Accionar la palanca cuesta 2 AC . Los cargadores (tubulares) de 7 proyectiles tienen Estorbo 0,3. El Fusil sin cargador tiene Estorbo 1,7.</p><p><b>Notas:</b> 2 AC usar la palanca</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 63",
+  "categoria": "polvora",
+  "habilidad": "",
+  "dano": "4",
+  "alcance": "5/200/1.000",
+  "cdf": "1",
+  "cargador": "7",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 7,
+   "max": 7
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 2.0,
+  "nacionalidad": "",
+  "nt": "5",
+  "coste": "300 Cr.",
+  "notas": "2 AC usar la palanca",
+  "danoFatiga": false,
+  "dosManos": true,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "xjqqd9bZoEoSZo0D",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

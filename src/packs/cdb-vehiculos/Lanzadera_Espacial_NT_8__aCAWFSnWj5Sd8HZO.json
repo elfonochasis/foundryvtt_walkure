@@ -1,0 +1,71 @@
+{
+ "_id": "aCAWFSnWj5Sd8HZO",
+ "_key": "!actors!aCAWFSnWj5Sd8HZO",
+ "name": "Lanzadera Espacial (NT 8)",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-space-shuttle.svg",
+ "system": {
+  "tipo": "astronave",
+  "subtipo": "",
+  "nt": 8,
+  "nacionalidad": "",
+  "autonomia": "40.000 / 3 meses",
+  "carga": "1.000",
+  "coste": "2,08 MCr.",
+  "blindaje": 3,
+  "maniobrabilidad": 3,
+  "sensores": 2,
+  "tieneSensores": true,
+  "vel": 1000,
+  "velMax": 4000,
+  "mov": 0,
+  "tripulantes": "2",
+  "pasajeros": "50",
+  "escala": 10,
+  "modDano": 10,
+  "rd": 10,
+  "multAlcance": "x3",
+  "modDificultad": -5,
+  "sistemas": "Lleva un Comunicador Lumínico de igual alcance que el de NT 8. Tiene los Dones Escudos y Soporte Vital.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Lleva un Comunicador Lumínico de igual alcance que el de NT 8. Tiene los Dones Escudos y Soporte Vital.</p>",
+  "descripcion": "<p>Las hermanas mayores de los módulos espaciales. Usadas en vuelos orbitales principalmente, pero también por vuelos interplanetarios entre aquellos que tienen poco dinero.</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 326–327. Puntos de integridad según la tabla: 9/7/5/3/3.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "9mQlHbf1pkFq5K1D",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Lanzadera Espacial",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-space-shuttle.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

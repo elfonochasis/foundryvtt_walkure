@@ -1,0 +1,42 @@
+{
+ "_id": "s2N7Fdk5rsrrRkRU",
+ "_key": "!items!s2N7Fdk5rsrrRkRU",
+ "name": "Micrófono Parabólico (NT 6)",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Estos micrófonos son capaces de grabar sonido de una fuente concreta hasta 300 metros de distancia. Para operar correctamente el micrófono se usa la Habilidad Comunicaciones . Alcance : 300 m. Tiempo de Grabación (por Soporte Sólido Tipo 1) : 60 minutos que se graban en un aparato externo. Energía : Tipo 2 (1 semana). Estorbo : 1,2. Coste : 200 Cr.</p><p><b>Alcance:</b> 300 m</p><p><b>Energía:</b> Tipo 2 (1 semana)</p><p><b>Notas:</b> Tiempo de Grabación (por Soporte Sólido Tipo 1): 60 minutos.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 226",
+  "categoria": "seguridad",
+  "cantidad": 1,
+  "estorbo": 1.2,
+  "nt": "6",
+  "coste": "200 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "eeeAzxCRP8pjuhQG",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

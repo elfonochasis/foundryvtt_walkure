@@ -1,0 +1,42 @@
+{
+ "_id": "rVBxs67A3O67mHWG",
+ "_key": "!items!rVBxs67A3O67mHWG",
+ "name": "Bolómetro",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Sensor pasivo inventado por el astrónomo Samuel P. Langley con el que se puede medir las cantidades de radiación electromagnética que emite un objeto y las muestra por medio de cambios de temperatura. Los Bolómetros se usaron inicialmente para medir las cantidades de radiación infrarroja que emite el sol, aunque se puede usar para medir cualquier tipo de radiación electromagnética. Los Bolómetros permiten hacer Tiradas de Ciencia (Física) para interpretar las variaciones de temperatura y lo que estas indican sobre las radiaciones que atraviesan el Bolómetro. Alcance : Cono de 50 centímetros de lado en un ángulo de 90º. Estorbo : 4. Coste : 500 Cr.</p><p><b>Habilidad:</b> Ciencia (Física)</p><p><b>Alcance:</b> Cono 50 cm / Ángulo 90º</p><p><b>Notas:</b> Mide las cantidades de radiación electromagnética que emite un objeto</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 174",
+  "categoria": "sensores",
+  "cantidad": 1,
+  "estorbo": 4.0,
+  "nt": "5",
+  "coste": "500 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "DsvB7euKQn3NaRKM",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

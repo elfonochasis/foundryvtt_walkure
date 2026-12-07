@@ -1,0 +1,62 @@
+{
+ "_id": "Rx45fzZG8iy8b3qP",
+ "_key": "!items!Rx45fzZG8iy8b3qP",
+ "name": "Granada Química Tipo 2",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/granada.svg",
+ "system": {
+  "descripcion": "<p>Versión más moderna del a granada de gas químico que pesa algo menos al mejorar los materiales del contenedor (pero la tecnología tras ella no cambia apenas).</p><p><b>Alcance heroico:</b> 1/x3/x5</p><p><b>Notas:</b> Recibe el daño el que respire en la zona en la que afecta la granada, que quema los pulmones por dentro a todo el que respira el agente químico de la granada, por esto la RD no afectará en la mayoría de casos, pero una máscara de gas o similar protegerán al 100% de esta granada.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 45",
+  "categoria": "arrojadiza",
+  "habilidad": "",
+  "dano": "8",
+  "alcance": "x2/x1/x2",
+  "cdf": "1",
+  "cargador": "",
+  "fiabilidad": 0,
+  "acRecarga": "",
+  "municion": {
+   "value": 0,
+   "max": 0
+  },
+  "energia": "",
+  "area": 2,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 0.5,
+  "nacionalidad": "",
+  "nt": "7",
+  "coste": "40 Cr.",
+  "notas": "Recibe el daño el que respire en la zona en la que afecta la granada, que quema los pulmones por dentro a todo el que respira el agente químico de la granada, por esto la RD no afectará en la mayoría de casos, pero una máscara de gas o similar protegerán al 100% de esta granada.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "gBtJ5Q3NsJPsuMX3",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "_id": "099fMOBdKO672auq",
+ "_key": "!actors!099fMOBdKO672auq",
+ "name": "Bote de Pesca (NT 6)",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-fishing-boat.svg",
+ "system": {
+  "tipo": "barco",
+  "subtipo": "",
+  "nt": 6,
+  "nacionalidad": "",
+  "autonomia": "240 km",
+  "carga": "400",
+  "coste": "118.000 Cr.",
+  "blindaje": 2,
+  "maniobrabilidad": 2,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 15,
+  "velMax": 60,
+  "mov": 0,
+  "tripulantes": "4",
+  "pasajeros": "2",
+  "escala": 5,
+  "modDano": 5,
+  "rd": 5,
+  "multAlcance": "x1",
+  "modDificultad": -2,
+  "sistemas": "Para ser manejado requiere 1 Piloto, un Navegador y 2 tripulantes con Oficio (Marinero). Para pescar necesitarán también la Habilidad Supervivencia. Lleva una Radio y sistemas de conexión vía satélite.",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Para ser manejado requiere 1 Piloto, un Navegador y 2 tripulantes con Oficio (Marinero). Para pescar necesitarán también la Habilidad Supervivencia. Lleva una Radio y sistemas de conexión vía satélite.</p>",
+  "descripcion": "<p>Una pequeña embarcación de remos, aunque con una pequeña vela. Es el vehículo acuático más común para pescar en zonas costeras durante siglos. El ejemplo que mostramos es para dos tripulantes y dos pasajeros, así como algo de carga (o el doble de carga si no se llevan pasajeros).</p><p class=\"wk-hint\">Ficha de CdB Engine, Manual de Equipo y Vehículos, pág. 314–315. Puntos de integridad según la tabla: 8/6/4/2/2.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "gu9voB79cIVh05ku",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Bote de Pesca",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-fishing-boat.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "_id": "Y0WPVDhtQMsELLsk",
+ "_key": "!items!Y0WPVDhtQMsELLsk",
+ "name": "Mochila de Hibernación",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Parece una pequeña mochila, pero cuando se expande se obtiene una cámara en la que caben una persona (hasta Escala 2) que Hiberna a la persona que se coloca en su interior, deteniendo toda clase de hemorragia, enfermedad o herida que sufra hasta que se encuentren en unas instalaciones adecuadas para tratarle. Ponen al sujeto que se introduce en su interior en un estado de animación suspendida del que solo se puede salir con ayuda externa. Para colocar a alguien en estasis es necesario pasar una tirada de Ciencia (Medicina) de dificultad 9 . Si se falla la persona sufre un daño igual al grado de fracaso de la tirada. Para sacar a alguien en estasis es necesario pasar una tirada de Ciencia (Medicina) de dificultad 9 . Si se falla la persona sufre un daño igual al grado de fracaso de la tirada y no despierta. Algunos DJs considerarán que dos tiradas son demasiado peligrosas, y son libres de pedir solo una tirada, la necesaria para despertar, si se ajusta a su estilo. Don (Origen Tecnológico) : Hibernación con la Modificación Hibernar a Otro . Energía : Tipo 4 (200 horas) o Fuente Externa. Estorbo : 5 sin extender, el tamaño extendido dependerá de la persona que se introduzca dentro. Coste : 25.000 Cr.</p><p><b>Energía:</b> Tipo 4 (200 horas) o Fuente Externa</p><p><b>Notas:</b> Don (Origen Tecnológico): Hibernación con la Modificación Hibernar a Otro.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 259",
+  "categoria": "viaje y supervivencia",
+  "cantidad": 1,
+  "estorbo": 5.0,
+  "nt": "10",
+  "coste": "25.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "v7L6tHOtvDRstZ1N",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

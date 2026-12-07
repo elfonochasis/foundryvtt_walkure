@@ -1,0 +1,46 @@
+{
+ "_id": "sL85pxHnSrvuMxGe",
+ "_key": "!items!sL85pxHnSrvuMxGe",
+ "name": "Traje Multiambiental de Telas Inteligentes",
+ "type": "armadura",
+ "img": "systems/cdb-engine/assets/icons/armadura.svg",
+ "system": {
+  "descripcion": "<p>Este traje hecho de biocuero y bioplástico que protege del frío y del calor más extremo y proporciona también considerable protección. No solo se autorrepara inmediatamente (comienza en 1 segundo) al recibir daño a un ritmo de 5 puntos de daño por segundo (50 puntos de daño por turno), sino que puede cambiar de forma, teniendo la apariencia del traje multiambiental o la de una prenda de vestir (de ejecutivo, de sport, etc. tiene solo una forma adicional que se elige al comprar el Traje). Se necesita 1 Acción Mental (3AC) para cambiar de forma y en la apariencia de “traje” protege solo la mitad.</p><p><b>RD:</b> 6</p><p><b>Notas:</b> Cubre todo el cuerpo. Proporciona Resistencia al Frío 2 y Resistencia al Calor 2, ambos con Origen Tecnológico.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual de Equipo y Vehículos, pág. 34",
+  "rd": 6,
+  "rdLaser": 0,
+  "ac": 0,
+  "estorbo": 2.0,
+  "autonomia": "",
+  "cobertura": "completo",
+  "nt": "10",
+  "coste": "18.000 Cr.",
+  "notas": "Cubre todo el cuerpo. Proporciona Resistencia al Frío 2 y Resistencia al Calor 2, ambos con Origen Tecnológico.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "tNDxKkDhpfpdmP7F",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}
