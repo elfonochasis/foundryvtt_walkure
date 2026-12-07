@@ -13,6 +13,7 @@ import { WalkureItemSheet } from "./module/sheets/item-sheet.mjs";
 import { registrarChat, tiradaReaccion, tiradaHabilidad, tiradaEnfrentada } from "./module/dice/rolls.mjs";
 import { loadTpls, signed, esGMPrincipal } from "./module/helpers/utils.mjs";
 import { AMBIENTACIONES, aplicarAmbientacion, ambientacionDePack } from "./module/ambientaciones.mjs";
+import { registrarImportador, importarPersonaje, dialogoImportar, convertirPersonaje } from "./module/importar.mjs";
 
 Hooks.once("init", () => {
   console.log("CdB Engine | Iniciando el sistema");
@@ -31,7 +32,8 @@ Hooks.once("init", () => {
     scope: "world", config: true, type: Boolean, default: false, onChange: () => ui.compendium?.render()
   });
   aplicarAmbientacion(game.settings.get("cdb-engine", "ambientacion"));
-  game.cdb = { config: WALKURE, tiradaReaccion, tiradaHabilidad, tiradaEnfrentada, macroObjeto, concederPD, migrarDesdeWalkure };
+  game.cdb = { config: WALKURE, tiradaReaccion, tiradaHabilidad, tiradaEnfrentada, macroObjeto, concederPD, migrarDesdeWalkure, importarPersonaje, dialogoImportar, convertirPersonaje };
+  registrarImportador();
   game.walkure = game.cdb; // compatibilidad con macros antiguas
 
   CONFIG.Actor.documentClass = WalkureActor;

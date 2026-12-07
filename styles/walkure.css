@@ -555,3 +555,6 @@ body.walkure-limpio .walkure .wk-papel { background: var(--wk-papel); }
 .walkure-card .wk-total-mini { font-family: var(--wk-f-plantilla); font-size: 20px; text-align: right; }
 .walkure .wk-campos-pila { display: flex; flex-direction: column; gap: 6px; margin-top: 4px; }
 .walkure .wk-campos-pila input[type="text"] { min-height: 22px; }
+
+/* Botón de importación de personajes en el directorio de actores */
+.wk-importar-json { flex: 0 0 100%; margin-top: 4px; }
