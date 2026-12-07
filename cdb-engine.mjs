@@ -14,6 +14,9 @@ import { registrarChat, tiradaReaccion, tiradaHabilidad, tiradaEnfrentada } from
 import { loadTpls, signed, esGMPrincipal } from "./module/helpers/utils.mjs";
 import { AMBIENTACIONES, aplicarAmbientacion, ambientacionDePack } from "./module/ambientaciones.mjs";
 import { registrarImportador, importarPersonaje, dialogoImportar, convertirPersonaje } from "./module/importar.mjs";
+import { registrarSoporte } from "./module/soporte.mjs";
+
+registrarSoporte({ id: "cdb-engine", tipo: "system", titulo: "CdB Engine · Walküre · Peacemaker", repo: "https://github.com/elfonochasis/foundryvtt_walkure" });
 
 Hooks.once("init", () => {
   console.log("CdB Engine | Iniciando el sistema");

@@ -212,6 +212,14 @@ En la pestaña **Actores** hay un botón **Importar JSON** (para quien pueda cre
 
 El código y los estilos de este sistema se distribuyen bajo licencia MIT. Los textos de *CdB Engine* (Pablo Jaime Conill «Zonk-PJ») y *Peacemaker* (Pedro Gil, Cristóbal Sánchez y Zonk-PJ, Nosolorol Ediciones) incluidos en sus compendios se distribuyen bajo [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), igual que los originales; se han reformateado para Foundry. Las fuentes incluidas conservan sus licencias (ver `fonts/`). Los retratos de `assets/retratos` usan iconos de [game-icons.net](https://game-icons.net) bajo [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), recoloreados y compuestos; los autores de cada icono figuran en `assets/retratos/CREDITOS.md`. *Walküre* y sus contenidos pertenecen a sus autores y editores; los datos de los compendios se incluyen para uso personal con el manual.
 
+## Soporte y otros sistemas
+
+¿Has encontrado un problema o tienes una sugerencia? Dentro de Foundry, en **Configurar ajustes → CdB Engine · Walküre · Peacemaker → Soporte y otros sistemas** o con los botones de la sección **Soporte y comunidad** de la pestaña de ajustes, puedes:
+
+- **Abrir una incidencia** en [GitHub](https://github.com/elfonochasis/foundryvtt_walkure/issues) con las versiones ya rellenadas.
+- **Escribir un correo** a [elfonochasis@gmail.com](mailto:elfonochasis@gmail.com) si no tienes cuenta de GitHub.
+- **Descubrir el resto de sistemas y módulos** del autor en el [recopilatorio](https://github.com/elfonochasis/recopilatorio_foundryvtt).
+
 ## Desarrollo
 
 - Los compendios se guardan como JSON en `src/packs` y se compilan con `npm install && npm run build` (genera `packs/`).
