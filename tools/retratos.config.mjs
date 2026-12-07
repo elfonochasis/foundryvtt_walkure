@@ -183,3 +183,38 @@ export function iconoVehiculoCdB(tipo, nt, nombre, sys = {}) {
   }
   return iconoVehiculo(tipo, nt, nombre, sys);
 }
+
+// CdB Engine: criaturas del Manual del DJ y de los suplementos de Criaturas (palabra clave -> [icono, insignia])
+const CRIATURAS_CDB = [
+  [/^insectoide: arácnidos/i, ["insect-jaws"]], [/^insectoide: cerebros/i, ["brain-tentacle"]], [/^insectoide: mantis/i, ["praying-mantis"]],
+  [/^insectoide: voladores/i, ["flying-beetle"]], [/^insectoide: pulgas/i, ["scarab-beetle"]], [/^insectoide: reinas/i, ["alien-egg"]],
+  [/^insectoide: lanza(llamas|plasmas)/i, ["alien-fire"]], [/^insectoide/i, ["alien-bug"]],
+  [/abeja/i, ["bee"]], [/avispa/i, ["wasp-sting"]], [/araña|alarña/i, ["spider-face"]], [/escorpi/i, ["scorpion"]], [/ciempiés/i, ["centipede"]],
+  [/cocodrilo/i, ["croc-jaws"]], [/serpiente elemental/i, ["sea-dragon"]], [/hombre-serpiente/i, ["snake-tongue", "cultist"]], [/serpiente|sierpe/i, ["snake"]],
+  [/^oso$/i, ["bear-head"]], [/lobo|perro salvaje/i, ["wolf-head"]], [/perro/i, ["sitting-dog"]], [/^león$/i, ["lion"]],
+  [/guepardo|jaguar|leopardo/i, ["saber-toothed-cat-head"]], [/^gato$/i, ["cat"]], [/hombre-gato/i, ["cat", "bow-arrow"]], [/gorila|yeti/i, ["gorilla"]],
+  [/elefante/i, ["elephant-head"]], [/rinoceronte/i, ["rhinoceros-horn"]], [/jabalí/i, ["boar"]], [/camello/i, ["camel-head"]], [/burro/i, ["donkey"]],
+  [/caballo|poni|equigarto/i, ["horse-head"]], [/rata/i, ["rat"]], [/cuervo|hraefn/i, ["crow-dive"]], [/halcón|aviano/i, ["hawk-emblem"]], [/águila/i, ["eagle-head"]],
+  [/tiranosaurio|aliarto/i, ["dinosaur-rex"]], [/triceratops|catoblepas/i, ["triceratops-head"]], [/estegosaurio/i, ["stegosaurus-scales"]],
+  [/velociraptor|guelagardo|halarnni|protolagartos/i, ["velociraptor"]], [/pterodáctilo/i, ["pterodactylus"]],
+  [/hidra/i, ["hydra"]], [/dragón oriental/i, ["sea-dragon"]], [/dragón|hombre-dragón|thalatth/i, ["dragon-head"]], [/basilisco|cocatriz/i, ["spiked-dragon-head"]],
+  [/medusa/i, ["medusa-head"]], [/quimera/i, ["double-dragon"]], [/minotauro/i, ["minotaur"]], [/ogro/i, ["ogre"]], [/troll/i, ["troll"]],
+  [/gigante de frío/i, ["ice-golem"]], [/gigante/i, ["giant"]], [/goblin|hobgoblin/i, ["goblin-head"]], [/orco|semi-orco/i, ["orc-head"]],
+  [/elfo/i, ["woman-elf-face"]], [/gnoll|kobold/i, ["goblin"]], [/hombre-lagarto|kuzaar|ssilaar/i, ["lizardman"]],
+  [/esqueleto|gaikotsu/i, ["skeleton"]], [/zombi/i, ["shambling-zombie"]], [/gólem de hierro/i, ["metal-golem-head"]], [/gólem de piedra|elemental de tierra/i, ["rock-golem"]],
+  [/gólem de hueso/i, ["raise-skeleton"]], [/gólem|constructo|armadura animada/i, ["golem-head"]], [/hombre-árbol/i, ["tree-face"]], [/gárgola/i, ["gargoyle"]],
+  [/elemental de fuego/i, ["celebration-fire"]], [/elemental de aire/i, ["floating-ghost"]], [/kthulu|profundo/i, ["tentacles-skull"]],
+  [/cubo gelatinoso/i, ["transparent-slime"]], [/oscuridad|sombra|reflejo/i, ["shadow-follower"]], [/grimmer/i, ["evil-tree"]],
+  [/avatar|demonio|diablas|sabueso infernal|shar'|ereos|ph'an/i, ["daemon-skull"]], [/cultista|hechicero solitario/i, ["cultist"]],
+  [/kybermen|zybermen|rbtum|amen kadmon/i, ["robot-helmet"]], [/clérigo|misionero|sacerdote/i, ["sun-priest"]], [/mago|psiónico|chaman/i, ["wizard-face"]],
+  [/monje/i, ["monk-face"]], [/asesino|espía|agente secreto/i, ["ninja-head"]], [/ladrón|criminal|forajido/i, ["bandit"]], [/pirata|marinero/i, ["pirate-captain"]],
+  [/vaquero/i, ["western-hat", "cowboy-holster"]], [/policía|guarda|agente de la ley/i, ["police-officer-head"]], [/astronauta/i, ["astronaut-helmet"]],
+  [/piloto/i, ["plane-pilot"]], [/científico/i, ["mad-scientist"]], [/médico/i, ["plague-doctor-profile"]], [/mecánico/i, ["monkey-wrench"]],
+  [/espartano|filípides|soldado del futuro|fuerzas especiales del futuro/i, ["samus-helmet"]], [/soldado antiguo/i, ["centurion-helmet"]],
+  [/soldado|fuerzas especiales|fusilero|guardián/i, ["brodie-helmet"]], [/guerrero|explorador/i, ["visored-helm"]], [/campesino/i, ["wooden-helmet"]],
+  [/pulga|alien|otoku|iatei|saurran|sorud|hinno|argos|rauri|shullu|vaethurog/i, ["alien-stare"]]
+];
+export function retratoCdB(nombre) {
+  for (const [re, def] of CRIATURAS_CDB) if (re.test(nombre)) return def;
+  return ["evil-eyes"];
+}

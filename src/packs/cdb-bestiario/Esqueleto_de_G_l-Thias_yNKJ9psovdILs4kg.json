@@ -1,0 +1,442 @@
+{
+ "_id": "yNKJ9psovdILs4kg",
+ "_key": "!actors!yNKJ9psovdILs4kg",
+ "name": "Esqueleto de Gül-Thias",
+ "type": "pnj",
+ "img": "systems/cdb-engine/assets/retratos/cdb-esqueleto-de-gul-thias.svg",
+ "system": {
+  "nivelPoder": "normal",
+  "epoca": "nt1_4",
+  "nacionalidad": "",
+  "rango": "",
+  "ocupacion": "",
+  "edad": "",
+  "sexo": "",
+  "altura": "",
+  "peso": "",
+  "expediente": "",
+  "secundario": false,
+  "pd": {
+   "recibidos": 270,
+   "experiencia": 0
+  },
+  "destino": {
+   "value": 1
+  },
+  "humanidad": {
+   "comprada": 0,
+   "perdida": 0
+  },
+  "estres": 0,
+  "heridas": {
+   "marcadas": 0
+  },
+  "fatiga": {
+   "marcadas": 0
+  },
+  "combate": {
+   "acGastadas": 0,
+   "ataques": 0,
+   "defensas": 0,
+   "apuntado": 0
+  },
+  "mods": {
+   "ac": 3,
+   "ini": 0,
+   "mov": -1,
+   "rd": 9,
+   "rdFatiga": 0,
+   "dano": 3,
+   "danoPelea": 0,
+   "escala": 0
+  },
+  "dinero": 0,
+  "biografia": "<p>Ficha del libro (CdB Engine, Criaturas vol. 2, pág. 17). Las habilidades de la tabla ya están en la hoja; los modificadores manuales ajustan AC, INI, MOV, RD y daño a los valores publicados.</p><table class=\"wk-tabla\"><tr><th>Coste (PD)</th><td>270</td></tr><tr><th>Agilidad</th><td>+3</td></tr><tr><th>Atención</th><td>+3</td></tr><tr><th>Esquiva</th><td>+3</td></tr><tr><th>Etiqueta</th><td>+1</td></tr><tr><th>Intimidar</th><td>+1</td></tr><tr><th>Pelea</th><td>+3</td></tr><tr><th>Poderes</th><td>+4</td></tr><tr><th>Sigilo</th><td>+2 (+2 si activa Camaleón, +4 si activa Cuerpo de Aire, +1 vs Escala 3)</td></tr><tr><th>Supervivencia</th><td>+3</td></tr><tr><th>Vigor</th><td>+4</td></tr><tr><th>Voluntad</th><td>+4</td></tr><tr><th>INI / AC / MOV</th><td>+4 / 11 AC / 2</td></tr><tr><th>RD Fatiga</th><td>+11 (+8 vs Escala 3, +6 de Súper-Resistencia)</td></tr><tr><th>RD</th><td>+9 (+6 de Súper-Resistencia vs Escala 3)</td></tr><tr><th>Bono Daño</th><td>+5 (+2 vs Escala 3)</td></tr><tr><th>Daño Ataques (con todo aplicado)</th><td>Mordisco (Daño +7, +4 vs Escala 3, cura los PV que causa, 2 AC)</td></tr><tr><th>Heridas</th><td>8 / 13 / 16 / 18 / 20</td></tr><tr><th>Fatiga</th><td>8 / 13 / 16 / 18 / 20</td></tr><tr><th>NOTAS:</th><td>Talento Tolerancia al Dolor (ignora el negativo por estar Herido) Don Absorber Salud (Asociado al Mordisco, no puede usarlo de otra forma) Don Ataque Físico (Mordisco, +2 Daño, Asociado a Absorber Salud) Don Causar Terror (Dificultad 7, +5 Locura) Don Cuerpo de Aire (3 AC transformarse, 1 PF / 5 turnos, +3 MOV, +4 Sigilo, No Respira) Don Camaleón (+2 Sigilo) Don Dominación (12m, Mental), Escala 3 (+3 Daño, +3 RD, -1 dificultad impactarle), Don No Duerme Don Resistencia a las Enfermedades (8 PD) Don Sobrevives en el Vacío (No Respira, Resistencia al Frío 2, 19 PD) Don Súper-Rapidez (11 PD) Don Súper-Resistencia 3 (+6 RD) Don Visión Nocturna (Absoluta Oscuridad 7 PD). Limitación Dependencia (Carne de criatura inteligente, semanal, -7 PD) Limitación Sin Curación Natural (no cura por sí mismo, solo por medio de Absorber Salud), Lento (-1 MOV) Limitación Vulnerable (Símbolos Sagrados, Fuego) (Daño ignora RD y Regeneración)</td></tr></table><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "notas": "<p><b>Ataques:</b> Mordisco (Daño +7, +4 vs Escala 3, cura los PV que causa, 2 AC)</p><p>Talento Tolerancia al Dolor (ignora el negativo por estar Herido) Don Absorber Salud (Asociado al Mordisco, no puede usarlo de otra forma) Don Ataque Físico (Mordisco, +2 Daño, Asociado a Absorber Salud) Don Causar Terror (Dificultad 7, +5 Locura) Don Cuerpo de Aire (3 AC transformarse, 1 PF / 5 turnos, +3 MOV, +4 Sigilo, No Respira) Don Camaleón (+2 Sigilo) Don Dominación (12m, Mental), Escala 3 (+3 Daño, +3 RD, -1 dificultad impactarle), Don No Duerme Don Resistencia a las Enfermedades (8 PD) Don Sobrevives en el Vacío (No Respira, Resistencia al Frío 2, 19 PD) Don Súper-Rapidez (11 PD) Don Súper-Resistencia 3 (+6 RD) Don Visión Nocturna (Absoluta Oscuridad 7 PD). Limitación Dependencia (Carne de criatura inteligente, semanal, -7 PD) Limitación Sin Curación Natural (no cura por sí mismo, solo por medio de Absorber Salud), Lento (-1 MOV) Limitación Vulnerable (Símbolos Sagrados, Fuego) (Daño ignora RD y Regeneración)</p>"
+ },
+ "items": [
+  {
+   "_id": "1CsUgDfiAADKVHa1",
+   "_key": "!actors.items!yNKJ9psovdILs4kg.1CsUgDfiAADKVHa1",
+   "name": "Agilidad",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "agilidad",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 3,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "WHhH746mGjtyk13X",
+   "_key": "!actors.items!yNKJ9psovdILs4kg.WHhH746mGjtyk13X",
+   "name": "Atencion",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "atencion",
+    "especialidad": "",
+    "categoria": "percepcion",
+    "entrenada": true,
+    "nivel": 3,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "xBaI1BidfVy9qVvD",
+   "_key": "!actors.items!yNKJ9psovdILs4kg.xBaI1BidfVy9qVvD",
+   "name": "Esquivar",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "esquivar",
+    "especialidad": "",
+    "categoria": "combate",
+    "entrenada": true,
+    "nivel": 3,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "Mi7HOXWj6FO8M7bp",
+   "_key": "!actors.items!yNKJ9psovdILs4kg.Mi7HOXWj6FO8M7bp",
+   "name": "Etiqueta",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "etiqueta",
+    "especialidad": "",
+    "categoria": "social",
+    "entrenada": true,
+    "nivel": 1,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "5zsFhUaaJ33wjDYE",
+   "_key": "!actors.items!yNKJ9psovdILs4kg.5zsFhUaaJ33wjDYE",
+   "name": "Intimidar",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "intimidar",
+    "especialidad": "",
+    "categoria": "social",
+    "entrenada": true,
+    "nivel": 1,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "vAifzKsfpvKQB5PM",
+   "_key": "!actors.items!yNKJ9psovdILs4kg.vAifzKsfpvKQB5PM",
+   "name": "Pelea",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "pelea",
+    "especialidad": "",
+    "categoria": "combate",
+    "entrenada": true,
+    "nivel": 3,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "pb01kbBXtcIHxTYU",
+   "_key": "!actors.items!yNKJ9psovdILs4kg.pb01kbBXtcIHxTYU",
+   "name": "Sigilo",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "sigilo",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 2,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "dDjVHVXUa7v5KMTS",
+   "_key": "!actors.items!yNKJ9psovdILs4kg.dDjVHVXUa7v5KMTS",
+   "name": "Supervivencia",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "supervivencia",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 3,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "Xg2iHrR4uoLdGQ3G",
+   "_key": "!actors.items!yNKJ9psovdILs4kg.Xg2iHrR4uoLdGQ3G",
+   "name": "Vigor",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "vigor",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 4,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "z9trpk3G8u95MeDv",
+   "_key": "!actors.items!yNKJ9psovdILs4kg.z9trpk3G8u95MeDv",
+   "name": "Voluntad",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "voluntad",
+    "especialidad": "",
+    "categoria": "mental",
+    "entrenada": true,
+    "nivel": 4,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  }
+ ],
+ "effects": [],
+ "folder": "9C8RRT3asfYRmaZB",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Esqueleto de Gül-Thias",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/cdb-esqueleto-de-gul-thias.svg"
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pv"
+  },
+  "bar2": {
+   "attribute": "pf"
+  }
+ }
+}

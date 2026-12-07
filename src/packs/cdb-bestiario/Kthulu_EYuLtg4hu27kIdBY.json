@@ -3,7 +3,7 @@
  "_key": "!actors!EYuLtg4hu27kIdBY",
  "name": "Kthulu",
  "type": "pnj",
- "img": "systems/cdb-engine/assets/icons/enemigo.svg",
+ "img": "systems/cdb-engine/assets/retratos/cdb-kthulu.svg",
  "system": {
   "nivelPoder": "normal",
   "epoca": "nt1_4",
@@ -43,10 +43,10 @@
   "mods": {
    "ac": 0,
    "ini": 0,
-   "mov": 7,
+   "mov": 6,
    "rd": 6,
-   "rdFatiga": 3,
-   "dano": 3,
+   "rdFatiga": 1,
+   "dano": 1,
    "danoPelea": 0,
    "escala": 7
   },
@@ -104,6 +104,41 @@
     "categoria": "percepcion",
     "entrenada": true,
     "nivel": 6,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "pPJH60GUvayBE2eH",
+   "_key": "!actors.items!EYuLtg4hu27kIdBY.pPJH60GUvayBE2eH",
+   "name": "Enganar",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "enganar",
+    "especialidad": "",
+    "categoria": "social",
+    "entrenada": true,
+    "nivel": 4,
     "entrenadaGratis": true,
     "nivelGratis": 0,
     "usaNT": false,
@@ -231,6 +266,41 @@
    }
   },
   {
+   "_id": "ZUPrxh5cDrkN8z8f",
+   "_key": "!actors.items!EYuLtg4hu27kIdBY.ZUPrxh5cDrkN8z8f",
+   "name": "Sigilo",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "sigilo",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 3,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
    "_id": "CbgzFqSAsyGrDPl2",
    "_key": "!actors.items!EYuLtg4hu27kIdBY.CbgzFqSAsyGrDPl2",
    "name": "Supervivencia",
@@ -244,6 +314,41 @@
     "categoria": "fisica",
     "entrenada": true,
     "nivel": 3,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "FO7PBkkH6j5OnRLD",
+   "_key": "!actors.items!EYuLtg4hu27kIdBY.FO7PBkkH6j5OnRLD",
+   "name": "Vigor",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "vigor",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 4,
     "entrenadaGratis": true,
     "nivelGratis": 0,
     "usaNT": false,
@@ -323,7 +428,7 @@
   "width": 3,
   "height": 3,
   "texture": {
-   "src": "systems/cdb-engine/assets/icons/enemigo.svg"
+   "src": "systems/cdb-engine/assets/retratos/cdb-kthulu.svg"
   },
   "disposition": -1,
   "displayBars": 20,

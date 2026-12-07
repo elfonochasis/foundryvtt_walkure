@@ -3,7 +3,7 @@
  "_key": "!actors!FGuOcXImKnM17w5x",
  "name": "Kuzaar Primitivo",
  "type": "pnj",
- "img": "systems/cdb-engine/assets/icons/enemigo.svg",
+ "img": "systems/cdb-engine/assets/retratos/cdb-kuzaar-primitivo.svg",
  "system": {
   "nivelPoder": "normal",
   "epoca": "nt1_4",
@@ -44,14 +44,14 @@
    "ac": 0,
    "ini": 0,
    "mov": 0,
-   "rd": 0,
-   "rdFatiga": 4,
+   "rd": 2,
+   "rdFatiga": 0,
    "dano": 0,
    "danoPelea": 0,
    "escala": 1
   },
   "dinero": 0,
-  "biografia": "<p>Ficha del libro (CdB Engine, Manual del DJ, pág. 181). Las habilidades de la tabla ya están en la hoja; los modificadores manuales ajustan AC, INI, MOV, RD y daño a los valores publicados.</p><table class=\"wk-tabla\"><tr><th>Coste</th><td>(PD) 130</td></tr><tr><th>Agilidad</th><td>+3</td></tr><tr><th>Ataque Distancia</th><td>-</td></tr><tr><th>Atención</th><td>+3</td></tr><tr><th>Averiguar Intenciones</th><td>-</td></tr><tr><th>Computadora</th><td>-</td></tr><tr><th>Comunicaciones</th><td>-</td></tr><tr><th>Escalar</th><td>+1</td></tr><tr><th>Esquivar</th><td>+2</td></tr><tr><th>Etiqueta</th><td>-</td></tr><tr><th>Intimidar</th><td>+1 Nadar 0</td></tr><tr><th>Primeros</th><td>Pelea +3 Pilotar - Auxilios -</td></tr><tr><th>Sensores</th><td>-</td></tr><tr><th>Supervivencia</th><td>Sigilo +3 +2</td></tr><tr><th>Voluntad</th><td>Vigor +4 +2</td></tr><tr><th>INI / AC</th><td>/ MOV +4 / 8 AC / 3</td></tr><tr><th>RD Fatiga</th><td>+5 Físico (+4 Físico vs Escala 1)</td></tr><tr><th>Bono Daño</th><td>RD +3 Físico (+2 Físico vs Escala 1) +3 (+2 vs Escala 1)</td></tr><tr><th>Daño Ataques (con todo aplicado)</th><td>Garras (Daño +5, +4 vs Escala 1) Agarrón (Ataque +4, Daño +3, +2 vs Escala 1)</td></tr><tr><th>Heridas</th><td>8 / 9 / 10</td></tr><tr><th>NOTAS:</th><td>Fatiga 6 / 7 / 8 Talento Equilibrio Perfecto Don Brazos Extra (4 brazos, +1 Agarrón y Asfixiar) Don Escala 1 (+1 Daño, +1 RD) Don Garras (Daño +2) Don Ojos Adicionales (Visión Periférica) Don Resistencia al Daño Físico (+2 RD Físico) EQUIPO:</td></tr></table><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "biografia": "<p>Ficha del libro (CdB Engine, Manual del DJ, pág. 181). Las habilidades de la tabla ya están en la hoja; los modificadores manuales ajustan AC, INI, MOV, RD y daño a los valores publicados.</p><table class=\"wk-tabla\"><tr><th>Coste</th><td>(PD) 130</td></tr><tr><th>Agilidad</th><td>+3</td></tr><tr><th>Ataque Distancia</th><td>-</td></tr><tr><th>Atención</th><td>+3</td></tr><tr><th>Averiguar Intenciones</th><td>-</td></tr><tr><th>Computadora</th><td>-</td></tr><tr><th>Comunicaciones</th><td>-</td></tr><tr><th>Escalar</th><td>+1</td></tr><tr><th>Esquivar</th><td>+2</td></tr><tr><th>Etiqueta</th><td>-</td></tr><tr><th>Intimidar</th><td>+1 Nadar 0</td></tr><tr><th>Primeros</th><td>Pelea +3 Pilotar - Auxilios -</td></tr><tr><th>Sensores</th><td>-</td></tr><tr><th>Supervivencia</th><td>Sigilo +3 +2</td></tr><tr><th>Voluntad</th><td>+2</td></tr><tr><th>INI / AC</th><td>/ MOV +4 / 8 AC / 3</td></tr><tr><th>RD Fatiga</th><td>+5 Físico (+4 Físico vs Escala 1)</td></tr><tr><th>Bono Daño</th><td>+3 (+2 vs Escala 1)</td></tr><tr><th>Daño Ataques (con todo aplicado)</th><td>Garras (Daño +5, +4 vs Escala 1) Agarrón (Ataque +4, Daño +3, +2 vs Escala 1)</td></tr><tr><th>Heridas</th><td>8 / 9 / 10</td></tr><tr><th>NOTAS:</th><td>Fatiga 6 / 7 / 8 Talento Equilibrio Perfecto Don Brazos Extra (4 brazos, +1 Agarrón y Asfixiar) Don Escala 1 (+1 Daño, +1 RD) Don Garras (Daño +2) Don Ojos Adicionales (Visión Periférica) Don Resistencia al Daño Físico (+2 RD Físico) EQUIPO:</td></tr><tr><th>Vigor</th><td>+4</td></tr><tr><th>RD</th><td>+3 Físico (+2 Físico vs Escala 1)</td></tr></table><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
   "notas": "<p><b>Ataques:</b> Garras (Daño +5, +4 vs Escala 1) Agarrón (Ataque +4, Daño +3, +2 vs Escala 1)</p><p>Fatiga 6 / 7 / 8 Talento Equilibrio Perfecto Don Brazos Extra (4 brazos, +1 Agarrón y Asfixiar) Don Escala 1 (+1 Daño, +1 RD) Don Garras (Daño +2) Don Ojos Adicionales (Visión Periférica) Don Resistencia al Daño Físico (+2 RD Físico) EQUIPO:</p>"
  },
  "items": [
@@ -229,6 +229,111 @@
     "modifiedTime": 1764800000000,
     "lastModifiedBy": null
    }
+  },
+  {
+   "_id": "91SjmG2J7hnx2umI",
+   "_key": "!actors.items!FGuOcXImKnM17w5x.91SjmG2J7hnx2umI",
+   "name": "Supervivencia",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "supervivencia",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 3,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "klSdPIWjo9ktCxXL",
+   "_key": "!actors.items!FGuOcXImKnM17w5x.klSdPIWjo9ktCxXL",
+   "name": "Voluntad",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "voluntad",
+    "especialidad": "",
+    "categoria": "mental",
+    "entrenada": true,
+    "nivel": 2,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "YGaCev2TDOjDUKU3",
+   "_key": "!actors.items!FGuOcXImKnM17w5x.YGaCev2TDOjDUKU3",
+   "name": "Vigor",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "vigor",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 4,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
   }
  ],
  "effects": [],
@@ -253,7 +358,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "systems/cdb-engine/assets/icons/enemigo.svg"
+   "src": "systems/cdb-engine/assets/retratos/cdb-kuzaar-primitivo.svg"
   },
   "disposition": -1,
   "displayBars": 20,

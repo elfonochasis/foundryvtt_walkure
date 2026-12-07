@@ -3,7 +3,7 @@
  "_key": "!actors!JSH9nkpetBCZX2yR",
  "name": "Cubo Gelatinoso",
  "type": "pnj",
- "img": "systems/cdb-engine/assets/icons/enemigo.svg",
+ "img": "systems/cdb-engine/assets/retratos/cdb-cubo-gelatinoso.svg",
  "system": {
   "nivelPoder": "normal",
   "epoca": "nt1_4",
@@ -43,7 +43,7 @@
   "mods": {
    "ac": 0,
    "ini": 0,
-   "mov": 0,
+   "mov": -1,
    "rd": 0,
    "rdFatiga": 0,
    "dano": 0,
@@ -56,6 +56,41 @@
  },
  "items": [
   {
+   "_id": "s3lmEqRbMQ6W39F8",
+   "_key": "!actors.items!JSH9nkpetBCZX2yR.s3lmEqRbMQ6W39F8",
+   "name": "Agilidad",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "agilidad",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 1,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
    "_id": "WDzZztq2DeSbtqtx",
    "_key": "!actors.items!JSH9nkpetBCZX2yR.WDzZztq2DeSbtqtx",
    "name": "Atencion",
@@ -67,6 +102,146 @@
     "clave": "atencion",
     "especialidad": "",
     "categoria": "percepcion",
+    "entrenada": true,
+    "nivel": 1,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "jBmRZ9OWjMkDtBXY",
+   "_key": "!actors.items!JSH9nkpetBCZX2yR.jBmRZ9OWjMkDtBXY",
+   "name": "Esquivar",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "esquivar",
+    "especialidad": "",
+    "categoria": "combate",
+    "entrenada": true,
+    "nivel": 3,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "ktYbTkByjgrWeJwc",
+   "_key": "!actors.items!JSH9nkpetBCZX2yR.ktYbTkByjgrWeJwc",
+   "name": "Sigilo",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "sigilo",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 2,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "wcRefB8fQA3tMgEB",
+   "_key": "!actors.items!JSH9nkpetBCZX2yR.wcRefB8fQA3tMgEB",
+   "name": "Vigor",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "vigor",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 4,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "1C2492cEWdPUZPZi",
+   "_key": "!actors.items!JSH9nkpetBCZX2yR.1C2492cEWdPUZPZi",
+   "name": "Voluntad",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "voluntad",
+    "especialidad": "",
+    "categoria": "mental",
     "entrenada": true,
     "nivel": 1,
     "entrenadaGratis": true,
@@ -113,7 +288,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "systems/cdb-engine/assets/icons/enemigo.svg"
+   "src": "systems/cdb-engine/assets/retratos/cdb-cubo-gelatinoso.svg"
   },
   "disposition": -1,
   "displayBars": 20,

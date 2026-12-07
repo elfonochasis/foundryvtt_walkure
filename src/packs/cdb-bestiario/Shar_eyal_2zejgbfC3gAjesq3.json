@@ -1,0 +1,477 @@
+{
+ "_id": "2zejgbfC3gAjesq3",
+ "_key": "!actors!2zejgbfC3gAjesq3",
+ "name": "Shar'eyal",
+ "type": "pnj",
+ "img": "systems/cdb-engine/assets/retratos/cdb-shar-eyal.svg",
+ "system": {
+  "nivelPoder": "normal",
+  "epoca": "nt1_4",
+  "nacionalidad": "",
+  "rango": "",
+  "ocupacion": "",
+  "edad": "",
+  "sexo": "",
+  "altura": "",
+  "peso": "",
+  "expediente": "",
+  "secundario": false,
+  "pd": {
+   "recibidos": 1022,
+   "experiencia": 0
+  },
+  "destino": {
+   "value": 1
+  },
+  "humanidad": {
+   "comprada": 0,
+   "perdida": 0
+  },
+  "estres": 0,
+  "heridas": {
+   "marcadas": 0
+  },
+  "fatiga": {
+   "marcadas": 0
+  },
+  "combate": {
+   "acGastadas": 0,
+   "ataques": 0,
+   "defensas": 0,
+   "apuntado": 0
+  },
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 15,
+   "rdFatiga": -3,
+   "dano": 7,
+   "danoPelea": 0,
+   "escala": 0
+  },
+  "dinero": 0,
+  "biografia": "<p>Ficha del libro (CdB Engine, Criaturas vol. 2, pág. 21). Las habilidades de la tabla ya están en la hoja; los modificadores manuales ajustan AC, INI, MOV, RD y daño a los valores publicados.</p><table class=\"wk-tabla\"><tr><th>Coste (PD)</th><td>1022 (1030 Combate Avanzado)</td></tr><tr><th>Agilidad</th><td>+5</td></tr><tr><th>Armas C. a</th><td>C. +5</td></tr><tr><th>Atención</th><td>+6</td></tr><tr><th>Engañar</th><td>Av. Intenciones +6 +6</td></tr><tr><th>Esquivar</th><td>+4</td></tr><tr><th>Intimidar</th><td>+4</td></tr><tr><th>Liderazgo</th><td>+5</td></tr><tr><th>Pelea</th><td>+4</td></tr><tr><th>Poderes</th><td>+8</td></tr><tr><th>Sigilo</th><td>+6 (+10 Camaleón)</td></tr><tr><th>Supervivencia</th><td>+4</td></tr><tr><th>Vigor</th><td>+8</td></tr><tr><th>Voluntad</th><td>+8</td></tr><tr><th>INI / AC / MOV</th><td>+9 / 13 AC / 5 (50 Volando, 50 Acelerado, 500 Volando Acelerado)</td></tr><tr><th>RD Fatiga</th><td>+16 (+6 Súper-Resistencia, +5 Armadura) vs Escala 0</td></tr><tr><th>RD</th><td>+15 (+6 Súper-Resistencia, +5 Armadura) vs Escala 1 +12 (+6 Súper-Resistencia, +5 Armadura) vs Escala 0</td></tr><tr><th>Bono Daño</th><td>+11 (+6 Súper-Resistencia, +5 Armadura) vs Escala 1 +7 (+9 garras, +8 cola, +11 cuernos) vs Escala 0</td></tr><tr><th>Daño Ataques (con todo aplicado)</th><td>+6 (+8 garras, +7 cola, +10 cuernos) vs Escala 1 Absorber Salud (Daño +2, 6m de Radio) Cola (Ataque +5, Daño +7, +6 vs Escala 1; 2 AC) Cuernos (Solo Cargando; Ataque +5, Daño +11, +10 vs Escala 1; 3 AC + Movimiento) Garras (Daño +9, +8 vs Escala 1; 2 AC) Lanza de la Sombra (Ataque +8, Daño +11 Cortante [RD/2] Impío, +10 vs Escala 1; 3 AC)</td></tr><tr><th>Heridas</th><td>12 / 21 / 26 / 29 / 31</td></tr><tr><th>Fatiga</th><td>12 / 21 / 26 / 29 / 31</td></tr><tr><th>NOTAS:</th><td>DONES: Abrir Portal (Intuir Destino, Explorador, Alcance Galáctico), Absorber Salud (Efecto de Área: 6m de Radio de Daño +2 que ignora RD Armadura y Resistencia al Daño Físico), Ataque Energético (Daño +10 de Frío e Impío, Alcance 3/100/500), Causar Terror 4 (El Terror Corrompe, Dificultad 13, 11 Corrupción), Cola (+1 Ataque y Daño), Controlar (Oscuridad, Volumen 20m3), Crear (Oscuridad, Volumen 20m3), Cuernos (+1 Ataque y +2 Daño adicional al hacer Carga), Daño Mejorado 1 (+2 Bono Daño), Escala 1 (Daño +1, +1 RD), Garras (Daño +2), Movimiento Acelerado (MOV x10, 1 Punto de Fatiga / 5 turnos), No Duerme, Regeneración (Regenera Miembros 1 y 2, Súper-Regeneración [cura 1PV por AC invertida]), Sobrevive en el Vacío (No Respira, Resistencia al Frío 2: RD 4 vs Frío), Súper-Resistencia 3 (+6 RD), Telecomunicación (Telepatía, Múltiple 10, Planetario), Visión Nocturna (Oscuridad Total), Volar 3 (MOV 50 Volando, Espacial) Armadura de Shar’Eyal (RD +5) EQUIPO: Lanza de la Sombra (Lanza Corta Perforante [RD objetivo /2] Impía +3 al Ataque +2 al Daño [+ daño 2 del arma], Alcance 2 metros) Talentos Aprendiz de Armas a 2 Manos (Acceso a Bloqueo; -1 AC a Contraataque y Parar COMBATE con Armas) y Maestro de Armas a 2 Manos (Acceso a Ataque Torbellino; -1 AC a Atacar con AVANZADO Armas a 2 Manos)</td></tr></table><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "notas": "<p><b>Ataques:</b> +6 (+8 garras, +7 cola, +10 cuernos) vs Escala 1 Absorber Salud (Daño +2, 6m de Radio) Cola (Ataque +5, Daño +7, +6 vs Escala 1; 2 AC) Cuernos (Solo Cargando; Ataque +5, Daño +11, +10 vs Escala 1; 3 AC + Movimiento) Garras (Daño +9, +8 vs Escala 1; 2 AC) Lanza de la Sombra (Ataque +8, Daño +11 Cortante [RD/2] Impío, +10 vs Escala 1; 3 AC)</p><p>DONES: Abrir Portal (Intuir Destino, Explorador, Alcance Galáctico), Absorber Salud (Efecto de Área: 6m de Radio de Daño +2 que ignora RD Armadura y Resistencia al Daño Físico), Ataque Energético (Daño +10 de Frío e Impío, Alcance 3/100/500), Causar Terror 4 (El Terror Corrompe, Dificultad 13, 11 Corrupción), Cola (+1 Ataque y Daño), Controlar (Oscuridad, Volumen 20m3), Crear (Oscuridad, Volumen 20m3), Cuernos (+1 Ataque y +2 Daño adicional al hacer Carga), Daño Mejorado 1 (+2 Bono Daño), Escala 1 (Daño +1, +1 RD), Garras (Daño +2), Movimiento Acelerado (MOV x10, 1 Punto de Fatiga / 5 turnos), No Duerme, Regeneración (Regenera Miembros 1 y 2, Súper-Regeneración [cura 1PV por AC invertida]), Sobrevive en el Vacío (No Respira, Resistencia al Frío 2: RD 4 vs Frío), Súper-Resistencia 3 (+6 RD), Telecomunicación (Telepatía, Múltiple 10, Planetario), Visión Nocturna (Oscuridad Total), Volar 3 (MOV 50 Volando, Espacial) Armadura de Shar’Eyal (RD +5) EQUIPO: Lanza de la Sombra (Lanza Corta Perforante [RD objetivo /2] Impía +3 al Ataque +2 al Daño [+ daño 2 del arma], Alcance 2 metros) Talentos Aprendiz de Armas a 2 Manos (Acceso a Bloqueo; -1 AC a Contraataque y Parar COMBATE con Armas) y Maestro de Armas a 2 Manos (Acceso a Ataque Torbellino; -1 AC a Atacar con AVANZADO Armas a 2 Manos)</p>"
+ },
+ "items": [
+  {
+   "_id": "4Re9L6K2qCfn6pSi",
+   "_key": "!actors.items!2zejgbfC3gAjesq3.4Re9L6K2qCfn6pSi",
+   "name": "Agilidad",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "agilidad",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 5,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "0ctlvb7FXc6wnqtp",
+   "_key": "!actors.items!2zejgbfC3gAjesq3.0ctlvb7FXc6wnqtp",
+   "name": "Atencion",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "atencion",
+    "especialidad": "",
+    "categoria": "percepcion",
+    "entrenada": true,
+    "nivel": 6,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "3QxyDzuLgdJlnr1H",
+   "_key": "!actors.items!2zejgbfC3gAjesq3.3QxyDzuLgdJlnr1H",
+   "name": "Enganar",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "enganar",
+    "especialidad": "",
+    "categoria": "social",
+    "entrenada": true,
+    "nivel": 6,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "iqqwdbk20S4ZIwtM",
+   "_key": "!actors.items!2zejgbfC3gAjesq3.iqqwdbk20S4ZIwtM",
+   "name": "Esquivar",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "esquivar",
+    "especialidad": "",
+    "categoria": "combate",
+    "entrenada": true,
+    "nivel": 4,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "DUdugmGj6s9xuYGS",
+   "_key": "!actors.items!2zejgbfC3gAjesq3.DUdugmGj6s9xuYGS",
+   "name": "Intimidar",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "intimidar",
+    "especialidad": "",
+    "categoria": "social",
+    "entrenada": true,
+    "nivel": 4,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "NsUvyJnCbZplFwxH",
+   "_key": "!actors.items!2zejgbfC3gAjesq3.NsUvyJnCbZplFwxH",
+   "name": "Liderazgo",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "liderazgo",
+    "especialidad": "",
+    "categoria": "social",
+    "entrenada": true,
+    "nivel": 5,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "XnktqXVT8KmnJ6g1",
+   "_key": "!actors.items!2zejgbfC3gAjesq3.XnktqXVT8KmnJ6g1",
+   "name": "Pelea",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "pelea",
+    "especialidad": "",
+    "categoria": "combate",
+    "entrenada": true,
+    "nivel": 4,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "p8xjZ63DW5GQPVyV",
+   "_key": "!actors.items!2zejgbfC3gAjesq3.p8xjZ63DW5GQPVyV",
+   "name": "Sigilo",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "sigilo",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 6,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "9cG8ZnAqI5jCiYwh",
+   "_key": "!actors.items!2zejgbfC3gAjesq3.9cG8ZnAqI5jCiYwh",
+   "name": "Supervivencia",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "supervivencia",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 4,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "OlUElo8HyxNrb9Zm",
+   "_key": "!actors.items!2zejgbfC3gAjesq3.OlUElo8HyxNrb9Zm",
+   "name": "Vigor",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "vigor",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 8,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "07WBeyAXk6l6Vm2V",
+   "_key": "!actors.items!2zejgbfC3gAjesq3.07WBeyAXk6l6Vm2V",
+   "name": "Voluntad",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "voluntad",
+    "especialidad": "",
+    "categoria": "mental",
+    "entrenada": true,
+    "nivel": 8,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  }
+ ],
+ "effects": [],
+ "folder": "9C8RRT3asfYRmaZB",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Shar'eyal",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/cdb-shar-eyal.svg"
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pv"
+  },
+  "bar2": {
+   "attribute": "pf"
+  }
+ }
+}

@@ -41,8 +41,8 @@
    "apuntado": 0
   },
   "mods": {
-   "ac": 3,
-   "ini": 2,
+   "ac": 1,
+   "ini": 0,
    "mov": 0,
    "rd": 2,
    "rdFatiga": 0,
@@ -55,6 +55,41 @@
   "notas": "<p><b>Ataques:</b> (daño –3 contra Escala 0 +Veneno, daño +3 contra Escala –6 +Veneno)</p><p>Don Ataque Físico Don Resistencia al (moDrdaiñscoo F/+ís2ic doa ño) Don Patas Extra 3 (+2 RD físico) (8 Dpoan t a Vs e , n+ e3 n A oCs,o + 3 M O V ) Limitación Escala –6 (escoge un veneno) ( – 6 d a ñ o , – 6 R D , + 3 a l a d Li fi im cu i ltta ac d i op na rea s i H m o pr a ic- - zonttaarll ey, MSiOnV B/r3a)zos</p>"
  },
  "items": [
+  {
+   "_id": "Pkffan2AZA4K4MDh",
+   "_key": "!actors.items!vM4njT4D3AE6pP3L.Pkffan2AZA4K4MDh",
+   "name": "Agilidad",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "agilidad",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 2,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
   {
    "_id": "yYV8uLrJvXupvcOo",
    "_key": "!actors.items!vM4njT4D3AE6pP3L.yYV8uLrJvXupvcOo",

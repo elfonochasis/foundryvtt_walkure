@@ -1,0 +1,407 @@
+{
+ "_id": "K14JpSWJjJfYBMO2",
+ "_key": "!actors!K14JpSWJjJfYBMO2",
+ "name": "Kybermen Común",
+ "type": "pnj",
+ "img": "systems/cdb-engine/assets/retratos/cdb-kybermen-comun.svg",
+ "system": {
+  "nivelPoder": "normal",
+  "epoca": "nt1_4",
+  "nacionalidad": "",
+  "rango": "",
+  "ocupacion": "",
+  "edad": "",
+  "sexo": "",
+  "altura": "",
+  "peso": "",
+  "expediente": "",
+  "secundario": true,
+  "pd": {
+   "recibidos": 91,
+   "experiencia": 0
+  },
+  "destino": {
+   "value": 0
+  },
+  "humanidad": {
+   "comprada": 0,
+   "perdida": 0
+  },
+  "estres": 0,
+  "heridas": {
+   "marcadas": 0
+  },
+  "fatiga": {
+   "marcadas": 0
+  },
+  "combate": {
+   "acGastadas": 0,
+   "ataques": 0,
+   "defensas": 0,
+   "apuntado": 0
+  },
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 3,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  },
+  "dinero": 0,
+  "biografia": "<p>Ficha del libro (CdB Engine, Criaturas vol. 2, pág. 27). Las habilidades de la tabla ya están en la hoja; los modificadores manuales ajustan AC, INI, MOV, RD y daño a los valores publicados.</p><table class=\"wk-tabla\"><tr><th>Coste (PD)</th><td>91 140</td></tr><tr><th>Agilidad</th><td>+2 +3</td></tr><tr><th>Ataque Melé</th><td>+2 +3</td></tr><tr><th>Atención</th><td>+2 +2</td></tr><tr><th>Escalar</th><td>+1 +1</td></tr><tr><th>Esquivar</th><td>+1 +2</td></tr><tr><th>Pelea</th><td>+1 +3</td></tr><tr><th>Sigilo</th><td>0 +2</td></tr><tr><th>Supervivencia</th><td>+1 +1</td></tr><tr><th>Vigor</th><td>+2 +3</td></tr><tr><th>Voluntad</th><td>+1 +2</td></tr><tr><th>INI / AC / MOV</th><td>+2 / 6 AC / 2 +3 / 7 AC (6 armadura) / 3</td></tr><tr><th>RD Fatiga</th><td>+4 (+2 Físico, +1 Armadura) +5 (+2 Físico, +2 Armadura)</td></tr><tr><th>RD</th><td>+3 (+2 Físico, +1 Armadura) +4 (+2 Físico, +2 Armadura)</td></tr><tr><th>Bono Daño</th><td>+1 +1</td></tr><tr><th>Daño Ataques</th><td>Espada Corta (Daño +3; 3 AC) Espada Larga (Daño +3; 3 AC) Puñetazo (+1; 2 AC) Puñetazo (+1; 2 AC) Patada (+2; 3 AC) Patada (+2; 3 AC)</td></tr><tr><th>Heridas</th><td>6 / 7 / 8</td></tr><tr><th>Fatiga</th><td>5 / 6 / 7</td></tr><tr><th>NOTAS:</th><td>7 / 8 / 9 6 / 7 / 8 Talento Tolerancia al Dolor (Ignora Talento Tolerancia al Dolor (Ignora negativos de Herido ) negativos de Herido ) Don Crear Kybermen (ver introducción Don Crear Kybermen (ver introducción del suplemento) del suplemento) Don No Duerme Don No Duerme Don No Respira Don No Respira Don Reactor Interno Don Reactor Interno Dones Resistencia al Daño Físico, a las Dones Resistencia al Daño Físico, a las Enfermedades y los Venenos (+2 RD Enfermedades y los Venenos (+2 RD Físico, +2 tiradas para resistir Enfermeda- Físico, +2 tiradas para resistir Enfermeda- des y Venenos, RD +2 vs Venenos) des y Venenos, RD +2 vs Venenos)</td></tr><tr><th>EQUIPO:</th><td>Don Visión Nocturna Don Visión Nocturna Limitación Mudez Limitación Mudez Espada Corta (Daño +2) Espada Larga (Daño +3) Telas Reforzadas (+1 RD) Chaleco de Cuero Endurecido (RD +2, -1 AC)</td></tr></table><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "notas": "<p><b>Ataques:</b> Espada Corta (Daño +3; 3 AC) Espada Larga (Daño +3; 3 AC) Puñetazo (+1; 2 AC) Puñetazo (+1; 2 AC) Patada (+2; 3 AC) Patada (+2; 3 AC)</p><p>7 / 8 / 9 6 / 7 / 8 Talento Tolerancia al Dolor (Ignora Talento Tolerancia al Dolor (Ignora negativos de Herido ) negativos de Herido ) Don Crear Kybermen (ver introducción Don Crear Kybermen (ver introducción del suplemento) del suplemento) Don No Duerme Don No Duerme Don No Respira Don No Respira Don Reactor Interno Don Reactor Interno Dones Resistencia al Daño Físico, a las Dones Resistencia al Daño Físico, a las Enfermedades y los Venenos (+2 RD Enfermedades y los Venenos (+2 RD Físico, +2 tiradas para resistir Enfermeda- Físico, +2 tiradas para resistir Enfermeda- des y Venenos, RD +2 vs Venenos) des y Venenos, RD +2 vs Venenos)</p>"
+ },
+ "items": [
+  {
+   "_id": "rZBJLUM18yp4CE6m",
+   "_key": "!actors.items!K14JpSWJjJfYBMO2.rZBJLUM18yp4CE6m",
+   "name": "Agilidad",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "agilidad",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 2,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "CwUwEashyXMIfWfL",
+   "_key": "!actors.items!K14JpSWJjJfYBMO2.CwUwEashyXMIfWfL",
+   "name": "Atencion",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "atencion",
+    "especialidad": "",
+    "categoria": "percepcion",
+    "entrenada": true,
+    "nivel": 2,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "aoZWs7Aw68G2QPDH",
+   "_key": "!actors.items!K14JpSWJjJfYBMO2.aoZWs7Aw68G2QPDH",
+   "name": "Escalar",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "escalar",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 1,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "gE5SiycY1pDalfDD",
+   "_key": "!actors.items!K14JpSWJjJfYBMO2.gE5SiycY1pDalfDD",
+   "name": "Esquivar",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "esquivar",
+    "especialidad": "",
+    "categoria": "combate",
+    "entrenada": true,
+    "nivel": 1,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "F9emTsMpTQj0qSkr",
+   "_key": "!actors.items!K14JpSWJjJfYBMO2.F9emTsMpTQj0qSkr",
+   "name": "Pelea",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "pelea",
+    "especialidad": "",
+    "categoria": "combate",
+    "entrenada": true,
+    "nivel": 1,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "Uh3GtJxSUuAwPEP1",
+   "_key": "!actors.items!K14JpSWJjJfYBMO2.Uh3GtJxSUuAwPEP1",
+   "name": "Sigilo",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "sigilo",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 0,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "3BsjvpYUg2Ng4sKz",
+   "_key": "!actors.items!K14JpSWJjJfYBMO2.3BsjvpYUg2Ng4sKz",
+   "name": "Supervivencia",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "supervivencia",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 1,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "EDAf5gQpdicoqPkS",
+   "_key": "!actors.items!K14JpSWJjJfYBMO2.EDAf5gQpdicoqPkS",
+   "name": "Vigor",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "vigor",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 2,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "tzbPUpnVoIK2ZMgQ",
+   "_key": "!actors.items!K14JpSWJjJfYBMO2.tzbPUpnVoIK2ZMgQ",
+   "name": "Voluntad",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "voluntad",
+    "especialidad": "",
+    "categoria": "mental",
+    "entrenada": true,
+    "nivel": 1,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  }
+ ],
+ "effects": [],
+ "folder": "9C8RRT3asfYRmaZB",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Kybermen Común",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/cdb-kybermen-comun.svg"
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pv"
+  },
+  "bar2": {
+   "attribute": "pf"
+  }
+ }
+}

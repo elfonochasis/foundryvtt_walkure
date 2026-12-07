@@ -3,7 +3,7 @@
  "_key": "!actors!QJTkWeFSlzJYRfva",
  "name": "Ereos",
  "type": "pnj",
- "img": "systems/cdb-engine/assets/icons/enemigo.svg",
+ "img": "systems/cdb-engine/assets/retratos/cdb-ereos.svg",
  "system": {
   "nivelPoder": "normal",
   "epoca": "nt1_4",
@@ -44,14 +44,14 @@
    "ac": 0,
    "ini": 0,
    "mov": 0,
-   "rd": 0,
-   "rdFatiga": 9,
+   "rd": 6,
+   "rdFatiga": 0,
    "dano": 0,
    "danoPelea": 0,
    "escala": 0
   },
   "dinero": 0,
-  "biografia": "<p>Ficha del libro (CdB Engine, Manual del DJ, pág. 212). Las habilidades de la tabla ya están en la hoja; los modificadores manuales ajustan AC, INI, MOV, RD y daño a los valores publicados.</p><table class=\"wk-tabla\"><tr><th>Coste (PD)</th><td>697</td></tr><tr><th>Agilidad</th><td>+6</td></tr><tr><th>Ataque</th><td>Melé +3</td></tr><tr><th>Ataque Distancia</th><td>+4</td></tr><tr><th>Atención</th><td>+6</td></tr><tr><th>Averiguar Intenciones</th><td>+3</td></tr><tr><th>Computadora</th><td>+3</td></tr><tr><th>Comunicaciones</th><td>+3</td></tr><tr><th>Demoliciones</th><td>+3</td></tr><tr><th>Esquivar</th><td>+4</td></tr><tr><th>Etiqueta</th><td>+3</td></tr><tr><th>Intimidar</th><td>+3</td></tr><tr><th>Engañar</th><td>+4</td></tr><tr><th>Poderes Psiónicos</th><td>Pelea +6 +6 Regeneración</td></tr><tr><th>Sensores</th><td>+4 +3</td></tr><tr><th>Supervivencia</th><td>Sigilo +3 +3</td></tr><tr><th>Voluntad</th><td>Vigor +6 +6</td></tr><tr><th>INI / AC</th><td>/ MOV +10 / 14 AC / 5</td></tr><tr><th>RD Fatiga</th><td>+9</td></tr><tr><th>Bono Daño</th><td>RD +6 +3</td></tr><tr><th>Daño Ataques (con todo aplicado)</th><td>Absorber Salud (Daño +5, Ignora RD) Ataque Mental (Daño +8 Cerebral)</td></tr><tr><th>Heridas</th><td>10 / 17 / 21 / 24 / 26</td></tr><tr><th>NOTAS:</th><td>Fatiga 10 / 17 / 21 / 24 / 26 Don Absorber Salud (Daño +2, Ignora RD, cura los PV que haya hecho) Dones Cronómetro Perfecto, Longevo, Membrana Ocular, Nativo de NT 10 y No Duerme Don Membrana Ocular (protege los ojos) Don Metamorfo (Cambio Instantáneo) Don Regeneración (Regenera Miembros 1 y 2, Súper-Regeneración [cura 1PV por AC invertida]) Don Sobrevive en el Vacío (No Respira, Resistencia al Frío 2: RD 4 vs Frío) Don Súper-Resistencia 3 (+6 RD) Don Visión ´Nocturna (Oscuridad Total) Don Volar 3 (MOV 50 Volando, Espacial) Don Ataque Mental (Origen Psiónico, Daño +8 Cerebral, Alcance 1/50/100) Don Camaleón 2 (Origen Psiónico Invisibilidad, +4 Sigilo) Don Campo de Fuerza (Origen Psiónico) Don Control Mental (Horas en lugar de Minutos, 12 m.) Don Dominación (Origen Psiónico, Dominación Mental, Horas en lugar de Minutos, 9 m) Limitación Causa Fatiga (Dones de Origen Psiónico)</td></tr></table><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "biografia": "<p>Ficha del libro (CdB Engine, Manual del DJ, pág. 212). Las habilidades de la tabla ya están en la hoja; los modificadores manuales ajustan AC, INI, MOV, RD y daño a los valores publicados.</p><table class=\"wk-tabla\"><tr><th>Coste (PD)</th><td>697</td></tr><tr><th>Agilidad</th><td>+6</td></tr><tr><th>Ataque</th><td>Melé +3</td></tr><tr><th>Ataque Distancia</th><td>+4</td></tr><tr><th>Atención</th><td>+6</td></tr><tr><th>Averiguar Intenciones</th><td>+3</td></tr><tr><th>Computadora</th><td>+3</td></tr><tr><th>Comunicaciones</th><td>+3</td></tr><tr><th>Demoliciones</th><td>+3</td></tr><tr><th>Esquivar</th><td>+4</td></tr><tr><th>Etiqueta</th><td>+3</td></tr><tr><th>Intimidar</th><td>+3</td></tr><tr><th>Engañar</th><td>+4</td></tr><tr><th>Poderes Psiónicos</th><td>Pelea +6 +6 Regeneración</td></tr><tr><th>Sensores</th><td>+4 +3</td></tr><tr><th>Supervivencia</th><td>Sigilo +3 +3</td></tr><tr><th>Voluntad</th><td>+6</td></tr><tr><th>INI / AC</th><td>/ MOV +10 / 14 AC / 5</td></tr><tr><th>RD Fatiga</th><td>+9</td></tr><tr><th>Bono Daño</th><td>+3</td></tr><tr><th>Daño Ataques (con todo aplicado)</th><td>Absorber Salud (Daño +5, Ignora RD) Ataque Mental (Daño +8 Cerebral)</td></tr><tr><th>Heridas</th><td>10 / 17 / 21 / 24 / 26</td></tr><tr><th>NOTAS:</th><td>Fatiga 10 / 17 / 21 / 24 / 26 Don Absorber Salud (Daño +2, Ignora RD, cura los PV que haya hecho) Dones Cronómetro Perfecto, Longevo, Membrana Ocular, Nativo de NT 10 y No Duerme Don Membrana Ocular (protege los ojos) Don Metamorfo (Cambio Instantáneo) Don Regeneración (Regenera Miembros 1 y 2, Súper-Regeneración [cura 1PV por AC invertida]) Don Sobrevive en el Vacío (No Respira, Resistencia al Frío 2: RD 4 vs Frío) Don Súper-Resistencia 3 (+6 RD) Don Visión ´Nocturna (Oscuridad Total) Don Volar 3 (MOV 50 Volando, Espacial) Don Ataque Mental (Origen Psiónico, Daño +8 Cerebral, Alcance 1/50/100) Don Camaleón 2 (Origen Psiónico Invisibilidad, +4 Sigilo) Don Campo de Fuerza (Origen Psiónico) Don Control Mental (Horas en lugar de Minutos, 12 m.) Don Dominación (Origen Psiónico, Dominación Mental, Horas en lugar de Minutos, 9 m) Limitación Causa Fatiga (Dones de Origen Psiónico)</td></tr><tr><th>Vigor</th><td>+6</td></tr><tr><th>RD</th><td>+6</td></tr></table><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
   "notas": "<p><b>Ataques:</b> Absorber Salud (Daño +5, Ignora RD) Ataque Mental (Daño +8 Cerebral)</p><p>Fatiga 10 / 17 / 21 / 24 / 26 Don Absorber Salud (Daño +2, Ignora RD, cura los PV que haya hecho) Dones Cronómetro Perfecto, Longevo, Membrana Ocular, Nativo de NT 10 y No Duerme Don Membrana Ocular (protege los ojos) Don Metamorfo (Cambio Instantáneo) Don Regeneración (Regenera Miembros 1 y 2, Súper-Regeneración [cura 1PV por AC invertida]) Don Sobrevive en el Vacío (No Respira, Resistencia al Frío 2: RD 4 vs Frío) Don Súper-Resistencia 3 (+6 RD) Don Visión ´Nocturna (Oscuridad Total) Don Volar 3 (MOV 50 Volando, Espacial) Don Ataque Mental (Origen Psiónico, Daño +8 Cerebral, Alcance 1/50/100) Don Camaleón 2 (Origen Psiónico Invisibilidad, +4 Sigilo) Don Campo de Fuerza (Origen Psiónico) Don Control Mental (Horas en lugar de Minutos, 12 m.) Don Dominación (Origen Psiónico, Dominación Mental, Horas en lugar de Minutos, 9 m) Limitación Causa Fatiga (Dones de Origen Psiónico)</p>"
  },
  "items": [
@@ -439,6 +439,111 @@
     "modifiedTime": 1764800000000,
     "lastModifiedBy": null
    }
+  },
+  {
+   "_id": "5jWWQlWhLOjpzvfq",
+   "_key": "!actors.items!QJTkWeFSlzJYRfva.5jWWQlWhLOjpzvfq",
+   "name": "Supervivencia",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "supervivencia",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 3,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "WikA7PTYQMWr4HNB",
+   "_key": "!actors.items!QJTkWeFSlzJYRfva.WikA7PTYQMWr4HNB",
+   "name": "Voluntad",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "voluntad",
+    "especialidad": "",
+    "categoria": "mental",
+    "entrenada": true,
+    "nivel": 6,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "rVHvX6jnr46WKogp",
+   "_key": "!actors.items!QJTkWeFSlzJYRfva.rVHvX6jnr46WKogp",
+   "name": "Vigor",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "vigor",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 6,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
   }
  ],
  "effects": [],
@@ -463,7 +568,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "systems/cdb-engine/assets/icons/enemigo.svg"
+   "src": "systems/cdb-engine/assets/retratos/cdb-ereos.svg"
   },
   "disposition": -1,
   "displayBars": 20,

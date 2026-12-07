@@ -3,7 +3,7 @@
  "_key": "!actors!EFfAlDBFIG5wjzHv",
  "name": "Clérigo",
  "type": "pnj",
- "img": "systems/cdb-engine/assets/icons/enemigo.svg",
+ "img": "systems/cdb-engine/assets/retratos/cdb-clerigo.svg",
  "system": {
   "nivelPoder": "normal",
   "epoca": "nt1_4",
@@ -41,8 +41,8 @@
    "apuntado": 0
   },
   "mods": {
-   "ac": 1,
-   "ini": 2,
+   "ac": -1,
+   "ini": 0,
    "mov": 0,
    "rd": 2,
    "rdFatiga": 0,
@@ -51,10 +51,45 @@
    "escala": 0
   },
   "dinero": 0,
-  "biografia": "<p>Ficha del libro (CdB Engine, Manual del DJ, pág. 244). Las habilidades de la tabla ya están en la hoja; los modificadores manuales ajustan AC, INI, MOV, RD y daño a los valores publicados.</p><table class=\"wk-tabla\"><tr><th>Coste (PD)</th><td>110</td></tr><tr><th>Agilidad</th><td>(79 sin poderes) +2</td></tr><tr><th>Ataque Melé</th><td>+2 (Armas de 1 Mano)</td></tr><tr><th>Atención</th><td>+2</td></tr><tr><th>Averiguar Intenciones</th><td>0</td></tr><tr><th>Escalar</th><td>0</td></tr><tr><th>Esquivar</th><td>+1</td></tr><tr><th>Etiqueta</th><td>+1</td></tr><tr><th>Pelea</th><td>+1</td></tr><tr><th>Persuadir</th><td>+1</td></tr><tr><th>Supervivencia</th><td>0</td></tr><tr><th>Vigor</th><td>+2</td></tr><tr><th>Voluntad</th><td>+2</td></tr><tr><th>INI / AC / MOV</th><td>+2 / 5 AC / 2</td></tr><tr><th>RD Fatiga</th><td>+3</td></tr><tr><th>RD</th><td>+2</td></tr><tr><th>Bono Daño</th><td>+1</td></tr><tr><th>Daño Ataques (con todo aplicado)</th><td>Kopesh (Daño +2) Espada Corta (Daño +3)</td></tr><tr><th>Heridas</th><td>6 / 7 / 8</td></tr><tr><th>Fatiga</th><td>6 / 7 / 8</td></tr><tr><th>NOTAS:</th><td>Otras Habilidades: Ciencia (Medicina) +3, Conocimiento (Teología) +3, Oficio (Escribano) +2. Don Curación (Origen Religioso, Cuesta Fatiga, Curar Enfermedades) Don Resistencia al Veneno (Origen Religioso, Cuesta Fatiga, Fortalecer a Otro) Don Súper-Resistencia (Origen Religioso, Cuesta Fatiga +2 RD) Limitación Cuesta Fatiga (3 Dones Asociados) Chaleco de Cuero Endurecido (NT 2, +2 RD, -1 AC) Kopesh (NT 1 – Daño +1) Espada Corta (NT 2 – Daño +2)</td></tr></table><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "biografia": "<p>Ficha del libro (CdB Engine, Manual del DJ, pág. 244). Las habilidades de la tabla ya están en la hoja; los modificadores manuales ajustan AC, INI, MOV, RD y daño a los valores publicados.</p><table class=\"wk-tabla\"><tr><th>Coste (PD)</th><td>110 (79 sin poderes)</td></tr><tr><th>Agilidad</th><td>+2</td></tr><tr><th>Ataque Melé</th><td>+2 (Armas de 1 Mano)</td></tr><tr><th>Atención</th><td>+2</td></tr><tr><th>Averiguar Intenciones</th><td>0</td></tr><tr><th>Escalar</th><td>0</td></tr><tr><th>Esquivar</th><td>+1</td></tr><tr><th>Etiqueta</th><td>+1</td></tr><tr><th>Pelea</th><td>+1</td></tr><tr><th>Persuadir</th><td>+1</td></tr><tr><th>Supervivencia</th><td>0</td></tr><tr><th>Vigor</th><td>+2</td></tr><tr><th>Voluntad</th><td>+2</td></tr><tr><th>INI / AC / MOV</th><td>+2 / 5 AC / 2</td></tr><tr><th>RD Fatiga</th><td>+3</td></tr><tr><th>RD</th><td>+2</td></tr><tr><th>Bono Daño</th><td>+1</td></tr><tr><th>Daño Ataques (con todo aplicado)</th><td>Kopesh (Daño +2) Espada Corta (Daño +3)</td></tr><tr><th>Heridas</th><td>6 / 7 / 8</td></tr><tr><th>Fatiga</th><td>6 / 7 / 8</td></tr><tr><th>NOTAS:</th><td>Otras Habilidades: Ciencia (Medicina) +3, Conocimiento (Teología) +3, Oficio (Escribano) +2. Don Curación (Origen Religioso, Cuesta Fatiga, Curar Enfermedades) Don Resistencia al Veneno (Origen Religioso, Cuesta Fatiga, Fortalecer a Otro) Don Súper-Resistencia (Origen Religioso, Cuesta Fatiga +2 RD) Limitación Cuesta Fatiga (3 Dones Asociados) Chaleco de Cuero Endurecido (NT 2, +2 RD, -1 AC) Kopesh (NT 1 – Daño +1) Espada Corta (NT 2 – Daño +2)</td></tr></table><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
   "notas": "<p><b>Ataques:</b> Kopesh (Daño +2) Espada Corta (Daño +3)</p><p>Otras Habilidades: Ciencia (Medicina) +3, Conocimiento (Teología) +3, Oficio (Escribano) +2. Don Curación (Origen Religioso, Cuesta Fatiga, Curar Enfermedades) Don Resistencia al Veneno (Origen Religioso, Cuesta Fatiga, Fortalecer a Otro) Don Súper-Resistencia (Origen Religioso, Cuesta Fatiga +2 RD) Limitación Cuesta Fatiga (3 Dones Asociados) Chaleco de Cuero Endurecido (NT 2, +2 RD, -1 AC) Kopesh (NT 1 – Daño +1) Espada Corta (NT 2 – Daño +2)</p>"
  },
  "items": [
+  {
+   "_id": "BXIMcXJVv00DpVD8",
+   "_key": "!actors.items!EFfAlDBFIG5wjzHv.BXIMcXJVv00DpVD8",
+   "name": "Agilidad",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "agilidad",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 2,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
   {
    "_id": "W3nj4IqsgioS34k4",
    "_key": "!actors.items!EFfAlDBFIG5wjzHv.W3nj4IqsgioS34k4",
@@ -428,7 +463,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "systems/cdb-engine/assets/icons/enemigo.svg"
+   "src": "systems/cdb-engine/assets/retratos/cdb-clerigo.svg"
   },
   "disposition": -1,
   "displayBars": 20,

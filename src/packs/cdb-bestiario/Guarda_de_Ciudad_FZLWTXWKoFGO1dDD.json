@@ -3,7 +3,7 @@
  "_key": "!actors!FZLWTXWKoFGO1dDD",
  "name": "Guarda de Ciudad",
  "type": "pnj",
- "img": "systems/cdb-engine/assets/icons/enemigo.svg",
+ "img": "systems/cdb-engine/assets/retratos/cdb-guarda-de-ciudad.svg",
  "system": {
   "nivelPoder": "normal",
   "epoca": "nt1_4",
@@ -603,7 +603,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "systems/cdb-engine/assets/icons/enemigo.svg"
+   "src": "systems/cdb-engine/assets/retratos/cdb-guarda-de-ciudad.svg"
   },
   "disposition": -1,
   "displayBars": 20,

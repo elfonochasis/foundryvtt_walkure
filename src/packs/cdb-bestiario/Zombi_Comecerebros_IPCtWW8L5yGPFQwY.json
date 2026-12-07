@@ -3,7 +3,7 @@
  "_key": "!actors!IPCtWW8L5yGPFQwY",
  "name": "Zombi Comecerebros",
  "type": "pnj",
- "img": "systems/cdb-engine/assets/icons/enemigo.svg",
+ "img": "systems/cdb-engine/assets/retratos/cdb-zombi-comecerebros.svg",
  "system": {
   "nivelPoder": "normal",
   "epoca": "nt1_4",
@@ -393,7 +393,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "systems/cdb-engine/assets/icons/enemigo.svg"
+   "src": "systems/cdb-engine/assets/retratos/cdb-zombi-comecerebros.svg"
   },
   "disposition": -1,
   "displayBars": 20,

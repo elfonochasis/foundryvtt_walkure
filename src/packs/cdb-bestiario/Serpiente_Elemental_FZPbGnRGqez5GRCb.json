@@ -3,7 +3,7 @@
  "_key": "!actors!FZPbGnRGqez5GRCb",
  "name": "Serpiente Elemental",
  "type": "pnj",
- "img": "systems/cdb-engine/assets/icons/enemigo.svg",
+ "img": "systems/cdb-engine/assets/retratos/cdb-serpiente-elemental.svg",
  "system": {
   "nivelPoder": "normal",
   "epoca": "nt1_4",
@@ -104,6 +104,41 @@
     "categoria": "percepcion",
     "entrenada": true,
     "nivel": 2,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "DVtCgKUpmLHaasfy",
+   "_key": "!actors.items!FZPbGnRGqez5GRCb.DVtCgKUpmLHaasfy",
+   "name": "Escalar",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "escalar",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 1,
     "entrenadaGratis": true,
     "nivelGratis": 0,
     "usaNT": false,
@@ -358,7 +393,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "systems/cdb-engine/assets/icons/enemigo.svg"
+   "src": "systems/cdb-engine/assets/retratos/cdb-serpiente-elemental.svg"
   },
   "disposition": -1,
   "displayBars": 20,

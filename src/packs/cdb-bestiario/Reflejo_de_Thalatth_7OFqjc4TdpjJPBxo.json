@@ -3,7 +3,7 @@
  "_key": "!actors!7OFqjc4TdpjJPBxo",
  "name": "Reflejo de Thalatth",
  "type": "pnj",
- "img": "systems/cdb-engine/assets/icons/enemigo.svg",
+ "img": "systems/cdb-engine/assets/retratos/cdb-reflejo-de-thalatth.svg",
  "system": {
   "nivelPoder": "normal",
   "epoca": "nt1_4",
@@ -45,8 +45,8 @@
    "ini": 1,
    "mov": 1,
    "rd": 0,
-   "rdFatiga": 0,
-   "dano": 0,
+   "rdFatiga": 1,
+   "dano": -1,
    "danoPelea": 0,
    "escala": 0
   },
@@ -266,6 +266,41 @@
    }
   },
   {
+   "_id": "xdzXRhLvTEA34ndk",
+   "_key": "!actors.items!7OFqjc4TdpjJPBxo.xdzXRhLvTEA34ndk",
+   "name": "Sigilo",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "sigilo",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 2,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
    "_id": "2INYArez9YvZcYPg",
    "_key": "!actors.items!7OFqjc4TdpjJPBxo.2INYArez9YvZcYPg",
    "name": "Supervivencia",
@@ -393,7 +428,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "systems/cdb-engine/assets/icons/enemigo.svg"
+   "src": "systems/cdb-engine/assets/retratos/cdb-reflejo-de-thalatth.svg"
   },
   "disposition": -1,
   "displayBars": 20,

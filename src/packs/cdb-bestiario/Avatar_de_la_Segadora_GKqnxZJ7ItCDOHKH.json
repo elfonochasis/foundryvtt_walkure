@@ -1,0 +1,442 @@
+{
+ "_id": "GKqnxZJ7ItCDOHKH",
+ "_key": "!actors!GKqnxZJ7ItCDOHKH",
+ "name": "Avatar de la Segadora",
+ "type": "pnj",
+ "img": "systems/cdb-engine/assets/retratos/cdb-avatar-de-la-segadora.svg",
+ "system": {
+  "nivelPoder": "normal",
+  "epoca": "nt1_4",
+  "nacionalidad": "",
+  "rango": "",
+  "ocupacion": "",
+  "edad": "",
+  "sexo": "",
+  "altura": "",
+  "peso": "",
+  "expediente": "",
+  "secundario": false,
+  "pd": {
+   "recibidos": 1155,
+   "experiencia": 0
+  },
+  "destino": {
+   "value": 1
+  },
+  "humanidad": {
+   "comprada": 0,
+   "perdida": 0
+  },
+  "estres": 0,
+  "heridas": {
+   "marcadas": 0
+  },
+  "fatiga": {
+   "marcadas": 0
+  },
+  "combate": {
+   "acGastadas": 0,
+   "ataques": 0,
+   "defensas": 0,
+   "apuntado": 0
+  },
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 6,
+   "rd": 6,
+   "rdFatiga": 0,
+   "dano": 6,
+   "danoPelea": 0,
+   "escala": 5
+  },
+  "dinero": 0,
+  "biografia": "<p>Ficha del libro (CdB Engine, Criaturas vol. 1, pág. 32). Las habilidades de la tabla ya están en la hoja; los modificadores manuales ajustan AC, INI, MOV, RD y daño a los valores publicados.</p><table class=\"wk-tabla\"><tr><th>Coste (PD)</th><td>1155</td></tr><tr><th>Agilidad</th><td>+8</td></tr><tr><th>Ataque Melé</th><td>+8 (Armas Cuerpo a Cuerpo)</td></tr><tr><th>Atención</th><td>+8</td></tr><tr><th>Averiguar Intenciones</th><td>+8</td></tr><tr><th>Engañar</th><td>-</td></tr><tr><th>Esquivar</th><td>+8</td></tr><tr><th>Intimidar</th><td>+8</td></tr><tr><th>Liderazgo</th><td>-</td></tr><tr><th>Pelea</th><td>+8</td></tr><tr><th>(Dones que Requieran</th><td>+8 (Ataque Energético, Parpadeo) Habilidad)</td></tr><tr><th>Sigilo</th><td>+8 (+6 vs Escala 0)</td></tr><tr><th>Supervivencia</th><td>-</td></tr><tr><th>Vigor</th><td>+8</td></tr><tr><th>Voluntad</th><td>+8</td></tr><tr><th>INI / AC / MOV</th><td>+14 / 18 AC / 12</td></tr><tr><th>RD Fatiga</th><td>+15 (+25 Armadura) vs Escala 0</td></tr><tr><th>RD</th><td>+11 (+21 Armadura) vs Escala 0</td></tr><tr><th>Bono Daño</th><td>+15 vs Escala 0 (+10 vs Escala 5)</td></tr><tr><th>Daño Ataques (con todo aplicado)</th><td>Cono Energético (Daño +9 Ácido, Corrupción, Electricidad, Frío, Fuego, Plasma o Radiación) Rayo Energético o Bola de Energía (Daño +10 Ácido, Corrupción, Electricidad, Frío, Fuego, Plasma o Radiación) Guadaña (Ataque +11, Daño +23 Penetrante Impío, +18 vs Escala 5 / 3 AC)</td></tr><tr><th>Heridas</th><td>12 / 21 / 26 / 29 / 31</td></tr><tr><th>Fatiga</th><td>12 / 21 / 26 / 29 / 31</td></tr><tr><th>NOTAS:</th><td>Don Ataque Energético (Daño +10 Ácido, Corrupción, Electricidad, Frío, Fuego, Plasma, Radiación: Cono10 [Daño +9], Área 1 a 3, Alcance 3/100/500) Don Causar Terror 6 (Dificultad 17, 15 Locura) Don Daño Mejorado 3 (+6 Bono Daño) Don Escala 5 (Daño +5, +5 RD, -2 dificultad impactarle, x2 MOV) Don No Duerme Don Parpadeo (dificultad 9, de 1 a 3 metros 1 AC, de 2 a 6 m. 2 AC y de 7 a 10 m. 3 AC, 1.Fatiga por uso) Don Sobrevive en el Vacío (No Respira, Resistencia al Frío 2: RD 4 vs Frío) Don Súper-Resistencia 3 (+6 RD) Don Talón de Aquiles (su propia arma) Don Teleportación (Intuir Destino, Explorador, Alcance Mejorado Cualquier Sistema Solar de la Galaxia) Don Visión ´Nocturna (Oscuridad Total) Túnica de la Segadora (RD +10) Guadaña de la Segadora (Arma de Asta [Daño +3, Alcance 3m, Parada+2AC], EQUIPO: Azote de ti [+2 daño vs todo el mundo], Penetrante [RD objetivo /2] Impío +3 al Ataque +3 al Daño [+daño normal arma])</td></tr></table><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "notas": "<p><b>Ataques:</b> Cono Energético (Daño +9 Ácido, Corrupción, Electricidad, Frío, Fuego, Plasma o Radiación) Rayo Energético o Bola de Energía (Daño +10 Ácido, Corrupción, Electricidad, Frío, Fuego, Plasma o Radiación) Guadaña (Ataque +11, Daño +23 Penetrante Impío, +18 vs Escala 5 / 3 AC)</p><p>Don Ataque Energético (Daño +10 Ácido, Corrupción, Electricidad, Frío, Fuego, Plasma, Radiación: Cono10 [Daño +9], Área 1 a 3, Alcance 3/100/500) Don Causar Terror 6 (Dificultad 17, 15 Locura) Don Daño Mejorado 3 (+6 Bono Daño) Don Escala 5 (Daño +5, +5 RD, -2 dificultad impactarle, x2 MOV) Don No Duerme Don Parpadeo (dificultad 9, de 1 a 3 metros 1 AC, de 2 a 6 m. 2 AC y de 7 a 10 m. 3 AC, 1.Fatiga por uso) Don Sobrevive en el Vacío (No Respira, Resistencia al Frío 2: RD 4 vs Frío) Don Súper-Resistencia 3 (+6 RD) Don Talón de Aquiles (su propia arma) Don Teleportación (Intuir Destino, Explorador, Alcance Mejorado Cualquier Sistema Solar de la Galaxia) Don Visión ´Nocturna (Oscuridad Total) Túnica de la Segadora (RD +10) Guadaña de la Segadora (Arma de Asta [Daño +3, Alcance 3m, Parada+2AC], EQUIPO: Azote de ti [+2 daño vs todo el mundo], Penetrante [RD objetivo /2] Impío +3 al Ataque +3 al Daño [+daño normal arma])</p>"
+ },
+ "items": [
+  {
+   "_id": "nTtgVlmTojKIN7HE",
+   "_key": "!actors.items!GKqnxZJ7ItCDOHKH.nTtgVlmTojKIN7HE",
+   "name": "Agilidad",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "agilidad",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 8,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "Fgscvo8jThuqk1x4",
+   "_key": "!actors.items!GKqnxZJ7ItCDOHKH.Fgscvo8jThuqk1x4",
+   "name": "Armas Ca C",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "armasCaC",
+    "especialidad": "",
+    "categoria": "combate",
+    "entrenada": true,
+    "nivel": 8,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": true,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "IjQCZh7VGhymo9o1",
+   "_key": "!actors.items!GKqnxZJ7ItCDOHKH.IjQCZh7VGhymo9o1",
+   "name": "Atencion",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "atencion",
+    "especialidad": "",
+    "categoria": "percepcion",
+    "entrenada": true,
+    "nivel": 8,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "24SKFq8eMRO4WsaP",
+   "_key": "!actors.items!GKqnxZJ7ItCDOHKH.24SKFq8eMRO4WsaP",
+   "name": "Averiguar Intenciones",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "averiguarIntenciones",
+    "especialidad": "",
+    "categoria": "social",
+    "entrenada": true,
+    "nivel": 8,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "aYFlwVVQkyZl6jWt",
+   "_key": "!actors.items!GKqnxZJ7ItCDOHKH.aYFlwVVQkyZl6jWt",
+   "name": "Esquivar",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "esquivar",
+    "especialidad": "",
+    "categoria": "combate",
+    "entrenada": true,
+    "nivel": 8,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "uGI97bqt5Kcrdd29",
+   "_key": "!actors.items!GKqnxZJ7ItCDOHKH.uGI97bqt5Kcrdd29",
+   "name": "Intimidar",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "intimidar",
+    "especialidad": "",
+    "categoria": "social",
+    "entrenada": true,
+    "nivel": 8,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "sKlgRONCxgtZOdFu",
+   "_key": "!actors.items!GKqnxZJ7ItCDOHKH.sKlgRONCxgtZOdFu",
+   "name": "Pelea",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "pelea",
+    "especialidad": "",
+    "categoria": "combate",
+    "entrenada": true,
+    "nivel": 8,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "gMU5AMulxZkYCJ93",
+   "_key": "!actors.items!GKqnxZJ7ItCDOHKH.gMU5AMulxZkYCJ93",
+   "name": "Sigilo",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "sigilo",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 8,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "uEecVYFpD1u6akHS",
+   "_key": "!actors.items!GKqnxZJ7ItCDOHKH.uEecVYFpD1u6akHS",
+   "name": "Vigor",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "vigor",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 8,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "aHZfbc3qou9nJWUp",
+   "_key": "!actors.items!GKqnxZJ7ItCDOHKH.aHZfbc3qou9nJWUp",
+   "name": "Voluntad",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "voluntad",
+    "especialidad": "",
+    "categoria": "mental",
+    "entrenada": true,
+    "nivel": 8,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  }
+ ],
+ "effects": [],
+ "folder": "0t3F2JTl4UEsJAi8",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Avatar de la Segadora",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/cdb-avatar-de-la-segadora.svg"
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pv"
+  },
+  "bar2": {
+   "attribute": "pf"
+  }
+ }
+}

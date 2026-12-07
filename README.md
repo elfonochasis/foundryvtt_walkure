@@ -123,7 +123,7 @@ Con el texto del *Manual del Jugador*, el *Manual del Director de Juego* y el *M
 | Limitaciones | 41 limitaciones, incluidas Causa Fatiga, Gasta Maná y Poder Inestable |
 | Aspectos | 29 aspectos de ejemplo |
 | Plantillas | Plantillas raciales de fantasía y ciencia ficción y plantillas profesionales de NT 1 a 10 |
-| Bestiario del DJ | 161 animales, criaturas y PNJ humanoides |
+| Bestiario | 212 fichas con retrato: los 161 animales, criaturas y PNJ del Manual del DJ y 51 criaturas de los suplementos *Criaturas* vol. 1-3 (animales del planeta reptil, señores del Apocalipsis, criaturas de fantasía y de ciencia ficción) |
 | Armamento | 321 armas de NT 1 a 10 por familias (arcos, arrojadizas, armas a 1 y 2 manos, cortas, cuerpo a cuerpo, pólvora, largas, pesadas, ballestas, minas y armas montadas) |
 | Protecciones | 87 armaduras, cascos, escudos, trajes ambientales y exoesqueletos |
 | Equipo | 692 objetos: munición, explosivos, comunicaciones, cámaras, ordenadores y programas, sensores, equipo médico, drogas y venenos, seguridad, viaje y supervivencia |

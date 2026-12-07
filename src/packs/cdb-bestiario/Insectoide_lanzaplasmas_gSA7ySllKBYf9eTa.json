@@ -3,7 +3,7 @@
  "_key": "!actors!gSA7ySllKBYf9eTa",
  "name": "Insectoide: lanzaplasmas",
  "type": "pnj",
- "img": "systems/cdb-engine/assets/icons/enemigo.svg",
+ "img": "systems/cdb-engine/assets/retratos/cdb-insectoide-lanzaplasmas.svg",
  "system": {
   "nivelPoder": "normal",
   "epoca": "nt1_4",
@@ -44,15 +44,15 @@
    "ac": 1,
    "ini": 0,
    "mov": 5,
-   "rd": 0,
-   "rdFatiga": 2,
+   "rd": 2,
+   "rdFatiga": 0,
    "dano": 0,
    "danoPelea": 0,
    "escala": 7
   },
   "dinero": 0,
-  "biografia": "<p>Ficha del libro (CdB Engine, Manual del DJ, pág. 176). Las habilidades de la tabla ya están en la hoja; los modificadores manuales ajustan AC, INI, MOV, RD y daño a los valores publicados.</p><table class=\"wk-tabla\"><tr><th>Coste (PD)</th><td>268</td></tr><tr><th>Agilidad</th><td>+1</td></tr><tr><th>Ataque Energético</th><td>+5</td></tr><tr><th>Ataque Mental</th><td>-</td></tr><tr><th>Atención</th><td>+3 (+1 Olfato y Oído)</td></tr><tr><th>Escalar</th><td>0</td></tr><tr><th>Esquivar</th><td>+1</td></tr><tr><th>Intimidar</th><td>+3</td></tr><tr><th>Liderazgo</th><td>-</td></tr><tr><th>Nadar</th><td>-</td></tr><tr><th>Pelea</th><td>+2</td></tr><tr><th>Sigilo</th><td>-2 (+1 vs Escala 7)</td></tr><tr><th>Supervivencia</th><td>0</td></tr><tr><th>Vigor</th><td>+6</td></tr><tr><th>Voluntad</th><td>+3</td></tr><tr><th>INI / AC / MOV</th><td>+2 / 7 AC / 8</td></tr><tr><th>RD Fatiga</th><td>+12 (+5 vs Escala 7)</td></tr><tr><th>Bono Daño</th><td>RD +9 (+2 vs Escala 7) +10 (+3 vs Escala 7) Rayo de Plasma</td></tr><tr><th>Daño Ataques (con todo aplicado)</th><td>(Daño +5 Plasma, Área 5) Golpe (Daño +10, +3 vs Escala 7)</td></tr><tr><th>Heridas</th><td>10 / 17 / 21 / 24 / 26</td></tr><tr><th>Fatiga</th><td>7 / 11 / 14 / 16 / 17</td></tr><tr><th>NOTAS:</th><td>Talentos Tolerancia y Resistencia al Dolor (ignora los negativos por estar Herido y Herido Grave) Don Ataque Energético (Daño +5, Alcance 3/100/500, Área 5 y Daño de Plasma) Don Escala 7 (+7 Daño, +7 RD, -3 dificultad impactarle, x2 MOV)</td></tr></table><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
-  "notas": "<p><b>Ataques:</b> (Daño +5 Plasma, Área 5) Golpe (Daño +10, +3 vs Escala 7)</p><p>Talentos Tolerancia y Resistencia al Dolor (ignora los negativos por estar Herido y Herido Grave) Don Ataque Energético (Daño +5, Alcance 3/100/500, Área 5 y Daño de Plasma) Don Escala 7 (+7 Daño, +7 RD, -3 dificultad impactarle, x2 MOV)</p>"
+  "biografia": "<p>Ficha del libro (CdB Engine, Manual del DJ, pág. 176). Las habilidades de la tabla ya están en la hoja; los modificadores manuales ajustan AC, INI, MOV, RD y daño a los valores publicados.</p><table class=\"wk-tabla\"><tr><th>Coste (PD)</th><td>268</td></tr><tr><th>Agilidad</th><td>+1</td></tr><tr><th>Ataque Energético</th><td>+5</td></tr><tr><th>Ataque Mental</th><td>-</td></tr><tr><th>Atención</th><td>+3 (+1 Olfato y Oído)</td></tr><tr><th>Escalar</th><td>0</td></tr><tr><th>Esquivar</th><td>+1</td></tr><tr><th>Intimidar</th><td>+3</td></tr><tr><th>Liderazgo</th><td>-</td></tr><tr><th>Nadar</th><td>-</td></tr><tr><th>Pelea</th><td>+2</td></tr><tr><th>Sigilo</th><td>-2 (+1 vs Escala 7)</td></tr><tr><th>Supervivencia</th><td>0</td></tr><tr><th>Vigor</th><td>+6</td></tr><tr><th>Voluntad</th><td>+3</td></tr><tr><th>INI / AC / MOV</th><td>+2 / 7 AC / 8</td></tr><tr><th>RD Fatiga</th><td>+12 (+5 vs Escala 7)</td></tr><tr><th>Bono Daño</th><td>+10 (+3 vs Escala 7) Rayo de Plasma (Daño +5 Plasma, Área 5)</td></tr><tr><th>Daño Ataques (con todo aplicado)</th><td>Golpe (Daño +10, +3 vs Escala 7)</td></tr><tr><th>Heridas</th><td>10 / 17 / 21 / 24 / 26</td></tr><tr><th>Fatiga</th><td>7 / 11 / 14 / 16 / 17</td></tr><tr><th>NOTAS:</th><td>Talentos Tolerancia y Resistencia al Dolor (ignora los negativos por estar Herido y Herido Grave) Don Ataque Energético (Daño +5, Alcance 3/100/500, Área 5 y Daño de Plasma) Don Escala 7 (+7 Daño, +7 RD, -3 dificultad impactarle, x2 MOV)</td></tr><tr><th>RD</th><td>+9 (+2 vs Escala 7)</td></tr></table><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "notas": "<p><b>Ataques:</b> Golpe (Daño +10, +3 vs Escala 7)</p><p>Talentos Tolerancia y Resistencia al Dolor (ignora los negativos por estar Herido y Herido Grave) Don Ataque Energético (Daño +5, Alcance 3/100/500, Área 5 y Daño de Plasma) Don Escala 7 (+7 Daño, +7 RD, -3 dificultad impactarle, x2 MOV)</p>"
  },
  "items": [
   {
@@ -428,7 +428,7 @@
   "width": 3,
   "height": 3,
   "texture": {
-   "src": "systems/cdb-engine/assets/icons/enemigo.svg"
+   "src": "systems/cdb-engine/assets/retratos/cdb-insectoide-lanzaplasmas.svg"
   },
   "disposition": -1,
   "displayBars": 20,

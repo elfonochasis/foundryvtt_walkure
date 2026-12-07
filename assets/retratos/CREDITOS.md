@@ -6,55 +6,83 @@ Iconos bajo licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); 
 - `aero-bike` — Delapouite
 - `air-balloon` — Delapouite
 - `airplane` — Skoll
+- `alien-bug` — Delapouite
+- `alien-egg` — Delapouite
+- `alien-fire` — Lorc
 - `allied-star` — Skoll
 - `anchor` — Lorc
 - `apc` — Skoll
 - `apollo-capsule` — Delapouite
 - `astronaut-helmet` — Delapouite
 - `balaclava` — Skoll
+- `bandit` — Delapouite
 - `battle-mech` — Delapouite
 - `battle-tank` — Lorc
 - `bayonet` — Skoll
 - `bear-head` — Delapouite
+- `bee` — Lorc
 - `billed-cap` — Delapouite
 - `biplane` — Quoting
 - `bison` — Delapouite
 - `boar` — Caro Asercion
 - `boat-horizon` — Delapouite
 - `bomber` — Lord Berandas
+- `bow-arrow` — Delapouite
 - `bowie-knife` — Lorc / Skoll
 - `brain` — Lorc
+- `brain-tentacle` — Delapouite
 - `brodie-helmet` — Skoll
 - `bundle-grenade` — Skoll
 - `butterfly-knife` — Delapouite / Skoll
+- `camel-head` — Delapouite
 - `canoe` — Delapouite
 - `captain-hat-profile` — Delapouite
 - `cargo-crate` — Delapouite
 - `cargo-ship` — Delapouite
 - `cartwheel` — Lorc
+- `cat` — Lorc
+- `celebration-fire` — Lorc
+- `centipede` — Lorc
+- `centurion-helmet` — Delapouite
 - `city-car` — Delapouite
 - `commercial-airplane` — Delapouite
+- `cowboy-holster` — Delapouite
 - `croc-jaws` — Lorc
 - `crossed-pistols` — Lorc
 - `crosshair` — badges / Delapouite
 - `crow-dive` — Lorc
+- `cultist` — Lorc / Skoll
 - `cyber-eye` — Delapouite
 - `cyborg-face` — Delapouite
+- `daemon-skull` — Lorc
 - `delivery-drone` — Delapouite
+- `dinosaur-rex` — Lorc
 - `diving-helmet` — Delapouite
 - `dna2` — Lorc
 - `doctor-face` — Lorc
 - `donkey` — Skoll
+- `double-dragon` — Lorc
 - `dragon-head` — Faithtoken / Lorc
 - `dutch-bike` — Delapouite
 - `eagle-head` — Delapouite
+- `elephant-head` — Delapouite
+- `evil-eyes` — Skoll
+- `evil-tree` — Lorc
 - `feather` — Lorc
 - `fedora` — Lorc
 - `fishing-boat` — Delapouite
 - `fist` — Lorc / Skoll
+- `floating-ghost` — Delapouite
+- `flying-beetle` — Delapouite
 - `flying-flag` — Lorc
 - `full-motorcycle-helmet` — Delapouite
+- `gargoyle` — Delapouite
 - `gas-mask` — Lorc / Skoll
+- `giant` — Delapouite
+- `goblin` — Caro Asercion
+- `goblin-head` — Delapouite
+- `golem-head` — Delapouite
+- `gorilla` — Delapouite
 - `grenade` — Lorc / Sbed
 - `gun-rose` — Delapouite
 - `hammer-sickle` — Delapouite
@@ -64,64 +92,105 @@ Iconos bajo licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); 
 - `helicopter` — Delapouite
 - `horse-head` — Delapouite / Lorc
 - `horseshoe` — Delapouite
+- `hydra` — Lorc
+- `ice-golem` — Delapouite
+- `insect-jaws` — Lorc
 - `interceptor-ship` — Delapouite
 - `jeep` — Delapouite / Skoll
 - `jet-fighter` — Delapouite
 - `katana` — Delapouite
 - `laptop` — Delapouite
+- `lion` — Lorc
+- `lizardman` — Lorc
 - `lock-spy` — Delapouite
 - `mad-scientist` — Lorc
 - `magnifying-glass` — Lorc
 - `medal` — Lorc
 - `medical-pack` — Sbed
+- `medusa-head` — Cathelineau
+- `metal-golem-head` — Delapouite
+- `minotaur` — Lorc
 - `molotov` — Lorc
 - `money-stack` — Delapouite
+- `monkey-wrench` — Delapouite
 - `mountain-climbing` — Caro Asercion
+- `ninja-head` — DarkZaitzev
 - `ninja-mask` — Lorc
+- `ogre` — Delapouite
 - `old-wagon` — Delapouite
+- `orc-head` — Delapouite
 - `parachute` — Lorc
+- `pirate-captain` — Delapouite
 - `pistol-gun` — John Colburn
 - `plague-doctor-profile` — Delapouite
 - `plane-pilot` — Delapouite
 - `police-badge` — Andy Meneely
 - `police-officer-head` — Delapouite
+- `praying-mantis` — Delapouite
+- `pterodactylus` — Delapouite
 - `race-car` — Skoll
 - `raft` — Delapouite
+- `raise-skeleton` — Skoll
+- `rat` — Delapouite
 - `rattlesnake` — Delapouite
+- `rhinoceros-horn` — Delapouite
 - `rifle` — Sbed
 - `robber` — Delapouite
 - `robber-mask` — Delapouite
 - `robot-golem` — Lorc
+- `robot-helmet` — Delapouite
+- `rock-golem` — Delapouite
 - `rocket` — Lorc
+- `saber-toothed-cat-head` — Delapouite
 - `sail` — Delapouite
 - `samurai-helmet` — Delapouite
+- `samus-helmet` — Delapouite
 - `scales` — Lorc
+- `scarab-beetle` — Lorc
 - `scorpion` — Lorc
+- `sea-dragon` — Lorc
+- `shadow-follower` — Lorc
+- `shambling-zombie` — Delapouite
 - `shooner-sailboat` — Pierre Leducq
 - `sitting-dog` — Delapouite
 - `skateboard` — Delapouite
+- `skeleton` — Skoll
 - `snake` — Lorc
+- `snake-tongue` — Delapouite
 - `space-needle` — Delapouite
 - `space-shuttle` — Delapouite
 - `space-suit` — Lorc
 - `spaceship` — Delapouite
 - `speed-boat` — Delapouite
 - `spider-face` — Carl Olsen
+- `spiked-dragon-head` — Delapouite
 - `spy` — Delapouite
 - `stahlhelm` — Skoll
 - `starfighter` — Delapouite
 - `stealth-bomber` — Delapouite
+- `stegosaurus-scales` — Delapouite
 - `stick-grenade` — Skoll
 - `submarine` — Delapouite
+- `sun-priest` — Delapouite
 - `surfer-van` — Delapouite
+- `tentacles-skull` — Lorc
 - `test-tubes` — Lorc
+- `transparent-slime` — Cathelineau
+- `tree-face` — Cathelineau
 - `trench-knife` — Skoll
+- `triceratops-head` — Delapouite
+- `troll` — Skoll
 - `truck` — Delapouite
 - `ushanka` — Delapouite
+- `velociraptor` — Delapouite
 - `visored-helm` — Lorc
 - `walking-scout` — Delapouite
 - `walking-turret` — Delapouite
 - `war-bonnet` — Delapouite
+- `wasp-sting` — Lorc
 - `western-hat` — Delapouite
+- `wizard-face` — Delapouite
 - `wolf-head` — Lorc
+- `woman-elf-face` — Delapouite
+- `wooden-helmet` — Skoll
 - `zeppelin` — Skoll

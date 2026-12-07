@@ -3,7 +3,7 @@
  "_key": "!actors!w7VjyoHbeRO0yg5b",
  "name": "Asesino Orco",
  "type": "pnj",
- "img": "systems/cdb-engine/assets/icons/enemigo.svg",
+ "img": "systems/cdb-engine/assets/retratos/cdb-asesino-orco.svg",
  "system": {
   "nivelPoder": "normal",
   "epoca": "nt1_4",
@@ -44,15 +44,15 @@
    "ac": 0,
    "ini": 0,
    "mov": 0,
-   "rd": 0,
-   "rdFatiga": 2,
+   "rd": 4,
+   "rdFatiga": -2,
    "dano": 0,
    "danoPelea": 0,
    "escala": 0
   },
   "dinero": 0,
-  "biografia": "<p>Ficha del libro (CdB Engine, Manual del DJ, pág. 229). Las habilidades de la tabla ya están en la hoja; los modificadores manuales ajustan AC, INI, MOV, RD y daño a los valores publicados.</p><table class=\"wk-tabla\"><tr><th>Coste (PD)</th><td>160</td></tr><tr><th>Agilidad</th><td>+3</td></tr><tr><th>Ataque Melé</th><td>+2</td></tr><tr><th>Ataque Distancia</th><td>+2</td></tr><tr><th>Atención</th><td>+2 Averigua</td></tr><tr><th>Delito</th><td>Intenciones +2</td></tr><tr><th>Engañar</th><td>+2</td></tr><tr><th>Escalar</th><td>+2</td></tr><tr><th>Esquivar</th><td>+2</td></tr><tr><th>Intimidar</th><td>+2</td></tr><tr><th>Nadar</th><td>+2 Pelea</td></tr><tr><th>Sigilo</th><td>+2 +3 (+4 al moverse)</td></tr><tr><th>Supervivencia</th><td>+2</td></tr><tr><th>Vigor</th><td>+3</td></tr><tr><th>Voluntad</th><td>+2</td></tr><tr><th>INI / AC /</th><td>MOV +3 / 6 AC / 4</td></tr><tr><th>RD Fatiga</th><td>+3 Físico</td></tr><tr><th>Bono Daño</th><td>RD +4 Físico</td></tr><tr><th>Daño Ataques (con todo aplicado)</th><td>+1 Espada Corta (Daño +3 + Veneno de Escorpión) Arco Corto (Daño +2)</td></tr><tr><th>Heridas</th><td>7 / 8 / 9</td></tr><tr><th>Fatiga</th><td>6 / 7 / 8</td></tr><tr><th>NOTAS:</th><td>Talento Sigiloso (+1 Sigilo al Moverse) Talento Tolerancia al Dolor (ignora el negativo por estar Herido) Talento Veloz (+1 MOV) Don Estómago de Acero Don Resistencia al Daño Físico (+2 RD Físico) Don Visión Nocturna Chaleco de Cuero Endurecido (RD 2, -1 AC) Arco Corto EQUIPO: (Daño +1, Alcance 3/50/100, 3 AC Recargar) Espada Corta</td></tr></table><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
-  "notas": "<p><b>Ataques:</b> +1 Espada Corta (Daño +3 + Veneno de Escorpión) Arco Corto (Daño +2)</p><p>Talento Sigiloso (+1 Sigilo al Moverse) Talento Tolerancia al Dolor (ignora el negativo por estar Herido) Talento Veloz (+1 MOV) Don Estómago de Acero Don Resistencia al Daño Físico (+2 RD Físico) Don Visión Nocturna Chaleco de Cuero Endurecido (RD 2, -1 AC) Arco Corto EQUIPO: (Daño +1, Alcance 3/50/100, 3 AC Recargar) Espada Corta</p>"
+  "biografia": "<p>Ficha del libro (CdB Engine, Manual del DJ, pág. 229). Las habilidades de la tabla ya están en la hoja; los modificadores manuales ajustan AC, INI, MOV, RD y daño a los valores publicados.</p><table class=\"wk-tabla\"><tr><th>Coste (PD)</th><td>160</td></tr><tr><th>Agilidad</th><td>+3</td></tr><tr><th>Ataque Melé</th><td>+2</td></tr><tr><th>Ataque Distancia</th><td>+2</td></tr><tr><th>Atención</th><td>+2 Averigua</td></tr><tr><th>Delito</th><td>Intenciones +2</td></tr><tr><th>Engañar</th><td>+2</td></tr><tr><th>Escalar</th><td>+2</td></tr><tr><th>Esquivar</th><td>+2</td></tr><tr><th>Intimidar</th><td>+2</td></tr><tr><th>Nadar</th><td>+2 Pelea</td></tr><tr><th>Sigilo</th><td>+2 +3 (+4 al moverse)</td></tr><tr><th>Supervivencia</th><td>+2</td></tr><tr><th>Vigor</th><td>+3</td></tr><tr><th>Voluntad</th><td>+2</td></tr><tr><th>INI / AC /</th><td>MOV +3 / 6 AC / 4</td></tr><tr><th>RD Fatiga</th><td>+3 Físico</td></tr><tr><th>Bono Daño</th><td>+1</td></tr><tr><th>Daño Ataques (con todo aplicado)</th><td>Espada Corta (Daño +3 + Veneno de Escorpión) Arco Corto (Daño +2)</td></tr><tr><th>Heridas</th><td>7 / 8 / 9</td></tr><tr><th>Fatiga</th><td>6 / 7 / 8</td></tr><tr><th>NOTAS:</th><td>Talento Sigiloso (+1 Sigilo al Moverse) Talento Tolerancia al Dolor (ignora el negativo por estar Herido) Talento Veloz (+1 MOV) Don Estómago de Acero Don Resistencia al Daño Físico (+2 RD Físico) Don Visión Nocturna Chaleco de Cuero Endurecido (RD 2, -1 AC) Arco Corto EQUIPO: (Daño +1, Alcance 3/50/100, 3 AC Recargar) Espada Corta</td></tr><tr><th>RD</th><td>+4 Físico</td></tr></table><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "notas": "<p><b>Ataques:</b> Espada Corta (Daño +3 + Veneno de Escorpión) Arco Corto (Daño +2)</p><p>Talento Sigiloso (+1 Sigilo al Moverse) Talento Tolerancia al Dolor (ignora el negativo por estar Herido) Talento Veloz (+1 MOV) Don Estómago de Acero Don Resistencia al Daño Físico (+2 RD Físico) Don Visión Nocturna Chaleco de Cuero Endurecido (RD 2, -1 AC) Arco Corto EQUIPO: (Daño +1, Alcance 3/50/100, 3 AC Recargar) Espada Corta</p>"
  },
  "items": [
   {
@@ -102,6 +102,41 @@
     "clave": "atencion",
     "especialidad": "",
     "categoria": "percepcion",
+    "entrenada": true,
+    "nivel": 2,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "POS6cqBCLFY6Br3K",
+   "_key": "!actors.items!w7VjyoHbeRO0yg5b.POS6cqBCLFY6Br3K",
+   "name": "Delito",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "delito",
+    "especialidad": "",
+    "categoria": "social",
     "entrenada": true,
     "nivel": 2,
     "entrenadaGratis": true,
@@ -463,7 +498,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "systems/cdb-engine/assets/icons/enemigo.svg"
+   "src": "systems/cdb-engine/assets/retratos/cdb-asesino-orco.svg"
   },
   "disposition": -1,
   "displayBars": 20,

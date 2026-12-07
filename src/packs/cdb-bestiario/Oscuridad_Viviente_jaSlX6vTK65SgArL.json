@@ -1,0 +1,407 @@
+{
+ "_id": "jaSlX6vTK65SgArL",
+ "_key": "!actors!jaSlX6vTK65SgArL",
+ "name": "Oscuridad Viviente",
+ "type": "pnj",
+ "img": "systems/cdb-engine/assets/retratos/cdb-oscuridad-viviente.svg",
+ "system": {
+  "nivelPoder": "normal",
+  "epoca": "nt1_4",
+  "nacionalidad": "",
+  "rango": "",
+  "ocupacion": "",
+  "edad": "",
+  "sexo": "",
+  "altura": "",
+  "peso": "",
+  "expediente": "",
+  "secundario": false,
+  "pd": {
+   "recibidos": 683,
+   "experiencia": 0
+  },
+  "destino": {
+   "value": 1
+  },
+  "humanidad": {
+   "comprada": 0,
+   "perdida": 0
+  },
+  "estres": 0,
+  "heridas": {
+   "marcadas": 0
+  },
+  "fatiga": {
+   "marcadas": 0
+  },
+  "combate": {
+   "acGastadas": 0,
+   "ataques": 0,
+   "defensas": 0,
+   "apuntado": 0
+  },
+  "mods": {
+   "ac": 1,
+   "ini": 0,
+   "mov": 1,
+   "rd": 6,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  },
+  "dinero": 0,
+  "biografia": "<p>Ficha del libro (CdB Engine, Criaturas vol. 2, pág. 29). Las habilidades de la tabla ya están en la hoja; los modificadores manuales ajustan AC, INI, MOV, RD y daño a los valores publicados.</p><table class=\"wk-tabla\"><tr><th>Coste (PD)</th><td>683 (512 sin Duplicación)</td></tr><tr><th>Agilidad</th><td>+6</td></tr><tr><th>Ataque Físico</th><td>+4</td></tr><tr><th>Atención</th><td>+4</td></tr><tr><th>Escalar</th><td>+2</td></tr><tr><th>Esquivar</th><td>+3</td></tr><tr><th>Pelea</th><td>+4</td></tr><tr><th>Poderes</th><td>+3</td></tr><tr><th>Sigilo</th><td>+4 (+10 Camaleón)</td></tr><tr><th>Supervivencia</th><td>+3</td></tr><tr><th>Vigor</th><td>+4</td></tr><tr><th>Voluntad</th><td>+6</td></tr><tr><th>INI / AC / MOV</th><td>+8 / 13 AC / 5 (50 Volando)</td></tr><tr><th>RD Fatiga</th><td>+8 (+6 Súper-Resistencia)</td></tr><tr><th>RD</th><td>+ Escala (si aplicable) +6 (Súper-Resistencia)</td></tr><tr><th>Bono Daño</th><td>+ Escala (si aplicable) +2</td></tr><tr><th>Daño Ataques (con todo aplicado)</th><td>+ Escala (si aplicable) Mordisco (Daño +8 + Escala [si aplicable], cura los PV que causa; 2 AC) Garras (Daño +4 + Escala [si aplicable], cura los PV que causa; Alcance 6 metros; 2 AC)</td></tr><tr><th>Heridas</th><td>8 / 13 / 16 / 18 / 20</td></tr><tr><th>Fatiga</th><td>10 / 17 / 21 / 24 / 26</td></tr><tr><th>NOTAS:</th><td>Don Absorber Salud (Asociado a la Garra y al Mordisco, no puede usarlo de otra forma, como efecto estético absorbe sangre) Don Ataque Físico (Mordisco / Daño +6) Don Aumentar de Tamaño (Graduable, de Escala 0 a Escala +5, Minutos en lugar de Turnos) Don Brazos Largos (6 metros) Don Duplicación (3 AC, 1 Punto de Fatiga / 5 turnos) Don Camaleón 3 (Normal e Infrarroja, Invisibilidad,+6 Sigilo) Don Causar Terror 2 (Dificultad 9, Locura 7) Don Garras (Daño +2) Don Intangible (Acción Mental, 1 Punto de Fatiga / 5 turnos), Don No Duerme Don Nublar los Sentidos (20 metros, 3 AC, superar dificultad 9, objetivo -2 Atención y todo lo que requiera vista, duración 1 + Grado de Éxito en turnos) Don Piernas Extra (2 brazos, +1 MOV y +1 AC) Don Sobrevive en el Vacío (No Respira, Resistencia al Frío 2: RD 4 vs Frío) Don Súper-Resistencia 3 (+6 RD) Don Volar 3 (MOV x10 Volando, Espacial)</td></tr></table><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "notas": "<p><b>Ataques:</b> + Escala (si aplicable) Mordisco (Daño +8 + Escala [si aplicable], cura los PV que causa; 2 AC) Garras (Daño +4 + Escala [si aplicable], cura los PV que causa; Alcance 6 metros; 2 AC)</p><p>Don Absorber Salud (Asociado a la Garra y al Mordisco, no puede usarlo de otra forma, como efecto estético absorbe sangre) Don Ataque Físico (Mordisco / Daño +6) Don Aumentar de Tamaño (Graduable, de Escala 0 a Escala +5, Minutos en lugar de Turnos) Don Brazos Largos (6 metros) Don Duplicación (3 AC, 1 Punto de Fatiga / 5 turnos) Don Camaleón 3 (Normal e Infrarroja, Invisibilidad,+6 Sigilo) Don Causar Terror 2 (Dificultad 9, Locura 7) Don Garras (Daño +2) Don Intangible (Acción Mental, 1 Punto de Fatiga / 5 turnos), Don No Duerme Don Nublar los Sentidos (20 metros, 3 AC, superar dificultad 9, objetivo -2 Atención y todo lo que requiera vista, duración 1 + Grado de Éxito en turnos) Don Piernas Extra (2 brazos, +1 MOV y +1 AC) Don Sobrevive en el Vacío (No Respira, Resistencia al Frío 2: RD 4 vs Frío) Don Súper-Resistencia 3 (+6 RD) Don Volar 3 (MOV x10 Volando, Espacial)</p>"
+ },
+ "items": [
+  {
+   "_id": "3LrYunHQdgJlIOlu",
+   "_key": "!actors.items!jaSlX6vTK65SgArL.3LrYunHQdgJlIOlu",
+   "name": "Agilidad",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "agilidad",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 6,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "9kesUQeMzBvg1NqX",
+   "_key": "!actors.items!jaSlX6vTK65SgArL.9kesUQeMzBvg1NqX",
+   "name": "Atencion",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "atencion",
+    "especialidad": "",
+    "categoria": "percepcion",
+    "entrenada": true,
+    "nivel": 4,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "1E5AMwJVOOawrJoG",
+   "_key": "!actors.items!jaSlX6vTK65SgArL.1E5AMwJVOOawrJoG",
+   "name": "Escalar",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "escalar",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 2,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "LsSu5h6asFesK8Aj",
+   "_key": "!actors.items!jaSlX6vTK65SgArL.LsSu5h6asFesK8Aj",
+   "name": "Esquivar",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "esquivar",
+    "especialidad": "",
+    "categoria": "combate",
+    "entrenada": true,
+    "nivel": 3,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "LKfonw2YcMZN5aKu",
+   "_key": "!actors.items!jaSlX6vTK65SgArL.LKfonw2YcMZN5aKu",
+   "name": "Pelea",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "pelea",
+    "especialidad": "",
+    "categoria": "combate",
+    "entrenada": true,
+    "nivel": 4,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "V4lO7kVzMYUHcT3Q",
+   "_key": "!actors.items!jaSlX6vTK65SgArL.V4lO7kVzMYUHcT3Q",
+   "name": "Sigilo",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "sigilo",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 4,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "cLDdmkkwYgH0Ph2t",
+   "_key": "!actors.items!jaSlX6vTK65SgArL.cLDdmkkwYgH0Ph2t",
+   "name": "Supervivencia",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "supervivencia",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 3,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "0HjzWhQxdeNY5U3R",
+   "_key": "!actors.items!jaSlX6vTK65SgArL.0HjzWhQxdeNY5U3R",
+   "name": "Vigor",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "vigor",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 4,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "o1jvXXK1kkaGKGrk",
+   "_key": "!actors.items!jaSlX6vTK65SgArL.o1jvXXK1kkaGKGrk",
+   "name": "Voluntad",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "voluntad",
+    "especialidad": "",
+    "categoria": "mental",
+    "entrenada": true,
+    "nivel": 6,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  }
+ ],
+ "effects": [],
+ "folder": "9C8RRT3asfYRmaZB",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Oscuridad Viviente",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/cdb-oscuridad-viviente.svg"
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pv"
+  },
+  "bar2": {
+   "attribute": "pf"
+  }
+ }
+}

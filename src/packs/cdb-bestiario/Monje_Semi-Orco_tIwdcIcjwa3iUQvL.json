@@ -3,7 +3,7 @@
  "_key": "!actors!tIwdcIcjwa3iUQvL",
  "name": "Monje Semi-Orco",
  "type": "pnj",
- "img": "systems/cdb-engine/assets/icons/enemigo.svg",
+ "img": "systems/cdb-engine/assets/retratos/cdb-monje-semi-orco.svg",
  "system": {
   "nivelPoder": "normal",
   "epoca": "nt1_4",
@@ -428,7 +428,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "systems/cdb-engine/assets/icons/enemigo.svg"
+   "src": "systems/cdb-engine/assets/retratos/cdb-monje-semi-orco.svg"
   },
   "disposition": -1,
   "displayBars": 20,

@@ -3,7 +3,7 @@
  "_key": "!actors!FNFzwiU84KHHqU5w",
  "name": "Científico",
  "type": "pnj",
- "img": "systems/cdb-engine/assets/icons/enemigo.svg",
+ "img": "systems/cdb-engine/assets/retratos/cdb-cientifico.svg",
  "system": {
   "nivelPoder": "normal",
   "epoca": "nt7_10",
@@ -568,7 +568,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "systems/cdb-engine/assets/icons/enemigo.svg"
+   "src": "systems/cdb-engine/assets/retratos/cdb-cientifico.svg"
   },
   "disposition": -1,
   "displayBars": 20,

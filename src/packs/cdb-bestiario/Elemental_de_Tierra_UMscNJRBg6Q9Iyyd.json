@@ -3,7 +3,7 @@
  "_key": "!actors!UMscNJRBg6Q9Iyyd",
  "name": "Elemental de Tierra",
  "type": "pnj",
- "img": "systems/cdb-engine/assets/icons/enemigo.svg",
+ "img": "systems/cdb-engine/assets/retratos/cdb-elemental-de-tierra.svg",
  "system": {
   "nivelPoder": "normal",
   "epoca": "nt1_4",
@@ -358,7 +358,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "systems/cdb-engine/assets/icons/enemigo.svg"
+   "src": "systems/cdb-engine/assets/retratos/cdb-elemental-de-tierra.svg"
   },
   "disposition": -1,
   "displayBars": 20,

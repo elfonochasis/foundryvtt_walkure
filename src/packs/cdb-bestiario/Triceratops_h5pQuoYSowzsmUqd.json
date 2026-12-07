@@ -3,7 +3,7 @@
  "_key": "!actors!h5pQuoYSowzsmUqd",
  "name": "Triceratops",
  "type": "pnj",
- "img": "systems/cdb-engine/assets/icons/enemigo.svg",
+ "img": "systems/cdb-engine/assets/retratos/cdb-triceratops.svg",
  "system": {
   "nivelPoder": "normal",
   "epoca": "nt1_4",
@@ -51,7 +51,7 @@
    "escala": 4
   },
   "dinero": 0,
-  "biografia": "<p>Ficha del libro (CdB Engine, Manual del DJ, pág. 155). Las habilidades de la tabla ya están en la hoja; los modificadores manuales ajustan AC, INI, MOV, RD y daño a los valores publicados.</p><table class=\"wk-tabla\"><tr><th>Coste (PD)</th><td>82</td></tr><tr><th>Agilidad</th><td>+1</td></tr><tr><th>Atención</th><td>+2</td></tr><tr><th>Escalar</th><td>0</td></tr><tr><th>Esquiva</th><td>+2</td></tr><tr><th>Intimidar</th><td>0</td></tr><tr><th>Nadar</th><td>0</td></tr><tr><th>Pelea</th><td>+1</td></tr><tr><th>Sigilo</th><td>-2 (0 vs Escala 4)</td></tr><tr><th>Supervivencia</th><td>+1</td></tr><tr><th>Vigor</th><td>+3</td></tr><tr><th>Voluntad</th><td>+2</td></tr><tr><th>INI / AC /</th><td>MOV +1 / 6 AC / 3</td></tr><tr><th>RD Fatiga</th><td>+5 (+1 vs Escala 4)</td></tr><tr><th>Bono Daño</th><td>RD +4 (0 vs Escala 4) +5 (+1 vs Escala 4)</td></tr><tr><th>Daño Ataques (con todo aplicado)</th><td>Cola (+2 Ataque, Daño +6 contra Escala 0, Daño +2 contra Escala 4) Cuernos (+2 Ataque y +9 Daño contra Escala 0, Daño +5 contra Escala 4)</td></tr><tr><th>Heridas</th><td>7 / 8 / 9</td></tr><tr><th>Fatiga</th><td>6 / 7 / 8</td></tr><tr><th>NOTAS:</th><td>Don Cola (+1 Ataque y Daño +1) Don Cuernos (+1 Ataque y Daño +2 adicional al Cargar) Don Escala 4 (+4 Daño, +4 RD, -2 dificultad impactarle) Don Piernas Extra (+1 AC + 1 MOV) Limitaciones Horizontal y Sin Brazos</td></tr></table><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "biografia": "<p>Ficha del libro (CdB Engine, Manual del DJ, pág. 155). Las habilidades de la tabla ya están en la hoja; los modificadores manuales ajustan AC, INI, MOV, RD y daño a los valores publicados.</p><table class=\"wk-tabla\"><tr><th>Coste (PD)</th><td>82</td></tr><tr><th>Agilidad</th><td>+1</td></tr><tr><th>Atención</th><td>+2</td></tr><tr><th>Escalar</th><td>0</td></tr><tr><th>Esquiva</th><td>+2</td></tr><tr><th>Intimidar</th><td>0</td></tr><tr><th>Nadar</th><td>0</td></tr><tr><th>Pelea</th><td>+1</td></tr><tr><th>Sigilo</th><td>-2 (0 vs Escala 4)</td></tr><tr><th>Supervivencia</th><td>+1</td></tr><tr><th>Vigor</th><td>+3</td></tr><tr><th>Voluntad</th><td>+2</td></tr><tr><th>INI / AC /</th><td>MOV +1 / 6 AC / 3</td></tr><tr><th>RD Fatiga</th><td>+5 (+1 vs Escala 4)</td></tr><tr><th>Bono Daño</th><td>+5 (+1 vs Escala 4)</td></tr><tr><th>Daño Ataques (con todo aplicado)</th><td>Cola (+2 Ataque, Daño +6 contra Escala 0, Daño +2 contra Escala 4) Cuernos (+2 Ataque y +9 Daño contra Escala 0, Daño +5 contra Escala 4)</td></tr><tr><th>Heridas</th><td>7 / 8 / 9</td></tr><tr><th>Fatiga</th><td>6 / 7 / 8</td></tr><tr><th>NOTAS:</th><td>Don Cola (+1 Ataque y Daño +1) Don Cuernos (+1 Ataque y Daño +2 adicional al Cargar) Don Escala 4 (+4 Daño, +4 RD, -2 dificultad impactarle) Don Piernas Extra (+1 AC + 1 MOV) Limitaciones Horizontal y Sin Brazos</td></tr><tr><th>RD</th><td>+4 (0 vs Escala 4)</td></tr></table><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
   "notas": "<p><b>Ataques:</b> Cola (+2 Ataque, Daño +6 contra Escala 0, Daño +2 contra Escala 4) Cuernos (+2 Ataque y +9 Daño contra Escala 0, Daño +5 contra Escala 4)</p><p>Don Cola (+1 Ataque y Daño +1) Don Cuernos (+1 Ataque y Daño +2 adicional al Cargar) Don Escala 4 (+4 Daño, +4 RD, -2 dificultad impactarle) Don Piernas Extra (+1 AC + 1 MOV) Limitaciones Horizontal y Sin Brazos</p>"
  },
  "items": [
@@ -463,7 +463,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "systems/cdb-engine/assets/icons/enemigo.svg"
+   "src": "systems/cdb-engine/assets/retratos/cdb-triceratops.svg"
   },
   "disposition": -1,
   "displayBars": 20,

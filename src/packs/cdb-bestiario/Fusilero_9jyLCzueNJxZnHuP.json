@@ -3,7 +3,7 @@
  "_key": "!actors!9jyLCzueNJxZnHuP",
  "name": "Fusilero",
  "type": "pnj",
- "img": "systems/cdb-engine/assets/icons/enemigo.svg",
+ "img": "systems/cdb-engine/assets/retratos/cdb-fusilero.svg",
  "system": {
   "nivelPoder": "normal",
   "epoca": "nt6",
@@ -603,7 +603,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "systems/cdb-engine/assets/icons/enemigo.svg"
+   "src": "systems/cdb-engine/assets/retratos/cdb-fusilero.svg"
   },
   "disposition": -1,
   "displayBars": 20,

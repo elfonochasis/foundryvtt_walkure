@@ -3,7 +3,7 @@
  "_key": "!actors!BboHhZgCjavi1XBa",
  "name": "Dragón Occidental",
  "type": "pnj",
- "img": "systems/cdb-engine/assets/icons/enemigo.svg",
+ "img": "systems/cdb-engine/assets/retratos/cdb-dragon-occidental.svg",
  "system": {
   "nivelPoder": "normal",
   "epoca": "nt1_4",
@@ -498,7 +498,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "systems/cdb-engine/assets/icons/enemigo.svg"
+   "src": "systems/cdb-engine/assets/retratos/cdb-dragon-occidental.svg"
   },
   "disposition": -1,
   "displayBars": 20,

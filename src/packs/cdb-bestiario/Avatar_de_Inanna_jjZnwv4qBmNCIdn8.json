@@ -1,0 +1,477 @@
+{
+ "_id": "jjZnwv4qBmNCIdn8",
+ "_key": "!actors!jjZnwv4qBmNCIdn8",
+ "name": "Avatar de Inanna",
+ "type": "pnj",
+ "img": "systems/cdb-engine/assets/retratos/cdb-avatar-de-inanna.svg",
+ "system": {
+  "nivelPoder": "normal",
+  "epoca": "nt1_4",
+  "nacionalidad": "",
+  "rango": "",
+  "ocupacion": "",
+  "edad": "",
+  "sexo": "",
+  "altura": "",
+  "peso": "",
+  "expediente": "",
+  "secundario": false,
+  "pd": {
+   "recibidos": 1271,
+   "experiencia": 0
+  },
+  "destino": {
+   "value": 1
+  },
+  "humanidad": {
+   "comprada": 0,
+   "perdida": 0
+  },
+  "estres": 0,
+  "heridas": {
+   "marcadas": 0
+  },
+  "fatiga": {
+   "marcadas": 0
+  },
+  "combate": {
+   "acGastadas": 0,
+   "ataques": 0,
+   "defensas": 0,
+   "apuntado": 0
+  },
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 9,
+   "rdFatiga": 0,
+   "dano": 5,
+   "danoPelea": 0,
+   "escala": 0
+  },
+  "dinero": 0,
+  "biografia": "<p>Ficha del libro (CdB Engine, Criaturas vol. 1, pág. 28). Las habilidades de la tabla ya están en la hoja; los modificadores manuales ajustan AC, INI, MOV, RD y daño a los valores publicados.</p><table class=\"wk-tabla\"><tr><th>Coste (PD)</th><td>1271</td></tr><tr><th>Agilidad</th><td>+8</td></tr><tr><th>Ataque Melé</th><td>+8 (Armas Cuerpo a Cuerpo)</td></tr><tr><th>Atención</th><td>+8</td></tr><tr><th>Averiguar Intenciones</th><td>+8</td></tr><tr><th>Esquivar</th><td>+6</td></tr><tr><th>Intimidar</th><td>+4</td></tr><tr><th>Pelea</th><td>+6</td></tr><tr><th>Poderes (Dones que Requieran Habilidad)</th><td>+6 (Absorber Salud, Causar Limitación, Control Mental, Dominación, Metamorfo)</td></tr><tr><th>Sigilo</th><td>+6 (+5 por Escala)</td></tr><tr><th>Supervivencia</th><td>+4</td></tr><tr><th>Vigor</th><td>+8</td></tr><tr><th>Voluntad</th><td>+8</td></tr><tr><th>INI / AC / MOV</th><td>+14 / 18 AC / 6</td></tr><tr><th>RD Fatiga</th><td>+13 (+19 Armadura) vs Escala 0</td></tr><tr><th>RD</th><td>+9 (+15 Armadura) vs Escala 0</td></tr><tr><th>Bono Daño</th><td>+9 (+11 garras) vs Escala 0 (+6 [+8 garras] vs Escala 3)</td></tr><tr><th>Daño Ataques (con todo aplicado)</th><td>Toque de Corrupción (Daño +19 Corrupción vs Esca- la 0, +16 de Corrupción vs Escala 3 / 2 AC) Garras (Daño +11, +8 vs Escala 3 / 2 AC) Látigo (Ataque +11, Daño +13 Impío [+15 vs Mortales], +10 Impío vs Escala 3 [+12 vs Mortales de Escala 3] / 3 AC)</td></tr><tr><th>Heridas</th><td>12 / 21 / 26 / 29 / 31</td></tr><tr><th>Fatiga</th><td>12 / 21 / 26 / 29 / 31</td></tr><tr><th>NOTAS:</th><td>Otras Habilidades: Engañar +8 (+10 por Atractiva), Etiqueta +6, Liderazgo +4 (+7 por Carismática) y Persuadir +8 (+13 por Atractiva y Carismática) Talentos Atractiva (+1 Engañar y Persuadir), Extremadamente Atractiva (+1 Engañar y Persuadir), Carismática (+1 Liderazgo y Persuadir), Extremadamente Carismática (+1 Liderazgo y Persuadir), Líder Nata Liderazgo y Persuadir), Don Absorber Salud (2 AC, ataque que absorbe 2+Grado de Éxito PV, ignora RD Armadura) Don Ataque Físico (Toque de Corrupción: Daño +10 Corrupción) Don Causar Limitación (Intolerancia al Dolor) Don Causar Terror 6 (El Terror Corrompe, Dificultad 17, 15 Corrupción) Don Control Mental (Alcance 12m, Horas en lugar de Minutos, Días en lugar de Horas)</td></tr></table><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "notas": "<p><b>Ataques:</b> Toque de Corrupción (Daño +19 Corrupción vs Esca- la 0, +16 de Corrupción vs Escala 3 / 2 AC) Garras (Daño +11, +8 vs Escala 3 / 2 AC) Látigo (Ataque +11, Daño +13 Impío [+15 vs Mortales], +10 Impío vs Escala 3 [+12 vs Mortales de Escala 3] / 3 AC)</p><p>Otras Habilidades: Engañar +8 (+10 por Atractiva), Etiqueta +6, Liderazgo +4 (+7 por Carismática) y Persuadir +8 (+13 por Atractiva y Carismática) Talentos Atractiva (+1 Engañar y Persuadir), Extremadamente Atractiva (+1 Engañar y Persuadir), Carismática (+1 Liderazgo y Persuadir), Extremadamente Carismática (+1 Liderazgo y Persuadir), Líder Nata Liderazgo y Persuadir), Don Absorber Salud (2 AC, ataque que absorbe 2+Grado de Éxito PV, ignora RD Armadura) Don Ataque Físico (Toque de Corrupción: Daño +10 Corrupción) Don Causar Limitación (Intolerancia al Dolor) Don Causar Terror 6 (El Terror Corrompe, Dificultad 17, 15 Corrupción) Don Control Mental (Alcance 12m, Horas en lugar de Minutos, Días en lugar de Horas)</p>"
+ },
+ "items": [
+  {
+   "_id": "RNqKoRVnKCg3MoF7",
+   "_key": "!actors.items!jjZnwv4qBmNCIdn8.RNqKoRVnKCg3MoF7",
+   "name": "Agilidad",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "agilidad",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 8,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "2EYFUdsvhWfKK2L2",
+   "_key": "!actors.items!jjZnwv4qBmNCIdn8.2EYFUdsvhWfKK2L2",
+   "name": "Armas Ca C",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "armasCaC",
+    "especialidad": "",
+    "categoria": "combate",
+    "entrenada": true,
+    "nivel": 8,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": true,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "wgf6d7idzBPoXPyl",
+   "_key": "!actors.items!jjZnwv4qBmNCIdn8.wgf6d7idzBPoXPyl",
+   "name": "Atencion",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "atencion",
+    "especialidad": "",
+    "categoria": "percepcion",
+    "entrenada": true,
+    "nivel": 8,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "vCcJcZHunwQWhiGI",
+   "_key": "!actors.items!jjZnwv4qBmNCIdn8.vCcJcZHunwQWhiGI",
+   "name": "Averiguar Intenciones",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "averiguarIntenciones",
+    "especialidad": "",
+    "categoria": "social",
+    "entrenada": true,
+    "nivel": 8,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "mWNBis1yUubayXBq",
+   "_key": "!actors.items!jjZnwv4qBmNCIdn8.mWNBis1yUubayXBq",
+   "name": "Esquivar",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "esquivar",
+    "especialidad": "",
+    "categoria": "combate",
+    "entrenada": true,
+    "nivel": 6,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "KCHlx2MRo2vwXOeS",
+   "_key": "!actors.items!jjZnwv4qBmNCIdn8.KCHlx2MRo2vwXOeS",
+   "name": "Intimidar",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "intimidar",
+    "especialidad": "",
+    "categoria": "social",
+    "entrenada": true,
+    "nivel": 4,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "qumBoNH7OPpC7hpp",
+   "_key": "!actors.items!jjZnwv4qBmNCIdn8.qumBoNH7OPpC7hpp",
+   "name": "Pelea",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "pelea",
+    "especialidad": "",
+    "categoria": "combate",
+    "entrenada": true,
+    "nivel": 6,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "nPyk0X8Qp27Bo3UI",
+   "_key": "!actors.items!jjZnwv4qBmNCIdn8.nPyk0X8Qp27Bo3UI",
+   "name": "Sigilo",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "sigilo",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 6,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "JppXFglaDLnNfYIZ",
+   "_key": "!actors.items!jjZnwv4qBmNCIdn8.JppXFglaDLnNfYIZ",
+   "name": "Supervivencia",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "supervivencia",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 4,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "XAbgVjqL1KnAfNW3",
+   "_key": "!actors.items!jjZnwv4qBmNCIdn8.XAbgVjqL1KnAfNW3",
+   "name": "Vigor",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "vigor",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 8,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "donqtw8uZe21Q8p3",
+   "_key": "!actors.items!jjZnwv4qBmNCIdn8.donqtw8uZe21Q8p3",
+   "name": "Voluntad",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "voluntad",
+    "especialidad": "",
+    "categoria": "mental",
+    "entrenada": true,
+    "nivel": 8,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  }
+ ],
+ "effects": [],
+ "folder": "0t3F2JTl4UEsJAi8",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Avatar de Inanna",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/cdb-avatar-de-inanna.svg"
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pv"
+  },
+  "bar2": {
+   "attribute": "pf"
+  }
+ }
+}

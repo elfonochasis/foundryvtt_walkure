@@ -3,7 +3,7 @@
  "_key": "!actors!wpBOPiZ2k7zY2hm1",
  "name": "Esqueleto Guerrero",
  "type": "pnj",
- "img": "systems/cdb-engine/assets/icons/enemigo.svg",
+ "img": "systems/cdb-engine/assets/retratos/cdb-esqueleto-guerrero.svg",
  "system": {
   "nivelPoder": "normal",
   "epoca": "nt1_4",
@@ -393,7 +393,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "systems/cdb-engine/assets/icons/enemigo.svg"
+   "src": "systems/cdb-engine/assets/retratos/cdb-esqueleto-guerrero.svg"
   },
   "disposition": -1,
   "displayBars": 20,

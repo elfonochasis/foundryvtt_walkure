@@ -1,0 +1,547 @@
+{
+ "_id": "Tj4UvqFH3y6oqvMZ",
+ "_key": "!actors!Tj4UvqFH3y6oqvMZ",
+ "name": "Avatar de Krathos",
+ "type": "pnj",
+ "img": "systems/cdb-engine/assets/retratos/cdb-avatar-de-krathos.svg",
+ "system": {
+  "nivelPoder": "normal",
+  "epoca": "nt1_4",
+  "nacionalidad": "",
+  "rango": "",
+  "ocupacion": "",
+  "edad": "",
+  "sexo": "",
+  "altura": "",
+  "peso": "",
+  "expediente": "",
+  "secundario": false,
+  "pd": {
+   "recibidos": 1233,
+   "experiencia": 0
+  },
+  "destino": {
+   "value": 1
+  },
+  "humanidad": {
+   "comprada": 0,
+   "perdida": 0
+  },
+  "estres": 0,
+  "heridas": {
+   "marcadas": 0
+  },
+  "fatiga": {
+   "marcadas": 0
+  },
+  "combate": {
+   "acGastadas": 0,
+   "ataques": 0,
+   "defensas": 0,
+   "apuntado": 0
+  },
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 6,
+   "rd": 6,
+   "rdFatiga": 0,
+   "dano": 4,
+   "danoPelea": 0,
+   "escala": 5
+  },
+  "dinero": 0,
+  "biografia": "<p>Ficha del libro (CdB Engine, Criaturas vol. 1, pág. 17). Las habilidades de la tabla ya están en la hoja; los modificadores manuales ajustan AC, INI, MOV, RD y daño a los valores publicados.</p><table class=\"wk-tabla\"><tr><th>Coste (PD)</th><td>1233</td></tr><tr><th>Agilidad</th><td>+8</td></tr><tr><th>Ataque Melé</th><td>+8 (Armas Cuerpo a Cuerpo)</td></tr><tr><th>Atención</th><td>+8</td></tr><tr><th>Averiguar Intenciones</th><td>+6</td></tr><tr><th>Engañar</th><td>+4</td></tr><tr><th>Esquivar</th><td>+8</td></tr><tr><th>Intimidar</th><td>+8</td></tr><tr><th>Liderazgo</th><td>+8</td></tr><tr><th>Pelea</th><td>+8</td></tr><tr><th>(Dones que Requieran</th><td>+6 (Ataque Energético, Neutralizador Psiónico, Regeneración)</td></tr><tr><th>Sigilo</th><td>+6 (+4 vs Escala 0)</td></tr><tr><th>Supervivencia</th><td>+6</td></tr><tr><th>Vigor</th><td>+8</td></tr><tr><th>Voluntad</th><td>+8</td></tr><tr><th>INI / AC / MOV</th><td>+14 / 18 AC / 12 (120 Volando)</td></tr><tr><th>RD Fatiga</th><td>+15 (+21 Armadura) vs Escala 0</td></tr><tr><th>RD</th><td>+11 (+20 Armadura) vs Escala 0</td></tr><tr><th>Bono Daño</th><td>+13 (+15 garras, +14 cola) vs Escala 0 (+8 [+10 garras, +9 cola] vs Escala 5)</td></tr><tr><th>Daño Ataques</th><td>Rayo de Corrupción (Daño +10 Corrupción) Cola (Ataque +9, Daño +14, +9 vs Escala 5 / 2 AC)</td></tr><tr><th>(con todo aplicado)</th><td>Garras (Daño +15, +10 vs Escala 5 / 2 AC) Martillo (Ataque +11, Daño +18 Aplastante Impío, +13 vs Escala 5 / 3 AC)</td></tr><tr><th>Heridas</th><td>12 / 21 / 26 / 29 / 31</td></tr><tr><th>Fatiga</th><td>12 / 21 / 26 / 29 / 31</td></tr><tr><th>NOTAS:</th><td>Don Ataque Energético (Daño +10 Corrupción, Alcance 3/100/500) Don Causar Terror 4 (El Terror Corrompe, Dificultad 13, 11 Corrupción) Don Cola (+1 Ataque y Daño) Don Daño Mejorado 2 (+4 Bono Daño) Don Escala 5 (Daño +5, +5 RD, -2 dificultad impactarle, x2 MOV) Don Garras (Daño +2) Don Neutralizador Psiónico (Neutralizar a otros, Radio 5 m.) Don No Duerme Don Regeneración (Regenera Miembros 1 y 2, Súper-Regeneración [cura 1PV por AC invertida]) Don Sobrevive en el Vacío (No Respira, Resistencia al Frío 2: RD 4 vs Frío) Don Súper-Resistencia 3 (+6 RD) Don Telecomunicación (Telepatía, Múltiple 10, Planetario) Don Visión ´Nocturna (Oscuridad Total) Don Volar 3 (MOV 120 Volando, Espacial) Armadura de Krathos (RD +9) Martillo de la Destrucción (Martillo de EQUIPO: Guerra Aplastante [RD objetivo /2] Impío +3 al Ataque +2 al Daño [+daño normal arma])</td></tr></table><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "notas": "<p><b>Ataques:</b> Rayo de Corrupción (Daño +10 Corrupción) Cola (Ataque +9, Daño +14, +9 vs Escala 5 / 2 AC)</p><p>Don Ataque Energético (Daño +10 Corrupción, Alcance 3/100/500) Don Causar Terror 4 (El Terror Corrompe, Dificultad 13, 11 Corrupción) Don Cola (+1 Ataque y Daño) Don Daño Mejorado 2 (+4 Bono Daño) Don Escala 5 (Daño +5, +5 RD, -2 dificultad impactarle, x2 MOV) Don Garras (Daño +2) Don Neutralizador Psiónico (Neutralizar a otros, Radio 5 m.) Don No Duerme Don Regeneración (Regenera Miembros 1 y 2, Súper-Regeneración [cura 1PV por AC invertida]) Don Sobrevive en el Vacío (No Respira, Resistencia al Frío 2: RD 4 vs Frío) Don Súper-Resistencia 3 (+6 RD) Don Telecomunicación (Telepatía, Múltiple 10, Planetario) Don Visión ´Nocturna (Oscuridad Total) Don Volar 3 (MOV 120 Volando, Espacial) Armadura de Krathos (RD +9) Martillo de la Destrucción (Martillo de EQUIPO: Guerra Aplastante [RD objetivo /2] Impío +3 al Ataque +2 al Daño [+daño normal arma])</p>"
+ },
+ "items": [
+  {
+   "_id": "1IITDSqA3r84A8SD",
+   "_key": "!actors.items!Tj4UvqFH3y6oqvMZ.1IITDSqA3r84A8SD",
+   "name": "Agilidad",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "agilidad",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 8,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "jV6vTVMMvcdhWc5d",
+   "_key": "!actors.items!Tj4UvqFH3y6oqvMZ.jV6vTVMMvcdhWc5d",
+   "name": "Armas Ca C",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "armasCaC",
+    "especialidad": "",
+    "categoria": "combate",
+    "entrenada": true,
+    "nivel": 8,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": true,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "gXmWWN75furJ1zTH",
+   "_key": "!actors.items!Tj4UvqFH3y6oqvMZ.gXmWWN75furJ1zTH",
+   "name": "Atencion",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "atencion",
+    "especialidad": "",
+    "categoria": "percepcion",
+    "entrenada": true,
+    "nivel": 8,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "JqLiVQBmYa8PzSwL",
+   "_key": "!actors.items!Tj4UvqFH3y6oqvMZ.JqLiVQBmYa8PzSwL",
+   "name": "Averiguar Intenciones",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "averiguarIntenciones",
+    "especialidad": "",
+    "categoria": "social",
+    "entrenada": true,
+    "nivel": 6,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "306y8dNJTCkhuW3A",
+   "_key": "!actors.items!Tj4UvqFH3y6oqvMZ.306y8dNJTCkhuW3A",
+   "name": "Enganar",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "enganar",
+    "especialidad": "",
+    "categoria": "social",
+    "entrenada": true,
+    "nivel": 4,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "WIUIobB8eHgb3mHX",
+   "_key": "!actors.items!Tj4UvqFH3y6oqvMZ.WIUIobB8eHgb3mHX",
+   "name": "Esquivar",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "esquivar",
+    "especialidad": "",
+    "categoria": "combate",
+    "entrenada": true,
+    "nivel": 8,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "z60useKRKNaxBF41",
+   "_key": "!actors.items!Tj4UvqFH3y6oqvMZ.z60useKRKNaxBF41",
+   "name": "Intimidar",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "intimidar",
+    "especialidad": "",
+    "categoria": "social",
+    "entrenada": true,
+    "nivel": 8,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "TH8Fas47dW2V1C4B",
+   "_key": "!actors.items!Tj4UvqFH3y6oqvMZ.TH8Fas47dW2V1C4B",
+   "name": "Liderazgo",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "liderazgo",
+    "especialidad": "",
+    "categoria": "social",
+    "entrenada": true,
+    "nivel": 8,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "5HfUVukHS57P7YEI",
+   "_key": "!actors.items!Tj4UvqFH3y6oqvMZ.5HfUVukHS57P7YEI",
+   "name": "Pelea",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "pelea",
+    "especialidad": "",
+    "categoria": "combate",
+    "entrenada": true,
+    "nivel": 8,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "mTYUXUu2PSpQG1Sz",
+   "_key": "!actors.items!Tj4UvqFH3y6oqvMZ.mTYUXUu2PSpQG1Sz",
+   "name": "Sigilo",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "sigilo",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 6,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "O8VEljIn9xdkkffd",
+   "_key": "!actors.items!Tj4UvqFH3y6oqvMZ.O8VEljIn9xdkkffd",
+   "name": "Supervivencia",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "supervivencia",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 6,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "DPxFTD5sB57N9ZEg",
+   "_key": "!actors.items!Tj4UvqFH3y6oqvMZ.DPxFTD5sB57N9ZEg",
+   "name": "Vigor",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "vigor",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 8,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "yY60bBNEsUKKAUYR",
+   "_key": "!actors.items!Tj4UvqFH3y6oqvMZ.yY60bBNEsUKKAUYR",
+   "name": "Voluntad",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "voluntad",
+    "especialidad": "",
+    "categoria": "mental",
+    "entrenada": true,
+    "nivel": 8,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  }
+ ],
+ "effects": [],
+ "folder": "0t3F2JTl4UEsJAi8",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Avatar de Krathos",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/cdb-avatar-de-krathos.svg"
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pv"
+  },
+  "bar2": {
+   "attribute": "pf"
+  }
+ }
+}

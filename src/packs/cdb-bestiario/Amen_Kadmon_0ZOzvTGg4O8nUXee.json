@@ -1,0 +1,442 @@
+{
+ "_id": "0ZOzvTGg4O8nUXee",
+ "_key": "!actors!0ZOzvTGg4O8nUXee",
+ "name": "Amen Kadmon",
+ "type": "pnj",
+ "img": "systems/cdb-engine/assets/retratos/cdb-amen-kadmon.svg",
+ "system": {
+  "nivelPoder": "normal",
+  "epoca": "nt7_10",
+  "nacionalidad": "",
+  "rango": "",
+  "ocupacion": "",
+  "edad": "",
+  "sexo": "",
+  "altura": "",
+  "peso": "",
+  "expediente": "",
+  "secundario": false,
+  "pd": {
+   "recibidos": 1,
+   "experiencia": 0
+  },
+  "destino": {
+   "value": 1
+  },
+  "humanidad": {
+   "comprada": 0,
+   "perdida": 0
+  },
+  "estres": 0,
+  "heridas": {
+   "marcadas": 0
+  },
+  "fatiga": {
+   "marcadas": 0
+  },
+  "combate": {
+   "acGastadas": 0,
+   "ataques": 0,
+   "defensas": 0,
+   "apuntado": 0
+  },
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 16,
+   "rdFatiga": 1,
+   "dano": 11,
+   "danoPelea": 0,
+   "escala": 0
+  },
+  "dinero": 0,
+  "biografia": "<p>Ficha del libro (CdB Engine, Criaturas vol. 3, pág. 10). Las habilidades de la tabla ya están en la hoja; los modificadores manuales ajustan AC, INI, MOV, RD y daño a los valores publicados.</p><table class=\"wk-tabla\"><tr><th>Coste (PD)</th><td>1</td></tr><tr><th>Agilidad</th><td>.325 +4</td></tr><tr><th>Ataque Energético</th><td>+6</td></tr><tr><th>Atención</th><td>+8 Campo de Fuerza +5</td></tr><tr><th>Control Mental</th><td>Causar Terror +4 +6 Cortacircuitos +4</td></tr><tr><th>Engañar</th><td>Dios en la Máquina +5 Dominación +5 +4</td></tr><tr><th>Esquivar</th><td>+4</td></tr><tr><th>Etiqueta</th><td>+4</td></tr><tr><th>Leer Mentes</th><td>+5</td></tr><tr><th>Leer Pensamientos</th><td>+5</td></tr><tr><th>Pelea</th><td>+4</td></tr><tr><th>Sigilo</th><td>Regeneración +4 -2 (+3 vs Escala 10)</td></tr><tr><th>Supervivencia</th><td>+2 Telepatía</td></tr><tr><th>Vigor</th><td>+6 +8</td></tr><tr><th>Voluntad</th><td>+6</td></tr><tr><th>INI / AC / MOV</th><td>+10 / 14 AC / 150 (150 MOV volando)</td></tr><tr><th>RD Fatiga</th><td>+20 (+10 vs Escala 10)</td></tr><tr><th>Bono Daño</th><td>+14 (+4 vs Escala 10)</td></tr><tr><th>Daño Ataques (con todo aplicado)</th><td>Ataque Energético (Daño +8 de Electricidad) Cortacircuitos (Daño +10, solo máquinas y aparatos eléctricos) Golpear con el Cuerpo (Daño +15, +5 vs Escala 10; 3 AC + movimiento)</td></tr><tr><th>Heridas</th><td>12 / 21 / 26 / 29 / 31</td></tr><tr><th>Fatiga</th><td>10 / 17 / 21 / 24 / 26</td></tr><tr><th>NOTAS:</th><td>Dones Ataque Energético (Daño +8 de Electricidad, Alcance 3/100/300, o Cono 10, o Área 2), Campo de Fuerza (Extendido 5 metros), Causar Terror 4 (El Terror Corrompe, Dificultad 13, 11 Corrupción), Control Mental (Alcance 12m, Días en lugar de Horas), Cortacircuitos (Daño +10, Alcance 1/15/25), Dios en la Máquina (Alcance 12m, Días en lugar de Horas), Dominación (Mental, Alcance 12m, Días en lugar de Horas), Escala 10 (+10 Daño, +10 RD, -5 dif impactarle, x3 MOV), Interfaz Neuronal (Multitarea, Táctil y Mental 10 metros), Leer Mentes (Alcance 12m), Leer Pensamientos (Alcance 12m), No Duerme, Servidores (Plantilla Servidor de Amën Kadmon, Dominar Servidores, hasta 2.650 PD en servidores), Reactor Interno, Regeneración (Regenera Miembros 1 y 2, Súper-Regeneración [cura 1PV / AC]), Sobrevive en el Vacío (No Respira, Resistencia al Frío 2: RD 4 vs Frío), Súper-Resistencia 3 (+6 RD), Telecomunicación (Tecnológica), Telecomunicación (Telepatía, Múltiple 10, Alcance Planetario), Visión Nocturna (Oscuridad Total), Visión Periférica, Volar 3 (MOV x10 Volando, Espacial) y Volar (Lumínico).</td></tr><tr><th>RD</th><td>+16 (+6 vs Escala 10)</td></tr></table><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "notas": "<p><b>Ataques:</b> Ataque Energético (Daño +8 de Electricidad) Cortacircuitos (Daño +10, solo máquinas y aparatos eléctricos) Golpear con el Cuerpo (Daño +15, +5 vs Escala 10; 3 AC + movimiento)</p><p>Dones Ataque Energético (Daño +8 de Electricidad, Alcance 3/100/300, o Cono 10, o Área 2), Campo de Fuerza (Extendido 5 metros), Causar Terror 4 (El Terror Corrompe, Dificultad 13, 11 Corrupción), Control Mental (Alcance 12m, Días en lugar de Horas), Cortacircuitos (Daño +10, Alcance 1/15/25), Dios en la Máquina (Alcance 12m, Días en lugar de Horas), Dominación (Mental, Alcance 12m, Días en lugar de Horas), Escala 10 (+10 Daño, +10 RD, -5 dif impactarle, x3 MOV), Interfaz Neuronal (Multitarea, Táctil y Mental 10 metros), Leer Mentes (Alcance 12m), Leer Pensamientos (Alcance 12m), No Duerme, Servidores (Plantilla Servidor de Amën Kadmon, Dominar Servidores, hasta 2.650 PD en servidores), Reactor Interno, Regeneración (Regenera Miembros 1 y 2, Súper-Regeneración [cura 1PV / AC]), Sobrevive en el Vacío (No Respira, Resistencia al Frío 2: RD 4 vs Frío), Súper-Resistencia 3 (+6 RD), Telecomunicación (Tecnológica), Telecomunicación (Telepatía, Múltiple 10, Alcance Planetario), Visión Nocturna (Oscuridad Total), Visión Periférica, Volar 3 (MOV x10 Volando, Espacial) y Volar (Lumínico).</p>"
+ },
+ "items": [
+  {
+   "_id": "l1BbSyQTHO0RiEy9",
+   "_key": "!actors.items!0ZOzvTGg4O8nUXee.l1BbSyQTHO0RiEy9",
+   "name": "Agilidad",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "agilidad",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 4,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "6YKQtn64uRfBnj2e",
+   "_key": "!actors.items!0ZOzvTGg4O8nUXee.6YKQtn64uRfBnj2e",
+   "name": "Atencion",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "atencion",
+    "especialidad": "",
+    "categoria": "percepcion",
+    "entrenada": true,
+    "nivel": 8,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "qRUVosMV4CWpBa6b",
+   "_key": "!actors.items!0ZOzvTGg4O8nUXee.qRUVosMV4CWpBa6b",
+   "name": "Enganar",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "enganar",
+    "especialidad": "",
+    "categoria": "social",
+    "entrenada": true,
+    "nivel": 5,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "LNSrxLig2VgfYZ6h",
+   "_key": "!actors.items!0ZOzvTGg4O8nUXee.LNSrxLig2VgfYZ6h",
+   "name": "Esquivar",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "esquivar",
+    "especialidad": "",
+    "categoria": "combate",
+    "entrenada": true,
+    "nivel": 4,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "5j13sx9isKUn3Omm",
+   "_key": "!actors.items!0ZOzvTGg4O8nUXee.5j13sx9isKUn3Omm",
+   "name": "Etiqueta",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "etiqueta",
+    "especialidad": "",
+    "categoria": "social",
+    "entrenada": true,
+    "nivel": 4,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "AIDcVVFV5aw6yZKR",
+   "_key": "!actors.items!0ZOzvTGg4O8nUXee.AIDcVVFV5aw6yZKR",
+   "name": "Pelea",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "pelea",
+    "especialidad": "",
+    "categoria": "combate",
+    "entrenada": true,
+    "nivel": 4,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "UUSZ7ta6SCTDfafe",
+   "_key": "!actors.items!0ZOzvTGg4O8nUXee.UUSZ7ta6SCTDfafe",
+   "name": "Sigilo",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "sigilo",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 4,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "Yh4uSWNtXmeBppHJ",
+   "_key": "!actors.items!0ZOzvTGg4O8nUXee.Yh4uSWNtXmeBppHJ",
+   "name": "Supervivencia",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "supervivencia",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 2,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "EdR4OE5uPhS9M8uM",
+   "_key": "!actors.items!0ZOzvTGg4O8nUXee.EdR4OE5uPhS9M8uM",
+   "name": "Vigor",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "vigor",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 6,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "cYAziUqgj81cuQ7a",
+   "_key": "!actors.items!0ZOzvTGg4O8nUXee.cYAziUqgj81cuQ7a",
+   "name": "Voluntad",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "voluntad",
+    "especialidad": "",
+    "categoria": "mental",
+    "entrenada": true,
+    "nivel": 6,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  }
+ ],
+ "effects": [],
+ "folder": "zoNqqZeMQO0dMtgu",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Amen Kadmon",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/cdb-amen-kadmon.svg"
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pv"
+  },
+  "bar2": {
+   "attribute": "pf"
+  }
+ }
+}

@@ -3,7 +3,7 @@
  "_key": "!actors!uMWqp6J9IruhXrxV",
  "name": "Ladrón Halfling",
  "type": "pnj",
- "img": "systems/cdb-engine/assets/icons/enemigo.svg",
+ "img": "systems/cdb-engine/assets/retratos/cdb-ladron-halfling.svg",
  "system": {
   "nivelPoder": "normal",
   "epoca": "nt1_4",
@@ -104,6 +104,41 @@
     "categoria": "percepcion",
     "entrenada": true,
     "nivel": 2,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "5rY6S8sMVWZ1kmjW",
+   "_key": "!actors.items!uMWqp6J9IruhXrxV.5rY6S8sMVWZ1kmjW",
+   "name": "Delito",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "delito",
+    "especialidad": "",
+    "categoria": "social",
+    "entrenada": true,
+    "nivel": 3,
     "entrenadaGratis": true,
     "nivelGratis": 0,
     "usaNT": false,
@@ -428,7 +463,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "systems/cdb-engine/assets/icons/enemigo.svg"
+   "src": "systems/cdb-engine/assets/retratos/cdb-ladron-halfling.svg"
   },
   "disposition": -1,
   "displayBars": 20,
