@@ -1,0 +1,42 @@
+{
+ "_id": "tqRxSHXdkTSsPYVA",
+ "_key": "!items!tqRxSHXdkTSsPYVA",
+ "name": "La Cimitarra del Pirata",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p><b>Requisito:</b> Habilidad +4</p><p>Nadie sabe si se trata de un arma única, o si existen diversas armas similares, pero quien posea esta cimitarra no tarda en convertirse en un capitán pirata de pleno derecho. Quien la porte se torna extremadamente veloz, y obtiene la capacidad de dar enormes saltos, lo que es de extrema utilidad en un barco, pero de alguna forma la cimitarra compele a su portador para que abandone la vida que tenga y se convierta en un pirata. Cimitarra Rápida y Veloz +2 al Ataque y +1 al Daño . Proporciona a su portador los Dones Caída de Pluma y Súper-Salto. Si el personaje no es un pirata o se dedica a una actividad equivalente (a decidir por el DJ) tiene que superar todos los meses una tirada de Voluntad contra dificultad 11 . Si la falla abandonará lo que esté haciendo para convertirse en un pirata, y no atenderá a razones si alguien intenta convencerle de lo contrario. [Nivel de Habilidad Mínimo +4] Coste 142.000 Cr.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Objetos Mágicos, pág. 70",
+  "categoria": "objeto mágico",
+  "cantidad": 1,
+  "estorbo": 0,
+  "nt": "",
+  "coste": "142.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "az2WQQ8RSDMHXT5S",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

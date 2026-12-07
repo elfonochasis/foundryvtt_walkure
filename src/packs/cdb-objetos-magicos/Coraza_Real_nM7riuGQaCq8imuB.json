@@ -1,0 +1,42 @@
+{
+ "_id": "nM7riuGQaCq8imuB",
+ "_key": "!items!nM7riuGQaCq8imuB",
+ "name": "Coraza Real",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p><b>Requisito:</b> Agilidad +4</p><p>Sea a porque la ha heredado de su padre, sea porque se la regaló un rey vecino o un vasallo, o sea un regalo de su esposa, si hay armas y armaduras mágicas los reyes tendrán una. Aquí proporcionamos un ejemplo de una de esas corazas que todo rey querría tener, si es que se la puede permitir, claro. Coraza Inspiradora +3 a la RD . Inspiradora (el portador obtiene un +2 a las tiradas de Liderazgo que realice) . [Nivel de Agilidad Mínimo +4] Coste 110.000 Cr.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Objetos Mágicos, pág. 73",
+  "categoria": "objeto mágico",
+  "cantidad": 1,
+  "estorbo": 0,
+  "nt": "",
+  "coste": "110.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "XHHkPXlac57MyDkF",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

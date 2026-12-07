@@ -1,0 +1,54 @@
+{
+ "_id": "DhnXQBNeU3g6IQ4o",
+ "_key": "!items!DhnXQBNeU3g6IQ4o",
+ "name": "Miedo",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Don : Causar Terror 3. Requiere Habilidad : Conocimiento (Saber Arcano).</p><p>El hechicero es capaz de asustar a quienes le vean durante varios minutos tras el lanzamiento del hechizo. Para lanzar el Hechizo el personaje debe realizar una Acción Mental y superar una Tirada de la Habilidad Conocimiento (Saber Arcano) contra dificultad 9 . Si la supera durante 5 minutos + el Grado de Éxito de la Tirada en minutos todos los que vean al personaje deberán hacer una Tirada de Locura de dificultad 11 . Los personajes que fallan esa tirada sufrirán un aumento en Puntos de Locura de 9+Grado de Fracaso .</p><p>Cuesta 27 Puntos de Poder.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Magia Vanciana, pág. 33",
+  "origen": "magico",
+  "origenes": "Mágico",
+  "coste": 27,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Conocimiento (Saber Arcano)",
+  "modificaciones": "",
+  "efecto": "Hechizo basado en el Don Causar Terror 3.",
+  "activo": true,
+  "consumo": {
+   "tipo": "ninguno",
+   "cantidad": 0
+  },
+  "inestable": false,
+  "preparado": false,
+  "dificultad": 9,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

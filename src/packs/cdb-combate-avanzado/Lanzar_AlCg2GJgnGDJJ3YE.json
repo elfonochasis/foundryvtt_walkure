@@ -1,0 +1,31 @@
+{
+ "_id": "AlCg2GJgnGDJJ3YE",
+ "_key": "!items!AlCg2GJgnGDJJ3YE",
+ "name": "Lanzar",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>La persona lanza algún tipo de objeto (sea uno de los listados bajo Armas Arrojadizas en el Manual de Equipo y Vehículos u otro objeto cualesquiera según las reglas de Armas Improvisadas ).</p><p>Se trata de una Acción Opuesta de Armas Arrojadizas del atacante contra Esquivar (sea por la Maniobra Esquivar Disparos o por Ponerse a Cubierto) del defensor, ambas contra dificultad determinada por la distancia del objetivo y el alcance del arma .</p><ul><li>Daño = Grado Éxito + Daño del Arma.</li></ul><p>La maniobra no incluye sacar el objeto que se arroje, cosa que dependerá de donde se tenga guardado lo que se quiera arrojar.</p><p>Cuesta 2 AC y no incluye sacar el objeto. Sacar un objeto dependerá de dónde se tenga guardado.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 62",
+  "tipo": "dist",
+  "ac": "2",
+  "clase": "",
+  "requisito": "",
+  "efecto": "2 AC y no incluye sacar el objeto"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "ANrnEQGNn4oU6HUA",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "_id": "4e88iz1lGSHYPn2f",
+ "_key": "!items!4e88iz1lGSHYPn2f",
+ "name": "Tormenta de Meteoros",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Don : Ataque Energético. Modificaciones : Daño +6, Sólo ataque de Área 4, 2 Aumentos de Alcance, Efecto Secundario de Plasma. Requiere Habilidad : Conocimiento (Saber Arcano). Voluntad a +6.</p><p>Este es el hechizo de ataque más poderoso que presentamos. El hechicero hace que en una zona caigan meteoritos de lava y plasma, causando daño de plasma en el área alrededor del punto que el mago determine.</p><p>Lanzar una Tormenta de Meteoros requiere que el hechicero supere una tirada de Conocimiento (Saber Arcano) contra una dificultad marcada por la distancia a la que se encuentre el objetivo. El hechizo podrá ser esquivado como con cualquier otro ataque de Área si con 1 AC se puede salir del área y se supera el ataque con una tirada de Esquivar. La Tormenta de Meteoros es un ataque de Daño de Plasma 6 + el Grado de Éxito con un Alcance de 1 /50 /100 y de Área 4 .</p><p>Lanzar una Tormenta de Meteoros se considera una maniobra de ataque a distancia de 3 AC, y el hechicero puede lanzar todas las que quiera por turno, siempre que las tenga memorizadas y le queden suficientes AC, recordando que por cada ataque adicional sufre un -1 a todos los ataques que realice ese turno.</p><p>El Daño que causa el hechizo se considera daño de Fuego (ver la sección de Otros Peligros en el Capítulo 9: Combate, Heridas y Curación ), y además durante los siguientes 3 turnos todo aquello que haya sufrido Daño que sea susceptible de inflamar sufrirá la mitad del Daño original.</p><p>Cuesta 60 Puntos de Poder.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Magia Vanciana, pág. 44",
+  "origen": "magico",
+  "origenes": "Mágico",
+  "coste": 60,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Conocimiento (Saber Arcano)",
+  "modificaciones": "Daño +6, Sólo ataque de Área 4, 2 Aumentos de Alcance, Efecto Secundario de Plasma",
+  "efecto": "Hechizo basado en el Don Ataque Energético.",
+  "activo": true,
+  "consumo": {
+   "tipo": "ninguno",
+   "cantidad": 0
+  },
+  "inestable": false,
+  "preparado": false,
+  "dificultad": 0,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "_id": "lWwCjQoF5wt78vQW",
+ "_key": "!items!lWwCjQoF5wt78vQW",
+ "name": "Esquivar",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>El personaje intenta esquivar un ataque enemigo cuerpo a cuerpo, siguiendo las reglas habituales de combate, que permiten usar esta acción (como el resto de las Maniobras de Defensa) en cualquier momento como reacción a un ataque que se sufra. Se trata de una Acción Opuesta de Esquivar del defensor contra Armas a 1 Mano / Armas a 2 Manos / Armas Cuerpo a Cuerpo / Pelea del atacante (según la Maniobra de Ataque que haga), ambas contra dificultad 7 (salvo que la Maniobra de Ataque tenga otra dificultad) . Recuerda que cada Maniobra de Defensa que se realice en un turno más allá de la primera proporciona un -1 al resto de Maniobras de Defensa que se hagan ese turno.</p><p>Para mayor claridad ofrecemos el listado concreto de Maniobras de Ataque contra las que se puede usar esta Maniobra de Defensa (todas aquellas que no permiten realizar una tirada sin que le cueste AC al defensor): 1-2, Atacar con Armas a 1 Mano, Atacar con Armas a 2 Manos, Atacar con Armas Improvisadas, Ataque Doble, Cargar, Cargar con Montura, Directo, Jab, Fintar, Golpe en el Aire, Golpear con el Cuerpo, Patada y Puñetazo .</p><p>Cuesta 1 AC.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 35",
+  "tipo": "mov",
+  "ac": "1",
+  "clase": "ataque",
+  "requisito": "",
+  "efecto": "1 AC"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "12DjTjKNAAPJeDrV",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

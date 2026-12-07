@@ -1,0 +1,41 @@
+{
+ "_id": "PQstLxs2VStaK5ji",
+ "_key": "!items!PQstLxs2VStaK5ji",
+ "name": "Karate",
+ "type": "talento",
+ "img": "systems/cdb-engine/assets/icons/talento.svg",
+ "system": {
+  "descripcion": "<p>Requisito : Tener la Habilidad Pelea a +3 o más. El Karate original es un arte marcial que viene de otro anterior llamado Te (o mano) y que a su vez bebía mucho de las artes marciales chinas. El nombre correcto es karate-do, lo que quiere decir que es un deporte de contacto, no un arte marcial propiamente dicho, y aunque como sucede con el Judo puede ser efectivo en un combate, en realidad se trata de un deporte, al menos en la versión que ofrecemos. Pues existen muchas escuelas de karate, algunas que si enfatizan el combate (domo la original Te), pero la que ofrecemos es la escuela Shotokan Ryu, probablemente la más extendida. Este Talento permite realizar las Maniobras Bloqueo y Usar la Fuerza de Otro . Además, las Maniobras Contraataque y Parada le costarán 1 AC menos (mínimo 1 AC). Cuesta 4 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 18",
+  "coste": 4,
+  "nivel": 1,
+  "nivelMax": 1,
+  "efecto": "Requisitos: Tener la Habilidad Pelea a +3 o más. ",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "hmBCn37eoZ8AfOUc",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

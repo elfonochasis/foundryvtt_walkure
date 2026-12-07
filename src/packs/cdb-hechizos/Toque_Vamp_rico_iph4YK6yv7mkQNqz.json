@@ -1,0 +1,54 @@
+{
+ "_id": "iph4YK6yv7mkQNqz",
+ "_key": "!items!iph4YK6yv7mkQNqz",
+ "name": "Toque Vampírico",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Don : Absorber Salud. Requiere Habilidad : Conocimiento (Saber Arcano).</p><p>El mago que aprenda este hechizo puede absorber la salud de otra persona con solo tocarla, provocando una pérdida de Puntos de Vida y curándose la cantidad de Puntos de Vida absorbida.</p><p>El hechizo no requiere ninguna tirada para ser lanzado, pero para usarlo el hechicero debe realizar una maniobra de ataque cuerpo a cuerpo de 2 AC (aunque en lugar de Pelea el personaje con el Don utiliza la habilidad Conocimiento (Saber Arcano) contra el Esquivar de su objetivo). Si el personaje tiene éxito en la Tirada podrá quitarle a su objetivo tantos Puntos de Vida como el Grado de Éxito de la Tirada +2 ignorando RD de Armadura, del Talento Resistencia al Daño o del Don Resistencia Daño Físico , y curándose tantos Puntos de Vida como haya quitado a su objetivo.</p><p>Lanzar un Toque Vampírico se considera una maniobra de ataque cuerpo a cuerpo de 2 AC, y el hechicero puede lanzar todas los que quiera por turno, siempre que los tenga memorizados y le queden suficientes AC, recordando que por cada ataque adicional sufre un -1 a todos los ataques que realice ese turno.</p><p>Cuesta 10 Puntos de Poder.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Magia Vanciana, pág. 44",
+  "origen": "magico",
+  "origenes": "Mágico",
+  "coste": 10,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Conocimiento (Saber Arcano)",
+  "modificaciones": "",
+  "efecto": "Hechizo basado en el Don Absorber Salud.",
+  "activo": true,
+  "consumo": {
+   "tipo": "ninguno",
+   "cantidad": 0
+  },
+  "inestable": false,
+  "preparado": false,
+  "dificultad": 0,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

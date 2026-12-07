@@ -1,0 +1,54 @@
+{
+ "_id": "XWryeWg8uMK2TDGk",
+ "_key": "!items!XWryeWg8uMK2TDGk",
+ "name": "Agrandar Persona",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Don : Aumentar de Tamaño. Modificaciones : Aumentar la Escala de Otro, Duración Extendida (Minutos en lugar de turnos). Requiere Habilidad : Conocimiento (Saber Arcano).</p><p>El hechicero puede aumentar su tamaño (o el de otro personaje voluntario al que toque) un +2 a Escala.</p><p>Lanzar el hechizo requiere una Acción Mental (3 AC) y superar una tirada de Conocimiento (Saber Arcano) contra dificultad 7 . El cambio de tamaño se produce de manera inmediata. El personaje objetivo del hechizo mantendrá su nueva Escala durante 5 minutos (o menos si quiere volver a su Escala normal antes, lo que requerirá que dedique una Acción Mental para ello), pudiendo mantenerlo pero obteniendo 1 Punto de Fatiga por cada 5 minutos adicionales que se mantenga.</p><p>El hechizo da +2 Escala, lo que proporciona +2 a la Bonificación al Daño cuerpo a cuerpo y +2 a Resistencia al Daño , pero el nivel de dificultad para impactarle (ya sea cuerpo a cuerpo o a distancia) se reduce en uno y el personaje tiene un -1 a las tiradas de Sigilo que haga mientras mantenga su Escala aumentada.</p><p>Cuesta 25 Puntos de Poder.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Magia Vanciana, pág. 14",
+  "origen": "magico",
+  "origenes": "Mágico",
+  "coste": 25,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Conocimiento (Saber Arcano)",
+  "modificaciones": "Aumentar la Escala de Otro, Duración Extendida (Minutos en lugar de turnos)",
+  "efecto": "Hechizo basado en el Don Aumentar de Tamaño.",
+  "activo": true,
+  "consumo": {
+   "tipo": "ninguno",
+   "cantidad": 0
+  },
+  "inestable": false,
+  "preparado": false,
+  "dificultad": 7,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "_id": "Ucd0fGBJ91Cgpv6Z",
+ "_key": "!items!Ucd0fGBJ91Cgpv6Z",
+ "name": "La Lanza de Longino",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>De acuerdo con la leyenda, la lanza Sagrada (también conocida como lanza del Destino, lanza de Longino o lanza de Cristo) es el nombre que se dio a la lanza con la que un soldado romano, llamado Longino según un texto bíblico apócrifo, atravesó el cuerpo de Jesús cuando estaba en la cruz. Longino no es nombrado en la Biblia, sino en el evangelio apócrifo de Nicodemo. Aunque esa no es la única “lanza del destino” que existe, ya que podemos encontrar mitos similares en otras lanzas, incluyendo Gaebolg, presentada más arriba.</p><p>Puedes hacer que la lanza solo proporcione sus beneficios a aquellas personas que sean extremadamente puras de corazón y cuya fe en Dios sea inquebrantable, ignorando si se cumplen los Niveles de Habilidad Mínimos que el bonificador del arma requiere (+8). Pero esta lanza ha aparecido en muchas tramas tanto en literatura como en cine y televisión en la que seres malvados la quieren usar en propio beneficio, así que puedes decidir que la Lanza de Longino es tan poderosa que ignora los requerimientos de Nivel de Habilidad Mínimo (esto es, que eso sea un poder en sí mismo).</p><p>Lanza Sagrada y Perforante +3 al Ataque y +3 al Daño . Proporciona el Don Bendición Divina [5 usos al día], con la Habilidad Armas a 2 Manos o Armas Cuerpo a Cuerpo hasta 5 veces al día. [Nivel de Habilidad Mínimo +8, pero puede ignorarse] Coste 588.000 Cr.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Objetos Mágicos, pág. 70",
+  "categoria": "objeto mágico",
+  "cantidad": 1,
+  "estorbo": 0,
+  "nt": "",
+  "coste": "588.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "az2WQQ8RSDMHXT5S",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

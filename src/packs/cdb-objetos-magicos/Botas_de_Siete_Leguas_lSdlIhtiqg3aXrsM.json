@@ -1,0 +1,42 @@
+{
+ "_id": "lSdlIhtiqg3aXrsM",
+ "_key": "!items!lSdlIhtiqg3aXrsM",
+ "name": "Botas de Siete Leguas",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p><b>Requisito:</b> Voluntad +2</p><p>Las clásicas botas que permiten desplazarse a gran velocidad. Ofrecemos una versión que tiene usos limitados, pero sería factible crear una que no los tuviese.</p><p>Botas de Siete Leguas (1 Hechizo) . Hechizo Zancadas de Siete Leguas (4 usos al día) : Activar el objeto requiere una Acción Mental, tras lo que el Hechizo afectará durante 5 turnos. [Nivel de Voluntad Mínimo +2] Cuesta 36.000 Cr .</p><p>Botas Mayores de Siete Leguas (2 Hechizos) . Hechizo Zancadas de Siete Leguas (5 usos al día) : Activar el objeto requiere una Acción Mental, tras lo que el Hechizo afectará durante 5 turnos. Hechizo Zancadas Prodigiosa (3 usos al día) : Activar el objeto requiere una Acción Mental, tras lo que el Hechizo afectará durante 30 minutos. [Nivel de Voluntad Mínimo +3] Cuesta 68.000 Cr .</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Objetos Mágicos, pág. 79",
+  "categoria": "objeto mágico",
+  "cantidad": 1,
+  "estorbo": 0,
+  "nt": "",
+  "coste": "68.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Qpp7HLRr5ZVbPsUK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

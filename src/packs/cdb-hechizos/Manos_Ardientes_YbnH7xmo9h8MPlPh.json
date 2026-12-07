@@ -1,0 +1,54 @@
+{
+ "_id": "YbnH7xmo9h8MPlPh",
+ "_key": "!items!YbnH7xmo9h8MPlPh",
+ "name": "Manos Ardientes",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Don : Ataque Energético. Modificaciones : Daño +2, Sólo ataque de Cono 3, Efecto Secundario de Fuego. Requiere Habilidad : Conocimiento (Saber Arcano).</p><p>El hechicero puede crear un chorro de fuego que se extiende de sus manos en forma de cono de 3 metros de largo por 3 de ancho causando daño de Fuego a quien esté dentro del área.</p><p>Lanzar un Manos Ardientes requiere que el hechicero supere una tirada de Conocimiento (Saber Arcano) contra dificultad 9 . El hechizo podrá ser esquivado como con cualquier otro ataque de Área si con 1 AC se puede salir del área y se supera el ataque con una tirada de Esquivar. Las Manos Ardientes son un ataque de Daño de Fuego 3 + el Grado de Éxito que afecta en un Cono de 3 m de largo por 3 m de ancho .</p><p>Lanzar un hechizo de Manos Ardientes se considera una maniobra de ataque a distancia de 3 AC, y el hechicero puede lanzar todas las que quiera por turno, siempre que las tenga memorizadas y le queden suficientes AC, recordando que por cada ataque adicional sufre un -1 a todos los ataques que realice ese turno.</p><p>El Daño que causa el hechizo se considera daño de Fuego (ver la sección de Otros Peligros en el Capítulo 9: Combate, Heridas y Curación ), y además durante los siguientes turnos todo aquello que haya sufrido Daño que sea susceptible de inflamar sufrirá la mitad del Daño que ha sufrido el turno anterior, hasta que ya no haga daño, o sea apagado.</p><p>Cuesta 13 Puntos de Poder.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Magia Vanciana, pág. 33",
+  "origen": "magico",
+  "origenes": "Mágico",
+  "coste": 13,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Conocimiento (Saber Arcano)",
+  "modificaciones": "Daño +2, Sólo ataque de Cono 3, Efecto Secundario de Fuego",
+  "efecto": "Hechizo basado en el Don Ataque Energético.",
+  "activo": true,
+  "consumo": {
+   "tipo": "ninguno",
+   "cantidad": 0
+  },
+  "inestable": false,
+  "preparado": false,
+  "dificultad": 9,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

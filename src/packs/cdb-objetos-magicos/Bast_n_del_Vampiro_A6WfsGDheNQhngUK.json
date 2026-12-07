@@ -1,0 +1,42 @@
+{
+ "_id": "A6WfsGDheNQhngUK",
+ "_key": "!items!A6WfsGDheNQhngUK",
+ "name": "Bastón del Vampiro",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p><b>Requisito:</b> Conocimiento (Saber Arcano) +5</p><p>Este bastón le proporciona a su portador ciertos hechizos que le hacen semejante a los vampiros de leyenda.</p><p>Bastón Rápido y Veloz +1 al Ataque y +1 al Daño . Hechizos : Capa de Sombras (2 usos al día), Volar (2 usos al día) y Toque Vampírico (5 usos al día). [Nivel de Conocimiento (Saber Arcano) Mínimo +5] Coste 176.000 Cr .</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Objetos Mágicos, pág. 76",
+  "categoria": "objeto mágico",
+  "cantidad": 1,
+  "estorbo": 0,
+  "nt": "",
+  "coste": "176.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "gjUoJKxg7Tq6Pj2W",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

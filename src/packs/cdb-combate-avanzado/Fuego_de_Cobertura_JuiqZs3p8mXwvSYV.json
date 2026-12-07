@@ -1,0 +1,31 @@
+{
+ "_id": "JuiqZs3p8mXwvSYV",
+ "_key": "!items!JuiqZs3p8mXwvSYV",
+ "name": "Fuego de Cobertura",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>El Fuego de Cobertura (o de supresión) consiste en inundar un área de proyectiles con la intención de impedir las acciones en esa área. Esto sirve tanto para disparar en la dirección de un enemigo con cobertura para impedir que se asome (ya que asomarse puede suponer ser impactado por los disparos del Fuego de Cobertura), como para atacar a grupos de gente que se encuentran en una zona reducida (con la intención de dispersarlos, o de abatirlos).</p><p>El área en la que afecta puede ser de 1 metro por cada 5 proyectiles que se disparen (así las armas con más Cadencia de Fuego son las más apropiadas para esto), y la Maniobra solo puede realizarse con armas automáticas.</p><p>El atacante realiza un disparo de forma normal del Arma con la que se ataque contra una dificultad determinada por la distancia de la zona que ha designado como Objetivo y el Alcance del Arma . Si el ataque tiene éxito todo aquel que pase por dicha zona deberá hacer una tirada de Voluntad contra el resultado de la tirada. Los que fallen no se atreverán a cruzar por la zona, y los que la superen cruzarán, pudiendo hacer en ese momento una tirada de Esquiva para comprobar si son impactados por el disparo de manera habitual.</p><p>Cuesta 5 AC.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 62",
+  "tipo": "dist",
+  "ac": "5",
+  "clase": "",
+  "requisito": "",
+  "efecto": "5 AC"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "ANrnEQGNn4oU6HUA",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

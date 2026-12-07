@@ -1,0 +1,54 @@
+{
+ "_id": "61dvfKlvgYwFjsuh",
+ "_key": "!items!61dvfKlvgYwFjsuh",
+ "name": "Capa de Sombras",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p><b>Don:</b> Camaleón. Modificaciones : Afecta a Otro, Duración Limitada . Requiere Habilidad : Conocimiento (Saber Arcano).</p><p>El conjuro hace que alrededor de su receptor a su receptor (que puede ser el mago o cualquier persona a la que toque) aparezca una neblina que le permite ocultarse con mayor facilidad, siempre que tenga algún lugar donde ocultarse y se lance en un lugar poco iluminado (esto es, en un desierto a plena luz del día no sirve de nada). Este efecto tiene una duración, aunque finalizará antes si el personaje ataca y revela con ello su presencia.</p><p>Para lanzar el hechizo se debe realizar una Acción Mental (3 AC) y realizar una tirada de Conocimiento (Saber Arcano) contra dificultad 7 . Si quiere que afecte a otra persona el mago debe tocarle en ese momento. En caso de superar la tirada alrededor del personaje objetivo (sea el mago u otro) aparecerá una especie de humo oscuro que ocultará al objetivo, proporcionándole un +2 a la Habilidad de Sigilo en situaciones en las que haya poca iluminación o haya lugares oscuros en los que esconderse . La duración del hechizo dependerá del resultado obtenido en la tirada de Conocimiento (Saber Arcano), aunque el hechizo finalizará inmediatamente si el personaje realiza alguna acción considerada de ataque :</p><ul><li>Dificultad 7 : 15 minutos. Dificultad 9 : 30 minutos. Dificultad 11 : 1 hora. Dificultad 13 o más : 2 horas.</li></ul><p>Cuesta 7 Puntos de Poder.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Magia Vanciana, pág. 18",
+  "origen": "magico",
+  "origenes": "Mágico",
+  "coste": 7,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Conocimiento (Saber Arcano)",
+  "modificaciones": "Afecta a Otro, Duración Limitada",
+  "efecto": "Hechizo basado en el Don Camaleón.",
+  "activo": true,
+  "consumo": {
+   "tipo": "ninguno",
+   "cantidad": 0
+  },
+  "inestable": false,
+  "preparado": false,
+  "dificultad": 7,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

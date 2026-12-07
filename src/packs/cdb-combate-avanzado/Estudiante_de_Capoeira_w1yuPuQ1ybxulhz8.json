@@ -1,0 +1,41 @@
+{
+ "_id": "w1yuPuQ1ybxulhz8",
+ "_key": "!items!w1yuPuQ1ybxulhz8",
+ "name": "Estudiante de Capoeira",
+ "type": "talento",
+ "img": "systems/cdb-engine/assets/icons/talento.svg",
+ "system": {
+  "descripcion": "<p>Requisito : Tener la Habilidad Pelea a +2 o más. El personaje tiene alguna noción de capoeira, está aprendiendo los movimientos más básicos y se puede defender, pero le queda camino hasta ser considerado un maestro. El Talento permite realizar las Maniobras Agarrón en Movimiento, Barrido y Golpe en el Aire . Además, las Maniobras Agarrón con las Piernas y Saltar le costarán 1 AC menos. Cuesta 4 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 16",
+  "coste": 4,
+  "nivel": 1,
+  "nivelMax": 1,
+  "efecto": "Requisitos: Tener la Habilidad Pelea a +2 o más. ",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "hmBCn37eoZ8AfOUc",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "_id": "J6J0rwdtncuCk0Wb",
+ "_key": "!items!J6J0rwdtncuCk0Wb",
+ "name": "Protección Contra el Mal en Grupo",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Don: Resistencia al Mal. Modificaciones: Afecta a un Grupo de 4, Duración Limitada . Requiere Habilidad : Conocimiento (Saber Arcano).Voluntad a +4.</p><p>NOTA : Si este hechizo se usa en una ambientación en la que haya claras diferencias morales su uso se considerará una acción alineada con el bien.</p><p>Este hechizo proporciona a un grupo de hasta 4 personas (entre los que puede estar el hechicero) protección contra las fuerzas del mal. Esto puede implicar resistencia contra el ataque de demonios u otras criaturas inherentemente malignas, así como contra el daño causado por armas sagradas, y otros elementos que el DJ considere apropiados.</p><p>Para lanzar el hechizo es necesario realizar una Acción Mental (3 AC) y superar una tirada de Conocimiento (Saber Arcano) contra dificultad 9 . No es necesario tocar a las personas que recibirán la protección del hechizo, pero si es necesario verlas. El hechizo proporciona un +2 RD contra daño producido Daño Impío , como el hechizo Espada Impía. Además se obtiene un +2 a las tiradas de Vigor para resistir los efectos que sean considerados malignos.</p><p>La duración del hechizo dependerá del resultado obtenido en la tirada de Conocimiento (Saber Arcano) :</p><ul><li>Dificultad 7 : 15 minutos. Dificultad 9 : 30 minutos. Dificultad 11 : 1 hora. Dificultad 13 o más : 2 horas.</li></ul><p>Cuesta 14 Puntos de Poder.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Magia Vanciana, pág. 36",
+  "origen": "magico",
+  "origenes": "Mágico",
+  "coste": 14,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Conocimiento (Saber Arcano)",
+  "modificaciones": "Afecta a un Grupo de 4, Duración Limitada",
+  "efecto": "Hechizo basado en el Don Resistencia al Mal.",
+  "activo": true,
+  "consumo": {
+   "tipo": "ninguno",
+   "cantidad": 0
+  },
+  "inestable": false,
+  "preparado": false,
+  "dificultad": 9,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

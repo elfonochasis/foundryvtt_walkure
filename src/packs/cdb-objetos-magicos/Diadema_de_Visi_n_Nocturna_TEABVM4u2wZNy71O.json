@@ -1,0 +1,42 @@
+{
+ "_id": "TEABVM4u2wZNy71O",
+ "_key": "!items!TEABVM4u2wZNy71O",
+ "name": "Diadema de Visión Nocturna",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p><b>Requisito:</b> Voluntad +2</p><p>Esta diadema le proporciona a su portado la capacidad de ver en la más absoluta oscuridad.</p><p>Diadema de Visión Nocturna (1 Don) . Don Visión Nocturna (siempre activo; Modificación Absoluta Oscuridad) : el portador sufre la mitad de las penalizaciones por oscuridad, incluso en situaciones de Absoluta Oscuridad. [Nivel de Voluntad Mínimo +2] Cuesta 34.000 Cr. a -</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Objetos Mágicos, pág. 81",
+  "categoria": "objeto mágico",
+  "cantidad": 1,
+  "estorbo": 0,
+  "nt": "",
+  "coste": "34.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Qpp7HLRr5ZVbPsUK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

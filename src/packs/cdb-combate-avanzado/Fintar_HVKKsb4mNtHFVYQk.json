@@ -1,0 +1,31 @@
+{
+ "_id": "HVKKsb4mNtHFVYQk",
+ "_key": "!items!HVKKsb4mNtHFVYQk",
+ "name": "Fintar",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>El personaje amaga un golpe hacia un lado para después, rápidamente, hacer un quiebro de cintura, un giro sobre sí mismo o lo que se le ocurra, y atacar por el otro lado. Requiere que el personaje declare su intención de hacer la finta, lo que conlleva un +1AC al ataque que vaya a realizar y obliga a superar al objetivo una tirada de Atención para percatarse de la treta (Acción Opuesta de Armas a 1 Mano / Armas a 2 Manos / Armas Cuerpo a Cuerpo / Pelea del atacante contra Atención del objetivo).</p><p>Si el objetivo de la Finta supera la tirada, puede reaccionar ante el ataque, pues se ha dado cuenta de la finta, con una Maniobra de Defensa ( Esquivar , Bloqueo , Parada , Parada con Armas , Rodar por el Suelo ). Sin embargo, si no supera la tirada puede hacer una acción defensiva pero sufriría un negativo igual a la habilidad usada por el atacante -2 (proporcionando un -1 con la habilidad a +3, un -2 a +4, etcétera).</p><p>Ejemplo: un candidato a delincuente pasa a ser la víctima de una finta de Buba, el marine boxeador. Buba le amaga un izquierdazo a la cara para después hacer un juego de pies y soltar la derecha al estómago. Buba tira por su habilidad de Pelea a +5 y saca, en total, un 12. El pandillero, más acojonado que preparado, saca un 7 en su tirada de Atención. A Buba le sale bien la jugada y hace que el pandillero vaya a cubrirse la cara dejando toda la tripa para su puño derecho... El pandillero podrá esquivar, bloquear, etc., pero para ello debe de superar el 12 que ha obtenido Buba con un negativo de -3 por haber tenido éxito Buba en su finta (5 de la habilidad de Buba -2 = 3).</p><p>Cuesta 1 AC más que el ataque normal, salvo que se tenga un Talento entre Aprendiz de Armas a 1 Mano, Kendo, Maestro de Kuntao y Verdadero Diestro.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 50",
+  "tipo": "cac",
+  "ac": "1",
+  "clase": "defensa",
+  "requisito": "",
+  "efecto": "1 AC más que el ataque normal, salvo que se tenga un Talento entre Aprendiz de Armas a 1 Mano, Kendo, Maestro de Kuntao y Verdadero Diestro"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "JtKbHbPQEdYQXnR6",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

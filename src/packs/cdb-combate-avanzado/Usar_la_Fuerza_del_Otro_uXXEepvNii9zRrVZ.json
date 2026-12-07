@@ -1,0 +1,31 @@
+{
+ "_id": "uXXEepvNii9zRrVZ",
+ "_key": "!items!uXXEepvNii9zRrVZ",
+ "name": "Usar la Fuerza del Otro",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Requisitos : Un Talento entre Artista Marcial, Karate, Aprendiz de Kung Fu o Luchador .</p><p>Una persona con un Talento entre Artista Marcial, Karate, Aprendiz de Kung Fu o Luchador que sea atacada cuerpo a cuerpo (sea con o sin arma) puede intentar utilizar la fuerza del ataque del otro contra él. En lugar de Esquivar el ataque debe declarar que intenta Usar la fuerza del atacante y realizar una Acción Opuesta de Pelea contra Armas a 1 Mano / Armas a 2 Manos / Armas Cuerpo a Cuerpo/ Pelea del atacante (según la Maniobra de Ataque que haga), ambas contra dificultad 7 .</p><p>Si supera la Acción Opuesta no solo evita el ataque, sino que de hace un Daño igual al Grado de Éxito obtenido más la Bonificación al Daño de su enemigo .</p><p>Daño = Grado de Éxito + Bonificación al</p><ul><li>Daño de su enemigo.</li></ul><p>Usar la Fuerza de Otro con las manos desnudas (la única forma de utilizarse) contra un enemigo que utilice un objeto u arma que tenga filo o pinchos tiene un penalizador de -2.</p><p>Cuesta 5 AC.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 56",
+  "tipo": "cac",
+  "ac": "5",
+  "clase": "ataque",
+  "requisito": "Un Talento entre Artista Marcial, Karate, Aprendiz de Kung Fu o Luchador",
+  "efecto": "5 AC"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "JtKbHbPQEdYQXnR6",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

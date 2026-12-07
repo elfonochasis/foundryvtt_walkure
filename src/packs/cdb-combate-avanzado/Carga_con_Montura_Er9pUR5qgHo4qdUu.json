@@ -1,0 +1,31 @@
+{
+ "_id": "Er9pUR5qgHo4qdUu",
+ "_key": "!items!Er9pUR5qgHo4qdUu",
+ "name": "Carga con Montura",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Requisitos : Talento Jockey .</p><p>Cargar desde una montura es más complejo que la Carga normal. Para empezar es algo que no se puede hacer sin entrenamiento, y por eso esta Maniobra solo pueden hacerlo aquellos que tengan el Talento Jockey . El personaje hace que el caballo salga corriendo hacia el enemigo, usando su velocidad para hacer un ataque más potente que una carga normal, pero por contra debe controlar el caballo.</p><p>En una Carga con Montura es la montura la que gasta AC para desplazarse, pero el jinete debe hacer gastar 3 AC para hacer una tirada de Montar de dificultad 9 con el objetivo de controlar a la montura durante la carga. Los Talentos Combatiente Montado y Jinete Experto reducen el coste en AC y el segundo permite además manejar al caballo como si hubiese sacado un 9 sin necesidad de tirar.</p><p>Sacar 11 o + en dicha tirada puede servir para que la montura aumente su MOV tal como se indica en la Maniobra de movimiento Dirigir Montura, pero el caballo acumulará 1 PF por el esfuerzo.</p><p>Si se consigue controlar a la montura durante la Carga con Montura se obtiene un +2 al daño + el modificador al daño pertinente por la Escala de la montura , y como en la Carga normal, el objetivo se debe encontrar a más metros que el MOV de la montura para poder cargar</p><p>El coste en AC de dar la orden a la montura (2 AC) y el coste en AC del ataque se suma y se reduce el momento de iniciativa como si fuese una sola maniobra .</p><p>Cuesta 3 AC más el coste del ataque. La montura gasta las AC correspondientes a lo que mueva. Cuesta 1 AC menos si se tiene el Talento Jinete Experto.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 47",
+  "tipo": "cac",
+  "ac": "3",
+  "clase": "",
+  "requisito": "Talento Jockey",
+  "efecto": "3 AC más el coste del ataque"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "JtKbHbPQEdYQXnR6",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "_id": "TMayfWkPCjyMoMGi",
+ "_key": "!items!TMayfWkPCjyMoMGi",
+ "name": "Escalada de Araña",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Don : Adherencia. Modificaciones : Afecta a Otro, Duración Limitada. Requiere Habilidad : Conocimiento (Saber Arcano).</p><p>El receptor del conjuro (que puede ser el mago o cualquier persona a la que toque) puede escalar por paredes y muros sin tener que utilizar la Habilidad de Escalar , ya que se adhiere a ellos con solo poner en ellos las extremidades. Puede pararse en cualquier momento sin caerse. Eso sí, su MOV se ve reducido a la mitad mientras está adherido , y necesita usar al menos tres extremidades (o el cuerpo si no tiene) para adherirse a una superficie y poder escalar por ella. Si está cayendo y puede tocar una superficie puede hacer una tirada de Vigor de Dificultad 11 para adherirse a ella. Si saca la tirada deja de caer, pero por cada 10 metros caídos se sufre 1 punto de Daño (por la brusca parada), ignorando RD.</p><p>Para lanzar el hechizo se debe realizar una Acción Mental (3 AC) y realizar una tirada de Conocimiento (Saber Arcano) contra dificultad 7 . La duración del hechizo dependerá del resultado obtenido en dicha tirada: Dificultad 7 : 15 minutos. Dificultad 9 : 30 minutos. Dificultad 11 : 1 hora. Dificultad 13 o más : 2 horas.</p><p>Cuesta 7 Puntos de Poder.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Magia Vanciana, pág. 23",
+  "origen": "magico",
+  "origenes": "Mágico",
+  "coste": 7,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Conocimiento (Saber Arcano)",
+  "modificaciones": "Afecta a Otro, Duración Limitada",
+  "efecto": "Hechizo basado en el Don Adherencia.",
+  "activo": true,
+  "consumo": {
+   "tipo": "ninguno",
+   "cantidad": 0
+  },
+  "inestable": false,
+  "preparado": false,
+  "dificultad": 7,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

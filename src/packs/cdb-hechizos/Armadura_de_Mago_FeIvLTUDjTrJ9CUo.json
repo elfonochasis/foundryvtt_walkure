@@ -1,0 +1,54 @@
+{
+ "_id": "FeIvLTUDjTrJ9CUo",
+ "_key": "!items!FeIvLTUDjTrJ9CUo",
+ "name": "Armadura de Mago",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p><b>Don:</b> Campo de Fuerza. Requiere Habilidad : Conocimiento (Saber Arcano).</p><p>Este conjuro permite al mago crear una armadura mágica sobre su cuerpo que le protegerá de los ataques que sufra durante un breve periodo de tiempo. Esta armadura es intangible para el mago, por lo que puede moverse sin ningún problema.</p><p>Lanzar el hechizo requiere una Acción Mental (3 AC) y superar una tirada de Conocimiento (Saber Arcano) contra dificultad 9 . Si tiene éxito el hechicero aumenta durante 5 turnos su RD contra ese ataque en 2 + el Grado de Éxito de la Tirada. Puede ser mantenido activo, proporcionando 1 Punto de Fatiga por cada 5 turnos. El RD servirá contra todas los tipos de arma y hechizo, excepto los que tengan efectos sonoros o mentales, así como contra todos los Ataques Energéticos y Físicos</p><p>Cuesta 10 Puntos de Poder.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Magia Vanciana, pág. 16",
+  "origen": "magico",
+  "origenes": "Mágico",
+  "coste": 10,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Conocimiento (Saber Arcano)",
+  "modificaciones": "",
+  "efecto": "Hechizo basado en el Don Campo de Fuerza.",
+  "activo": true,
+  "consumo": {
+   "tipo": "ninguno",
+   "cantidad": 0
+  },
+  "inestable": false,
+  "preparado": false,
+  "dificultad": 9,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

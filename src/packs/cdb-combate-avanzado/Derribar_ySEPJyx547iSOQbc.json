@@ -1,0 +1,31 @@
+{
+ "_id": "ySEPJyx547iSOQbc",
+ "_key": "!items!ySEPJyx547iSOQbc",
+ "name": "Derribar",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Esta Maniobra se usa cuando un personaje quiere tirar a otro al suelo en lugar de causarle daño. Cuando se declara es necesario indicar si se quiere caer encima del objetivo (cayendo en donde estaba o a un metro de distancia como máximo) o no hacerlo, pero desplazarlo unos metros antes de que caiga (y quedar adyacente).</p><p>Para Derribar a un oponente el personaje debe estar junto al objetivo (pero ver más abajo los efectos de combinar con una Carga ) y ganar una Acción Opuesta de Pelea contra Vigor (sin que le cueste AC al objetivo hacer su tirada de Vigor ). Si el atacante vence la Acción Opuesta derribará a su oponente, aunque los efectos concretos dependerán de si el atacante ha escogido caer encima de su objetivo o quedarse de pie.</p><p>Si se declara que se quiere caer encima del objetivo podrá tirarlo en el lugar en el que se encuentra o en una de las tres casilla opuestas a la que ha empezado la maniobra el atacante (la diametralmente opuesta y las dos adyacentes). Además, el atacante podrá realizar inmediatamente un Agarrón , sin coste alguno de AC , aunque tendrá un modificador de -2 al Agarrón y este no causará daño .</p><p>Si se declara que no se quiere caer encima del objetivo el atacante podrá desplazar a su objetivo antes de derribarlo una cantidad de metros igual a su Grado de Éxito, pero nunca superior a su MOV . Además el atacante quedará adyacente al enemigo derribado.</p><p>Esta Maniobra se puede combinar con una Carga , pero en tal caso en lugar de proporcionar un +2 al daño la carga proporcionará un +1 a la Acción Opuesta inicial de Pelea contra Vigor si el atacante se ha desplazado tantos metros como su MOV antes de Derribar al oponente, y un +2 a la Acción Opuesta inicial de Pelea contra Vigor si el atacante se ha desplazado tantos metros como su MOVx2 antes de Derribar al oponente.</p><p>Esta Maniobra se puede combinar con Usar Objetos del Entorno .</p><p>Cuesta 4 AC, 3 AC si se tiene uno de estos Talentos : Judo, Aprendiz de Kuntao o Wrestler.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 48",
+  "tipo": "cac",
+  "ac": "4",
+  "clase": "",
+  "requisito": "",
+  "efecto": "4 AC, 3 AC si se tiene uno de estos Talentos: Judo, Aprendiz de Kuntao o Wrestler"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "JtKbHbPQEdYQXnR6",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

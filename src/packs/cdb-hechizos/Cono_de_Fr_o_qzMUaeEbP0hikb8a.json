@@ -1,0 +1,54 @@
+{
+ "_id": "qzMUaeEbP0hikb8a",
+ "_key": "!items!qzMUaeEbP0hikb8a",
+ "name": "Cono de Frío",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Don : Ataque Energético. Modificaciones : Daño +3, Sólo ataque de Cono 10, Efecto Secundario de Frío. Requiere Habilidad : Conocimiento (Saber Arcano).</p><p>El hechicero puede crear un área de frío intenso que se extiende en forma de cono de 10 metros de largo por 5 de ancho extrayendo el calor de manera repentina de todas las criaturas vivas que haya en el área y causando daño de Frío por este motivo.</p><p>Lanzar una Cono de Frío requiere que el hechicero supere una tirada de Conocimiento (Saber Arcano) contra dificultad 9 . El hechizo podrá ser esquivado como con cualquier otro ataque de Área si con 1 AC se puede salir del área y se supera el ataque con una tirada de Esquivar. El Cono de Frío es un ataque de Daño de Frío 4 + el Grado de Éxito que afecta en un Cono de 10 m de largo por 5 m de ancho . Lanzar un Cono de Frío se considera una maniobra de ataque a distancia de 3 AC, y el hechicero puede lanzar todos los que quiera por turno, siempre que los tenga memorizados y le queden suficientes AC, recordando que por cada ataque adicional sufre un -1 a todos los ataques que realice ese turno.</p><p>El Daño que causa el Cono de Frío se considera daño de Frío (ver la sección de Otros Peligros en el Capítulo 9: Combate, Heridas y Curación ).</p><p>Cuesta 16 Puntos de Poder.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Magia Vanciana, pág. 19",
+  "origen": "magico",
+  "origenes": "Mágico",
+  "coste": 16,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Conocimiento (Saber Arcano)",
+  "modificaciones": "Daño +3, Sólo ataque de Cono 10, Efecto Secundario de Frío",
+  "efecto": "Hechizo basado en el Don Ataque Energético.",
+  "activo": true,
+  "consumo": {
+   "tipo": "ninguno",
+   "cantidad": 0
+  },
+  "inestable": false,
+  "preparado": false,
+  "dificultad": 9,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

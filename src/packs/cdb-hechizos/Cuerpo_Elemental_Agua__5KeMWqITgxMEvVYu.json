@@ -1,0 +1,54 @@
+{
+ "_id": "5KeMWqITgxMEvVYu",
+ "_key": "!items!5KeMWqITgxMEvVYu",
+ "name": "Cuerpo Elemental (Agua)",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Don : Cuerpo de Agua (+Anfibio y No Respira).</p><p>Este hechizo hace que el cuerpo del mago, sus ropas y el equipo que lleve se transforme en agua, lo que le permite resistir el daño físico con gran facilidad, pero sigue teniendo que mantener la forma de su cuerpo, no se transforma en un charco.</p><p>Activar el Cuerpo Elemental requiere una Acción Mental, y para cuando esta acaba, el cuerpo del personaje ya es de agua, sin requerir tirada alguna.</p><p>El personaje obtiene un RD 10 en sustitución de su RD, pero los ataques de fuego, plasma o que puedan evaporar el agua le causan el doble de daño, y mientras esté transformado en agua obtiene también los Dones Anfibio y No Respira.</p><p>El efecto del Hechizo dura 5 turnos . Puede ser mantenido activo, pero proporciona un Punto de Fatiga por cada 5 turnos que se mantenga activo.</p><p>Cuesta 16 Puntos de Poder.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Magia Vanciana, pág. 21",
+  "origen": "magico",
+  "origenes": "Mágico",
+  "coste": 16,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Conocimiento (Saber Arcano)",
+  "modificaciones": "",
+  "efecto": "Hechizo basado en el Don Cuerpo de Agua (+Anfibio y No Respira).",
+  "activo": true,
+  "consumo": {
+   "tipo": "ninguno",
+   "cantidad": 0
+  },
+  "inestable": false,
+  "preparado": false,
+  "dificultad": 0,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

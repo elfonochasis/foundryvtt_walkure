@@ -1,0 +1,54 @@
+{
+ "_id": "zkdTSx765vfGGTlk",
+ "_key": "!items!zkdTSx765vfGGTlk",
+ "name": "Invisibilidad",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Don : Camaleón. Modificaciones : Afecta a Otro, Normal e Infrarroja, Invisibilidad, Duración Limitada. Requiere Habilidad : Conocimiento (Saber Arcano).</p><p>El receptor del conjuro (que puede ser el mago o cualquier persona a la que toque) tiene la capacidad de confundirse con el entorno, volviéndose prácticamente invisible. Este efecto tiene una duración, aunque finalizará antes si el personaje ataca y revela con ello su presencia.</p><p>Para lanzar el hechizo se debe realizar una Acción Mental (3 AC) y realizar una tirada de Conocimiento (Saber Arcano) contra dificultad 7 . Si quiere que afecte a otra persona el mago debe tocarle en ese momento. En caso de superar la tirada el personaje objetivo (sea el mago u otro) se volverá invisible a todo tipo de sentidos normales, infravisión u otros sentidos especiales o mágicos, obteniendo además un +2 a la Habilidad de Sigilo para lo que sea pertinente. La duración del hechizo dependerá del resultado obtenido en la tirada de Conocimiento (Saber Arcano) , aunque el hechizo finalizará inmediatamente si el personaje realiza alguna acción considerada de ataque:</p><ul><li>Dificultad 7 : 15 minutos. Dificultad 9 : 30 minutos. Dificultad 11 : 1 hora. <b>Dificultad 13 o más:</b> 2 horas .</li></ul><p>Cuesta 14 Puntos de Poder.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Magia Vanciana, pág. 30",
+  "origen": "magico",
+  "origenes": "Mágico",
+  "coste": 14,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Conocimiento (Saber Arcano)",
+  "modificaciones": "Afecta a Otro, Normal e Infrarroja, Invisibilidad, Duración Limitada",
+  "efecto": "Hechizo basado en el Don Camaleón.",
+  "activo": true,
+  "consumo": {
+   "tipo": "ninguno",
+   "cantidad": 0
+  },
+  "inestable": false,
+  "preparado": false,
+  "dificultad": 7,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

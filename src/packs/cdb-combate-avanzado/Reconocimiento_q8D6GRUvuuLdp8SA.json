@@ -1,0 +1,31 @@
+{
+ "_id": "q8D6GRUvuuLdp8SA",
+ "_key": "!items!q8D6GRUvuuLdp8SA",
+ "name": "Reconocimiento",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Se trata de un uso especial de la Habilidad Atención. Sirve para dar un vistazo a una localización, detectando si hay algo fuera de lugar. No indica qué es, simplemente indica que hay algo que no cuadra. Se trata de una Acción Opuesta de dificultad impuesta por el DJ o contra la Habilidad de Sigilo del oponente.</p><p>Cuesta 1 AC.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 38",
+  "tipo": "varias",
+  "ac": "1",
+  "clase": "",
+  "requisito": "",
+  "efecto": "1 AC"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Cz2CI4rf4slvPHx8",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

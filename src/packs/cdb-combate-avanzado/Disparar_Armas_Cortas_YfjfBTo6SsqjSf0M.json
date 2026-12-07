@@ -1,0 +1,31 @@
+{
+ "_id": "YfjfBTo6SsqjSf0M",
+ "_key": "!items!YfjfBTo6SsqjSf0M",
+ "name": "Disparar Armas Cortas",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>La persona realiza un disparo único con una Arma Corta.</p><p>Se trata de una Acción Opuesta de Armas Cortas del atacante contra Esquivar (sea por la Maniobra Esquivar Disparos o por Ponerse a Cubierto) del defensor, ambas contra una dificultad determinada por la distancia del objetivo y el alcance del arma .</p><p>Daño = Grado de Éxito + Daño del Arma.</p><p>Cuesta 3 AC, 2 AC si se tiene el Talento Pistolero.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 59",
+  "tipo": "dist",
+  "ac": "3",
+  "clase": "",
+  "requisito": "",
+  "efecto": "3 AC, 2 AC si se tiene el Talento Pistolero"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "ANrnEQGNn4oU6HUA",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

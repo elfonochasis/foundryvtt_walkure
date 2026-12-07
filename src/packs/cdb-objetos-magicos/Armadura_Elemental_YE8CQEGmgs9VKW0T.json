@@ -1,0 +1,42 @@
+{
+ "_id": "YE8CQEGmgs9VKW0T",
+ "_key": "!items!YE8CQEGmgs9VKW0T",
+ "name": "Armadura Elemental",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p><b>Requisito:</b> Agilidad +7</p><p>Si las Armaduras de Agua, de Aire, de Fuego o de Tierra son raras, las Armaduras Elementales son mucho más extrañas, a la par que más poderosas. En el fondo todas tienen el mismo encantamiento, pero las Armaduras Elementales lo tienen de manera permanente (siempre que se lleven puestas, claro está), no como una cualidad que se activa ocasionalmente.</p><p>Armadura Elemental de Agua . Mientras se lleve puesta el cuerpo del portador es de agua. La armadura no proporciona bono a la RD, ya que independientemente del tipo de armadura que sea su portador obtiene RD 10 en sustitución de su RD, aunque los ataques de Fuego o Plasma le causan doble de daño, y obtiene los Dones Anfibio y No Respira. [Nivel de Agilidad Mínimo +7] Coste 202.000 Cr.</p><p>Armadura Elemental de Aire +6 a la RD . Mientras se lleve puesta el cuerpo del portador es de aire y obtiene un +3 MOV, un +4 Sigilo y el Don No Respira. [Nivel de Agilidad Mínimo +7] Coste 206.000 Cr.</p><p>Armadura Elemental de Fuego +6 a la RD . Mientras se lleve puesta el cuerpo del portador es de fuego y todos los ataques cuerpo a cuerpo del personaje ven aumentado su daño en 2 (de Fuego), además, los que intenten tocarle o atacarle sufrirán Daño 2 de Fuego. [Nivel de Agilidad Mínimo +7] Coste 194.000 Cr.</p><p>Armadura Elemental de Tierra +10 a la RD . Mientras se lleve puesta el cuerpo del portador es de tierra y obtiene un ++4 adicional a la RD de la armadura. [Nivel de Agilidad Mínimo +7] Coste 198.000 Cr.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Objetos Mágicos, pág. 73",
+  "categoria": "objeto mágico",
+  "cantidad": 1,
+  "estorbo": 0,
+  "nt": "",
+  "coste": "198.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "XHHkPXlac57MyDkF",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

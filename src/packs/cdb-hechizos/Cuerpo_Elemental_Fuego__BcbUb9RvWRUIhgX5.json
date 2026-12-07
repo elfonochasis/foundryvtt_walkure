@@ -1,0 +1,54 @@
+{
+ "_id": "BcbUb9RvWRUIhgX5",
+ "_key": "!items!BcbUb9RvWRUIhgX5",
+ "name": "Cuerpo Elemental (Fuego)",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Don : Cuerpo de Fuego.</p><p>Este hechizo hace que el cuerpo del mago se vea envuelto en llamas, pero sus ropas y su cuerpo no se ven afectados por estas. Mientras este activo es inmune a todo daño de Fuego.</p><p>Activar el Cuerpo Elemental requiere una Acción Mental, y para cuando esta acaba, el cuerpo del personaje ya es de fuego, sin requerir tirada alguna.</p><p>Los ataques cuerpo a cuerpo del personaje ven su Daño aumentado en 2, salvo que el oponente también esté utilizando el poder Cuerpo de Fuego , o lleva protecciones contra el fuego. También le prende fuego a todo material inflamable que toque, y las personas que intenten tocarle (o le ataquen) sufren Daño 2 por quemaduras, aunque sus pies no incendian el suelo por el que camina. El efecto del Hechizo dura 5 turnos . Puede ser mantenido activo, pero proporciona un Punto de Fatiga por cada 5 turnos que se mantenga activo.</p><p>Cuesta 12 Puntos de Poder.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Magia Vanciana, pág. 21",
+  "origen": "magico",
+  "origenes": "Mágico",
+  "coste": 12,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Conocimiento (Saber Arcano)",
+  "modificaciones": "",
+  "efecto": "Hechizo basado en el Don Cuerpo de Fuego.",
+  "activo": true,
+  "consumo": {
+   "tipo": "ninguno",
+   "cantidad": 0
+  },
+  "inestable": false,
+  "preparado": false,
+  "dificultad": 0,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

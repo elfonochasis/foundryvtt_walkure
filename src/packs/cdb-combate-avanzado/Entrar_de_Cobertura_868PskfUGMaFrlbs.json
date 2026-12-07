@@ -1,0 +1,31 @@
+{
+ "_id": "868PskfUGMaFrlbs",
+ "_key": "!items!868PskfUGMaFrlbs",
+ "name": "Entrar de Cobertura",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Un personaje que esté al lado de un muro, pared, mesa, puerta, carro, o lo que el DJ considere apropiado, se podrá beneficiar de la cobertura total que dé el objeto en cuestión si realiza la Maniobra de Entrar en cobertura . Tal como se indica en las Reglas de Cobertura de la página 270 del Manual del Jugador un personaje puede tener una parte del cuerpo a cubierto y otra que no lo ese, por ejemplo si quiere disparar.</p><p>Esta maniobra sirve para representar que el personaje que tenía una parte fuera de cobertura se cubre por completo (lo que a discreción del DJ en algunas situaciones puede requerir tirarse al suelo, arrodillarse, etc.). Un personaje que haya entrado en cubertura recibirá la RD del objeto correspondiente ante los disparos o ataques que se hagan desde un lado donde la cobertura sea efectiva.</p><p>Cuesta 1 AC.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 35",
+  "tipo": "mov",
+  "ac": "1",
+  "clase": "",
+  "requisito": "",
+  "efecto": "1 AC"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "12DjTjKNAAPJeDrV",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

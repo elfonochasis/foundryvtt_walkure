@@ -1,0 +1,54 @@
+{
+ "_id": "N0MkH7Crf4Fl4U6x",
+ "_key": "!items!N0MkH7Crf4Fl4U6x",
+ "name": "Augurio",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Don : Augurios. Requiere Habilidad : Conocimiento (Saber Arcano).</p><p>El mago que conoce este hechizo puede usarlo para ver el futuro, aunque para ello debe estar en el lugar cuyo futuro se quiere ver . Requiere además unas condiciones tranquilas y un mínimo de 5 minutos de uso, por lo que no puede ser usado en combate.</p><p>El DJ interpretará lo que el personaje ve dependiendo del grado de éxito de la Tirada de la Habilidad Conocimiento (Saber Arcano) . Aunque por muy buena que sea la tirada nunca verá los hechos completos, tal como sucederán, sino que siempre le faltará información a lo que vea. Además, el futuro no está escrito en piedra, sino que se trata más bien de un posible futuro.</p><p>La dificultad de la tirada depende de qué momento del pasado o del futuro se quiera ver: Ver que pasará en un día: 11 . Ver que pasará dentro de una semana: 13 . Ver que pasará dentro de un mes: 15 . Ver que pasará dentro de un año: 19 . Ver que pasará en más de un año: 21 .</p><p>Cuesta 9 Puntos de Poder.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Magia Vanciana, pág. 16",
+  "origen": "magico",
+  "origenes": "Mágico",
+  "coste": 9,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Conocimiento (Saber Arcano)",
+  "modificaciones": "",
+  "efecto": "Hechizo basado en el Don Augurios.",
+  "activo": true,
+  "consumo": {
+   "tipo": "ninguno",
+   "cantidad": 0
+  },
+  "inestable": false,
+  "preparado": false,
+  "dificultad": 0,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

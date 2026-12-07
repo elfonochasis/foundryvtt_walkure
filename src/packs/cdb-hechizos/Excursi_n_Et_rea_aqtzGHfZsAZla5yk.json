@@ -1,0 +1,54 @@
+{
+ "_id": "aqtzGHfZsAZla5yk",
+ "_key": "!items!aqtzGHfZsAZla5yk",
+ "name": "Excursión Etérea",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Don : Intangible.</p><p>El cuerpo del hechicero, las ropas y el equipo que lleve se vuelven intangibles, lo que le permite atravesar cualquier material o barrera (que no haya sido creada por un Don con el mismo Origen), pero le impide interactuar físicamente con el mundo material.</p><p>Volverse Intangible requiere una Acción Mental (3 AC) que no requiere tirada alguna, y el cuerpo del hechicero se vuelve etéreo de manera inmediata.</p><p>El personaje no puede interactuar con el mundo sólido, pudiendo moverse con una velocidad igual a su MOV en cualquier dirección, y no puede interactuar (ni sufrir ataques) de nada, salvo de otras criaturas Intangibles y de aquellas barreras y objetos que hayan sido creados por Dones de Origen Mágico o por Hechizos.</p><p>El efecto del Hechizo dura 5 turnos . Puede ser mantenido activo, pero proporciona un Punto de Fatiga por cada 5 turnos que se mantenga activo.</p><p>Cuesta 19 Puntos de Poder.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Magia Vanciana, pág. 25",
+  "origen": "magico",
+  "origenes": "Mágico",
+  "coste": 19,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Conocimiento (Saber Arcano)",
+  "modificaciones": "",
+  "efecto": "Hechizo basado en el Don Intangible.",
+  "activo": true,
+  "consumo": {
+   "tipo": "ninguno",
+   "cantidad": 0
+  },
+  "inestable": false,
+  "preparado": false,
+  "dificultad": 0,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

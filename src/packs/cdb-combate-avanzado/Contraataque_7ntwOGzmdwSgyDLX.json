@@ -1,0 +1,31 @@
+{
+ "_id": "7ntwOGzmdwSgyDLX",
+ "_key": "!items!7ntwOGzmdwSgyDLX",
+ "name": "Contraataque",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Un personaje que vaya a hacer las Maniobras Bloqueo , Parada o Parada con Armas puede declarar antes de realizarlas que va a realizar esas Maniobras junto con un Contraataque . Al hacerlo sumará 3 AC al coste en AC de la Maniobra de Defensa declarada .</p><p>Si la Maniobra de Defensa que se hace junto con el Contraataque tiene éxito el personaje podrá realizar cualquier Maniobra de Ataque que le cueste 3 AC o menos inmediatamente después como si fuese una sola maniobra .</p><p>Sin embargo, si la Maniobra de Defensa que se hace junto con el Contraataque falla el personaje habrá perdido las 3 AC que añade el Contraataque .</p><p>Cuesta 3 AC, 2 AC si se tiene un Talento entre los siguientes: Aprendiz de Armas a 2 Manos, Boxeador Amateur, Karate, Kendo, Maestro de Kung Fu, Maestro de Kuntao o Verdadero Diestro; + el coste de la Maniobra con la que se combine.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 47",
+  "tipo": "cac",
+  "ac": "3",
+  "clase": "ataque",
+  "requisito": "",
+  "efecto": "3 AC, 2 AC si se tiene un Talento entre los siguientes: Aprendiz de Armas a 2 Manos, Boxeador Amateur, Karate, Kendo, Maestro de Kung Fu, Maestro de Kuntao o Verdadero Diestro; + el coste de la Maniobra con la que se combine"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "JtKbHbPQEdYQXnR6",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

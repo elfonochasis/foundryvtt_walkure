@@ -1,0 +1,54 @@
+{
+ "_id": "zWIDgzi7zXB66Tcu",
+ "_key": "!items!zWIDgzi7zXB66Tcu",
+ "name": "Cuerpo Elemental (Aire)",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Don : Cuerpo de Aire (+No Respira).</p><p>Este hechizo hace que el cuerpo del mago, sus ropas y el equipo que lleve se transforme en aire, lo que le permite moverse más rápido y ser más difícil de ver, pero sigue teniendo que mantener la forma de su cuerpo, no puede cambiar de forma y moldearse a todo como un gas.</p><p>Activar el Cuerpo Elemental requiere una Acción Mental, y para cuando esta acaba, el cuerpo del personaje ya es de aire, sin requerir tirada alguna.</p><p>El personaje obtiene un +3 MOV y +4 a Sigilo (que no se puede combinar con ningún otro bono procedente de otro Don, Talento, Hechizo y Objeto Mágico), y mientras esté transformado obtiene también el Don No Respira. El daño le afecta de forma normal. El efecto del Hechizo dura 5 turnos . Puede ser mantenido activo, pero proporciona un Punto de Fatiga por cada 5 turnos que se mantenga activo.</p><p>Cuesta 18 Puntos de Poder.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Magia Vanciana, pág. 21",
+  "origen": "magico",
+  "origenes": "Mágico",
+  "coste": 18,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Conocimiento (Saber Arcano)",
+  "modificaciones": "",
+  "efecto": "Hechizo basado en el Don Cuerpo de Aire (+No Respira).",
+  "activo": true,
+  "consumo": {
+   "tipo": "ninguno",
+   "cantidad": 0
+  },
+  "inestable": false,
+  "preparado": false,
+  "dificultad": 0,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

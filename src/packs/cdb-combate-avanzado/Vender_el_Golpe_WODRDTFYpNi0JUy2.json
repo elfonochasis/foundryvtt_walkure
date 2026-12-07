@@ -1,0 +1,31 @@
+{
+ "_id": "WODRDTFYpNi0JUy2",
+ "_key": "!items!WODRDTFYpNi0JUy2",
+ "name": "Vender el Golpe",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Esta Maniobra se usará poco en combate, salvo que se quiera fingir que es un combate, pero en un falso combate en el que se quiera aparentar que se sufre daño es la maniobra a usar.</p><p>Esta Maniobra sustituye a cualquier Maniobra de Defensa que el personaje sepa hacer, e implica que cuando se recibe el ataque el personaje que Vende el Golpe está intentando a la vez esquivar el ataque del que es objetivo y aun así que parezca que dicho ataque tiene todos los efectos que debería, sea rompiendo una bolsa de sangre en su ropa, sea saliendo despedido por los aires, etc. Para esta Maniobra en lugar de la Habilidad Esquivar usaremos Disfraz o Engañar, aunque el valor efectivo que se usa nunca podrá ser superior a lo que el personaje tenga en Esquivar .</p><p>Se trata de una Acción Opuesta de Disfraz o Engañar del defensor (limitada por el Esquivar del personaje) contra Armas a 1 Mano / Armas a 2 Manos / Armas Cuerpo a Cuerpo/Pelea del atacante (según la Maniobra de Ataque que haga) , en la que además de vencer al atacante el defensor debe superar dificultad 9 . Si el defensor tiene éxito recibirá todos los efectos del ataque que no sean de daño (se reducirán sus AC por estar agarrado, saldrá volando por los aires los metros correspondientes, etc.), pero aunque parezca que se ha hecho daño, no ha sido así, ni siquiera de daño adicional como una caída o similar.</p><p>Quien quiera darse cuenta de que el golpe ha sido un engaño tiene que realizar una Acción Opuesta de Averiguar Intenciones contra el resultado de Disfraz o Engañar obtenido.</p><p>Esta Maniobra no se considera Maniobra de Defensa (ni acumula negativos como tal). También se puede usar para sustituir cualquier Tirada de Vigor, Pelea, Esquivar o similar que una Maniobra pida sin que cueste AC,</p><p>Cuesta 1 AC Más que la Maniobra que sustituye, salvo que se tenga el Talento Wrestler.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 39",
+  "tipo": "varias",
+  "ac": "1",
+  "clase": "ataque",
+  "requisito": "",
+  "efecto": "1 AC Más que la Maniobra que sustituye, salvo que se tenga el Talento Wrestler"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Cz2CI4rf4slvPHx8",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

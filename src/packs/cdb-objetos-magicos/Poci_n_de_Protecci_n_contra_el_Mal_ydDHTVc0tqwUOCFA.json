@@ -1,0 +1,42 @@
+{
+ "_id": "ydDHTVc0tqwUOCFA",
+ "_key": "!items!ydDHTVc0tqwUOCFA",
+ "name": "Poción de Protección contra el Mal",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/medicina.svg",
+ "system": {
+  "descripcion": "<p>Protección contra el Mal: Basado en el Hechizo del mismo nombre (Don Resistencia al Mal; Modificaciones Fortalecer a Otro, Duración Limitada). El personaje que tome la Poción obtiene +2 RD contra el Daño Impío y +2 a las tiradas de Vigor para resistir efectos malignos durante 15 minutos. Coste de Investigación 7. Coste de Creación 350 Cr.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Objetos Mágicos, pág. 29",
+  "categoria": "poción",
+  "cantidad": 1,
+  "estorbo": 0.1,
+  "nt": "",
+  "coste": "350 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "gdq3hedKRTuLFyv8",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

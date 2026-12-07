@@ -1,0 +1,41 @@
+{
+ "_id": "bH9su5BId89Gg1HX",
+ "_key": "!items!bH9su5BId89Gg1HX",
+ "name": "Puntería a Caballo",
+ "type": "talento",
+ "img": "systems/cdb-engine/assets/icons/talento.svg",
+ "system": {
+  "descripcion": "<p>Requisito : Estar Entrenado en Montar y tener una Habilidad entre Arco , Armas Arrojadizas , Armas Cortas o Armas Largas a +3 o más. El personaje ha entrenado una y otra vez en usar armas a distancia montando a caballo, y gracias a dicho entrenamiento (o quizás a un talento natural), es capaz de ignorar la penalización de -2 al usar armas a distancia estando sobre una montura . Además, si se combina con el Talento Puntería Zen los movimientos de la montura no hacen perder la bonificación por Apuntar como normalmente sucedería. Cuesta 6 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 23",
+  "coste": 6,
+  "nivel": 1,
+  "nivelMax": 1,
+  "efecto": "Requisitos: Estar Entrenado en Montar y tener una Habilidad entre Arco, Armas Arrojadizas, Armas Cortas o Armas Largas a +3 o más. ",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "hmBCn37eoZ8AfOUc",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

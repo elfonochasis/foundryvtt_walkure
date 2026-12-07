@@ -1,0 +1,31 @@
+{
+ "_id": "zuxsCHy1y3jYpdUq",
+ "_key": "!items!zuxsCHy1y3jYpdUq",
+ "name": "Parada con Armas Improvisadas",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>El personaje para con un arma cuerpo a cuerpo un ataque. Se trata de una Acción Opuesta de Pelea del defensor contra Armas a 1 Mano / Armas a 2 Manos / Armas Cuerpo a Cuerpo/Pelea del atacante (según la Maniobra de Ataque que haga) , en la que además de vencer al atacante el defensor debe superar dificultad 9 .</p><p>El personaje puede parar ataques que no vayan dirigidos a él , aunque para ello debe estar adyacente a la persona que realiza el ataque y el objetivo del ataque este también podrá realizar Maniobras de Defensa contra dicho ataque.</p><p>Recuerda que cada Maniobra de Defensa que se realice en un turno más allá de la primera proporciona un -1 al resto de Maniobras de Defensa que se hagan ese turno. Para mayor claridad ofrecemos el listado concreto de Maniobras de Ataque contra las que se puede usar esta Maniobra de Defensa (todas aquellas que no permiten realizar una tirada sin que le cueste AC al defensor): 1-2, Atacar con Armas a 1 Mano, Atacar con Armas a 2 Manos, Atacar con Armas Improvisadas, Ataque Doble, Cargar, Cargar con Montura, Directo, Jab, Fintar, Golpe en el Aire, Golpear con el Cuerpo, Patada y Puñetazo .</p><p>El Talento Marrullero permite usar también Armas a 1 Mano , Armas a 2 Manos o Armas Cuerpo a Cuerpo en lugar de Pelea al combatir con un Arma Improvisada. El Talento Luchador Callejero proporciona un +1 a Pelea al realizar esta Maniobra.</p><p>Cuesta 2 AC.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 53",
+  "tipo": "cac",
+  "ac": "2",
+  "clase": "ataque",
+  "requisito": "",
+  "efecto": "2 AC"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "JtKbHbPQEdYQXnR6",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

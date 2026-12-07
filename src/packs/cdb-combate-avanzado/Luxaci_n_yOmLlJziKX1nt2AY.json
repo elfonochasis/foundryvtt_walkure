@@ -1,0 +1,31 @@
+{
+ "_id": "yOmLlJziKX1nt2AY",
+ "_key": "!items!yOmLlJziKX1nt2AY",
+ "name": "Luxación",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Esta Maniobra requiere realizar previamente un Agarrón o un Agarrón con las Piernas sobre una extremidad del enemigo (con un penalizador de -1 por apuntar a una parte general del cuerpo: un brazo o una pierna). Si se tiene éxito, además de lo descrito en la maniobra de Agarrón, se sufrirá un daño por Luxación . El daño por Luxación se adquiere a un ritmo de 2 PF por turno, 4 PF por turno si se supera la tirada con un grado de éxito de 2 o superior , pero es daño que ignora la RD, excepto la proveniente de Súper-Resistencia .</p><p>Para causar este daño solo hay que dedicar cada turno las AC necesarias de esta Maniobra, pero nada impide al que está luxando realizar otras Maniobras como pegar Patadas o Puñetazos (según sea factible) o incluso Levantar (a discreción del DJ).</p><p>Es necesario indicar que aunque la Maniobra Apuntar el Golpe diga que apuntar a una parte general del cuerpo aumenta la dificultad del ataque en 2 en este caso no es así, y esto es porque para llegar a esta maniobra el personaje ha tenido que realizar otra antes, por lo que consideramos que en esa maniobra ya ha servido como preparación para hacer la Luxación . Para un ataque directamente a una extremidad que no pasa por la Maniobra Agarrón y que por lo tanto si requiere un Apuntar el Golpe mira Coger una Extremidad .</p><p>Cuesta 4 AC, 3 AC si se tiene el Talento Luchador.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 52",
+  "tipo": "cac",
+  "ac": "4",
+  "clase": "",
+  "requisito": "",
+  "efecto": "4 AC, 3 AC si se tiene el Talento Luchador"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "JtKbHbPQEdYQXnR6",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "_id": "28ZQOOB9ddV4JQoo",
+ "_key": "!items!28ZQOOB9ddV4JQoo",
+ "name": "Capa de Etereidad",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p><b>Requisito:</b> Voluntad +2</p><p>Esta capa permite a quien se la pone volverse etéreo, con todo lo bueno y malo que esto implica. Es un objeto mágico muy sencillo, pero como se trata de un objeto muy habitual hemos querido incluirlo.</p><p>Capa de Etereidad (1 Hechizo) . Hechizo Excursión Etérea (3 usos al día) : Activar el objeto requiere una Acción Mental, tras lo que el personaje se volverá etéreo durante 5 turnos, aunque el portador puede gastar un Punto de Fatiga por cada 5 turnos adicionales que quiera mantenerlo activo. [Nivel de Voluntad Mínimo +2] Cuesta 58.000 Cr .</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Objetos Mágicos, pág. 79",
+  "categoria": "objeto mágico",
+  "cantidad": 1,
+  "estorbo": 0,
+  "nt": "",
+  "coste": "58.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Qpp7HLRr5ZVbPsUK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

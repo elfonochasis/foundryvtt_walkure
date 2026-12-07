@@ -1,0 +1,31 @@
+{
+ "_id": "2t1d5e23NR6sUgqr",
+ "_key": "!items!2t1d5e23NR6sUgqr",
+ "name": "Apuntar",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Un personaje puede decidir apuntar a un enemigo con un arma a distancia. Si atacante realiza una maniobra de Apuntar obtiene +1 al Ataque . Por cada maniobra sucesiva de apuntar se gana otro +1 hasta un máximo de +3; aunque deben realizarse en turnos sucesivos, no se puede acumular los beneficios de más de una maniobra de Apuntar por turno a no ser que se dispare, pues en ese caso si se puede volver a realizar la maniobra.</p><p>No se pueden realizar maniobras de movimiento y apuntar en un mismo turno salvo que se tenga el Talento Puntería Zen (y siempre que se tengan AC para hacerlo).</p><p>Cuesta 2 AC.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 58",
+  "tipo": "dist",
+  "ac": "2",
+  "clase": "",
+  "requisito": "",
+  "efecto": "2 AC"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "ANrnEQGNn4oU6HUA",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

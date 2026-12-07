@@ -1,0 +1,31 @@
+{
+ "_id": "UgK2vJtah81ron9x",
+ "_key": "!items!UgK2vJtah81ron9x",
+ "name": "Atacar con Armas a 1 Mano",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>La persona ataca con un arma cuerpo a cuerpo de una mano. Se trata de una Acción No Opuesta contra dificultad 7 si el objetivo no se resiste, o una Acción Opuesta de Armas a 1 Mano / Armas Cuerpo a Cuerpo del atacante contra Armas a 1 Mano / Armas a 2 Manos / Armas Cuerpo a Cuerpo / Pelea / Esquivar del defensor (según la Maniobra de Defensa que haga), ambas contra dificultad 7 .</p><p>Daño = Grado de Éxito + Bonificación al</p><ul><li>Daño + Daño del Arma.</li></ul><p>Algunas armas tienen un Vigor Mínimo (o Agilidad Mínima) . Si no se tiene ese valor se tiene un negativo igual a la cantidad que le falte.</p><p>Cuesta 3 AC, 2 AC si se tiene uno de estos Talentos : Combatiente Montado, Maestro de Armas a 1 Mano o Navajero.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 44",
+  "tipo": "cac",
+  "ac": "3",
+  "clase": "defensa",
+  "requisito": "",
+  "efecto": "3 AC, 2 AC si se tiene uno de estos Talentos: Combatiente Montado, Maestro de Armas a 1 Mano o Navajero"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "JtKbHbPQEdYQXnR6",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

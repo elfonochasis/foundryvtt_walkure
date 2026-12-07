@@ -1,0 +1,31 @@
+{
+ "_id": "qc8sFMPT3czUyMV2",
+ "_key": "!items!qc8sFMPT3czUyMV2",
+ "name": "Disparo en el Aire",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Requisitos : Un Talento entre Arquero u Gun Kata .</p><p>Un personaje con los Talentos Arquero u Gun Kata puede saltar y disparar a un rival desde el aire. Al saltar y disparar se proporciona un -1 a aquellas personas que le disparen ese turno.</p><p>Como aspecto negativo, para poder realizar esta acción es necesario o bien tomar carrerilla y saltar, o bien saltar sobre el contrincante desde una posición más elevada por lo que se tienen que pagar las AC de ese movimiento.</p><p>Como sucede con las Maniobras de Carga o la Carga en Montura , el coste en AC del movimiento y del ataque se suma y reduce el Momento de Iniciativa como si fuese una sola maniobra .</p><p>Cuesta las AC del ataque más las del movimiento.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 60",
+  "tipo": "dist",
+  "ac": "las",
+  "clase": "",
+  "requisito": "Un Talento entre Arquero u Gun Kata",
+  "efecto": "las AC del ataque más las del movimiento"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "ANrnEQGNn4oU6HUA",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

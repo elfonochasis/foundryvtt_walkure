@@ -1,0 +1,42 @@
+{
+ "_id": "MxnkAdqvGJTczSpO",
+ "_key": "!items!MxnkAdqvGJTczSpO",
+ "name": "Figuras de Poder Maravilloso",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p><b>Requisito:</b> Voluntad +2</p><p>Existen cientos de variantes de esta clase de objetos mágicos, se podría decir que cada figura de poder maravilloso es un objeto único.</p><p>Cada figura representa a una criatura que puede ser invocada para que luche al lado de quien la invoca. Para esto es necesario colocar la figura en el suelo (2 AC) y decir la palabra de mando seguido de la orden que se quiera dar a la criatura, y que no puede ser de más de 4 palabras (1 AC).</p><p>Figura de Poder Maravilloso de Dragón Occidental (1 Don) . Don Invocar Dragón Occidental (3 usos al día) : Usar la figura cuesta 3 AC (2 AC de dejarla en el suelo y 1 AC activarla) y como parte de esta el usuario puede dar una orden de hasta 4 palabras al Dragón Occidental (pág. 152 del Manual del DJ) que aparecerá en el lugar de la figura. La criatura obedecerá a su invocador durante 5 turnos, tras lo que desaparecerá; aunque el invocador puede gastar un Punto de Fatiga por cada 5 turnos adicionales que quiera mantenerlo activo. [Nivel de Voluntad Mínimo +2] Cuesta 302.666 Cr.</p><p>Figura de Poder Maravilloso de Serpiente de Agua (1 Don) . Don Invocar Serpiente de Agua (3 usos al día) : Usar la figura cuesta 3 AC (2 AC de dejarla en el suelo y 1 AC activarla) y como parte de esta el usuario puede dar una orden de hasta 4 palabras a la Serpiente de Agua (pág. 158 del Manual del DJ) que aparecerá en el lugar de la figura. [Nivel de Voluntad Mínimo +2] Cuesta 73.500 Cr.</p><p>Figura de Poder Maravilloso de Elemental de Aire (1 Don) . Don Invocar Elemental de Aire (3 usos al día) : Usar la figura cuesta 3 AC (2 AC de dejarla en el suelo y 1 AC activarla) y como parte de esta el usuario puede dar una orden de hasta 4 palabras al Elemental de Aire (pág. 158 del Manual del DJ) que aparecerá en el lugar de la figura. La criatura obedecerá a su invocador durante 5 turnos, tras lo que desaparecerá; aunque el invocador puede gastar un Punto de Fatiga por cada 5 turnos adicionales que quiera mantenerlo activo. [Nivel de Voluntad Mínimo +2] Cuesta 120.000 Cr.</p><p>Figura de Poder Maravilloso de Elemental de Fuego (1 Don) . Don Invocar Elemental de Fuego (3 usos al día) : Usar la figura cuesta 3 AC (2 AC de dejarla en el suelo y 1 AC activarla) y como parte de esta el usuario puede dar una orden de hasta 4 palabras al Elemental de Fuego (pág. 158 del Manual del DJ) que aparecerá en el lugar de la figura. La criatura obedecerá a su invocador durante 5 turnos, tras lo que desaparecerá; aunque el invocador puede gastar un Punto de Fatiga por cada 5 turnos adicionales que quiera mantenerlo activo. [Nivel de Voluntad Mínimo +2] Cuesta 50.000 Cr.</p><p>Figura de Poder Maravilloso de Elemental de Tierra (1 Don) . Don Invocar Elemental de Tierra (3 usos al día) : Usar la figura cuesta 3 AC (2 AC de dejarla en el suelo y 1 AC activarla) y como parte de esta el usuario puede dar una orden de hasta 4 palabras al Elemental de Tierra (pág. 158 del Manual del DJ) que aparecerá en el lugar de la figura. La criatura obedecerá a su invocador durante 5 turnos, tras lo que desaparecerá; aunque el invocador puede gastar un Punto de Fatiga por cada 5 turnos adicionales que quiera mantenerlo activo. [Nivel de Voluntad Mínimo +2] Cuesta 212.000 Cr.</p><p>Figura de Poder Maravilloso de Golem de Hierro (1 Don) . Don Invocar Golem de Hierro (3 usos al día) : Usar la figura cuesta 3 AC (2 AC de dejarla en el suelo y 1 AC activarla) y como parte de esta el usuario puede dar una orden de hasta 4 palabras al Golem de Hierro (pág. 166 del Manual del DJ) que aparecerá en el lugar de la figura. La criatura obedecerá a su invocador durante 5 turnos, tras lo que desaparecerá; aunque el invocador puede gastar un Punto de Fatiga por cada 5 turnos adicionales que quiera mantenerlo activo. [Nivel de Voluntad Mínimo +2] Cuesta 98.000 Cr.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Objetos Mágicos, pág. 81",
+  "categoria": "objeto mágico",
+  "cantidad": 1,
+  "estorbo": 0,
+  "nt": "",
+  "coste": "98.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Qpp7HLRr5ZVbPsUK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

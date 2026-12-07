@@ -1,0 +1,31 @@
+{
+ "_id": "qcaReRN4yqARnhCi",
+ "_key": "!items!qcaReRN4yqARnhCi",
+ "name": "Usar Objetos del Entorno",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Un personaje que vaya a hacer las Maniobras Derribar , Empujar o Proyectar puede intentar aprovechar objetos de la localización para hacer más daño a su objetivo lanzándolos contra dichos objetos. En tal caso el personaje tendrá un -1 a la tirada que haga para la Maniobra con la que se combine Usar objetos del Entorno . Si la Maniobra que se combina con Usar Objeto del Entorno tiene éxito habrá que sumar el Grado de Éxito obtenido más la Bonificación al Daño de la víctima de la maniobra y aplicarlo como Daño al Objeto . Si éste se rompe la Maniobra que se ha combinado con Usar Objeto del Entorno tendrá un bono al Daño igual a la RD del objeto, si no se rompe tendrá un Bono al Daño igual a la mitad de la RD del objeto.</p><p>Cuesta 1 AC + el coste de la Maniobra con la que se combine.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 57",
+  "tipo": "cac",
+  "ac": "1",
+  "clase": "",
+  "requisito": "",
+  "efecto": "1 AC + el coste de la Maniobra con la que se combine"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "JtKbHbPQEdYQXnR6",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

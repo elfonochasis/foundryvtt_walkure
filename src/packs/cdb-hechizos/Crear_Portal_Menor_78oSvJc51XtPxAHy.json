@@ -1,0 +1,54 @@
+{
+ "_id": "78oSvJc51XtPxAHy",
+ "_key": "!items!78oSvJc51XtPxAHy",
+ "name": "Crear Portal Menor",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Don : Abrir Portal. Modificaciones : Alcance del Portal 500 m. Requiere Habilidad : Conocimiento (Saber Arcano). El hechicero puede abrir un portal a lugares que conozca en profundidad. Dicho portal puede ser atravesado por otras personas mientras el se concentre, pero se cerrará automáticamente tras que el mago que lo ha creado lo cruza.</p><p>Para abrir el Portal el personaje debe concentrarse (gastando 3 AC para realizar una Acción Mental) y debe superar una Tirada de la Habilidad Conocimiento (Saber Arcano) contra dificultad 17 . Por cada turno más allá del primero en que se concentre (realizando una Acción Mental) reducirá la Dificultad en 1, con un máximo de 10 turnos (para tirar contra dificultad 7) . El portal puede tener hasta 2 metros de radio (a voluntad del lanzador) y el destino del mismo puede estar en cualquier lugar a 500 m de distancia del lanzador, teniendo que ser obligatoriamente un lugar que conozca lo suficiente (esto es, un lugar en el que haya pasado como mínimo una hora pudiendo estudiar las energías místicas de la localización).</p><p>Mientras el Portal está abierto el mago solo puede moverse y gastar AC para realizar Acciones Mentales. Puede utilizar otros Dones, siempre que no requieran gasto de AC en algo que no sea una Acción Mental. El Portal se mantiene abierto mientras el personaje se concentre (gastando 3 AC por la Acción Mental) y sufriendo 2 Puntos de Fatiga por cada turno que se mantenga abierto más allá del turno en que se lanza. El Portal funciona en los dos sentidos y permanece abierto mientras el personaje lo mantiene, o hasta que lo cruza, pues el Portal se colapsa justo tras su creador.</p><p>Cuesta 17 Puntos de Poder.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Magia Vanciana, pág. 19",
+  "origen": "magico",
+  "origenes": "Mágico",
+  "coste": 17,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Conocimiento (Saber Arcano)",
+  "modificaciones": "Alcance del Portal 500 m",
+  "efecto": "Hechizo basado en el Don Abrir Portal.",
+  "activo": true,
+  "consumo": {
+   "tipo": "ninguno",
+   "cantidad": 0
+  },
+  "inestable": false,
+  "preparado": false,
+  "dificultad": 17,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

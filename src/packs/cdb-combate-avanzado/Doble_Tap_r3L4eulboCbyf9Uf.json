@@ -1,0 +1,31 @@
+{
+ "_id": "r3L4eulboCbyf9Uf",
+ "_key": "!items!r3L4eulboCbyf9Uf",
+ "name": "Doble Tap",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>El Doble Tap es una Maniobra de Armas Cortas que consiste en realizar dos disparos al mismo blanco en muy poco tiempo, y que solo se puede realizar con algunas armas. El ataque se realiza con una penalización de -1, pero si impacta tiene un +2 al daño.</p><p>Se trata de una Acción Opuesta de Armas Cortas -1 del atacante contra Esquivar (sea por la Maniobra Esquivar Disparos o por Ponerse a Cubierto) del defensor, ambas contra dificultad determinada por la distancia del objetivo y el alcance del arma .</p><p>Daño = Grado de Éxito +2 + Daño del Arma.</p><p>Solo puede hacerse con aquellas Armas Cortas en cuya CdF indica DT .</p><p>Cuesta 5 AC.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 61",
+  "tipo": "dist",
+  "ac": "5",
+  "clase": "",
+  "requisito": "",
+  "efecto": "5 AC"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "ANrnEQGNn4oU6HUA",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

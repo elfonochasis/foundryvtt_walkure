@@ -1,0 +1,31 @@
+{
+ "_id": "I0Blt2efz9R6MXad",
+ "_key": "!items!I0Blt2efz9R6MXad",
+ "name": "Juego de Pies",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Requisitos : Un Talento entre Boxeador Amateur o Mestre de Capoeira.</p><p>Una persona con el Talento Boxeador Amateur o Mestre de Capoeira puede siempre que lucha cuerpo a cuerpo, ejecutar una suerte de “baile” alrededor de su oponente con el fin de confundirlo y que no sepa dónde golpear.</p><p>El personaje que declara un Juego de Pies hace inmediatamente una Tirada de Esquivar de dificultad 9 y si tiene éxito podrá mantener el resultado de dicha tirada contra cualquier ataque que reciba sin tener que gastar AC ni tirar Esquivar hasta que acabe el combate, deje de hacer el juego de pies o reciba daño, lo que suceda primero. En cuanto el personaje sufra daño (por un ataque que cause daño normal o de fatiga, sea cuerpo a cuerpo, a distancia o el efecto de un Don) el efecto defensivo de Juego de Pies acabará.</p><p>Además si el personaje ejecuta una Carga , Correr , realiza un Golpe en el Aire , un Salto u otra Maniobra que pueda implicar que deja de hacer el Juego de Pies pierde el efecto defensivo de manera inmediata.</p><p>Cuesta 3 AC</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 35",
+  "tipo": "mov",
+  "ac": "3",
+  "clase": "",
+  "requisito": "Un Talento entre Boxeador Amateur o Mestre de Capoeira",
+  "efecto": "3 AC"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "12DjTjKNAAPJeDrV",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

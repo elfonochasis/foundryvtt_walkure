@@ -1,0 +1,42 @@
+{
+ "_id": "ZHgx2JCQEqeSOfIC",
+ "_key": "!items!ZHgx2JCQEqeSOfIC",
+ "name": "Armadura de Escamas de Dragón",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p><b>Requisito:</b> Agilidad +5</p><p>Los dragones son uno de los monstruos de fantasía más importantes, y matar a uno de ellos para hacerse con una armadura es una de las historias clásicas. Tanto que incluso encontrarse una de esas armaduras tiende a ser una historia en sí misma, sea la historia del dragón con cuyas escamas se ha creado, la del cazador que mato a dicho dragón, la del habilidoso artesano que le ha dado forma o la del capaz asesino que dio muerte a su último portador.</p><p>La armadura de escamas de dragón que presentamos supone que se han colocado las escamas sobre una cota de malla, usando la técnica de Malla Combinada que aparece en NT 3. En NT 1 y 2 se debería aplicar las escamas de dragón a una armadura de placas correspondiente.</p><p>Malla Combinada +4 a la RD . Proporciona a su portador dos niveles en el Don Resistencia al elemento del aliento del dragón (habitualmente Ácido, Frío, Fuego o Electricidad, pero también son posibles Plasma e incluso Radiación). [Nivel de Agilidad Mínimo +5] Coste 124.000 Cr.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Objetos Mágicos, pág. 72",
+  "categoria": "objeto mágico",
+  "cantidad": 1,
+  "estorbo": 0,
+  "nt": "",
+  "coste": "124.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "XHHkPXlac57MyDkF",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

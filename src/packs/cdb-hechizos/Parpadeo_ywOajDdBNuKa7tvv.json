@@ -1,0 +1,54 @@
+{
+ "_id": "ywOajDdBNuKa7tvv",
+ "_key": "!items!ywOajDdBNuKa7tvv",
+ "name": "Parpadeo",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Don : Parpadeo. Requiere Habilidad : Conocimiento (Saber Arcano).</p><p>El hechicero puede teleportarse hasta 10 metros en cualquier dirección, desapareciendo del lugar en el que se encuentra y apareciendo en otro lugar a una distancia de hasta 10 metros, sin que sea necesario que el hechicero vea el lugar al que se transporta. No puede llevar a ningún otro ser vivo con el (salvo que sea un simbionte o esté integrado en su cuerpo de alguna manera), pero si puede teleportar todo el equipo que pueda transportar de manera habitual.</p><p>Para realizar un Parpadeo el hechicero debe concentrarse (gastando una cantidad de AC que variará según la cantidad que se desplace) y debe superar una Tirada de la Habilidad Conocimiento (Saber Arcano) contra dificultad 9 si puede ver al lugar al que se teleporta, o contra dificultad 13 si el mago no puede ver al lugar al que se teleporta. Cada intento de realizar un Parpadeo, tenga efecto o no, proporciona 1 Punto de Fatiga .</p><p>Las Acciones de Combate que requiere este Don para ser usado dependen de los metros que se quiera teleportar el hechicero:</p><ul><li>Se desplaza hasta 3 metros : 1 AC . Se desplaza hasta 6 metros : 2 AC . Se desplaza hasta 10 metros : 3 AC .</li></ul><p>Parpadeo se puede usar para esquivar ataques, usando Parpadeo en lugar de Esquiva . Para esto el personaje no puede realizar un Parpadeo de más de 3 metros (1 AC). El personaje que quiere esquivar con un Parpadeo deberá igualar o superar la tirada del ataque que quiere esquivar, aparte de la dificultad del propio Parpadeo con la tirada de Conocimiento (Saber Arcano) .</p><p>Cuesta 10 Puntos de Poder.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Magia Vanciana, pág. 34",
+  "origen": "magico",
+  "origenes": "Mágico",
+  "coste": 10,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Conocimiento (Saber Arcano)",
+  "modificaciones": "",
+  "efecto": "Hechizo basado en el Don Parpadeo.",
+  "activo": true,
+  "consumo": {
+   "tipo": "ninguno",
+   "cantidad": 0
+  },
+  "inestable": false,
+  "preparado": false,
+  "dificultad": 9,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

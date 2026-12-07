@@ -1,0 +1,42 @@
+{
+ "_id": "hmFbLAZzHqyEYe2Y",
+ "_key": "!items!hmFbLAZzHqyEYe2Y",
+ "name": "Mjolnir",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p><b>Requisito:</b> Habilidad +8</p><p>Mjolnir es el nombre del martillo de Thor. Uno de los mitos más populares sobre su origen es relatado en el Skáldskaparmál, donde se menciona que los enanos Sindri y Brok lo forjaron y obsequiaron a Thor como parte de una apuesta que les realizara Loki. Tiene la capacidad de pulverizar todo lo que toca, y tanto el trueno como el rayo son domeñados por el poder del martillo. Se puede usar como un arma arrojadiza, y siempre encuentra el camino de vuelta hasta su portador.</p><p>Martillo de Guerra Aplastante, Arrojadizo (1/15/25) Retornante y Electrizante <b>+3 al Ataque y +3 al Daño.</b> Aplastante (exactamente igual que Perforante a efectos de reglas) . [Nivel de Habilidad Mínimo +8] Coste 440.000 Cr.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Objetos Mágicos, pág. 71",
+  "categoria": "objeto mágico",
+  "cantidad": 1,
+  "estorbo": 0,
+  "nt": "",
+  "coste": "440.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "az2WQQ8RSDMHXT5S",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "_id": "qkwclywFU1TPgacg",
+ "_key": "!items!qkwclywFU1TPgacg",
+ "name": "Levantar",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Esta maniobra representa que se levanta a un personaje por encima del suelo, sea para transportarlo como un saco, sea para levantarlo por encima de la cabeza para hacer una proyección después, etc. Si el objetivo del Levantar es voluntario no requerirá ninguna Maniobra adicional, pero si no lo es requerirá que se realice antes una maniobra de Agarrón (o Presa ).</p><p>Si el objetivo es voluntario para levantarlo hay que superar una tirada de Vigor de dificultad 9 + la diferencia de Escala entre el personaje y el objetivo del Levantar .</p><p>Si el objetivo es involuntario es necesario que el personaje haya realizado previamente una Maniobra de Agarrón para intentar Levantar a su objetivo y para ello tendrá que superar una tirada de Vigor de dificultad 11 + la diferencia de Escala entre el personaje y el objetivo del Levantar . Pero si falla la tirada la víctima del Agarrón tendrá un bonificador a las maniobras de Escapar que intente hacer igual al Grado de Fracaso obtenido. El personaje que ha realizado el Levantar puede hacerle una Luxación, o pasar a hacer una Presa , para luego Asfixiarlo . También puede hacer un Moverse Agarrando, para el que tendrá un bonificador de +1. De todas formas lo más común será realizar un Proyectar , que además puede recibir un bono al daño igual al Grado de Éxito del Levantar o un bono a la distancia que se lanza con el Proyectar igual al Grado de Éxito .</p><p>Cuesta 4 AC, 3 AC si se tiene el Talento Rescatador.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 51",
+  "tipo": "cac",
+  "ac": "4",
+  "clase": "",
+  "requisito": "",
+  "efecto": "4 AC, 3 AC si se tiene el Talento Rescatador"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "JtKbHbPQEdYQXnR6",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

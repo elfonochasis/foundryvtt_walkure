@@ -1,0 +1,31 @@
+{
+ "_id": "Sy66SoPbRFoMVt6k",
+ "_key": "!items!Sy66SoPbRFoMVt6k",
+ "name": "Ataque Torbellino",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Requisitos : Un Talento entre Mestre de Capoeira , Kenjutsu, Maestro de Kung Fu , Maestro de Armas a 2 Manos o Mestre da Capoeira .</p><p>Es necesario tener un Talento entre Mestre de Capoeira, Kenjutsu, Maestro de Kung Fu o Maestro de Armas a 2 Manos para poder realizad esta Maniobra. La persona ataca a 3 o más enemigos que estén adyacentes sin tener los negativos por realizar sucesivas Maniobras de Ataque (aunque si aplica los que ya pudiese tener), sea porque realiza un poderoso ataque giratorio con un arma a dos manos o porque gira sobre sí mismo usando su propia inercia para dar patadas a los que están a su alrededor. El atacante solo realizará una tirada y el daño que cause se aplicará de manera independiente a todos los que se encuentren adyacentes a él , sean amigos o enemigos.</p><p>Para realizar esta maniobra se deben tener como mínimo 3 personajes adyacentes (sean aliados o enemigos). Y el atacante realizará una única Acción No Opuesta contra dificultad 9 si ninguno de los distintos objetivos se resisten, o una única Acción Opuesta de Armas a 2 Manos / Armas Cuerpo a Cuerpo / Pelea del atacante contra Armas a 1 Mano / Armas a 2 Manos / Armas Cuerpo a Cuerpo / Pelea / Esquivar de cada uno de los personajes adyacentes (según la Maniobra de Defensa que hagan) , en la que el atacante debe superar dificultad 9 (y se comparará individualmente con cada defensa para obtener el Grado de Éxito de cada ataque).</p><p>Daño de cada personaje adyacente = Grado de Éxito + Bonificación al Daño + Daño del</p><ul><li>Arma (+1 en caso de Capoeira).</li></ul><p>La gran mayoría de armas tienen una puntuación de Vigor Mínimo que es necesaria para usarla. Si no se tiene esa puntuación se tiene un negativo al uso del arma igual a la cantidad de Vigor que le falte al personaje para llegar al Vigor Mínimo del arma.</p><p>Cuesta 4 AC +2 AC por cada personaje adyacente más allá del primero (sean amigos o enemigos).</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 45",
+  "tipo": "cac",
+  "ac": "4",
+  "clase": "defensa",
+  "requisito": "Un Talento entre Mestre de Capoeira, Kenjutsu, Maestro de Kung Fu, Maestro de Armas a 2 Manos o Mestre da Capoeira",
+  "efecto": "4 AC +2 AC por cada personaje adyacente más allá del primero (sean amigos o enemigos)"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "JtKbHbPQEdYQXnR6",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

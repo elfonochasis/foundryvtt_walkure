@@ -1,0 +1,41 @@
+{
+ "_id": "HbG7dDDzTlht49qX",
+ "_key": "!items!HbG7dDDzTlht49qX",
+ "name": "Boxeador",
+ "type": "talento",
+ "img": "systems/cdb-engine/assets/icons/talento.svg",
+ "system": {
+  "descripcion": "<p>Requisito : Boxeador Amateur. Tener la Habilidad Pelea a +3 o más. El Talento permite realizar las Maniobras Directo y Jab , que se unen a 1-2 y Juego de Pies . Además las Maniobras Agarrón y Apuntar el Golpe cuestan 1 AC menos, que se unen a Contraataque y Escapar . Cuesta 4 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 16",
+  "coste": 4,
+  "nivel": 1,
+  "nivelMax": 1,
+  "efecto": "Requisitos: Boxeador Amateur. ",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "hmBCn37eoZ8AfOUc",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "_id": "kxGPJInbdfXGRH2B",
+ "_key": "!items!kxGPJInbdfXGRH2B",
+ "name": "Poción de Escalada de Araña",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/medicina.svg",
+ "system": {
+  "descripcion": "<p>Escalada de Araña: Basado en el Hechizo del mismo nombre (Don Adherencia; Modificaciones Afecta a Otro, Duración Limitada). El personaje que tome la Poción puede escalar por paredes y muros sin tener que utilizar la Habilidad Escalar, ya que se adhiere a ellos con solo poner en ellos las extremidades. Este efecto dura 15 minutos. Su MOV se ve reducido a la mitad mientras está adherido, y necesita usar al menos tres extremidades para adherirse a una superficie y poder escalar por ella. Si está cayendo y puede tocar una superficie puede hacer una tirada de Vigor de dificultad 11 para adherirse a ella. Si saca la tirada deja de caer, pero por cada 10 metros caídos se sufre 1 punto de Daño (por la brusca parada), ignorando RD. Coste de Investigación 7. Coste de Creación 350 Cr.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Objetos Mágicos, pág. 29",
+  "categoria": "poción",
+  "cantidad": 1,
+  "estorbo": 0.1,
+  "nt": "",
+  "coste": "350 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "gdq3hedKRTuLFyv8",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

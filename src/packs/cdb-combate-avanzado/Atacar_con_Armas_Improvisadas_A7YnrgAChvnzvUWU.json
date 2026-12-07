@@ -1,0 +1,31 @@
+{
+ "_id": "A7YnrgAChvnzvUWU",
+ "_key": "!items!A7YnrgAChvnzvUWU",
+ "name": "Atacar con Armas Improvisadas",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>La persona ataca con un Arma Improvisada. Se trata de una Acción No Opuesta contra dificultad 9 si el objetivo no se resiste, o una Acción Opuesta de Pelea-1 del atacante contra Armas a 1 Mano / Armas a 2 Manos / Armas Cuerpo a Cuerpo / Pelea / Esquivar del defensor (según la Maniobra de Defensa que haga) , en la que además de vencer al oponente el atacante debe superar dificultad 9 .</p><p>Daño = Grado de Éxito + Bonificación al</p><ul><li>Daño + Daño del Arma Improvisada.</li></ul><p>El Daño de las Armas Improvisadas puede variar enormemente dependiendo de que se coja y el DJ tendrá la última palabra a ese respecto.</p><p>El Talento Marrullero permite usar también Armas a 1 Mano , Armas a 2 Manos o Armas Cuerpo a Cuerpo en lugar de Pelea al combatir con un Arma Improvisada. El Talento Luchador Callejero proporciona un +1 a Pelea al realizar esta Maniobra.</p><p>Cuesta 3 AC.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 45",
+  "tipo": "cac",
+  "ac": "3",
+  "clase": "defensa",
+  "requisito": "",
+  "efecto": "3 AC"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "JtKbHbPQEdYQXnR6",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

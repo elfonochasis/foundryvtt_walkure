@@ -1,0 +1,31 @@
+{
+ "_id": "fg4ULMSr14cupW0D",
+ "_key": "!items!fg4ULMSr14cupW0D",
+ "name": "Disparo Rebotado",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Requisitos : Un Talento entre Tirador u Ojo del Halcón .</p><p>Esta es una maniobra muy irreal, aunque también común en algunos géneros y por ello no será posible realizarla en algunas ambientaciones.</p><p>El personaje que tenga el Talento Tirador u Ojo del Halcón se ha entrenado en realizar disparos que rebotan en superficies para impactar luego en un objetivo. El principal uso de esta maniobra es evitar cobertura, aunque puede ser útil también con personajes que tengan rehenes o situaciones similares. El personaje dispara de tal manera que el proyectil rebota, aunque para calcular la distancia del objetivo hay que añadir el valor del RD del material sobre el que se rebota .</p><p>Si el Daño del arma no es igual o inferior al RD de la superficie sobre la que se quiere que rebote, el disparo no puede rebotar. Si</p><p>Así pues el atacante tendrá que superar una Acción Opuesta de la Habilidad apropiada para el Arma con la que se ataque Esquivar (sea por la Maniobra Esquivar Disparos o por Ponerse a Cubierto ) del defensor, ambas contra dificultad determinada por la distancia del objetivo (+ el RD de la superficie sobre la que rebota) y el alcance del arma .</p><p>Daño = Grado de Éxito + Daño del Arma.</p><p>Cuesta la cantidad de AC que cueste hacer un Disparo normal con dicha arma+1.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 60",
+  "tipo": "dist",
+  "ac": "la cantidad de",
+  "clase": "",
+  "requisito": "Un Talento entre Tirador u Ojo del Halcón",
+  "efecto": "la cantidad de AC que cueste hacer un Disparo normal con dicha arma+1"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "ANrnEQGNn4oU6HUA",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

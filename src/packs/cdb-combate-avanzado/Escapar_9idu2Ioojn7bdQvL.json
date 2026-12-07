@@ -1,0 +1,31 @@
+{
+ "_id": "9idu2Ioojn7bdQvL",
+ "_key": "!items!9idu2Ioojn7bdQvL",
+ "name": "Escapar",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Un personaje que está sufriendo de manera efectiva un Agarrón, Agarrón con las Piernas , Agarrón Simultáneo , Coger una Extremidad , Levantar , Presa, Presa con las Piernas o un Tirarse al Cuello puede hacer una Acción Opuesta de Pelea contra Pelea para soltarse, siempre que tenga suficientes AC.</p><p>Cuesta 4 AC, 3 AC si se tiene uno de estos Talentos : Artista Marcial, Boxeador Amateur, Aprendiz de Kuntao o Luchador.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 49",
+  "tipo": "cac",
+  "ac": "4",
+  "clase": "",
+  "requisito": "",
+  "efecto": "4 AC, 3 AC si se tiene uno de estos Talentos: Artista Marcial, Boxeador Amateur, Aprendiz de Kuntao o Luchador"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "JtKbHbPQEdYQXnR6",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

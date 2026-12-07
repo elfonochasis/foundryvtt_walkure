@@ -1,0 +1,42 @@
+{
+ "_id": "G8yKeYimcomSjtwJ",
+ "_key": "!items!G8yKeYimcomSjtwJ",
+ "name": "Gaebolg",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p><b>Requisito:</b> Habilidad +5</p><p>Gaebolg es la famosa lanza de CuChulain, uno de los héroes celtas más famosos de la mitología celta. Le fue entregada por Scáthach, que le enseñó cómo manejarla. Estaba creada a partir de un hueso del monstruo marino Coinchenn, y si el que la usa se encuentra en un rio con los pies en el agua, en una playa o situación similar las capacidades de la lanza son, si cabe, más mortales.</p><p>Lanza Corta de Largo Alcance Retornante +3 al Ataque . Además, si el que la porta tienen los pies en una corriente de agua o en el mar el arma se convierte en Azote de la criatura Objetivo (+2 al Daño, ignora RD que no provenga de armadura o Súper-Resistencia) y en Perforante. [Nivel de Habilidad Mínimo +5] Coste 280.000 Cr.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Objetos Mágicos, pág. 69",
+  "categoria": "objeto mágico",
+  "cantidad": 1,
+  "estorbo": 0,
+  "nt": "",
+  "coste": "280.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "az2WQQ8RSDMHXT5S",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

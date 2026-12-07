@@ -470,6 +470,50 @@
       }
     },
     {
+      "name": "cdb-reglas",
+      "label": "CdB — Reglas de los suplementos",
+      "path": "packs/cdb-reglas",
+      "type": "JournalEntry",
+      "system": "cdb-engine",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "cdb-hechizos",
+      "label": "CdB — Hechizos (magia vanciana)",
+      "path": "packs/cdb-hechizos",
+      "type": "Item",
+      "system": "cdb-engine",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "cdb-objetos-magicos",
+      "label": "CdB — Objetos mágicos",
+      "path": "packs/cdb-objetos-magicos",
+      "type": "Item",
+      "system": "cdb-engine",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "cdb-combate-avanzado",
+      "label": "CdB — Combate avanzado",
+      "path": "packs/cdb-combate-avanzado",
+      "type": "Item",
+      "system": "cdb-engine",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
       "name": "pm-reglas",
       "label": "Peacemaker — Reglas y guía",
       "path": "packs/pm-reglas",
@@ -563,7 +607,9 @@
       "name": "CdB Engine",
       "sorting": "m",
       "color": "#2f3e46",
-      "packs": [],
+      "packs": [
+        "cdb-reglas"
+      ],
       "folders": [
         {
           "name": "Personajes",
@@ -576,7 +622,8 @@
             "cdb-limitaciones",
             "cdb-aspectos",
             "cdb-plantillas",
-            "cdb-implantes"
+            "cdb-implantes",
+            "cdb-combate-avanzado"
           ]
         },
         {
@@ -586,7 +633,9 @@
           "packs": [
             "cdb-armas",
             "cdb-protecciones",
-            "cdb-equipo"
+            "cdb-equipo",
+            "cdb-objetos-magicos",
+            "cdb-hechizos"
           ]
         },
         {

@@ -1,0 +1,54 @@
+{
+ "_id": "d7VS5De9hgTALNAa",
+ "_key": "!items!d7VS5De9hgTALNAa",
+ "name": "Ver Invisibilidad",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Don : Detectar (Elemento). Modificaciones : Radio Extendido 500 m. Requiere Habilidad : Conocimiento (Saber Arcano). El hechicero tiene la capacidad de detectar cualquier criatura o objeto invisible, sea por que hay un hechizo activo, o por cualquier otro tipo de efecto, como un objeto mágico, en un radio de 100 metros.</p><p>Para lanzar el hechizo es necesario realizar una Acción Mental (3 AC) y superar una tirada de Conocimiento (Saber Arcano) contra dificultad 7 y que debe superar una tirada de Sigilo de la criatura invisible, si se da el caso. Un éxito en ambas cosas le revelará al mago la cantidad de efectos invisibles activos que hay en un campo de 500 metros de diámetro centrados en el Lanzador, así como su localización.</p><p>Cuesta 13 Puntos de Poder.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Magia Vanciana, pág. 44",
+  "origen": "magico",
+  "origenes": "Mágico",
+  "coste": 13,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Conocimiento (Saber Arcano)",
+  "modificaciones": "Radio Extendido 500 m",
+  "efecto": "Hechizo basado en el Don Detectar (Elemento).",
+  "activo": true,
+  "consumo": {
+   "tipo": "ninguno",
+   "cantidad": 0
+  },
+  "inestable": false,
+  "preparado": false,
+  "dificultad": 7,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

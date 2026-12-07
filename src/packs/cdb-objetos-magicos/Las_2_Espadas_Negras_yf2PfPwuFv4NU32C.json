@@ -1,0 +1,42 @@
+{
+ "_id": "yf2PfPwuFv4NU32C",
+ "_key": "!items!yf2PfPwuFv4NU32C",
+ "name": "Las 2 Espadas Negras",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p><b>Requisito:</b> Habilidad +6</p><p>Nadie sabe si fueron creadas por algún poderoso dios del Caos o por un archimago con un retorcido sentido del humor, pero fuese quien fuese su creador debía ser muy consciente del horror que estaba trayendo al mundo, y eso evidentemente no paró su mano. Las espadas son idénticas, y es imposible distinguirlas si no se blanden, pero sin embargo cada una tiene unas cualidades distintas. Y esto es así porque cada una contiene en su interior a un demonio distinto.</p><p>Cuando se coge cualquiera de las Espadas Negras lo primero es superar una prueba enfrentada de Voluntad contra dificultad 13 . Si no se supera la persona que la ha cogido sufrirá un daño igual a 4 + el grado de fracaso de su tirada. A partir de ese momento si esa persona coge otra vez esa misma espada sufrirá inmediatamente 15 puntos de daño, sin posibilidad alguna de tirar para evitarlo.</p><p>Sin embardo, si se supera dicha tirada el demonio establecerá un contacto mental con el personaje que la porta, se presentará y ofrecerá sus servicios a esta persona, explicando con todo lujo de detalles las capacidades que proporciona, pero omitiendo que al aceptar los servicios de la espada el portador se convierte de manera inmediata en una persona alienada con el mal, con las consecuencias que eso pueda tener en la ambientación.</p><p>Tormentosa: Espada Larga Impía, Rápida 2, Vampírica y Veloz 2 +3 al Ataque y +1 al Daño . Vampírica (Don Absorber Salud: cura tantos PV como Daño atraviese la RD del objetivo). [Nivel de Habilidad Mínimo +6] Coste 226.000 Cr.</p><p>Enlutada: Espada Larga Impía, Perforante y Vampírica +3 al Ataque . Vampírica (Don Absorber Salud: cura tantos PV como Daño atraviese la RD del objetivo). [Nivel de Habilidad Mínimo +5] Coste 240.000 Cr.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Objetos Mágicos, pág. 71",
+  "categoria": "objeto mágico",
+  "cantidad": 1,
+  "estorbo": 0,
+  "nt": "",
+  "coste": "240.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "az2WQQ8RSDMHXT5S",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "_id": "zwdiNJrczr9xp6pu",
+ "_key": "!items!zwdiNJrczr9xp6pu",
+ "name": "Quedarse a la Espera",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Esta Maniobra implica que un personaje se queda a la espera de que otra persona o personas hagan algo, como por ejemplo apuntar a una puerta esperando que alguien la atraviese, etc.</p><p>El personaje gastará 1 AC por cada Momento de Iniciativa que pase sin actuar , estando a la espera, pero cuando alguien haga lo que él estaba esperando, puede interrumpir dicha acción para realizar (si tiene las suficientes AC en el mismo turno, y si no acabando su acción en otro turno) la acción que había anunciado inicialmente (por ejemplo, disparar a quien atraviesa la puerta que se está vigilando).</p><p>No hace falta Quedarse a la Espera para Esquivar , Parar , Ponerse a Cubierto o realizar cualquier otra Maniobra de Defensa.</p><p>Cuesta tantas AC como Momentos de Iniciativa pasen hasta que alguien haga lo que hemos anunciado que esperamos.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 38",
+  "tipo": "varias",
+  "ac": "tantas",
+  "clase": "defensa",
+  "requisito": "",
+  "efecto": "tantas AC como Momentos de Iniciativa pasen hasta que alguien haga lo que hemos anunciado que esperamos"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Cz2CI4rf4slvPHx8",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

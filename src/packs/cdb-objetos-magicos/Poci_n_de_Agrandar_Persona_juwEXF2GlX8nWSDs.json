@@ -1,0 +1,42 @@
+{
+ "_id": "juwEXF2GlX8nWSDs",
+ "_key": "!items!juwEXF2GlX8nWSDs",
+ "name": "Poción de Agrandar Persona",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/medicina.svg",
+ "system": {
+  "descripcion": "<p>Agrandar Persona: Basado en el Hechizo del mismo nombre (Don Aumentar de Tamaño; Modificaciones Aumentar la Escala de Otro, Duración Extendida). El personaje que tome la Poción obtiene +2 a Escala durante 5 minutos. Coste de Investigación 25. Coste de Creación 1.250 Cr.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Objetos Mágicos, pág. 28",
+  "categoria": "poción",
+  "cantidad": 1,
+  "estorbo": 0.1,
+  "nt": "",
+  "coste": "1.250 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "gdq3hedKRTuLFyv8",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

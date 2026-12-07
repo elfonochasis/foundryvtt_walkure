@@ -1,0 +1,54 @@
+{
+ "_id": "X359YlQ2L0bljawn",
+ "_key": "!items!X359YlQ2L0bljawn",
+ "name": "Teleportar",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Don : Teleportación. Modificaciones : Alcance Mejorado (200 km). <b>Requiere Habilidad:</b> Conocimiento (Saber Arcano).</p><p>Este hechizo permite al mago teleportarse y aparecer en cualquier otro lugar que conozca lo suficiente (habiendo pasado como mínimo 1 hora en el) y que se encuentre a un máximo de 200 kilómetros.</p><p>Lanzar el hechizo requiere una Acción Mental (3 AC) y superar una tirada de Conocimiento (Saber Arcano) c ontra dificultad 15 . Por cada turno más allá del primero en que se concentre (realizando una Acción Mental) reducirá la Dificultad en 1, con un máximo de 6 turnos (para tirar contra dificultad 9) .</p><p>El destino de la teleportación debe ser un lugar que conozca a no más de 200 km de distancia del lanzador. El hechicero puede teleportar a otra persona con el, pero cuenta como Estorbo (cada 2 Kg. 1 punto de Estorbo) a efectos de tener negativos para usar el poder.</p><p>Cuesta 18 Puntos de Poder.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Magia Vanciana, pág. 42",
+  "origen": "magico",
+  "origenes": "Mágico",
+  "coste": 18,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Conocimiento (Saber Arcano)",
+  "modificaciones": "Alcance Mejorado (200 km)",
+  "efecto": "Hechizo basado en el Don Teleportación.",
+  "activo": true,
+  "consumo": {
+   "tipo": "ninguno",
+   "cantidad": 0
+  },
+  "inestable": false,
+  "preparado": false,
+  "dificultad": 9,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

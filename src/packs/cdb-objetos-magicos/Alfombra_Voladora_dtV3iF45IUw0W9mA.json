@@ -1,0 +1,42 @@
+{
+ "_id": "dtV3iF45IUw0W9mA",
+ "_key": "!items!dtV3iF45IUw0W9mA",
+ "name": "Alfombra Voladora",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p><b>Requisito:</b> Voluntad +2</p><p>Las alfombras que le dan a quien se coloca sobre ellas la capacidad de volar son un clásico que podemos encontrar en diferentes historias bíblicas (el propio Salomón tuvo una) a historias sacadas directamente de las Mil y Una Noches. Son objetos tremendamente poderosos, y más versátiles.</p><p>Alfombra voladora de 2 x 3 metros (1 Don) . Don Volar 2 (sin límite de usos) : La primera persona que suba sobre la alfombra la podrá controlar y hacer que vuele con MOV 15, aunque para controlar adecuadamente el vuelo, hacer acrobacias y demás necesario tener la Habilidad Pilotar (Alfombra Voladora) . La alfombra voladora puede llevar hasta 6 personas (incluyendo el piloto). [Nivel de Voluntad Mínimo +2] Coste 60.000 Cr .</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Objetos Mágicos, pág. 77",
+  "categoria": "objeto mágico",
+  "cantidad": 1,
+  "estorbo": 0,
+  "nt": "",
+  "coste": "60.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Qpp7HLRr5ZVbPsUK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

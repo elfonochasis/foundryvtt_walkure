@@ -1,0 +1,31 @@
+{
+ "_id": "UvahocbWwg65MuGu",
+ "_key": "!items!UvahocbWwg65MuGu",
+ "name": "Atacar con Armas a 2 Manos",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>La persona ataca con un arma cuerpo a cuerpo. Se trata de una Acción No Opuesta contra dificultad 7 si el objetivo no se resiste, o una Acción Opuesta de Armas a 2 Manos / Armas Cuerpo a Cuerpo del atacante contra Armas a 1 Mano / Armas a 2 Manos / Armas Cuerpo a Cuerpo / Pelea / Esquivar del defensor (según la Maniobra de Defensa que haga), ambas contra dificultad 7 .</p><p>Daño = Grado de Éxito + Bonificación al</p><ul><li>Daño + Daño del Arma.</li></ul><p>Algunas armas tienen una puntuación de Vigor Mínimo . Si no se tiene esa puntuación se tiene un negativo al uso del arma igual a la cantidad de Vigor que le falte al personaje para llegar al Vigor Mínimo del arma.</p><p>Cuesta 4 AC, 3 AC si se tiene uno de estos Talentos : Kenjutsu o Maestro de Armas a 2 Manos</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 44",
+  "tipo": "cac",
+  "ac": "4",
+  "clase": "defensa",
+  "requisito": "",
+  "efecto": "4 AC, 3 AC si se tiene uno de estos Talentos: Kenjutsu o Maestro de Armas a 2 Manos"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "JtKbHbPQEdYQXnR6",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

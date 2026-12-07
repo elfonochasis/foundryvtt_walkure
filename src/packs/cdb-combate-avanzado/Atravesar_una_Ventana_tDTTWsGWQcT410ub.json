@@ -1,0 +1,31 @@
+{
+ "_id": "tDTTWsGWQcT410ub",
+ "_key": "!items!tDTTWsGWQcT410ub",
+ "name": "Atravesar una Ventana",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Sea porque se abren los postigos y se atraviesa con cuidado o porque se coge carrerilla para atravesarla de un salto, costará (por simplificar) lo mismo.</p><p>Cuesta 5 AC.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 34",
+  "tipo": "mov",
+  "ac": "5",
+  "clase": "",
+  "requisito": "",
+  "efecto": "5 AC"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "12DjTjKNAAPJeDrV",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

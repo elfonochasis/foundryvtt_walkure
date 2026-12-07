@@ -1,0 +1,31 @@
+{
+ "_id": "6oPt2KvWHHxyrpIT",
+ "_key": "!items!6oPt2KvWHHxyrpIT",
+ "name": "Golpe en el Aire",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Requisitos : Un Talento entre Artista Marcial Amateur , Estudiante de Capoeira, Maestro de Kung Fu, Maestro de Armas a 1 Mano, Aprendiz de Armas a 2 Manos, Aprendiz de Muay Thai o Luchador Amateur . Un personaje con un Talento entre Artista Marcial Amateur , Estudiante de Capoeira, Maestro de Kung Fu, Maestro de Armas a 1 Mano, Aprendiz de Armas a 2 Manos, Aprendiz de Muay Thai o Luchador Amateur puede intentar saltar y golpear a un rival en el aire, bien con los puños, bien asestando una patada, bien atacando con su arma predilecta, usando la inercia del salto en el golpe, lo que le proporciona un +1 a la tirada de ataque y un +2 al daño .</p><p>Para recibir el beneficio del Golpe en el Aire el objetivo se debe encontrar en una situación en la que el DJ considere razonable que se pueda saltar, siendo necesario o bien tomar carrerilla y saltar, o bien saltar sobre el contrincante desde una posición más elevada. Como sucede con la Carga, el coste en AC del movimiento y del ataque se suma y se gasta (y reduce el Momento de Iniciativa) como si fuese una sola Maniobra. Si la Maniobra tiene éxito tendrá +1 al ataque y +2 al daño .</p><p>Dependiendo de lo que sea necesario saltar y de la disposición del terreno, el DJ puede pedir una tirada de Agilidad para que le salto se realice adecuadamente. Por ejemplo, si el personaje está en un lugar donde no puede tomar carrerilla, pero si tiene paredes en las que pueda “rebotar” el DJ puede pedir que se supere una dificultad 9 , pero además, si es en un sitio cerrado, como un túnel, donde el personaje no puede tomar mucha altura, el DJ puede pedir una dificultad 11 en la tirada de Agilidad . El personaje puede decidir acabar la maniobra en el suelo a cambio de reducir obtener un +2 a la tirada de Agilidad .</p><p>Un personaje con el Talento Escala (Positiva) o el Don Escala necesita partir de una posición elevada, tener más carrerilla o algo similar que justifique adecuadamente que puedan hacer esta maniobra. Y el DJ en lugar de impedir realizarla puede pedir una tirada de Agilidad o incrementar la dificultad de esta si había otros factores que pidiesen realizarla.</p><p>Cuesta las AC del ataque más las del movimiento y del salto.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 50",
+  "tipo": "cac",
+  "ac": "las",
+  "clase": "",
+  "requisito": "Un Talento entre Artista Marcial Amateur, Estudiante de Capoeira, Maestro de Kung Fu, Maestro de Armas a 1 Mano, Aprendiz de Armas a 2 Manos, Aprendiz de Muay Thai o Luchador Amateur",
+  "efecto": "las AC del ataque más las del movimiento y del salto"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "JtKbHbPQEdYQXnR6",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

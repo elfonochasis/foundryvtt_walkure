@@ -1,0 +1,42 @@
+{
+ "_id": "s03BzbogUOjkkqex",
+ "_key": "!items!s03BzbogUOjkkqex",
+ "name": "Poción de Cuerpo Elemental (Agua)",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/medicina.svg",
+ "system": {
+  "descripcion": "<p>Cuerpo Elemental (Agua): Basado en el Hechizo del mismo nombre (Don Cuerpo de Agua). El cuerpo y el equipo del personaje que tome la Poción se transforma en agua, obteniendo RD 10 en sustitución de su RD, pero los ataques de fuego, plasma o que puedan evaporar el agua le causan el doble de daño, y mientras esté transformado en agua obtiene también los Dones Anfibio y No Respira. El efecto de la Poción dura 5 turnos. Coste de Investigación 16. Coste de Creación 800 Cr.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Objetos Mágicos, pág. 28",
+  "categoria": "poción",
+  "cantidad": 1,
+  "estorbo": 0.1,
+  "nt": "",
+  "coste": "800 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "gdq3hedKRTuLFyv8",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

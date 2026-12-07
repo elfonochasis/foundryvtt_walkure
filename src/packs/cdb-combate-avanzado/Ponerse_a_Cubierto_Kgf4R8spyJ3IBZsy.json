@@ -1,0 +1,31 @@
+{
+ "_id": "Kgf4R8spyJ3IBZsy",
+ "_key": "!items!Kgf4R8spyJ3IBZsy",
+ "name": "Ponerse a Cubierto",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Normalmente las balas no se pueden esquivar, pero uno puede intentar ponerse a cubierto si hay un sitio en el que cubrirse. Para poder realizar esta maniobra tiene que haber algún sitio en el que ponerse a cubierto que se encuentre a una distancia no superior al MOV del personaje, pues este se tiene que poder desplazar con solo 1 AC para ponerse a cubierto. Si se da esa circunstancia se puede hacer la Maniobra, que se trata de una Acción Opuesta de Esquivar del defensor contra el ataque a distancia del que sea objetivo, que como siempre estará determinado por la Distancia del Objetivo y el Alcance del Arma usada.</p><p>Es necesario indicar que esta Maniobra no necesariamente Entre el Cobertura , aunque en algunas ocasiones si puede darse. Es una medida que tomará el DJ y que dependerá de la situación. Por ejemplo el DJ puede decidir que un personaje que se tira al suelo tras una fuente de piedra si está en cobertura al acabar la maniobra de Ponerse a Cubierto, y por lo tanto todo el cuerpo de esa persona suma la RD del material a la suya contra los disparos que pudiesen impactarle a partir de ese momento. Pero por otro lado, puede decidir que una persona tirándose tras unos pupitres infantiles en una escuela puede aprovechar esos pupitres para hacer una Maniobra de Ponerse a Cubierto , pero salvo que no los tire o haga algo con ellos el personaje no puede usarlos como cobertura propiamente dicha.</p><p>Cuesta 1 AC.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 36",
+  "tipo": "mov",
+  "ac": "1",
+  "clase": "",
+  "requisito": "",
+  "efecto": "1 AC"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "12DjTjKNAAPJeDrV",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

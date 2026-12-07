@@ -1,0 +1,31 @@
+{
+ "_id": "AfxM1m92w4dTAajW",
+ "_key": "!items!AfxM1m92w4dTAajW",
+ "name": "Puntería Certera",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Requisitos : Talento Fusilero .</p><p>Un personaje con el Talento Fusilero puede apuntar con Armas Largas con mucha mayor precisión. Si atacante realiza una maniobra de Apuntar obtiene +2 al Ataque en lugar de +1 .</p><p>No se puede combinar con otra Maniobra de Puntería Certera , pero si con otra de Apuntar , para un bono máximo de +3, debería realizarse en un turno distinto, pues no se puede realizar una Maniobra de Puntería Certera y otra de Apuntar en un mismo turno. Se puede combinar con sistemas de puntería (miras láser, telescópica, etc.) para un bono total de +3, pero cuesta 1 AC más.</p><p>Si un personaje realiza Maniobras de Movimiento no podrá realizar la Maniobra Puntería Certera ese turno salvo que se tenga el Talento Puntería Zen (y siempre que se tengan AC para hacerlo).</p><p>Cuesta 3 AC, 4 AC con sistemas de puntería.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 62",
+  "tipo": "dist",
+  "ac": "3",
+  "clase": "",
+  "requisito": "Talento Fusilero",
+  "efecto": "3 AC, 4 AC con sistemas de puntería"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "ANrnEQGNn4oU6HUA",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "_id": "efgEJDgTssAxDrdn",
+ "_key": "!items!efgEJDgTssAxDrdn",
+ "name": "Varitas Elementales",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p><b>Requisito:</b> Conocimiento (Saber Arcano) +6</p><p>Pueden existir muchas variantes de esta varita, de las que presentamos varios ejemplos de lo que se pueden encontrar en manos de sus enemigos, o en las protegidas cámaras en las que guarden sus tesoros...</p><p>Varita Elemental de Fuego (2 hechizos) . Hechizos : Manos Ardientes (6 usos al día) y Cuerpo Elemental de Fuego (2 usos al día). [Nivel de Conocimiento (Saber Arcano) Mínimo +6] Coste 140.000 Cr .</p><p>Varita Elemental de Fuego (3 hechizos) . Hechizos : Bola de Fuego (5 usos al día), Rayo Abrasador (4 usos al día) y Cuerpo Elemental de Fuego (3 usos al día). [Nivel de Conocimiento (Saber Arcano) Mínimo +8] Coste 198.000 Cr . Varita Elemental de Frio (2 hechizos) . Hechizos : Cono de Frío (5 usos al día) y Resistencia al Frío (3 usos al día). [Nivel de Conocimiento (Saber Arcano) Mínimo +6] Coste 104.000 Cr .</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Objetos Mágicos, pág. 76",
+  "categoria": "objeto mágico",
+  "cantidad": 1,
+  "estorbo": 0,
+  "nt": "",
+  "coste": "104.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "hdkQJ7nXlMJVSSP8",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

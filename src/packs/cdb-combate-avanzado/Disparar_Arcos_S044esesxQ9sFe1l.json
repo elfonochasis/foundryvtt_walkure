@@ -1,0 +1,31 @@
+{
+ "_id": "S044esesxQ9sFe1l",
+ "_key": "!items!S044esesxQ9sFe1l",
+ "name": "Disparar Arcos",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Atacar con un arco se trata de una Acción Opuesta de la Habilidad Arcos del atacante contra Esquivar (sea por la Maniobra Esquivar Disparos o por Ponerse a Cubierto) del defensor, ambas contra una dificultad determinada por la distancia del objetivo y el alcance del arma .</p><ul><li>Daño = Grado Éxito + Daño del Arma.</li></ul><p>La maniobra no incluye sacar una flecha (pero sí ponerla en el arco una vez se tiene en la mano). Sacar una flecha de un carcaj se considera maniobra de Sacar un objeto a mano (2 AC), pero dependiendo del arco tendrá un valor de recarga de 2 AC o superior, esto representa lo que se puede tardar en colocar la flecha en el arco.</p><p>Cuesta 3 AC, 2 AC con el Talento Ojo de Halcón.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 59",
+  "tipo": "dist",
+  "ac": "3",
+  "clase": "",
+  "requisito": "",
+  "efecto": "3 AC, 2 AC con el Talento Ojo de Halcón"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "ANrnEQGNn4oU6HUA",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

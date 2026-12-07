@@ -1,0 +1,42 @@
+{
+ "_id": "rAFcnyUiRAYro1V8",
+ "_key": "!items!rAFcnyUiRAYro1V8",
+ "name": "Las Bebedoras de Sangre",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p><b>Requisito:</b> Habilidad +2</p><p>Estas dagas (hasta el momento han aparecido 6) son usadas por un demonio (probablemente un Whil’lë) con un retorcido sentido del humor. Cuando el demonio se entera de alguien que quiere matar a sus familiares le regala esta daga para que acabe con ellos usándola. La daga otorga grandes poderes a su portador, pero como todos los regalos demoníacos, tiene un inconveniente. Si una persona mata con ella a 10 personas o a los miembros vivos de su familia (lo que suceda primero) recae sobre él una maldición vampírica del tipo Lemur de la que no se podrá librar más que con la muerte. Además, el demonio no se molesta en recuperar las dagas una vez han cumplido su cometido inicial, y más de un incauto ha acabado convertido en vampiro tras hacer uso de una poderosa daga mágica que había caído en sus manos...</p><p>Daga Vampírica +1 al Ataque y +1 al Daño . Vampírica (Don Absorber Salud: cura tantos PV como Daño atraviese la RD del objetivo). Proporciona a su portador los Dones Camaleón y Volar 1. Las Bebedoras de Sangre ignoran el Nivel de Habilidad Mínimo para usarlas, pero sin embargo cuando el personaje mate a 10 personas con ella o mate a todos los miembros de su familia (lo que suceda primero) se convertirá irremediablemente en un Vampiro tipo Lemur, obteniendo la plantilla correspondiente (que podrás encontrar en la página 210 del Manual del Director de Juego). [Nivel de Habilidad Mínimo +2] Coste 108.000 Cr.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Objetos Mágicos, pág. 70",
+  "categoria": "objeto mágico",
+  "cantidad": 1,
+  "estorbo": 0,
+  "nt": "",
+  "coste": "108.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "az2WQQ8RSDMHXT5S",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

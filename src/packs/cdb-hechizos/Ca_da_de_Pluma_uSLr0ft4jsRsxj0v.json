@@ -1,0 +1,54 @@
+{
+ "_id": "uSLr0ft4jsRsxj0v",
+ "_key": "!items!uSLr0ft4jsRsxj0v",
+ "name": "Caída de Pluma",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Don : Caída de Pluma. Requiere Habilidad : Conocimiento (Saber Arcano).</p><p>El mago que conozca este Hechizo puede reducir el daño de una caída, negando hasta 100 metros (y aterrizando sin problemas si la caída es menor de la cantidad que puede caer). Este Hechizo no requiere tirada y se activa automáticamente si el mago así lo desea.</p><p>Cuesta 6 Puntos de Poder.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Magia Vanciana, pág. 17",
+  "origen": "magico",
+  "origenes": "Mágico",
+  "coste": 6,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Conocimiento (Saber Arcano)",
+  "modificaciones": "",
+  "efecto": "Hechizo basado en el Don Caída de Pluma.",
+  "activo": true,
+  "consumo": {
+   "tipo": "ninguno",
+   "cantidad": 0
+  },
+  "inestable": false,
+  "preparado": false,
+  "dificultad": 0,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

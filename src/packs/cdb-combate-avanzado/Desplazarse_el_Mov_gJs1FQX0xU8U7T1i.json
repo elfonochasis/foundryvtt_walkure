@@ -1,0 +1,31 @@
+{
+ "_id": "gJs1FQX0xU8U7T1i",
+ "_key": "!items!gJs1FQX0xU8U7T1i",
+ "name": "Desplazarse el Mov",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Desplazarse tantos metros como el MOV que se tenga cuesta 1 AC. En cualquier momento, tal y como se indica en la habilidad Vigor, un personaje puede realizar una tirada de dicha habilidad para aumentar su MOV, sin que esto afecte al coste en AC de moverse, aunque realizar esta tirada da un -1 al resto de acciones que se hagan ese turno, y además, proporciona 1 punto de Fatiga automático (que el personaje debe apuntar en su hoja de personaje). Dificultad 9 : Multiplica el MOV por 1.5. Dificultad 11 : Multiplicar el MOV por 1.75. Dificultad 13 : Multiplicar el MOV por 2.</p><p>Cuesta 1 AC.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 34",
+  "tipo": "mov",
+  "ac": "1",
+  "clase": "",
+  "requisito": "",
+  "efecto": "1 AC"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "12DjTjKNAAPJeDrV",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

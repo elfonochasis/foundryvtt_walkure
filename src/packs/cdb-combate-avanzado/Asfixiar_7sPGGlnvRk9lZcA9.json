@@ -1,0 +1,31 @@
+{
+ "_id": "7sPGGlnvRk9lZcA9",
+ "_key": "!items!7sPGGlnvRk9lZcA9",
+ "name": "Asfixiar",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Esta Maniobra requiere realizar previamente una Presa o una Presa con las Piernas sobre el cuello del enemigo (con un penalizador de -1 por apuntar a una parte específica del cuerpo: el cuello).</p><p>Para asfixiar hay que superar una Acción Opuesta de Pelea contra Pelea (sin que le cueste AC al personaje agarrado hacer su tirada de Pelea ), ambas contra dificultad 7 si se viene de una Presa o dificultad 9 si se ha realizado antes una Presa con las Piernas . Si se tiene éxito, además de lo descrito en la maniobra de Presa (y la de Agarrón, necesaria para realizar la Presa ) que se seguirán aplicando, se sufrirá daño por Asfixia . Si antes de realizar el Asfixiar se ha hecho una Presa el daño por Asfixia se adquiere a un ritmo de 2 PF por turno, 4 PF por turno si se supera la tirada con un grado de éxito de 2 o superior , pero es daño que ignora la RD, excepto la proveniente de Súper-Resistencia .</p><p>Si antes de realizar el Asfixiar se ha hecho una Presa con las Piernas el daño por Asfixia se adquiere a un ritmo de 4 PF por turno, 6 PF por turno si se supera la tirada con un grado de éxito de 2 o superior , pero es daño que ignora la RD, excepto la proveniente de Súper-Resistencia . El Don No Respira hace inmune al daño por Asfixia.</p><p>Para causar este daño solo hay que dedicar cada turno las AC necesarias de esta Maniobra, pero nada impide al que está asfixiando realizar otras Maniobras como pegar Patadas o Puñetazos (según sea factible) o incluso Levantar (a discreción del DJ).</p><p>Aunque la Maniobra Apuntar el Golpe diga que apuntar a una parte específica del cuerpo aumenta la dificultad del ataque en 4 en este caso no es así, porque para llegar a esta maniobra el personaje ha tenido que realizar otras 2 antes, por lo que consideramos que han servido como preparación para Asfixiar . Para un ataque directamente al cuello que no pasa por esos estadios y que por lo tanto si requiere un Apuntar el Golpe mira Tirarse al Cuello .</p><p>Cuesta 4 AC, 3 AC si se tiene uno de estos Talentos : Artista Marcial Amateur o Luchador Amateur.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 43",
+  "tipo": "cac",
+  "ac": "4",
+  "clase": "",
+  "requisito": "",
+  "efecto": "4 AC, 3 AC si se tiene uno de estos Talentos: Artista Marcial Amateur o Luchador Amateur"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "JtKbHbPQEdYQXnR6",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

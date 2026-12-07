@@ -1,0 +1,41 @@
+{
+ "_id": "CiLa8606W1mVj2No",
+ "_key": "!items!CiLa8606W1mVj2No",
+ "name": "Puntería Zen",
+ "type": "talento",
+ "img": "systems/cdb-engine/assets/icons/talento.svg",
+ "system": {
+  "descripcion": "<p>Requisito : Estar Entrenado en una de las habilidades Arco , Armas Arrojadizas , Armas Cortas o Armas Largas . El personaje es muy bueno apuntando con Armas a Distancia. Tanto que puede incluso moverse en el mismo turno en el que apunta, siempre que tenga AC disponibles, sin perder el bono de haber apuntado , aunque el DJ tendrá la última palabra sobre si mantiene la puntería. Pero recomendamos que sea laxo, sobre todo en ambientaciones que contengan mucha acción, permitiendo incluso Esquivar Disparos y mantener los beneficios de haber apuntado. Este Talento afecta a las Maniobras Apuntar y Puntería Certera (que solo pueden realizarla los que tengan el Talento Fusilero ). Cuesta 4 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 14",
+  "coste": 4,
+  "nivel": 1,
+  "nivelMax": 1,
+  "efecto": "Requisitos: Estar Entrenado en una de las habilidades Arco, Armas Arrojadizas, Armas Cortas o Armas Largas. ",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "hmBCn37eoZ8AfOUc",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

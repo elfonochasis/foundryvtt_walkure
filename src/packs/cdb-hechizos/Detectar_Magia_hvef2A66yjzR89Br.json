@@ -1,0 +1,54 @@
+{
+ "_id": "hvef2A66yjzR89Br",
+ "_key": "!items!hvef2A66yjzR89Br",
+ "name": "Detectar Magia",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Don : Detectar (Elemento). Modificación : Duración Limitada. Requiere Habilidad : Conocimiento (Saber Arcano).</p><p>El personaje tiene la capacidad de detectar cualquier objeto mágico, hechizo activo, o cualquier presencia inusual de magia en un radio de 100 metros.</p><p>Para lanzar el hechizo es necesario realizar una Acción Mental y superar una tirada de Conocimiento (Saber Arcano) contra dificultad 7 . Un éxito le revelará al mago la cantidad de efectos mágicos activos que hay en un campo de 100 metros de diámetro centrados en el Lanzador. Si se supera dificultad 9 le revelará la clase de magia de la que se trata y si se supera dificultad 11 le dirá el hechizo concreto que está activo, o el poder exacto que tiene un objeto mágico. La duración del hechizo dependerá del resultado obtenido en la tirada de Conocimiento (Saber Arcano) :</p><ul><li>Dificultad 7 : 15 minutos. Dificultad 9 : 30 minutos. Dificultad 11 : 1 hora. <b>Dificultad 13 o más:</b> 2 horas .</li></ul><p>Cuesta 6 Puntos de Poder.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Magia Vanciana, pág. 22",
+  "origen": "magico",
+  "origenes": "Mágico",
+  "coste": 6,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Conocimiento (Saber Arcano)",
+  "modificaciones": "Duración Limitada",
+  "efecto": "Hechizo basado en el Don Detectar (Elemento).",
+  "activo": true,
+  "consumo": {
+   "tipo": "ninguno",
+   "cantidad": 0
+  },
+  "inestable": false,
+  "preparado": false,
+  "dificultad": 7,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

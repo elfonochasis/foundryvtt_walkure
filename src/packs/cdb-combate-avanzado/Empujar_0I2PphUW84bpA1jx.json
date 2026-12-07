@@ -1,0 +1,31 @@
+{
+ "_id": "0I2PphUW84bpA1jx",
+ "_key": "!items!0I2PphUW84bpA1jx",
+ "name": "Empujar",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Esta Maniobra se usa cuando un personaje quiere desplazar a otro en lugar de causarle daño.</p><p>Para Empujar a un oponente el personaje debe estar junto al objetivo (pero ver más abajo los efectos de combinar con una Carga ) y ganar una Acción Opuesta de Pelea contra Vigor (sin que le cueste AC al objetivo hacer su tirada de Vigor ). Si el atacante vence la Acción Opuesta desplazará a su objetivo una cantidad de metros igual al Grado de Éxito obtenido, pudiendo además añadir 1 AC al coste de la Maniobra para desplazar al objetivo tantos metros como el MOV del atacante . Además el atacante quedará adyacente al enemigo empujado.</p><p>Esta Maniobra se puede combinar con una Carga , pero en tal caso en lugar de proporcionar un +2 al daño la carga proporcionará un +1 a la Acción Opuesta inicial de Pelea contra Vigor si el atacante se ha desplazado tantos metros como su MOV antes de Empujar al oponente, y un +2 a la Acción Opuesta inicial de Pelea contra Vigor si el atacante se ha desplazado tantos metros como su MOVx2 antes de Empujar al oponente.</p><p>Esta Maniobra se puede combinar con Usar Objetos del Entorno .</p><p>Cuesta 3 o 4 AC, 2 o 3 AC si se tiene uno de estos Talentos : Judo o Luchador Amateur.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 49",
+  "tipo": "cac",
+  "ac": "3 o 4",
+  "clase": "",
+  "requisito": "",
+  "efecto": "3 o 4 AC, 2 o 3 AC si se tiene uno de estos Talentos: Judo o Luchador Amateur"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "JtKbHbPQEdYQXnR6",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

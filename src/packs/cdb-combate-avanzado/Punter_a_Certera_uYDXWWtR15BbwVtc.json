@@ -1,0 +1,41 @@
+{
+ "_id": "uYDXWWtR15BbwVtc",
+ "_key": "!items!uYDXWWtR15BbwVtc",
+ "name": "Puntería Certera",
+ "type": "talento",
+ "img": "systems/cdb-engine/assets/icons/talento.svg",
+ "system": {
+  "descripcion": "<p>Requisito : Tener una Habilidad entre Arcos , Armas a 1 Mano , Armas a 2 Manos , Armas Arrojadizas , Armas Cortas , Amas Cuerpo a Cuerpo , Armas de Pólvora , Armas Largas y Pelea a +3 o más. El personaje ha practicado una y otra vez para impactar en puntos específicos, o quizás simplemente tiene un talento natural para golpear puntos concretos del cuerpo. Sea como fuere las Maniobras Apuntar el Golpe y Apuntar a una Parte del Cuerpo le cuestan 1 AC menos, aunque siempre le costarán un mínimo de 1 AC (incluso si se combina con otros Talentos que reducen las AC que cuesta alguna de esas Maniobras). Existen unos cuantos Talento que reducen el coste de Apuntar el Golpe o Apuntar a una Parte del Cuerpo cuando se pelea con algún tipo de arma (o sin ellas). Combinar este Talento con aquellos no tiene más efecto que ampliar las posibles armas con las que se pueden usar esos Talentos. Cuesta 3 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 23",
+  "coste": 3,
+  "nivel": 1,
+  "nivelMax": 1,
+  "efecto": "Requisitos: Tener una Habilidad entre Arcos, Armas a 1 Mano, Armas a 2 Manos, Armas Arrojadizas, Armas Cortas, Amas Cuerpo a Cuerpo, Armas de Pólvora, Armas Largas y Pelea a +3 o más. ",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "hmBCn37eoZ8AfOUc",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

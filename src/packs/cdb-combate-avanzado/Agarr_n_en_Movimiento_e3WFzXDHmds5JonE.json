@@ -1,0 +1,31 @@
+{
+ "_id": "e3WFzXDHmds5JonE",
+ "_key": "!items!e3WFzXDHmds5JonE",
+ "name": "Agarrón en Movimiento",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Requisitos : Un Talento entre Judo, Mestre da Capoeira o Wrestler .</p><p>Un personaje con un Talento entre Judo o Wrestler puede realizar una Carga o Salto que termine en un Agarrón . Será necesario, si se combina con una Carga , que el objetivo se encuentre a más metros que el MOV del atacante, y este añade el coste en AC equivalente a los metros que tenga que mover al coste básico de esta maniobra; o si se combina con un Salto superar una tirada de Agilidad de dificultad 9 .</p><p>Si se combina con una Carga , y para llegar a nuestro oponente realizamos un sprint, tendremos un -1 al ataque. Y en ese caso si el ataque tiene éxito tendrá +2 al daño que podrá aplicar en la Maniobra Agarrón , o que puede no aplicar y usarlo en realizar un Proyectar inmediatamente después (implicando que usa la inercia de la propia Carga y del Agarrón para lanzar a su objetivo más lejos).</p><p>Si se combina con un Salto tendrá un +1 al ataque que podrá aplicar en la Maniobra Agarrón y un +2 al daño que puede no aplicar y usarlo en realizar un Proyectar inmediatamente después (implicando que usa la inercia de la propia Salto y del Agarrón para lanzar a su objetivo más lejos).</p><p>El coste en AC del movimiento y del Agarrón se suma y se gasta (y reduce el Momento de Iniciativa) como si fuese una sola maniobra . Esto son 3 AC del Agarrón (4 AC normalmente, pero son 3 porque el personaje que tenga los Talentos Judo o Wrestler ya está reduciendo la Maniobra Agarrón en 1 AC) más las AC correspondientes al movimiento.</p><p>Cuesta 3 AC más las del Movimiento.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 41",
+  "tipo": "cac",
+  "ac": "3",
+  "clase": "",
+  "requisito": "Un Talento entre Judo, Mestre da Capoeira o Wrestler",
+  "efecto": "3 AC más las del Movimiento"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "JtKbHbPQEdYQXnR6",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

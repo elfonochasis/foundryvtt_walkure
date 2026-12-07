@@ -1,0 +1,54 @@
+{
+ "_id": "zxSeod6S5zG3QEci",
+ "_key": "!items!zxSeod6S5zG3QEci",
+ "name": "Ceguera",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Don : Causar Limitación (Sentido Deficiente: Ceguera). Requiere Habilidad : Conocimiento (Saber Arcano).</p><p>El hechicero puede dejar ciego a su objetivo durante unas cuantas horas.</p><p>Para lanzar el Hechizo el mago debe ver al objetivo y estar a 10 metros como máximo de él. Tras esto debe realizar una Acción Mental y superar una Tirada de la Habilidad Conocimiento (Saber Arcano) contra dificultad 9 . Si la supera el objetivo obtendrá la Limitación Sentido Deficiente (Ceguera) durante 1 hora + el Grado de Éxito de la Tirada en horas . El objetivo puede hacer una Tirada de Voluntad para intentar negar los defectos del hechizo, pero deberá realizar una Acción Mental (y tener AC disponibles para hacerla) para realizar la tirada.</p><p>Cuesta 16 Puntos de Poder.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Magia Vanciana, pág. 19",
+  "origen": "magico",
+  "origenes": "Mágico",
+  "coste": 16,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Conocimiento (Saber Arcano)",
+  "modificaciones": "",
+  "efecto": "Hechizo basado en el Don Causar Limitación (Sentido Deficiente: Ceguera).",
+  "activo": true,
+  "consumo": {
+   "tipo": "ninguno",
+   "cantidad": 0
+  },
+  "inestable": false,
+  "preparado": false,
+  "dificultad": 9,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

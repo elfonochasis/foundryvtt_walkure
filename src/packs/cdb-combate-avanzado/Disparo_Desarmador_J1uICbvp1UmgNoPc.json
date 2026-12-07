@@ -1,0 +1,31 @@
+{
+ "_id": "J1uICbvp1UmgNoPc",
+ "_key": "!items!J1uICbvp1UmgNoPc",
+ "name": "Disparo Desarmador",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Requisitos : Un Talento entre Tirador u Ojo del Halcón .</p><p>El personaje que tenga el Talento Tirador u Ojo del Halcón se ha entrenado en disparar a la mano de su objetivo con el objetivo de desarmarlo. En realidad es una combinación de la Maniobra Apuntar a una parte específica del cuerpo (arma) con Disparar Armas Cortas, Disparar Armas de Pólvora o Disparar Armas Largas aunque el entrenamiento elevado al que se ha sometido el personaje le permite hacerlo algo más rápido de lo que sería normal.</p><p>Un personaje puede desarmar a su oponente ganando una Acción Opuesta de Armas Cortas / Armas de Pólvora / Armas Largas contra V igor del defensor, ambas contra dificultad determinada por la distancia del objetivo y el alcance del arma +4 por apuntar a una parte específica . Si el atacante vence al oponente se le caerá el arma (a voluntad del DJ el personaje puede escoger donde cae el arma, usando el Grado de Éxito obtenido para medir los metros a los que el atacante puede lanzarla).</p><p>Cuesta 3 AC.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 59",
+  "tipo": "dist",
+  "ac": "3",
+  "clase": "",
+  "requisito": "Un Talento entre Tirador u Ojo del Halcón",
+  "efecto": "3 AC"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "ANrnEQGNn4oU6HUA",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

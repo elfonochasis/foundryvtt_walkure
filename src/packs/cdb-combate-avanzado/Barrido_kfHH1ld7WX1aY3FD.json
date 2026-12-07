@@ -1,0 +1,31 @@
+{
+ "_id": "kfHH1ld7WX1aY3FD",
+ "_key": "!items!kfHH1ld7WX1aY3FD",
+ "name": "Barrido",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Requisitos : Un Talento entre : Aprendiz de Kung Fu, Aprendiz de Kuntao, Maestro de Muay Thai o Mestre da Capoeira .</p><p>Un personaje con el Talento Estudiante de Capoeira, Aprendiz de Kung Fu, Aprendiz de Kuntao o Maestro de Muay Thai puede lanzar una patada de barrido a ras de suelo apuntando a las piernas de su objetivo (a efectos de juego a una parte general del cuerpo: la cabeza) con la intención de hacerle caer. Esta Maniobra no intenta hacer daño, sino simplemente tirar al objetivo al suelo, y a tal efecto es una especie de Derribar combinado con un Apuntar el Golpe , pero es un golpe lo suficientemente común como para que exista de manera independiente y algunos Talentos del acceso a ella. Los que no la tengan deberán conformarse con la combinación de las otras Maniobras mencionadas.</p><p>Esta Maniobra se usa cuando un personaje quiere tirar a otro al suelo con una patada en las piernas en lugar de causarle daño. Tras el Barrido el atacante quedará en pie y adyacente al objetivo (pues el Barrido no desplaza a diferencia del Derribar).</p><p>Para hacer un Barrido el personaje debe estar junto al objetivo y ganar una Acción Opuesta de Pelea contra Vigor o Agilidad (a elegir por el defensor y sin que le cueste AC dicha tirada). Si el atacante vence la Acción Opuesta derribará a su oponente justo donde se encuentra.</p><p>Esta Maniobra no se puede combinar con una Carga , pero si con Usar Objetos del Entorno .</p><p>Cuesta 3 AC.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 46",
+  "tipo": "cac",
+  "ac": "3",
+  "clase": "",
+  "requisito": "Un Talento entre: Aprendiz de Kung Fu, Aprendiz de Kuntao, Maestro de Muay Thai o Mestre da Capoeira",
+  "efecto": "3 AC"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "JtKbHbPQEdYQXnR6",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

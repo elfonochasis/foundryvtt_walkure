@@ -1,0 +1,31 @@
+{
+ "_id": "vxtTtReabhLr878t",
+ "_key": "!items!vxtTtReabhLr878t",
+ "name": "Presa con las Piernas",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Si se tiene a un enemigo Agarrado o Agarrado con las Piernas se le puede intentar inmovilizar pero usando las piernas en lugar de los brazos por medio de una Presa con las Piernas . Para ello hay que superar una Acción Opuesta de Pelea contra Pelea (sin que le cueste AC al personaje agarrado hacer su tirada de Pelea ) en la que además de vencer al oponente el atacante debe superar dificultad 9 .</p><p>Si el atacante vence la Acción Opuesta, el defensor reduce sus AC a una cuarta parte y pasa a estar Inmovilizado , por lo que dará un +2 a cualquier persona que le ataque, y cuando le corresponda actuar solo podrá hacer maniobras para Escapar . Si un personaje ha realizado una Presa con las Piernas sobre un objetivo puede Asfixiarlo (aunque como se puede ver en la descripción de dicha Maniobra, hacerla con las piernas hace que su dificultad aumente en 2 , pero por otro lado tenga también un +2 al daño ) . Además, si se está haciendo una Presa con las Piernas se puede “soltar la presa” y pasar automáticamente a tener al objetivo Agarrado o Agarrado con las Piernas (según corresponda) sin que cueste AC (lo que permite al personaje hacer a su víctima las otras Maniobras a las que da acceso Agarrón o Agarrón con las Piernas ).</p><p>Cuesta 5 AC, 4 AC si se tiene el Talento Mestre da Capoeira.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 55",
+  "tipo": "cac",
+  "ac": "5",
+  "clase": "",
+  "requisito": "",
+  "efecto": "5 AC, 4 AC si se tiene el Talento Mestre da Capoeira"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "JtKbHbPQEdYQXnR6",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "_id": "CN02SaAvnq9y5TSG",
+ "_key": "!items!CN02SaAvnq9y5TSG",
+ "name": "Acróbata",
+ "type": "talento",
+ "img": "systems/cdb-engine/assets/icons/talento.svg",
+ "system": {
+  "descripcion": "<p>Requisito : Tener la Habilidad Agilidad a +3 o más. Este Talento solo puede adquirirse por aquellos personajes que tengan la Escala normal para la ambientación, un nivel de Escala por encima y hasta 2 niveles de Escala por debajo. Esto es así porque se supone que todo está fabricado para cierta Escala (y las más cercanas); pero puede suceder que se cambie a un lugar en el que la Escala de todo el mundo (y por lo tanto del mobiliario y equipo) es más elevada, y de repente encuentran gente con mucha más Escala de la habitual y con este Talento, pues viven en un lugar donde pueden usarlo. En una partida de humanos este Talento se podrá adquirir por aquellos personajes con Escala -2 , Escala -1 , Escala 0 y Escala 1 . El personaje puede hacer maniobras espectaculares durante un salto, aunque parte de la espectacularidad de sus saltos viene de como usa su cuerpo como contrapeso para equilibrarse (o técnicas similares) y en realidad hacen que sus saltos sean más sencillos de lo que parecen. Aunque claro, hay que saber hacerlo. No necesita hacer tiradas de Agilidad para saltos y acrobacias (incluyendo la Maniobra Golpe en el Aire ) siempre que la dificultad sea 9 o inferior . Cuesta 3 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 15",
+  "coste": 3,
+  "nivel": 1,
+  "nivelMax": 1,
+  "efecto": "Requisitos: Tener la Habilidad Agilidad a +3 o más. ",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "hmBCn37eoZ8AfOUc",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

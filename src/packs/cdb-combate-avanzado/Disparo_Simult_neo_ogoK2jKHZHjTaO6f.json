@@ -1,0 +1,31 @@
+{
+ "_id": "ogoK2jKHZHjTaO6f",
+ "_key": "!items!ogoK2jKHZHjTaO6f",
+ "name": "Disparo Simultáneo",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Requisitos : Talento Ambidiestro . Talento Gun Kata .</p><p>Es necesario tener el Talento Ambidiestro aparte de Gun Kata o Pistolero para hacer esta maniobra. El personaje puede disparar con dos armas a la vez, realizando efectivamente 2 disparos pero contando como una sola Maniobra de Ataque , por lo que no incurre en penalizadores por realizar más de 1 Maniobra de Ataque en el segundo disparo (salvo que ya se tengan por maniobras anteriores). Los disparos realizados con esta Maniobra no pueden ser Doble Tap ni Ráfagas , sino Maniobras de Disparo normales.</p><p>Cuesta 5 AC, y 4 AC si se tiene el Talento Gun Fu y se usa dos copias del arma predilecta.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 60",
+  "tipo": "dist",
+  "ac": "5",
+  "clase": "ataque",
+  "requisito": "Talento Ambidiestro",
+  "efecto": "5 AC, y 4 AC si se tiene el Talento Gun Fu y se usa dos copias del arma predilecta"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "ANrnEQGNn4oU6HUA",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "_id": "BCnymR738dh3GaZ2",
+ "_key": "!items!BCnymR738dh3GaZ2",
+ "name": "Armadura de Campeón Celestial",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p><b>Requisito:</b> Agilidad +4</p><p>En las diversas ocasiones en las que un campeón de las fuerzas del bien ha sido ataviado por las huestes celestiales para una batalla, esta ha sido la armadura con la que los ángeles han vestido a su enviado. Normalmente se trata de una coraza, pero también hay leyendas de cotas de malla celestiales (cómo la que dice que Juana de Arco llevaba una). Sea como fuere todas tienen la capacidad de inspirar a sus acompañantes</p><p>Coraza Inspiradora, Rápida y Veloz +3 a la RD . Inspiradora (el portador obtiene un +2 a las tiradas de Liderazgo que realice) . [Nivel de Agilidad Mínimo +4] Coste 150.000 Cr.</p><p>Cota de Malla Inspiradora, Rápida y Veloz +2 a la RD . Inspiradora (el portador obtiene un +2 a las tiradas de Liderazgo que realice) . Proporciona al portador el Don Volar 1. [Nivel de Agilidad Mínimo +3] Coste 150.000 Cr.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Objetos Mágicos, pág. 72",
+  "categoria": "objeto mágico",
+  "cantidad": 1,
+  "estorbo": 0,
+  "nt": "",
+  "coste": "150.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "XHHkPXlac57MyDkF",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

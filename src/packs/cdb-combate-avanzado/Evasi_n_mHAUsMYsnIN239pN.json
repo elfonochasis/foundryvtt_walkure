@@ -1,0 +1,31 @@
+{
+ "_id": "mHAUsMYsnIN239pN",
+ "_key": "!items!mHAUsMYsnIN239pN",
+ "name": "Evasión",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>El personaje intenta esquivar un ataque enemigo cuerpo a cuerpo a la vez que se mueve hasta una cantidad de metros igual a su MOV.</p><p>Para poder realizar esta maniobra tiene que haber algún sitio en el personaje pueda moverse, y nunca podrá moverse una distancia superior a su MOV. Si se da esa circunstancia se puede hacer la maniobra, que se trata de una Acción Opuesta de Esquivar del defensor contra Armas a 1 Mano / Armas a 2 Manos / Armas Cuerpo a Cuerpo / Pelea del atacante (según la Maniobra de Ataque que haga), ambas contra dificultad 7 (salvo que la Maniobra de Ataque tenga otra dificultad) .</p><p>Recuerda que cada Maniobra de Defensa que se realice en un turno más allá de la primera proporciona un -1 al resto de Maniobras de Defensa que se hagan ese turno.</p><p>Cuesta 2 AC.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 35",
+  "tipo": "mov",
+  "ac": "2",
+  "clase": "ataque",
+  "requisito": "",
+  "efecto": "2 AC"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "12DjTjKNAAPJeDrV",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "_id": "ZD5BCrvOglwnavcY",
+ "_key": "!items!ZD5BCrvOglwnavcY",
+ "name": "Golpear con el Cuerpo",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Esta Maniobra representa cualquier ataque o golpe en el que el personaje emplee su propio peso para infringir daño a su oponente, pero implica que el personaje se mueve algo antes de hacerla, sea desplazamiento normal de 1 AC (aunque solo con que mueva 1 metro ya vale), un Salto o incluso una Carga .</p><p>Se trata de una Acción Opuesta de Pelea del atacante contra Armas a 1 Mano / Armas a 2 Manos / Armas Cuerpo a Cuerpo / Pelea / Esquivar del defensor (según la Maniobra de Defensa que haga), ambas contra dificultad 7 .</p><p>Daño = 1+ Bonificación al Daño (sin añadir el</p><ul><li>Grado de Éxito) .</li></ul><p>El daño de este ataque siempre se considerará daño de Fatiga, sin importar el valor de Pelea del atacante o posibles Talentos. La única forma de hacer daño normal es combinando Golpear con el Cuerpo con la Maniobra Usar Objetos del Entorno.</p><p>Golpear con el Cuerpo siempre irá al torso y no se puede combinar la maniobra Apuntar el Golpe , salvo que el objetivo supere al atacante en 5 Niveles de Escala</p><p>Para esta Maniobra no se requiere el uso de los brazos y no se tendrán negativos por tener un brazo herido, ambos atados a la espalda o cualquier Limitación vinculada; aunque si será necesario poder usar las piernas o patas.</p><p>El coste en AC del movimiento y del Golpear con el Cuerpo se suma y se gasta (y reduce el Momento de Iniciativa) como si fuese una sola maniobra .</p><p>Cuesta 3 AC más el movimiento que se haga.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 51",
+  "tipo": "cac",
+  "ac": "3",
+  "clase": "defensa",
+  "requisito": "",
+  "efecto": "3 AC más el movimiento que se haga"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "JtKbHbPQEdYQXnR6",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

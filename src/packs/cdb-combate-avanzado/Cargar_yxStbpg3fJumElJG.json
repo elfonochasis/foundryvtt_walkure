@@ -1,0 +1,31 @@
+{
+ "_id": "yxStbpg3fJumElJG",
+ "_key": "!items!yxStbpg3fJumElJG",
+ "name": "Cargar",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>El personaje sale corriendo hacia un enemigo, usando su velocidad para hacer un ataque más potente, lo que le proporciona un +2 al daño. Para recibir el beneficio de la Carga el objetivo se debe encontrar a más metros que el MOV del atacante, y este añade el coste en AC equivalente a los metros que tenga que mover al coste básico de esta maniobra. Si el ataque tiene éxito tendrá +2 al daño .</p><p>Si el objetivo está a más metros que el MOV Turno (el MOV multiplicado por sus AC totales) del atacante este tendrá que pasar una tirada de Vigor para correr (tal como se describe en dicha Habilidad y en la Maniobra Desplazarse el MOV ) y ver si el resultado le permite multiplicar el movimiento como para llegar a su objetivo, aunque si no lo hace se queda en el punto al que llegue. Si logra mover todo lo necesario como para llegar a su objetivo, podrá atacar (con un -1 al ataque por tener que hacer el sobre esfuerzo, aparte de la Fatiga que obtenga por ello).</p><p>El coste en AC del movimiento y del ataque se suma y se gasta (y reduce el Momento de Iniciativa) como si fuese una sola maniobra .</p><p>Cuesta las AC del ataque más las del</p><p>movimiento.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 46",
+  "tipo": "cac",
+  "ac": "las",
+  "clase": "",
+  "requisito": "",
+  "efecto": "las AC del ataque más las del movimiento"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "JtKbHbPQEdYQXnR6",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

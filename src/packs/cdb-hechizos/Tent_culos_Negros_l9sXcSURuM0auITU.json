@@ -1,0 +1,54 @@
+{
+ "_id": "l9sXcSURuM0auITU",
+ "_key": "!items!l9sXcSURuM0auITU",
+ "name": "Tentáculos Negros",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Don : Enredar. Modificaciones : Daño +3, 4 Aumentos de Alcance. Requiere Habilidad : Conocimiento (Saber Arcano).</p><p>Este hechizo hace que una masa de tentáculos negros surjan del suelo y agarren a un objetivo designado por el mago que lo lance.</p><p>Para lanzar Teñaraña el hechicero debe realizar una Acción Mental (3 AC) y superar una tirada de Conocimiento (Saber Arcano) contra una dificultad marcada por la distancia a la que se encuentre el objetivo del hechizo, con un Alcance de 1/15/25 . Si la tirada sale el objetivo sufrirá una Maniobra de Agarrón de los tentáculos que surgen del suelo, usando el resultado del hechizo como resultado de Pelea del agresor . Si el Agarrón tiene éxito causará un Daño de Fatiga de 3+ el Grado de Éxito en lugar del daño normal de un Agarrón.</p><p>Lanzar un Tentáculos Negros se considera una maniobra de ataque a distancia de 3 AC, y el hechicero puede lanzar todas los que quiera por turno, siempre que los tenga memorizados y le queden suficientes AC, recordando que por cada ataque adicional sufre un -1 a todos los ataques que realice ese turno.</p><p>Cuesta 9 Puntos de Poder.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Magia Vanciana, pág. 43",
+  "origen": "magico",
+  "origenes": "Mágico",
+  "coste": 9,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Conocimiento (Saber Arcano)",
+  "modificaciones": "Daño +3, 4 Aumentos de Alcance",
+  "efecto": "Hechizo basado en el Don Enredar.",
+  "activo": true,
+  "consumo": {
+   "tipo": "ninguno",
+   "cantidad": 0
+  },
+  "inestable": false,
+  "preparado": false,
+  "dificultad": 0,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

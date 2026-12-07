@@ -1,0 +1,54 @@
+{
+ "_id": "dDSfTbT898vMHH9W",
+ "_key": "!items!dDSfTbT898vMHH9W",
+ "name": "Disipar Magia",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Don : Campo Anti-Magia. Modificaciones : Proteger a Otros, Efecto Instantáneo. <b>Requiere Habilidad:</b> Conocimiento (Saber Arcano). Este conjuro permite al mago impedir que un conjuro le afecte a el mismo o a cualquier aliado adyacente a el.</p><p>Para lanzar el conjuro el hechicero debe realizar una Acción Mental y superar una Tirada de la Habilidad Conocimiento (Saber Arcano) contra dificultad 9 . Durante ese turno si alguien (aliado o enemigo) quiere utilizar un hechizo sobre el personaje o cualquier aliado adyacente a este tendrá que realizar una tirada de Conocimiento (Saber Arcano) y superar el resultado de la tirada de Conocimiento (Saber Arcano) que ha realizado el lanzador del Disipar Magia.</p><p>Esto no afecta a hechizos que afecten a un área, sino a los hechizos dirigidos directamente al lanzador del disipar magia y sus aliados adyacentes.</p><p>Cuesta 6 Puntos de Poder.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Magia Vanciana, pág. 22",
+  "origen": "magico",
+  "origenes": "Mágico",
+  "coste": 6,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Conocimiento (Saber Arcano)",
+  "modificaciones": "Proteger a Otros, Efecto Instantáneo",
+  "efecto": "Hechizo basado en el Don Campo Anti-Magia.",
+  "activo": true,
+  "consumo": {
+   "tipo": "ninguno",
+   "cantidad": 0
+  },
+  "inestable": false,
+  "preparado": false,
+  "dificultad": 9,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

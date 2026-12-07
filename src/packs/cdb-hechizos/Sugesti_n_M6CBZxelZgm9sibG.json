@@ -1,0 +1,54 @@
+{
+ "_id": "M6CBZxelZgm9sibG",
+ "_key": "!items!M6CBZxelZgm9sibG",
+ "name": "Sugestión",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Don : Control Mental. Modificaciones : Horas en lugar de minutos, Alcance Extendido (6 m). Requiere Habilidad : Conocimiento (Saber Arcano).</p><p>El hechicero puede afectar a las mentes de otras personas para que realicen una acción, para que les dejen pasar, etc. El hechizo no permite controlar a otras personas. El personaje puede provocar cambios en recuerdos de menos de un año, puede parecer otra persona a los ojos del objetivo, o incluso provocar alucinaciones sobre los sentidos para convencerles de que lo que dices es cierto, etc.</p><p>Para lanzar el Hechizo personaje debe ver al objetivo y estar a 6 metros o menos de él. Tras esto debe realizar una Acción Mental y superar una Tirada de la Habilidad Conocimiento (Saber Arcano) contra dificultad 9 . Si la supera el personaje podrá afectar a la mente del objetivo, cambiando breves recuerdos (para que crea que le conoce), hacerle creer que es otra persona (como un superior), o simplemente provocar que cumpla una sugestión razonable. Los efectos del Hechizo duran 1 hora+ el Grado de Éxito de la Tirada en horas , pero luego el objetivo recuerda todo lo que ha sucedido y lo que ha hecho, por lo que se puede usar para superar un obstáculo ocasional, pero a largo plazo lo que ha sucedido será descubierto.</p><p>El objetivo puede hacer una Tirada de Voluntad para intentar negar los defectos del hechizo, pero deberá realizar una Acción Mental (y tener AC disponibles para hacerla) para realizar la tirada.</p><p>Cuesta 15 Puntos de Poder.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Magia Vanciana, pág. 41",
+  "origen": "magico",
+  "origenes": "Mágico",
+  "coste": 15,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Conocimiento (Saber Arcano)",
+  "modificaciones": "Horas en lugar de minutos, Alcance Extendido (6 m)",
+  "efecto": "Hechizo basado en el Don Control Mental.",
+  "activo": true,
+  "consumo": {
+   "tipo": "ninguno",
+   "cantidad": 0
+  },
+  "inestable": false,
+  "preparado": false,
+  "dificultad": 9,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

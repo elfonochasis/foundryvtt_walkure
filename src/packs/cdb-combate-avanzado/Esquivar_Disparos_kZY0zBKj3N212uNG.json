@@ -1,0 +1,31 @@
+{
+ "_id": "kZY0zBKj3N212uNG",
+ "_key": "!items!kZY0zBKj3N212uNG",
+ "name": "Esquivar Disparos",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Requisitos : Un Talento entre Fusilero o Pistolero .</p><p>Normalmente no se pueden esquivar disparos (salvo en situaciones especiales en las que el DJ decida lo contrario), pero el personaje que tenga un Talento entre Fusilero o Pistolero puede realizar esta maniobra una vez por turno (o incluso más a voluntad del DJ, para partidas especialmente cinematográficas o que emulan ciertos estilos concretos).</p><p>El personaje intenta esquivar un disparo enemigo, sin necesidad de ponerse a cubierto ni nada similar. Se trata de una Acción Opuesta de Esquivar (sea por la Maniobra Esquivar Disparos o por Ponerse a Cubierto) del defensor contra la Habilidad correspondiente al ataque, ambas contra dificultad determinada por la distancia del objetivo y el alcance del arma .</p><p>Cuesta 1 AC.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 61",
+  "tipo": "dist",
+  "ac": "1",
+  "clase": "",
+  "requisito": "Un Talento entre Fusilero o Pistolero",
+  "efecto": "1 AC"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "ANrnEQGNn4oU6HUA",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

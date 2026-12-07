@@ -1,0 +1,31 @@
+{
+ "_id": "CNHt6ifxzHgyWF1M",
+ "_key": "!items!CNHt6ifxzHgyWF1M",
+ "name": "Rodar por el Suelo",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>También conocida como hacer la croqueta. Para poder realizar esta maniobra el personaje debe estar en el suelo, sea porque ha caído, le han tirado o le mismo se ha tirado al suelo. La maniobra consiste en desplazarse girando sobre el eje vertical del cuerpo. El personaje podrá mover la mitad de su movimiento por AC, y podrá emplear en ello tantas AC como su Vigor +1.</p><p>No se puede tirar Vigor para correr usando esta maniobra, y durante todo el turno en el que un personaje haya utilizado este movimiento, todas sus tiradas de Atención aumentarán en 2 la dificultad.</p><p>Esta maniobra también se puede usar para esquivar ataques cuerpo a cuerpo, con mecánica idéntica a Ponerse a cubierto. Es decir, tenemos derecho a una tirada de Esquivar enfrentada a la tirada de nuestro atacante estando obligados, se supere o no, a desplazarnos 1 AC (esto es, la mitad del MOV) en la dirección que deseemos .</p><p>Cuesta 1AC mover ½ del Movimiento.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 37",
+  "tipo": "mov",
+  "ac": "1",
+  "clase": "",
+  "requisito": "",
+  "efecto": "1AC mover ½ del Movimiento"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "12DjTjKNAAPJeDrV",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

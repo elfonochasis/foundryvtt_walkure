@@ -1,0 +1,31 @@
+{
+ "_id": "dNVfsZeoPhCzGD6B",
+ "_key": "!items!dNVfsZeoPhCzGD6B",
+ "name": "Apuntar a una Parte del Cuerpo",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Funciona de manera similar a su maniobra Apuntar el Golpe . Se puede Apuntar a partes específicas del cuerpo o a partes generales para luego proceder a realizar un ataque a donde se ha apuntado, consiguiendo unos efectos adicionales si se consigue hacer daño.</p><p>Apuntar hacia una parte específica del cuerpo (el corazón, los genitales, una mano, un ojo, un pié o la rodilla) aumentará la dificultad del Ataque en 4 .</p><p>Apuntar a una parte general del cuerpo (un brazo, la cabeza, el estómago, una cola o una pierna) aumentará la dificultad del Ataque en 2 .</p><p>Dependiendo de a qué parte del cuero se consiga impactar se sufrirán unos efectos u otros:</p><ul><li>Brazos : Si se obtiene un resultado de Herida o superior el brazo queda inutilizado. Se obtiene la Limitación Sin un Brazo hasta que se cure el daño, sin recibir PD por ello.</li></ul><p>Cabeza : Si el daño realizado (tras restar la RD al Daño) es 4 o superior el daño aumenta en 3. Cola : Si se obtiene un resultado de Herida o superior se pierde el Talento Cola hasta que se cure el daño. Corazón : Si el daño realizado (tras restar la RD al Daño) es 4 o superior el daño aumenta en 3. Estómago : Si se obtiene un resultado de Herida el personaje tendrá un -1 a la acción hasta que le cure el daño. Genitales : Si se obtiene un resultado de Herida el personaje tendrá un -2 a la acción hasta que le cure el daño. Manos o Garras : Si se obtiene una Herida o superior se tiene un -1 adicional a manipular con la mano afectada hasta que sea curada. En cualquier caso, si el objetivo lleva algo en la mano lo soltará. Torso : Daño normal. Ojos : Daño +2. Se obtiene la Limitación Sentido Deficiente (Ceguera) hasta que se cure el daño, sin recibir PD por ello. Piernas o Patas : Si se obtiene un resultado de Herida o superior la pierna (o pata) queda inutilizada. Se obtiene la Limitación Sin una Pierna hasta que se cure el daño, sin recibir PD por ello. Si el daño realizado (tras restar la RD) es 4 o superior, y el ataque se realizó con un arma de asta o un arma a dos manos, derribará al oponente, dejándolo en el suelo en la misma casilla. Pies : Si se obtiene un resultado de Herida o superior el pié queda inutilizado y el MOV se reduce a la mitad hasta que se cure el daño. Si el ataque fue una patada y el daño realizado (tras restar la RD) resulta 3 o más, derribará al oponente, dejándolo en el suelo en la misma casilla. Rodilla : Si se obtiene un resultado de Herida o superior queda inutilizada y se obtiene un -2 MOV durante los 5 primeros turnos y además se obtiene la Limitación Sin una Pierna hasta que se cure el daño, sin recibir PD por ello.</p><p>Cuesta 2 AC, 1 AC si se tiene el Talento Tirador.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 58",
+  "tipo": "dist",
+  "ac": "2",
+  "clase": "",
+  "requisito": "",
+  "efecto": "2 AC, 1 AC si se tiene el Talento Tirador"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "ANrnEQGNn4oU6HUA",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

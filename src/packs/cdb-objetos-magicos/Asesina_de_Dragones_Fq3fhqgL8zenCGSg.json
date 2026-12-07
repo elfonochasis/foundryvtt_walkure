@@ -1,0 +1,42 @@
+{
+ "_id": "Fq3fhqgL8zenCGSg",
+ "_key": "!items!Fq3fhqgL8zenCGSg",
+ "name": "Asesina de Dragones",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p><b>Requisito:</b> Habilidad +4</p><p>Legendaria espada que ha pasado por las manos de muchos cazadores de dragones a lo largo de la historia. La espada se ha perdido en varias ocasiones, por lo general cuando un guerrero que la portaba acababa muriendo en combate con un dragón y esto causaba que el arma pasase a formar parte del tesoro del mismo, pero la Asesina de no tardaba en volver a aparecer cuando alguien mataba al dragón que la tenía y la volvía a empuñar.</p><p>Espada Larga Azote de Dragones +2 al Ataque y +1 al Daño (+3 contra Dragones, ignora RD que no provenga de armadura o Súper-Resistencia). Proporciona a su portador los Dones Resistencia al Fuego 2, Resistencia al Frío, Resistencia al Plasma y Resistencia a la Electricidad. [Nivel de Habilidad Mínimo +4] Coste 180.000 Cr.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Objetos Mágicos, pág. 68",
+  "categoria": "objeto mágico",
+  "cantidad": 1,
+  "estorbo": 0,
+  "nt": "",
+  "coste": "180.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "az2WQQ8RSDMHXT5S",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

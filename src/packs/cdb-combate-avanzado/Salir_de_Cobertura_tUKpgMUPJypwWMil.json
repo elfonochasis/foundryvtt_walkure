@@ -1,0 +1,31 @@
+{
+ "_id": "tUKpgMUPJypwWMil",
+ "_key": "!items!tUKpgMUPJypwWMil",
+ "name": "Salir de Cobertura",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Cuando ya se está recibiendo los beneficios de cobertura la Maniobra Salir de Cobertura hace que el personaje deje de beneficiarse de la cobertura, exponiendo cabeza, brazos y parte del torso, pero permitiendo también disparar (pues cuando se reciben los beneficios de cobertura no se puede disparar).</p><p>Cuesta 1 AC.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 36",
+  "tipo": "mov",
+  "ac": "1",
+  "clase": "",
+  "requisito": "",
+  "efecto": "1 AC"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "12DjTjKNAAPJeDrV",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

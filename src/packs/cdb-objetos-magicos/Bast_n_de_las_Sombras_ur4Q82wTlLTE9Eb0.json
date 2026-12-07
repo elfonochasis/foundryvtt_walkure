@@ -1,0 +1,42 @@
+{
+ "_id": "ur4Q82wTlLTE9Eb0",
+ "_key": "!items!ur4Q82wTlLTE9Eb0",
+ "name": "Bastón de las Sombras",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p><b>Requisito:</b> Conocimiento (Saber Arcano) +5</p><p>Este bastón permite a su usuario ocultarse y, cambiar de aspecto., lo que le convierte en un bastón ideal para aquellos hechiceros que prefieren el subterfugio a la confrontación directa.</p><p>Bastón +1 al Ataque y +1 al Daño . Hechizos : Alterar el propio Aspecto (3 usos al día), Imagen Mayor (3 usos al día) e Invisibilidad (3 usos al día). [Nivel de Conocimiento (Saber Arcano) Mínimo +5] Coste 194.000 Cr .</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Objetos Mágicos, pág. 75",
+  "categoria": "objeto mágico",
+  "cantidad": 1,
+  "estorbo": 0,
+  "nt": "",
+  "coste": "194.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "gjUoJKxg7Tq6Pj2W",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

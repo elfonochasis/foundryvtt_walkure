@@ -1,0 +1,54 @@
+{
+ "_id": "x3xdVIYBrZhN3lvC",
+ "_key": "!items!x3xdVIYBrZhN3lvC",
+ "name": "Detectar Pensamientos",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p><b>Don:</b> Leer Pensamientos. Modificaciones : Alcance Extendido 12m. Requiere Habilidad : Conocimiento (Saber Arcano).</p><p>El hechizo permite leer los pensamientos superficiales del objetivo del mismo. El mago solo tiene acceso a lo que esté pensando el objetivo en ese momento, y necesita una situación tranquila, no puede utilizarse en combate ni en lugares como un carro en una persecución, en mitad de una discusión, etc.</p><p>Para lanzar el hechizo personaje debe ver al objetivo y estar a 12 metros como máximo de él. Tras esto debe realizar una Acción Mental (3 AC) y superar una Tirada de la Habilidad Conocimiento (Saber Arcano) contra dificultad 9 . Si supera la tirada leerá 10 segundos se los pensamientos superficiales del objetivo, sean los que sean en ese momento. El objetivo siempre puede hacer una Tirada de Voluntad para intentar bloquear la lectura de sus pensamientos, pero deberá realizar una Acción Mental (y tener AC disponibles para hacerla) para realizar el bloqueo, y si lo logra será consciente de que le han intentado leer sus pensamientos (si es que tal cosa es posible, sino simplemente se sentirá extraño, le dolerá levente la cabeza, etc.).</p><p>Cuesta 11 Puntos de Poder.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Magia Vanciana, pág. 22",
+  "origen": "magico",
+  "origenes": "Mágico",
+  "coste": 11,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Conocimiento (Saber Arcano)",
+  "modificaciones": "Alcance Extendido 12m",
+  "efecto": "Hechizo basado en el Don Leer Pensamientos.",
+  "activo": true,
+  "consumo": {
+   "tipo": "ninguno",
+   "cantidad": 0
+  },
+  "inestable": false,
+  "preparado": false,
+  "dificultad": 9,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

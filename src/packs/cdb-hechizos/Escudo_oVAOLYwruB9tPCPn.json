@@ -1,0 +1,54 @@
+{
+ "_id": "oVAOLYwruB9tPCPn",
+ "_key": "!items!oVAOLYwruB9tPCPn",
+ "name": "Escudo",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Don : Campo de Fuerza. Modificaciones : Efecto Instantáneo. Requiere Habilidad : Conocimiento (Saber Arcano).</p><p>Este conjuro permite al mago crear un campo de fuerza alrededor de su cuerpo y parar un único ataque, o por lo menos reducir los efectos del mismo.</p><p>Lanzar el conjuro se considera una Maniobra de Defensa y cuesta 1 AC, y se puede hacer como reacción a un ataque que permitiese un bloqueo, parada o esquiva de algún tipo. El hechicero gasta 1 AC y debe superar una Tirada de la Habilidad Conocimiento (Saber Arcano) contra dificultad 9 . Si tiene éxito el hechicero aumenta su RD contra ese ataque en 2 + el Grado de Éxito de la Tirada .</p><p>Cuesta 5 Puntos de Poder.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Magia Vanciana, pág. 24",
+  "origen": "magico",
+  "origenes": "Mágico",
+  "coste": 5,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Conocimiento (Saber Arcano)",
+  "modificaciones": "Efecto Instantáneo",
+  "efecto": "Hechizo basado en el Don Campo de Fuerza.",
+  "activo": true,
+  "consumo": {
+   "tipo": "ninguno",
+   "cantidad": 0
+  },
+  "inestable": false,
+  "preparado": false,
+  "dificultad": 9,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "_id": "8aYIGBy9ABiFf88P",
+ "_key": "!items!8aYIGBy9ABiFf88P",
+ "name": "Mover y Disparar",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Requisitos : Un Talento entre Arquero o Pistolero .</p><p>Un personaje con un Talento entre Arquero o Pistolero puede mover y disparar con Arcos, Armas Cortas, Armas de Pólvora o Armas Largas (según corresponda al Talento que le da acceso a esta Maniobra) en un mismo turno como un único gasto de Acciones de Combate.</p><p>E l coste en AC del movimiento y del ataque se suma y reduce el Momento de Iniciativa como si fuese una sola maniobra .</p><p>Cuesta las AC del ataque más las del movimiento.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 62",
+  "tipo": "dist",
+  "ac": "las",
+  "clase": "",
+  "requisito": "Un Talento entre Arquero o Pistolero",
+  "efecto": "las AC del ataque más las del movimiento"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "ANrnEQGNn4oU6HUA",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

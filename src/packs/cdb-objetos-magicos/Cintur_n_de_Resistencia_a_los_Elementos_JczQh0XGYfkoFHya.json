@@ -1,0 +1,42 @@
+{
+ "_id": "JczQh0XGYfkoFHya",
+ "_key": "!items!JczQh0XGYfkoFHya",
+ "name": "Cinturón de Resistencia a los Elementos",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p><b>Requisito:</b> Voluntad +2</p><p>Este cinturón es otro de esos objetos mágicos clásicos que es más que habitual encontrar en las partidas de fantasía medieval, y por ello hemos querido incluirlo.</p><p>Cinturón de Resistencia al Frío (1 Hechizo) . Hechizo Resistencia al Frío (3 usos al día) : Activar el objeto requiere una Acción Mental, tras lo que el personaje obtendrá durante 30 minutos un +2 RD contra el daño producido por frío y un +2 a las tiradas de Vigor para resistir los efectos del frío. [Nivel de Voluntad Mínimo +2] Cuesta 34.000 Cr .</p><p>Cinturón de Resistencia al Fuego (1 Hechizo) . Hechizo Resistencia al Fuego (3 usos al día) : Activar el objeto requiere una Acción Mental, tras lo que el personaje obtendrá durante 30 minutos un +2 RD contra el daño producido por fuego y un +2 a las tiradas de Vigor para resistir los efectos del fuego y el calor. [Nivel de Voluntad Mínimo +2] Cuesta 34.000 Cr .</p><p>Cinturón de Resistencia a los Elementos (5 Dones siempre activos) . Dones Resistencia al Ácido, Resistencia a la Electricidad, Resistencia al Frío, Resistencia al Fuego y Resistencia al Plasma. [Nivel de Voluntad Mínimo +6] Cuesta 180.000 Cr .</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Objetos Mágicos, pág. 80",
+  "categoria": "objeto mágico",
+  "cantidad": 1,
+  "estorbo": 0,
+  "nt": "",
+  "coste": "180.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Qpp7HLRr5ZVbPsUK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "_id": "Aw9WTyb88COvmqlp",
+ "_key": "!items!Aw9WTyb88COvmqlp",
+ "name": "Disparar Armas Pesadas",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>El personaje realiza un disparo único con un arma pesada.</p><p>Se trata de una Acción Opuesta de Armas Pesadas del atacante contra Esquivar (sea por la Maniobra Esquivar Disparos o por Ponerse a Cubierto) del defensor, ambas contra dificultad determinada por la distancia del objetivo y el alcance del arma .</p><p>Daño = Grado de Éxito + Daño del Arma.</p><p>Cuesta 4 AC.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 59",
+  "tipo": "dist",
+  "ac": "4",
+  "clase": "",
+  "requisito": "",
+  "efecto": "4 AC"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "ANrnEQGNn4oU6HUA",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

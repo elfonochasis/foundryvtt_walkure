@@ -1,0 +1,41 @@
+{
+ "_id": "EJLDYx6IvskAVNuw",
+ "_key": "!items!EJLDYx6IvskAVNuw",
+ "name": "Armatura",
+ "type": "talento",
+ "img": "systems/cdb-engine/assets/icons/talento.svg",
+ "system": {
+  "descripcion": "<p>Requisito : Ambidiestro o Maestría con Arma y Escudo. Tener una Habilidad entre Armas a 1 Mano o Armas Cuerpo a Cuerpo</p><p>Armatura es el nombre del estilo de lucha histórico de las legiones romanas, pero nosotros usamos este estilo para reflejar cualquier estilo de lucha basado en combatir con un arma de 1 mano (habitualmente una espada corta o una lanza corta) y un escudo. Este Talento permite realizar las Maniobras Ataque Doble y Bloqueo siempre que se use un Arma de 1 Mano y un Escudo (que es un tipo de Arma de 1 Mano). Además, las Maniobras Apuntar el Golpe y Parada con Armas le costarán 1 AC menos (mínimo 1 AC). Cuesta 4 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 16",
+  "coste": 4,
+  "nivel": 1,
+  "nivelMax": 1,
+  "efecto": "Requisitos: Ambidiestro o Maestría con Arma y Escudo. ",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "hmBCn37eoZ8AfOUc",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

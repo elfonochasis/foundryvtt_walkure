@@ -1,0 +1,54 @@
+{
+ "_id": "EecVoCPQF2R0dZdH",
+ "_key": "!items!EecVoCPQF2R0dZdH",
+ "name": "Invocar Golem de Hierro",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Don : Invocar. <b>Requiere Habilidad:</b> Conocimiento (Saber Arcano).</p><p>Este hechizo le permite al mago invocar un golem de hierro (Manual del Director de Juego pág. 166) al que controla sin esfuerzo adicional y sin necesidad de comunicarse. El golem se encuentra bajo su control mientras el hechizo esté activo y desaparece cuanto este finaliza.</p><p>Lanzar el hechizo requiere una Acción Mental (3 AC) y superar una tirada de Conocimiento (Saber Arcano) contra dificultad 7 . Si se supera el mago invocará a un golem de hierro a no más de 5 metros de el. El hechizo dura 5 turnos, aunque p uede ser mantenido activo proporcionando un Punto de Fatiga por cada turno que se mantenga activo más allá de los 5 primeros turnos.</p><p>Cuesta 39 Puntos de Poder.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Magia Vanciana, pág. 31",
+  "origen": "magico",
+  "origenes": "Mágico",
+  "coste": 39,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Conocimiento (Saber Arcano)",
+  "modificaciones": "",
+  "efecto": "Hechizo basado en el Don Invocar.",
+  "activo": true,
+  "consumo": {
+   "tipo": "ninguno",
+   "cantidad": 0
+  },
+  "inestable": false,
+  "preparado": false,
+  "dificultad": 7,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

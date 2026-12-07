@@ -1,0 +1,42 @@
+{
+ "_id": "7aeGxMP07xYX0VoZ",
+ "_key": "!items!7aeGxMP07xYX0VoZ",
+ "name": "Poción de Visión en la Oscuridad",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/medicina.svg",
+ "system": {
+  "descripcion": "<p>Visión en la Oscuridad: Basado en el Hechizo del mismo nombre (Don Visión Nocturna; Modificaciones Absoluta Oscuridad, Afecta a Otro, Duración Limitada). El personaje que tome la Poción obtiene la capacidad de ver en oscuridad total durante 15 minutos. Coste de Investigación 6. Coste de Creación 300 Cr.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Objetos Mágicos, pág. 30",
+  "categoria": "poción",
+  "cantidad": 1,
+  "estorbo": 0.1,
+  "nt": "",
+  "coste": "300 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "gdq3hedKRTuLFyv8",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

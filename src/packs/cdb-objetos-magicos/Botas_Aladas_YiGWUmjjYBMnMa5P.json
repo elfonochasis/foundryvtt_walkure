@@ -1,0 +1,42 @@
+{
+ "_id": "YiGWUmjjYBMnMa5P",
+ "_key": "!items!YiGWUmjjYBMnMa5P",
+ "name": "Botas Aladas",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p><b>Requisito:</b> Voluntad +2</p><p>Estas botas mágicas permiten volar a su portador, aunque la velocidad a la que se desplacen dependerá del MOV que tenga su portador. Todas las versiones de estas botas tienen unas alas, en algunos casos dibujados y en otros casos alas reales saliendo del borde de las botas.</p><p>Botas Aladas Menores (1 Hechizo) . Hechizo Volar (3 usos al día) : Proporciona MOV x2 volando mientras se lleven las botas puestas, cada uso dura 30 minutos. [Nivel de Voluntad Mínimo +2] Coste 38.000 Cr .</p><p>Botas Aladas (1 Don) . Don Volar 2 (sin límite de usos) : Proporciona MOV x5 volando mientras se lleven las botas puestas. [Nivel de Voluntad Mínimo +2] Coste 60.000 Cr .</p><p>Botas Aladas Mayores (1 Don) . Don Volar 3 (sin límite de usos) : Proporciona MOV x10 volando mientras se lleven las botas puestas. Permite también volar por el espacio (si es que es relevante en la ambientación), aunque no permite sobrevivir en este, para eso adquiere Sobrevives en el Espacio. [Nivel de Voluntad Mínimo +2] Coste 80.000 Cr .</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Objetos Mágicos, pág. 78",
+  "categoria": "objeto mágico",
+  "cantidad": 1,
+  "estorbo": 0,
+  "nt": "",
+  "coste": "80.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Qpp7HLRr5ZVbPsUK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

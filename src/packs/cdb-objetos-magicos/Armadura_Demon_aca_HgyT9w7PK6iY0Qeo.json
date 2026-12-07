@@ -1,0 +1,42 @@
+{
+ "_id": "HgyT9w7PK6iY0Qeo",
+ "_key": "!items!HgyT9w7PK6iY0Qeo",
+ "name": "Armadura Demoníaca",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p><b>Requisito:</b> Agilidad +4</p><p>Esta es la contrapartida demoníaca de las Armaduras de Campeón Celestial, y si el objetivo de aquellas es que el campeón del bien sea inspirador en el campo de batalla y pueda desplazarse rápidamente donde sea necesitado, el objetivo de las armaduras que has huestes malignas proporcionan a sus campeones más importantes es aterrorizar y destruir.</p><p>Coraza Terrorífica +3 a la RD . Terrorífica (Causar Terror 3) : Todos los que vean al portador de la armadura deben realizar una Tirada de Locura de dificultad 11 que en caso de fallarla proporcionará 9 Puntos de Locura + el Grado de Fracaso de la tirada. Proporciona al portador el Don Daño Mejorado 1. [Nivel de Agilidad Mínimo +4] Coste 140.000 Cr.</p><p>Cota de Malla Terrorífica, de Fuego +2 a la RD . Terrorífica (el portador obtiene un +2 a las tiradas de Liderazgo que realice) . Proporciona al portador el Don Daño Mejorado 1. [Nivel de Agilidad Mínimo +3] Coste 140.000 Cr. a</p><p>l</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Objetos Mágicos, pág. 73",
+  "categoria": "objeto mágico",
+  "cantidad": 1,
+  "estorbo": 0,
+  "nt": "",
+  "coste": "140.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "XHHkPXlac57MyDkF",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

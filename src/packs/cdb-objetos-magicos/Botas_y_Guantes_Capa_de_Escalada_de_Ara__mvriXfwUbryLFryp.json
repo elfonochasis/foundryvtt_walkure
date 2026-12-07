@@ -1,0 +1,42 @@
+{
+ "_id": "mvriXfwUbryLFryp",
+ "_key": "!items!mvriXfwUbryLFryp",
+ "name": "Botas y Guantes / Capa de Escalada de Araña",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p><b>Requisito:</b> Voluntad +2</p><p>Otro objeto mágico clásico, que puede encontrarse en unas cuantas novelas, y que ha sido usado por aventureros a lo largo y ancho del multiverso (si es que tal cosa existe en tu ambientación). Estas botas (y guantes) o capa permiten a quien se las pone escalar por paredes como si fuesen una araña.</p><p>Botas (y guantes) de Escalada de Araña (1 Hechizo) . Hechizo Escalada de Araña (3 usos al día) : Activar el objeto requiere una Acción Mental, tras lo que el Hechizo afectará durante 30 minutos. [Nivel de Voluntad Mínimo +2] Cuesta 34.000 Cr .</p><p>Capas de Escalada de Araña (1 Don y 1 Hechizo) . Don Adherencia (sin límite de usos) : Pese a no tener límite de usos activar el objeto requiere una Acción Mental. Hechizo Caída de Pluma (3 usos al día) : Activar el objeto es automático ( no requiere una Acción Mental) y cada uso reduce hasta 100 metros del daño de una caída. [Nivel de Voluntad Mínimo +3] Cuesta 68.000 Cr .</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Objetos Mágicos, pág. 79",
+  "categoria": "objeto mágico",
+  "cantidad": 1,
+  "estorbo": 0,
+  "nt": "",
+  "coste": "68.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Qpp7HLRr5ZVbPsUK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "_id": "H7gUiNwTOLLZTXJ5",
+ "_key": "!items!H7gUiNwTOLLZTXJ5",
+ "name": "Proyectil Mágico",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Don : Ataque Energético. Modificaciones : Daño +2, 1 Aumento de Alcance. Requiere Habilidad : Conocimiento (Saber Arcano).</p><p>El hechicero puede crear un proyectil de energía mágica que vuela hasta el objetivo que el mago designe (dentro del alcance del hechizo) y causa daño al impactar.</p><p>Lanzar un Proyectil Mágico requiere que el hechicero supere una tirada de Conocimiento (Saber Arcano) contra una dificultad marcada por la distancia a la que se encuentre el objetivo y que podrá ser esquivado poniéndose a cubierto como con cualquier otro ataque a distancia. El Proyectil Mágico es un ataque de Daño 4 + el Grado de Éxito con un Alcance de 1 /15 /50 .</p><p>Lanzar un Proyectil Mágico se considera una maniobra de ataque a distancia de 3 AC, y el hechicero puede lanzar todas los que quiera por turno, siempre que los tenga memorizados y le queden suficientes AC, recordando que por cada ataque adicional sufre un -1 a todos los ataques que realice ese turno.</p><p>Cuesta 14 Puntos de Poder.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Magia Vanciana, pág. 37",
+  "origen": "magico",
+  "origenes": "Mágico",
+  "coste": 14,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Conocimiento (Saber Arcano)",
+  "modificaciones": "Daño +2, 1 Aumento de Alcance",
+  "efecto": "Hechizo basado en el Don Ataque Energético.",
+  "activo": true,
+  "consumo": {
+   "tipo": "ninguno",
+   "cantidad": 0
+  },
+  "inestable": false,
+  "preparado": false,
+  "dificultad": 0,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

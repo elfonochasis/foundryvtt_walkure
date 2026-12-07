@@ -1,0 +1,31 @@
+{
+ "_id": "xF3a8yEoEfpCaT6P",
+ "_key": "!items!xF3a8yEoEfpCaT6P",
+ "name": "Coger una Extremidad",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Esta Maniobra requiere realizar previamente un Apuntar el Golpe sobre la extremidad del enemigo que se quiera coger (aumenta la dificultad del ataque en 2), tras lo que el personaje se lanza al a extremidad de su objetivo, sin requerir el Agarrón que requieren las Luxaciones .</p><p>Para esto el personaje debe estar junto a su objetivo y ganar una Acción Opuesta de Pelea contra Pelea (sin que le cueste AC al objetivo hacer su tirada de Pelea) en la que además de vencer al oponente el atacante debe superar dificultad 9 (7, que sería la dificultad normal, +2 por el Apuntar el Golpe). Si el atacante vence la Acción Opuesta ha conseguido agarrar a su contrincante en la extremidad indicada, pero solo esa extremidad. Esto le aplicará al personaje objetivo la Limitación Sin un Brazo o Sin una Pierna mientras no consiga realizar una Maniobra de Escapar . Esta Maniobra tiende a tener más efectos narrativos que otra cosa, pues si realmente se quiere dañar una extremidad no es la más apropiada. Pero si lo que se quiere es representar que se impide que un personaje haga algo con un brazo, pierna o pata, es ideal.</p><p>Cuesta 3 AC</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 47",
+  "tipo": "cac",
+  "ac": "3",
+  "clase": "",
+  "requisito": "",
+  "efecto": "3 AC"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "JtKbHbPQEdYQXnR6",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

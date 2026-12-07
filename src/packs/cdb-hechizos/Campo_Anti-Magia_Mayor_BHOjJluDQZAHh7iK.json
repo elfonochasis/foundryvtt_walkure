@@ -1,0 +1,54 @@
+{
+ "_id": "BHOjJluDQZAHh7iK",
+ "_key": "!items!BHOjJluDQZAHh7iK",
+ "name": "Campo Anti-Magia Mayor",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p><b>Don:</b> Campo Anti-Magia. Modificaciones : Campo Anti-Magia Extendido 5, Duración Limitada. Requiere Habilidad : Conocimiento (Saber Arcano).</p><p>Este conjuro permite al mago crear una zona centrada en el en la que la magia no funciona correctamente.</p><p>Para lanzar el conjuro el hechicero debe realizar una Acción Mental y superar una Tirada de la Habilidad Conocimiento (Saber Arcano) contra dificultad 9 . Si se supera la tirada se crea un campo en la que los Dones con Origen Mágico no funcionan. El campo está centrado en el personaje y se mueve con él. El Campo Anti-magia es de 5 metros de radio (10 m. de diámetro) . La duración del hechizo dependerá del resultado obtenido en la tirada de Conocimiento (Saber Arcano) :</p><ul><li>Dificultad 7 : 15 minutos. Dificultad 9 : 30 minutos. Dificultad 11 : 1 hora. Dificultad 13 o más : 2 horas.</li></ul><p>Si alguien (aliado o enemigo) quiere utilizar un hechizo dentro del campo deberá realizar una tirada de Conocimiento (Saber Arcano) y superar el resultado de la tirada de Conocimiento (Saber Arcano) que ha realizado el lanzador del Campo Anti-Magia. Si alguien quiere usar un objeto mágico dentro del campo deberá realizar una tirada de Voluntad y superar el resultado de la tirada de Conocimiento (Saber Arcano) que ha realizado el lanzador del Campo Anti-Magia.</p><p>Cuesta 16 Puntos de Poder.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Magia Vanciana, pág. 18",
+  "origen": "magico",
+  "origenes": "Mágico",
+  "coste": 16,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Conocimiento (Saber Arcano)",
+  "modificaciones": "Campo Anti-Magia Extendido 5, Duración Limitada",
+  "efecto": "Hechizo basado en el Don Campo Anti-Magia.",
+  "activo": true,
+  "consumo": {
+   "tipo": "ninguno",
+   "cantidad": 0
+  },
+  "inestable": false,
+  "preparado": false,
+  "dificultad": 9,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

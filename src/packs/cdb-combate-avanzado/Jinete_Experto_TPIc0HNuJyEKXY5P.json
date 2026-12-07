@@ -1,0 +1,41 @@
+{
+ "_id": "TPIc0HNuJyEKXY5P",
+ "_key": "!items!TPIc0HNuJyEKXY5P",
+ "name": "Jinete Experto",
+ "type": "talento",
+ "img": "systems/cdb-engine/assets/icons/talento.svg",
+ "system": {
+  "descripcion": "<p>Requisito : Tener la Habilidad Montar a +3 o más. El personaje tiene un talento natural para manejar monturas, o quizás creció en una granja y se lleva muy bien con los animales. Sea como fuere no necesita realizar Tiradas de Montar para que una montura se desplace a su MOV, pudiendo hacer que el animal se mueva como si hubiese sacado un 9 . Además al jinete solo le cuestan 2 AC dar las órdenes al animal, en lugar de 3 AC, y si se combina con el Talento Combatiente Montado solo le cuesta 1 AC dar dichas órdenes. Aunque siempre puede tirar Montar (y gastar 3 AC) para lograr que se desplace más rápido. Cuesta 5 Puntos de Desarrollo</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 17",
+  "coste": 5,
+  "nivel": 1,
+  "nivelMax": 1,
+  "efecto": "Requisitos: Tener la Habilidad Montar a +3 o más. ",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "hmBCn37eoZ8AfOUc",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

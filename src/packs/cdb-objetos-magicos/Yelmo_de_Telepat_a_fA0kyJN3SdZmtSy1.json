@@ -1,0 +1,42 @@
+{
+ "_id": "fA0kyJN3SdZmtSy1",
+ "_key": "!items!fA0kyJN3SdZmtSy1",
+ "name": "Yelmo de Telepatía",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p><b>Requisito:</b> Voluntad +2</p><p>Este poderoso yelmo proporciona al portador la capacidad de comunicarse hasta con otras 5 personas simultáneamente por medio de pensamientos. Es muy poderoso, y</p><p>Yelmo de Telepatía (1 Hechizo) . Hechizo Vínculo Telepático (3 usos al día) : Activar el objeto requiere una Acción Mental, en la que el portador del yelmo podrá seleccionar hasta 5 personas que estén a menos de 2 kilómetros y establecer una conexión telepática entre ellos durante los próximos 10 minutos, el portador del yelmo puede gastar un Punto de Fatiga por cada 10 minutos adicionales que quiera mantenerlo presente. [Nivel de Voluntad Mínimo +2] Cuesta 34.000 Cr .</p><ul><li>El texto de esta obra está bajo una Reconocimiento-Compart</li></ul><p>You are free to: Share — copy and redistribute the material i Adapt — remix, transform, and build upon t commercially. The licensor cannot revoke these freedoms</p><p>Under the following terms: Attribution — You must give appropriate cre te if changes were made. You may do so in any suggests the licensor endorses you or your use No additional restrictions — You may not that legally restrict others from doing anything</p><p>Además, cada imagen tiene una licencia disti encuentran el resto de créditos. La gran mayorí mons, o son de Dominio Público (CC0). Pero GPL, tal como se indica en los créditos:</p><p>Copyright (C) each concrete author, as seen</p><ul><li>This program is free software: you can red</li></ul><p>of the GNU General Public License as publish version 3 of the License, or (at your option) any</p><ul><li>This program is distributed in the hope th</li></ul><p>WARRANTY; without even the implied warra FOR A PARTICULAR PURPOSE. See the GN</p><ul><li>You should have received a copy of the GN</li></ul><p>program. If not, see http://www.gnu.org/licens a licencia de Creative Commons tirIgual 4.0 Internacional</p><p>in any medium or format the material for any purpose, even</p><p>s as long as you follow the license terms.</p><p>edit, provide a link to the license, and indicay reasonable manner, but not in any way that e. apply legal terms or technological measures g the license permits.</p><p>inta, según se indica en la página 2, donde se ía son variantes de la licencia Creative Comalgunas imágenes de esta obra usa licencia</p><p>in page 2. distribute it and/or modify it under the terms hed by the Free Software Foundation, either ny later version.</p><p>hat it will be useful, but WITHOUT ANY anty of MERCHANTABILITY or FITNESS NU General Public License for more details.</p><p>GNU General Public License along with this ses/.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Objetos Mágicos, pág. 83",
+  "categoria": "objeto mágico",
+  "cantidad": 1,
+  "estorbo": 0,
+  "nt": "",
+  "coste": "34.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Qpp7HLRr5ZVbPsUK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

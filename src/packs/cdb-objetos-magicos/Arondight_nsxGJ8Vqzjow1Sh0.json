@@ -1,0 +1,42 @@
+{
+ "_id": "nsxGJ8Vqzjow1Sh0",
+ "_key": "!items!nsxGJ8Vqzjow1Sh0",
+ "name": "Arondight",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Arondight es la espada de Sir Lancelot del Lago. Cuando Lancelot abandonó su vida de caballero su espada se perdió, pero a lo largo de los años una espada de idéntica descripción ha aparecido en manos de distintos caballeros haciendo el bien en nombre del Señor, y más de un estudioso teoría que Arondight ha encontrado bazos fuertes y corazones puros que la empuñen y continúen con la labor para la que la espada fue creada.</p><p>Espada Bastarda Sagrada, Perforante y Rápida +3 al Ataque . Proporciona a su portador los Dones Resistencia al Bien 2, Resistencia a las Enfermedades y Resistencia a los Venenos. Arondight ignora el Nivel de Habilidad Mínimo para usarla, pero sin embargo no proporciona ningún bono a quien la empuña si este no es de corazón puro y sirve a Dios y a su señor con lealtad. Si un personaje traiciona su señor mientras porta a Arondight está seguirá proporcionándole los beneficios que otorga, pero cada vez que mate a un enemigo le causará la misma cantidad de daño a su portador. Si traiciona su fe o a Dios la espada dejará de proporcionarle beneficios al portador. Coste 412.000 Cr.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Objetos Mágicos, pág. 68",
+  "categoria": "objeto mágico",
+  "cantidad": 1,
+  "estorbo": 0,
+  "nt": "",
+  "coste": "412.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "az2WQQ8RSDMHXT5S",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "_id": "4mMInbYGcbiQMP9R",
+ "_key": "!items!4mMInbYGcbiQMP9R",
+ "name": "Dirigir Montura",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Esta maniobra representa las indicaciones y órdenes que le dará un personaje a su montura para que se desplace en medio de un combate. Cada vez que un jinete quiera que su montura se desplace durante un combate tendrá que hacer una Tirada de Montar cuyo resultado indicará el esfuerzo que logra que el animal ponga en desplazarse, esto es el MOV que tendrá.</p><p>Un jinete puede intentar que una montura se desplace a un MOV concreto en cuyo caso esa es la dificultad de la tirada y si saca más el animal no va más rápido, ya que no es lo que el jinete quiere.</p><ul><li>Dificultad 7 : El animal se moverá a la 1/2 de su MOV. Dificultad 9 : El animal se moverá a su MOV. Dificultad 11 : El animal se moverá a 3/2 de su MOV, aunque obtendrá 1 Punto de Fatiga por cada turno que se mueva a esta velocidad. Dificultad 13 : El animal se moverá al doble de su MOV, aunque obtendrá 1 Punto de Fatiga por cada turno que se mueva a esta velocidad. Dificultad 19 : El animal se moverá al doble de su MOV, aunque obtendrá 1 Punto de Fatiga por cada turno que se mueva a esta velocidad. Por maniobra (como saltar un objeto, o moverse de lado): +1 a la dificultad .</li></ul><p>Si un personaje tiene el Talento Jinete Experto no necesita realizar tiradas de Montar, pudiendo hacer que el animal se mueva como si hubiese sacado un 9. Además al jinete solo le cuestan 2 AC dar las órdenes al animal, en lugar de 3 AC, y si se combina con el Talento Combatiente Montado solo le cuesta 1 AC dar dichas órdenes.</p><p>Cuesta 3 AC, 2 AC si se tiene el Talento Jinete Experto.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 34",
+  "tipo": "mov",
+  "ac": "3",
+  "clase": "",
+  "requisito": "",
+  "efecto": "3 AC, 2 AC si se tiene el Talento Jinete Experto"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "12DjTjKNAAPJeDrV",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "_id": "N60dt62q7wZ1oigh",
+ "_key": "!items!N60dt62q7wZ1oigh",
+ "name": "Ataque Doble",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Requisitos : Talento Ambidiestro . Un Talento entre Armatura , Aprendiz de Armas a 1 Mano , Navajero o Practicante de la Verdadera Destreza .</p><p>Es necesario tener el Talento Ambidiestro aparte de un Talento entre Armatura, Aprendiz de Armas a 1 Mano, Navajero o Practicante de la Verdadera Destreza para hacer esta Maniobra.</p><p>El personaje puede atacar con dos armas cuerpo a cuerpo a la vez, realizando efectivamente 2 ataques pero contando como una sola maniobra de Ataque , por lo que no incurre en penalizadores por realizar más de 1 Maniobra de Ataque en el segundo disparo (salvo que ya se tengan por maniobras anteriores).</p><p>Cuesta 5 AC.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 45",
+  "tipo": "cac",
+  "ac": "5",
+  "clase": "ataque",
+  "requisito": "Talento Ambidiestro",
+  "efecto": "5 AC"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "JtKbHbPQEdYQXnR6",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "_id": "SvLk8tsC6zXtlOKE",
+ "_key": "!items!SvLk8tsC6zXtlOKE",
+ "name": "Agarrón",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Un personaje puede intentar agarrar a otro personaje usando sus brazos y su propio peso. Para esto tiene que estar junto a él y ganar una Acción Opuesta de Pelea contra Pelea (sin que le cueste AC al objetivo hacer su tirada de Pelea). Si el atacante vence la Acción Opuesta agarra a su contrincante y aplica el Grado de Éxito + su Bonificación al Daño (de Fatiga, o normal si el atacante tiene Pelea+3 o superior ). El objetivo del Agarrón reduce sus AC a la mitad mientras esté siendo agarrado, y además ve limitadas considerablemente sus posibilidades. Cuando le corresponda actuar solo podrá hacer maniobras para Escapar ; podrá atacar al que le tiene agarrado con una patada (o un rodillazo) si le han agarrado torso y brazos, pero no con un puñetazo (salvo que le tengan agarrado por las piernas en lugar de torso y brazos, en cuyo caso es al revés); podrá intentar moverse (arrastrando a quien le tiene agarrado); y por último podrá intentar realizar un Agarrón Simultáneo .</p><p>Para intentar moverse mientras se sufre un Agarrón hay que superar una tirada de Vigor de dificultad 11 + la diferencia de Escala entre el personaje y el objetivo del Agarrón . Si se logra superar el personaje agarrado podrá moverse a 1/3 de su MOV por cada AC que invierta.</p><p>El personaje que ha realizado el Agarrón puede darle Patadas a su víctima (e incluso en algunas situaciones Puñetazos , dependiendo de cómo lo haya cogido), puede hacerle una Luxación, un Levantar , o pasar a hacer una Presa o una Presa con las Piernas, para luego Asfixiarlo .</p><p>Cuesta 4 AC, 3 AC si se tiene uno de estos Talentos: Artista Marcial Amateur, Boxeador, Judo o Luchador Amateur.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 40",
+  "tipo": "cac",
+  "ac": "4",
+  "clase": "",
+  "requisito": "",
+  "efecto": "4 AC, 3 AC si se tiene uno de estos Talentos: Artista Marcial Amateur, Boxeador, Judo o Luchador Amateur"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "JtKbHbPQEdYQXnR6",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

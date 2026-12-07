@@ -1,0 +1,31 @@
+{
+ "_id": "jvWWqpFMfn9uYOhn",
+ "_key": "!items!jvWWqpFMfn9uYOhn",
+ "name": "Saltar",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Un personaje puede saltar a lo largo su MOV+3 en metros y a lo alto su MOV/2 en metros, aunque la dificultad del salto dependerá de la distancia, tal como se indica a continuación. La habilidad a usar normalmente será Agilidad, aunque también podría ser Vigor, dependiendo de las circunstancias.</p><ul><li>Dificultad 5 : Saltar el MOV. Dificultad 7 : Saltar el MOV+2. Dificultad 9 : Saltar el MOV+3. Dificultad 11 : Saltar el MOV+4. Dificultad 13 : Saltar el MOV+5.</li></ul><p>Cuesta 2 AC, 1 si se tiene el Talento Estudiante de Capoeira.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 37",
+  "tipo": "mov",
+  "ac": "2",
+  "clase": "",
+  "requisito": "",
+  "efecto": "2 AC, 1 si se tiene el Talento Estudiante de Capoeira"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "12DjTjKNAAPJeDrV",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

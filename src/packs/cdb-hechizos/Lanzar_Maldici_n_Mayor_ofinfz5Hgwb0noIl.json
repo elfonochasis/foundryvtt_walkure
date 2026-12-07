@@ -1,0 +1,54 @@
+{
+ "_id": "ofinfz5Hgwb0noIl",
+ "_key": "!items!ofinfz5Hgwb0noIl",
+ "name": "Lanzar Maldición Mayor",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Don : Maldición. Requiere Habilidad : Conocimiento (Saber Arcano).</p><p>El hechicero puede maldecir a otra persona durante un tiempo, logrando con ello que todo lo que intente hacer fracase de una manera u otra.</p><p>Para lanzar la maldición el mago debe ver al objetivo y estar a 10 metros como máximo de él. Tras esto debe realizar una Acción Mental y superar una Tirada de la Habilidad Conocimiento (Saber Arcano) contra dificultad 13 . Si supera la tirada el personaje objetivo sufrirá un -2 a todo lo que haga durante 1 día + <b>el Grado de Éxito de la Tirada en días.</b> Un personaje solo podrá tener 1 maldición activa a la vez, por lo que deberá esperar a que esta finalice para poder volver a lanzarlo.</p><p>Cuesta 30 Puntos de Poder.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Magia Vanciana, pág. 33",
+  "origen": "magico",
+  "origenes": "Mágico",
+  "coste": 30,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Conocimiento (Saber Arcano)",
+  "modificaciones": "",
+  "efecto": "Hechizo basado en el Don Maldición.",
+  "activo": true,
+  "consumo": {
+   "tipo": "ninguno",
+   "cantidad": 0
+  },
+  "inestable": false,
+  "preparado": false,
+  "dificultad": 13,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

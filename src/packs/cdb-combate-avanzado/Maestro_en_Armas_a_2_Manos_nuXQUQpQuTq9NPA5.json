@@ -1,0 +1,41 @@
+{
+ "_id": "nuXQUQpQuTq9NPA5",
+ "_key": "!items!nuXQUQpQuTq9NPA5",
+ "name": "Maestro en Armas a 2 Manos",
+ "type": "talento",
+ "img": "systems/cdb-engine/assets/icons/talento.svg",
+ "system": {
+  "descripcion": "<p>Requisito : Aprendiz en Armas a 2 Manos. Tener una Habilidad entre Armas a 2 Manos o Armas Cuerpo a Cuerpo a +3 o más. El personaje se ha especializado en un tipo concreto de Armas a 2 Manos con el que este Talento permite realizar la Maniobra Ataque Torbellino siempre que se use dicho tipo de Arma a 2 Manos. Además con esa clase de armas la Maniobra Atacar con Armas a2 Manos le cuesta 1 AC menos. Cuesta 4 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 20",
+  "coste": 4,
+  "nivel": 1,
+  "nivelMax": 1,
+  "efecto": "Requisitos: Aprendiz en Armas a 2 Manos. ",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "hmBCn37eoZ8AfOUc",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "_id": "jX8HrNob7N1hQnVJ",
+ "_key": "!items!jX8HrNob7N1hQnVJ",
+ "name": "Ráfaga Corta",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Algunas armas pueden hacer ráfagas controladas de 2, 3 o 4 balas (dependiendo del arma), tal como se indicará en su Cadencia de Fuego.</p><p>Se trata de una Acción Opuesta de la Habilidad apropiada para el Arma con la que se ataque contra Esquivar (sea por la Maniobra Esquivar Disparos o por Ponerse a Cubierto) del defensor, ambas contra dificultad determinada por la distancia del objetivo y el alcance del arma , en la que además el atacante tiene un -1 al ataque.</p><p>Daño = Grado de Éxito +2 + Daño del Arma.</p><p>Cuesta la misma cantidad de AC que cueste hacer un Disparo normal con dicha arma.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 63",
+  "tipo": "dist",
+  "ac": "la misma cantidad de",
+  "clase": "",
+  "requisito": "",
+  "efecto": "la misma cantidad de AC que cueste hacer un Disparo normal con dicha arma"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "ANrnEQGNn4oU6HUA",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

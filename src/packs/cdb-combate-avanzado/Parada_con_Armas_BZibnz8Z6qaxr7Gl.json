@@ -1,0 +1,31 @@
+{
+ "_id": "BZibnz8Z6qaxr7Gl",
+ "_key": "!items!BZibnz8Z6qaxr7Gl",
+ "name": "Parada con Armas",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>El personaje para con un arma cuerpo a cuerpo un ataque. Se trata de una Acción Opuesta de Armas a 1 Mano / Armas a 2 Manos / Armas Cuerpo a Cuerpo del defensor contra Armas a 1 Mano / Armas a 2 Manos / Armas Cuerpo a Cuerpo/Pelea del atacante (según la Maniobra de Ataque que haga), ambas contra dificultad 7 (salvo que la Maniobra de Ataque tenga otra dificultad) . El DJ además puede decidir en algunas circunstancias que se puede usar un Escudo para parar ataques de Arcos o Armas Arrojadizas. El personaje puede parar ataques que no vayan dirigidos a él , aunque para ello debe estar adyacente a la persona que realiza el ataque y el objetivo del ataque este también podrá realizar Maniobras de Defensa contra dicho ataque.</p><p>Recuerda que cada Maniobra de Defensa que se realice en un turno más allá de la primera proporciona un -1 al resto de Maniobras de Defensa que se hagan ese turno.</p><p>El listado concreto de Maniobras de Ataque contra las que se puede usar esta Maniobra de Defensa (todas aquellas que no permiten realizar una tirada sin que le cueste AC al defensor) es: 1-2, Atacar con Armas a 1 Mano, Atacar con Armas a 2 Manos, Atacar con Armas Improvisadas, Ataque Doble, Cargar, Cargar con Montura, Directo, Jab, Fintar, Golpe en el Aire, Golpear con el Cuerpo, Patada y Puñetazo .</p><p>Cuesta 2 AC, 1 AC si se tiene uno de estos Talentos : Armatura, Aprendiz de Armas a 2 Manos o Verdadero Diestro.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 52",
+  "tipo": "cac",
+  "ac": "2",
+  "clase": "ataque",
+  "requisito": "",
+  "efecto": "2 AC, 1 AC si se tiene uno de estos Talentos: Armatura, Aprendiz de Armas a 2 Manos o Verdadero Diestro"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "JtKbHbPQEdYQXnR6",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

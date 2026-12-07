@@ -1,0 +1,54 @@
+{
+ "_id": "r3QfgoTXDbdFjAoL",
+ "_key": "!items!r3QfgoTXDbdFjAoL",
+ "name": "Teleportar Mayor",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Don : Teleportación. Modificaciones : Alcance Mejorado (planetario). <b>Requiere Habilidad:</b> Conocimiento (Saber Arcano).</p><p>Arcano).</p><p>Este hechizo permite al mago teleportarse y aparecer en cualquier otro lugar que se halle en el mismo planeta incluso si no lo conoce.</p><p>Lanzar el hechizo requiere una Acción Mental (3 AC) y superar una tirada de Conocimiento (Saber Arcano) c ontra dificultad 15 . Por cada turno más allá del primero en que se concentre (realizando una Acción Mental) reducirá la Dificultad en 1, con un máximo de 6 turnos (para tirar contra dificultad 9) .</p><p>Si el hechicero no conoce el lugar de destino lo suficiente (esto es, un lugar en el que haya pasado como mínimo una hora pudiendo estudiar las energías místicas de la localización), pero ha visto un cuadro que lo represente o ha estado en dicho lugar, la dificultad de abrir el portal es de 17 y se puede reducir hasta 11 concentrándose 6 turnos. Si el personaje no conoce el lugar de destino ni tiene una imagen ni ha pasado nunca por dicho lugar la dificultad de abrir el portal es de 21 y se puede reducir hasta 15 concentrándose 6 turnos.</p><p>El hechicero puede teleportar a otra persona con el, pero cuenta como Estorbo (cada 2 Kg. 1 punto de Estorbo) a efectos de tener negativos para usar el poder.</p><p>Cuesta 39 Puntos de Poder.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Magia Vanciana, pág. 43",
+  "origen": "magico",
+  "origenes": "Mágico",
+  "coste": 39,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Conocimiento (Saber Arcano)",
+  "modificaciones": "Alcance Mejorado (planetario)",
+  "efecto": "Hechizo basado en el Don Teleportación.",
+  "activo": true,
+  "consumo": {
+   "tipo": "ninguno",
+   "cantidad": 0
+  },
+  "inestable": false,
+  "preparado": false,
+  "dificultad": 9,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "_id": "k1UTsdGmkmYBNQDL",
+ "_key": "!items!k1UTsdGmkmYBNQDL",
+ "name": "Dominar Persona",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Don : Dominación. Modificaciones : Dominación Mental. Requiere Habilidad : Conocimiento (Saber Arcano).</p><p>Este hechizo permite al mago controlar a cualquier clase de criaturas inteligentes (ni animales ni bichos irracionales pueden ser controlados con este hechizo).</p><p>Para que el hechizo afecte a alguien el hechicero debe ver al objetivo y estar a 3 metros como máximo de él. Lanzar el hechizo requiere una Acción Mental (3 AC) y superar una tirada de Conocimiento (Saber Arcano) contra dificultad 11 . Si la supera el mago obtendrá control total de la mente de su objetivo. Los efectos del Don duran 1 minuto + el Grado de Éxito de la Tirada en minutos , y cuando le hechizo acabe el objetivo recuerda todo lo que ha hecho. El objetivo siempre puede hacer una Tirada de Voluntad para intentar bloquear la dominación, pero deberá realizar una Acción Mental (y tener AC disponibles para hacerla) para realizar el bloqueo. Mientras usa este poder el mago solo puede realizar acciones mentales, hablar y moverse. La dominación, aparte de la duración dependiente del resultado de la tirada se mantiene mientras el hechicero dedique una Acción Mental por turno para controlar a su víctima, pero si se ve forzado a realizar una maniobra distinta a moverse o hablar (como combatir) el hechizo finaliza. El mago podrá lanzar cualquier hechizo que no sea ofensivo sin que se rompa el control, pero si ejecuta un hechizo ofensivo la dominación se romperá.</p><p>Además, si el hechicero quiere que la persona controlada haga algo que va contra de sus principios o sentimientos esta tiene derecho a otra Acción Opuesta de Voluntad contra el Conocimiento (Saber Arcano) del mago para no realizar lo que le ordena.</p><p>Cuesta 23 Puntos de Poder.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Magia Vanciana, pág. 23",
+  "origen": "magico",
+  "origenes": "Mágico",
+  "coste": 23,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Conocimiento (Saber Arcano)",
+  "modificaciones": "Dominación Mental",
+  "efecto": "Hechizo basado en el Don Dominación.",
+  "activo": true,
+  "consumo": {
+   "tipo": "ninguno",
+   "cantidad": 0
+  },
+  "inestable": false,
+  "preparado": false,
+  "dificultad": 11,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

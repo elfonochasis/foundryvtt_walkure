@@ -1,0 +1,31 @@
+{
+ "_id": "UEWn7l9hYLmZKWkc",
+ "_key": "!items!UEWn7l9hYLmZKWkc",
+ "name": "Agarrón Simultáneo",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Un personaje que se haya sufrido un Agarrón puede, en lugar de intentar soltarse o golpear a quien le agarra, intentar el mismo realizar un Agarrón sobre su atacante. Esto se conoce como Agarrón Simultáneo . Para ello el personaje debe tener suficientes AC (recuerda que tiene la mitad de sus AC por estar Agarrado ), y tiene que ganar una Acción Opuesta de Pelea contra Pelea como si se tratase de una maniobra de Agarrón. Y por ello si el personaje que realiza el Agarrón Simultáneo vence la Acción Opuesta agarra a su contrincante y aplica el Grado de Éxito + su Bonificación al Daño (de Fatiga, o normal si el atacante tiene Pelea+3 o superior ).</p><p>A partir de ese momento ambos personajes se considerarán agarrados, y por ello ambos verán reducidas sus AC a la mitad. Cuando les corresponda actuar solo podrán hacer maniobras para Escapar (que si tiene éxito implicará que se deja de agarrar al objetivo salvo que se supere la tirada de este para evitar que escape por 2); podrá atacar al que le tiene agarrado con la extremidad que pueda tener libre, si es el caso; y podrá intentar moverse (arrastrando a quien le tiene agarrado).</p><p>Un personaje con los talentos Wrestler y Duelista pueden realizar invocar las reglas de duelo en esta situación. Si lo hace pasa a utilizar una tirada de Averiguar intenciones en lugar de robar tirar 1d6+INI (o robar una carta si se usa esa regla opcional) para determinar su momento de actuación en el duelo entre los personajes agarrados.</p><p>Es necesario indicar que esta Maniobra solamente es aplicable entre agarrones. Una vez se es víctima de una Presa no se puede intentar realizar un Agarrón Simultáneo .</p><p>Cuesta 4 AC, 3 AC si se tiene el Talento Luchador.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 41",
+  "tipo": "cac",
+  "ac": "4",
+  "clase": "",
+  "requisito": "",
+  "efecto": "4 AC, 3 AC si se tiene el Talento Luchador"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "JtKbHbPQEdYQXnR6",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "_id": "m6jEKM1iVK6DfGXE",
+ "_key": "!items!m6jEKM1iVK6DfGXE",
+ "name": "Proyectar",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Requisitos : Un Talento entre Artista Marcial, Judo, Luchador Amateur o Mestre da Capoeira .</p><p>Una persona con un Talento entre Artista Marcial, Judo o Luchador Amateur puede intentar lanzar por los aires a un oponente al que tenga Agarrado . Tiene que realizar una Acción Opuesta de Pelea contra la Esquiva del oponente (sin que le cueste AC dicha tirada al proyectado). Si la supera lanza por los aires a su enemigo una distancia en metros igual al Grado de Éxito de la tirada, y éste recibe un impacto que causará un daño igual al Vigor del atacante más Grado de Éxito de la tirada.</p><p>Daño = Grado de Éxito + Vigor del atacante.</p><p>Esta Maniobra se puede combinar con Usar Objetos del Entorno .</p><p><b>Proyección Suicida:</b> Al hacer la proyección el atacante puede decidir tirarse al suelo y aprovechar la fuerza de su caída para lanzar al objetivo más lejos (tantos metros como su Escala +1), o para lanzarlo más alto y que así al caer se haga más daño (+2 al Daño). Para hacer esto tiene que declararlo antes de tirar los dados, el personaje atacante quedará también tirado en el suelo y además la Maniobra cuesta 1 AC más.</p><p>Cuesta 4 AC, 5 AC si el atacante hace una Proyección Suicida.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 55",
+  "tipo": "cac",
+  "ac": "4",
+  "clase": "",
+  "requisito": "Un Talento entre Artista Marcial, Judo, Luchador Amateur o Mestre da Capoeira",
+  "efecto": "4 AC, 5 AC si el atacante hace una Proyección Suicida"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "JtKbHbPQEdYQXnR6",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

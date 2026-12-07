@@ -1,0 +1,31 @@
+{
+ "_id": "VmtTv2ihRpANBhek",
+ "_key": "!items!VmtTv2ihRpANBhek",
+ "name": "Uno-Dos",
+ "type": "maniobra",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
+ "system": {
+  "descripcion": "<p>Requisitos : Un Talento entre Aprendiz de Muay Thai o Boxeador Amateur .</p><p>Una persona con el Talento Aprendiz de Muay Thai o Boxeador Amateur puede, con el uso de ésta maniobra, realizar dos puñetazos casi simultáneos, uno con cada mano y sobre el mismo objetivo, con una sola tirada. Esto le proporciona al boxeador una bonificación de +1 al daño respecto a un puñetazo convencional. Además, si se tiene el Talento Ambidiestro al realizar la Maniobra 1-2 se tendrá un +1 al ataque .</p><p>Se trata de una Acción Opuesta de Pelea (+1 si se tiene Ambidiestro) del atacante contra Armas a 1 Mano / Armas a 2 Manos / Armas Cuerpo a Cuerpo / Pelea / Esquivar del defensor (según la Maniobra de Defensa que haga), ambas contra dificultad 7.</p><ul><li>Daño = Bonificación al Daño +1</li></ul><p>(daño de Fatiga, o normal si el atacante tiene</p><ul><li>Pelea+3 o superior).</li></ul><p>Todos los Talentos y Dones que aumenten el daño de los Puñetazos afectan también al 1-2 .</p><p>Esta maniobra se puede combinar con Maniobras como Apuntar el Golpe, Ataque en Salto o Carga , aunque el DJ puede querer limitarlo a las ambientaciones más heróicas .</p><p>Cuesta 3 AC.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Combate Avanzado, pág. 40",
+  "tipo": "cac",
+  "ac": "3",
+  "clase": "defensa",
+  "requisito": "Un Talento entre Aprendiz de Muay Thai o Boxeador Amateur",
+  "efecto": "3 AC"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "JtKbHbPQEdYQXnR6",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "_id": "QcCmezaDwo6zoqNT",
+ "_key": "!items!QcCmezaDwo6zoqNT",
+ "name": "Bolsa de Contención",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p><b>Requisito:</b> Voluntad +3</p><p>Las bolsas de contención son sacos mágicos que dan a un espacio extra-dimensional donde se pueden almacenar objetos sin que pesen y sin que ocupen más espacio de lo que ocupa la bolsa (que siempre parece estar vacía). Dejar objetos no requiere nada especial, pero recuperar un objeto que esté en la bolsa requiere introducir una mano en la misma, por lo que cualquier cosa que lleve en la mano (y que quepa por la boca de la bolsa) se cambiará inmediatamente por lo que se quiera sacar. Aparte requiere realizar una Acción Mental (3 AC), tras lo que el objeto acudirá directamente a la mano y se podrá usar sin problema.</p><p>Las Bolsas de Contención tienen un límite de Estorbo que pueden contener (ninguna bolsa pesa, independientemente de la cantidad de Estorbo que contenga, pero hay un límite físico a lo que pueden contener y que marcan su Coste en Créditos. No existe ningún Don que proporcione este efecto, así que usaremos el bono de Habilidad que puede proporcionar el objeto mágico como si fuese una Habilidad dedicada exclusivamente a transportar Estorbo sin que afecte al portador los negativos que proporciona. Y así pues existen estos 3 tipos de Saco de Contención:</p><p>Saco de Contención Menor (Bonificador +1 a 1 Habilidad) . El saco puede contener equipo hasta Estorbo 8 sin que el portador tenga negativos. [Nivel de Voluntad Mínimo +3] Coste 42.000 Cr .</p><p>Saco de Contención (Bonificador +2 a 1 Habilidad) . El saco puede contener equipo hasta Estorbo 16 sin que el portador tenga negativos. [Nivel de Voluntad Mínimo +5] Coste 64.000 Cr .</p><p>Saco de Contención Mayor (Bonificador +3 a 1 Habilidad) . El saco puede contener equipo hasta Estorbo 24 sin que el portador tenga negativos. [Nivel de Voluntad Mínimo +7] Coste 86.000 Cr .</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Objetos Mágicos, pág. 78",
+  "categoria": "objeto mágico",
+  "cantidad": 1,
+  "estorbo": 0,
+  "nt": "",
+  "coste": "86.000 Cr.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Qpp7HLRr5ZVbPsUK",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}
