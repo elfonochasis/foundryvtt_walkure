@@ -1,0 +1,35 @@
+{
+ "_id": "WJSimsaLRJ5zF3Gg",
+ "_key": "!items!WJSimsaLRJ5zF3Gg",
+ "name": "Sensores",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Disponible: NT 6 a 10.</p><p>Esta habilidad representa el conocimiento y el uso de sensores de todo tipo. incluye el manejo de sensores para determinar estados vitales, reconocer vehículos o conseguir lecturas visuales a larga distancia. incluye el manejo de sensores de naves espaciales y el manejo de detectores de movimiento. Esta habilidad no define lo que se detecta, sino el uso del equipo que se hace. Lo que se detecta depende por completo de la capacidad del equipo que se utilice y la interpretación de la información obtenida dependerá de las Habilidades necesarias interpretar dicha información, por ejemplo, Ciencia (Medicina) para interpretar datos conseguidos por sensores médicos.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 102",
+  "clave": "sensores",
+  "especialidad": "",
+  "categoria": "tecnica",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": true,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

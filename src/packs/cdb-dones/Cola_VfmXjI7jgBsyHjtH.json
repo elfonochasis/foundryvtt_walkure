@@ -1,0 +1,47 @@
+{
+ "_id": "VfmXjI7jgBsyHjtH",
+ "_key": "!items!VfmXjI7jgBsyHjtH",
+ "name": "Cola",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Biomod, Implante, Mágico, Racial, Religioso y Superheroico.</p><p>Requiere Habilidad: Pelea para poder atacar con la Cola. Si el Don tiene Origen Mágico o Religiosos el DJ puede solicitar que al principio de un combate el hechicero o clérigo que pretenda usar la Cola gaste 3 AC y realice una tirada de Conocimiento (Saber Arcano) o Conocimiento (Teología) contra dificultad 7 para representar que el personaje ha usado un hechizo para hacer aparecer su cola.</p><p>El personaje (o su raza) tiene cola, que puede llegar hasta los 2 metros, y que no es solo estética, tiene la misma fuerza que un brazo.</p><p>Puede realizar ataques cuerpo a cuerpo con la cola. El personaje tendrá un +1 al Ataque y un +1 al Daño con los ataques que haga con la Cola. Los ataques se hacen con la Habilidad Pelea y cuestan 2 AC. Se puede combinar con el Don Daño Mejorado.</p><p>Si se combina con la Limitación Causa Fatiga se considerará uso del Don a efectos de obtener Fatiga cada intento de atacar usando el Don Cola, tenga efecto o no el ataque.</p><h4>De Terror</h4><p>en Puntos de Locura Coste en</p><p>(+ Grado de Fracaso) PD</p><p>5 9</p><p>7 18</p><p>9 27</p><p>11 36</p><p>13 45</p><p>15 54</p><p>Modificaciones:</p><p>Cola Estética: Si la cola no sirve para</p><p>atacar (sino como mucho para equilibrarse</p><p>o como “timón” bajo el agua) no cuesta</p><p>ningún Punto de Desarrollo.</p><p>Cola Prensil: La cola del personaje</p><p>puede coger objeto como si de una mano</p><p>hábil se tratase. +5 PD. Cuesta 11 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 166",
+  "origen": "biomod",
+  "origenes": "biomod, implante, mágico, racial, religioso, superheroico",
+  "coste": 11,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 11,
+  "requiereHabilidad": "Pelea para poder atacar con la Cola",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

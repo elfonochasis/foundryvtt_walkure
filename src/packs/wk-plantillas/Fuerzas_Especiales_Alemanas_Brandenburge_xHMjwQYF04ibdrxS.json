@@ -1,0 +1,117 @@
+{
+ "_id": "xHMjwQYF04ibdrxS",
+ "_key": "!items!xHMjwQYF04ibdrxS",
+ "name": "Fuerzas Especiales Alemanas (Brandenburger)",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Esta plantilla representa a un miembro de las fuerzas especiales alemanas, los Brandenburger. La función de estas tropas es infiltrarse tras las líneas enemigas con el objetivo de sabotear y capturar puntos clave que permitan el avance rápido.</p><p><b>Habilidades:</b> Agilidad 3, Armas Cortas 1, Armas Largas 2, Armas Pesadas 0, Atención 2, Conducir Vehículos (Ligeros) 1, Conducir Vehículos (Pesados) 0, Demoliciones 1, Esquivar 2, Pelea 2, Sigilo 1, Supervivencia 2, Vigor 2, Voluntad 2</p><p><b>Talentos:</b> Elige uno entre Esquiva Intuitiva, Furtivo, Gun Fu o Sigiloso.</p><p>Arrastra la plantilla a la ficha para aplicar sus habilidades: quedan entrenadas sin coste adicional, porque el coste de la plantilla ya lo incluye (pág. 120).</p>",
+  "referencia": "Manual básico de Walküre, pág. 121-125",
+  "epoca": "2gm",
+  "coste": 86,
+  "habilidades": [
+   {
+    "nombre": "Agilidad",
+    "clave": "agilidad",
+    "especialidad": "",
+    "nivel": 3
+   },
+   {
+    "nombre": "Armas Cortas",
+    "clave": "armasCortas",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Armas Largas",
+    "clave": "armasLargas",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Armas Pesadas",
+    "clave": "armasPesadas",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Atención",
+    "clave": "atencion",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Conducir Vehículos (Ligeros)",
+    "clave": "conducir",
+    "especialidad": "Ligeros",
+    "nivel": 1
+   },
+   {
+    "nombre": "Conducir Vehículos (Pesados)",
+    "clave": "conducir",
+    "especialidad": "Pesados",
+    "nivel": 0
+   },
+   {
+    "nombre": "Demoliciones",
+    "clave": "demoliciones",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Esquivar",
+    "clave": "esquivar",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Pelea",
+    "clave": "pelea",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Sigilo",
+    "clave": "sigilo",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Supervivencia",
+    "clave": "supervivencia",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Vigor",
+    "clave": "vigor",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Voluntad",
+    "clave": "voluntad",
+    "especialidad": "",
+    "nivel": 2
+   }
+  ],
+  "talentos": "Elige uno entre Esquiva Intuitiva, Furtivo, Gun Fu o Sigiloso",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "AHMrBoZDfwUzzkFa",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

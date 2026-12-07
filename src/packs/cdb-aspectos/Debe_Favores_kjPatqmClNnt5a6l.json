@@ -1,0 +1,28 @@
+{
+ "_id": "kjPatqmClNnt5a6l",
+ "_key": "!items!kjPatqmClNnt5a6l",
+ "name": "Debe Favores",
+ "type": "aspecto",
+ "img": "systems/cdb-engine/assets/icons/aspecto.svg",
+ "system": {
+  "descripcion": "<p>El personaje debe favores a alguien, y en algún momento se los reclamarán. Puede ser que Le Debe la Vida al Conde Heller, o a cualquier otro Personaje No Jugador (o incluso una organización), creado para la ocasión que el DJ tendrá que introducir en la trama (o ya existente en la ambientación si esta es conocida por todos). o quizás el personaje Le Debe Mucho Dinero a la Mafia, o Ha Jurado que Cuidará de Hija de Alguien, etc.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 80",
+  "aplicacion": "",
+  "invocacion": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

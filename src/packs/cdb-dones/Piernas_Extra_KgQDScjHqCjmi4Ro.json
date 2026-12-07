@@ -1,0 +1,47 @@
+{
+ "_id": "KgQDScjHqCjmi4Ro",
+ "_key": "!items!KgQDScjHqCjmi4Ro",
+ "name": "Piernas Extra",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Biomod, Implante, Mágico, Racial, Superheroico y Tecnológico.</p><p>El personaje (o su raza) tiene una o dos piernas extra cada vez que escoge este Don. Cada 1 o 2 piernas más allá de las dos primeras que tenga le proporciona un +1 MoV y +1 AC.</p><p>Si el Don tiene Origen Mágico el DJ puede solicitar que el personaje que pretenda usar el Don gaste 3 AC y realice una tirada de Conocimiento (Saber Arcano) contra dificultad 7 para representar que el personaje ha usado un hechizo para hacer aparecer sus piernas adicionales.</p><p>Si se combina con la Limitación Causa Fatiga cada turno de combate en que se use del Don causa 1 Punto de Fatiga al personaje usando el Don.</p><p>Modificación:</p><p>Piernas Estéticas: Si las Piernas Extra</p><p>son meramente estéticas y no propor-</p><p>cionan ningún modificador a MoV ni AC</p><p>no cuestan ningún Punto de Desarrollo.</p><p>Cuesta 10 Puntos de Desarrollo cada 1 o 2 piernas adicionales.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 194",
+  "origen": "biomod",
+  "origenes": "biomod, implante, mágico, racial, superheroico, tecnológico",
+  "coste": 10,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 10,
+  "requiereHabilidad": "",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

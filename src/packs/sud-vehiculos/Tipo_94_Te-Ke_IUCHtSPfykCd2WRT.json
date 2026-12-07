@@ -3,7 +3,7 @@
  "_key": "!actors!IUCHtSPfykCd2WRT",
  "name": "Tipo 94 Te-Ke",
  "type": "vehiculo",
- "img": "systems/walkure/assets/retratos/vehiculo-city-car.svg",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-city-car.svg",
  "system": {
   "tipo": "ligero",
   "subtipo": "",
@@ -40,7 +40,7 @@
    "_key": "!actors.items!IUCHtSPfykCd2WRT.kd2LqaJK3frgGfWS",
    "name": "Tipo 92",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/ametralladora.svg",
+   "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 159",
@@ -118,7 +118,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "systems/walkure/assets/retratos/vehiculo-city-car.svg"
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-city-car.svg"
   },
   "disposition": 0,
   "displayBars": 20,

@@ -1,0 +1,47 @@
+{
+ "_id": "nk9hLlpLleE8yC2j",
+ "_key": "!items!nk9hLlpLleE8yC2j",
+ "name": "Visión Periférica",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Biomod, Implante, Psiónico, Racial, Superheroico y Tecnológico.</p><p>El personaje tiene más campo de visión que un humano normal. En vez de tener un -1 por cada enemigo aparte del primero con el que se pelee cuerpo a cuerpo, solo se tiene -1 por los enemigos que se encuentran situados detrás.</p><p>Si el Don tiene Origen Psiónico y se quiere usar en combate el DJ puede solicitar que el personaje que pretenda usar el Don gaste 3 AC y realice una tirada de o Voluntad contra dificultad 7 para representar que el personaje ha usado un poder psiónico.</p><p>Si se combina con la Limitación Causa Fatiga cada turno que el personaje negué los negativos por combatir con más de un enemigo cuerpo a cuerpo se considerará un uso, por lo que perderá 1 Punto de Fatiga.</p><p>Cuesta 6 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 207",
+  "origen": "biomod",
+  "origenes": "biomod, implante, psiónico, racial, superheroico, tecnológico",
+  "coste": 6,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 6,
+  "requiereHabilidad": "",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

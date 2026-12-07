@@ -1,0 +1,47 @@
+{
+ "_id": "FZL1VzD1MzIwmmxE",
+ "_key": "!items!FZL1VzD1MzIwmmxE",
+ "name": "Regeneración",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Biomod, Implante, Mágico, Psiónico, Racial, Religioso, Superheroico y Tecnológico.</p><p>Requiere Habilidad: Si el origen es Mágico, Psiónico o Religioso, se debe usar por medio de la Habilidad Regeneración (Origen). Para usar el Don habrá que superar una Tirada contra dificultad 9 para activar el Don y poder Regenerarse, pero realizar dicha tirada no requiere AC, es algo automático.</p><p>Las heridas del personaje que tenga este Don se curan con rapidez sobrenatural. El personaje Regenera 1 Punto de Vida cada 6 horas, aunque no lo devuelve a la vida si ha muerto. Pueden existir razas que posean regeneración natural, aunque también puede obtenerse por medio de nanotecnología o genética (si existen en la ambientación, y son lo suficientemente avanzadas).</p><p>Si por medio del Don Regeneración cambias de Categoría de Herida antes de que se puedan aplicar los efectos de la Curación Natural de la Categoría de Heridas en la que te encontrabas por curarte antes de tiempo, no aplicas los efectos de esa Curación Natural. En su lugar empiezas a contar el tiempo de Curación Natural que corresponda a la Categoría de Herida a la que acabas de entrar en el momento en que se produce el cambio.</p><p>Si se adquiere junto con la Limitación Causa Fatiga cada Punto de Vida que regenere le causará 1 Punto de Fatiga al personaje, aunque estos se podrán recuperar de manera normal, descansando, que es mucho más rápido que la curación natural. Regenerar Miembros causará 5 Puntos de Fatiga al ser usado.</p><p>Modificaciones:</p><p>Regenerar Miembros 1: El personaje</p><p>puede regenerar miembros perdidos</p><p>en una semana (el miembro se puede</p><p>reenganchar en una hora). +3 PD.</p><p>Regenerar Miembros 2: Es necesario</p><p>haber adquirido antes Regenerar Miem-</p><p>bros 1 para adquirir esta Modificación.</p><p>El personaje regenera miembros perdidos</p><p>en 15 minutos y si conserva el miembro</p><p>puede re-engancharlo en 1 minuto se ha</p><p>unido de nuevo con su cuerpo. +5 PD.</p><p>Regeneración Rápida 1: El personaje</p><p>Regenera heridas a un ritmo de 1 Punto</p><p>de Vida cada hora. +5 PD.</p><p>Regeneración Rápida 2: Es necesario</p><p>haber adquirido Regeneración Rápida</p><p>1 para adquirir esta Modificación. El</p><p>personaje Regenera heridas a un ritmo de</p><p>1 Punto de Vida cada turno. +5 PD.</p><p>Súper-Regeneración: Es necesario</p><p>haber adquirido antes Regeneración</p><p>Rápida 2 para adquirir esta Modificación.</p><p>El personaje Regenera tantos Puntos</p><p>de Vida por turno como Acciones de</p><p>Combate pueda dedicar a regenerar</p><p>(más allá de las 3 AC que cuesta activar</p><p>el Don). Este nivel no estará disponible</p><p>normalmente para los jugadores, y el</p><p>DJ debería considerar seriamente las</p><p>consecuencias de autorizarlo, salvo para</p><p>orígenes Superheroicos. +14 PD.</p><p>Cuesta 11 Puntos de Desarrollo, más el coste de las Modificaciones elegidas.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 195",
+  "origen": "biomod",
+  "origenes": "biomod, implante, mágico, psiónico, racial, religioso, superheroico, tecnológico",
+  "coste": 11,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 11,
+  "requiereHabilidad": "Si el origen es Mágico, Psiónico o Religioso, se debe usar por medio de la Habilidad Regeneración (Origen)",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

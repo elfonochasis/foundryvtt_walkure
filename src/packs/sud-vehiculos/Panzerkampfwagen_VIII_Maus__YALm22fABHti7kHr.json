@@ -3,7 +3,7 @@
  "_key": "!actors!YALm22fABHti7kHr",
  "name": "Panzerkampfwagen VIII “Maus”",
  "type": "vehiculo",
- "img": "systems/walkure/assets/retratos/vehiculo-battle-tank.svg",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-battle-tank.svg",
  "system": {
   "tipo": "pesado",
   "subtipo": "",
@@ -40,7 +40,7 @@
    "_key": "!actors.items!YALm22fABHti7kHr.pgBMQDq0yxQP3uT3",
    "name": "Cañón128mm",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/arma.svg",
+   "img": "systems/cdb-engine/assets/icons/arma.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 195",
@@ -100,7 +100,7 @@
    "_key": "!actors.items!YALm22fABHti7kHr.Te8Ww6mcwtUYIKZW",
    "name": "Cañón KwK 42/L71 75mm",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/arma.svg",
+   "img": "systems/cdb-engine/assets/icons/arma.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 195",
@@ -160,7 +160,7 @@
    "_key": "!actors.items!YALm22fABHti7kHr.vS6qSTU7I4ywEGhh",
    "name": "MG 34 (x2), 7,92 x 57 mm",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/ametralladora.svg",
+   "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 195",
@@ -238,7 +238,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "systems/walkure/assets/retratos/vehiculo-battle-tank.svg"
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-battle-tank.svg"
   },
   "disposition": 0,
   "displayBars": 20,

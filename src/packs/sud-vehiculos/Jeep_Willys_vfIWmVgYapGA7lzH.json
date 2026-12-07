@@ -3,7 +3,7 @@
  "_key": "!actors!vfIWmVgYapGA7lzH",
  "name": "Jeep Willys",
  "type": "vehiculo",
- "img": "systems/walkure/assets/retratos/vehiculo-jeep.svg",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-jeep.svg",
  "system": {
   "tipo": "ligero",
   "subtipo": "",
@@ -57,7 +57,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "systems/walkure/assets/retratos/vehiculo-jeep.svg"
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-jeep.svg"
   },
   "disposition": 0,
   "displayBars": 20,

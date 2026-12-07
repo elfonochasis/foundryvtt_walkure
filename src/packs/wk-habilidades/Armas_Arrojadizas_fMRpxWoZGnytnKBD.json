@@ -1,0 +1,35 @@
+{
+ "_id": "fMRpxWoZGnytnKBD",
+ "_key": "!items!fMRpxWoZGnytnKBD",
+ "name": "Armas Arrojadizas",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Lanzar objetos con puntería: hondas, cuchillos, granadas de mano, cócteles molotov…</p>",
+  "referencia": "Manual básico de Walküre, pág. 159",
+  "clave": "armasArrojadizas",
+  "especialidad": "",
+  "categoria": "combate",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": false,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "HWzbADKozJFtl2fh",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

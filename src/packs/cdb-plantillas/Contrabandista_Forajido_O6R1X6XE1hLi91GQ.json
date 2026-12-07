@@ -1,0 +1,117 @@
+{
+ "_id": "O6R1X6XE1hLi91GQ",
+ "_key": "!items!O6R1X6XE1hLi91GQ",
+ "name": "Contrabandista / Forajido",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Coste: 75 PD</p><p>Sirve tanto para representar a un Contrabandista como a un Forajido. Para representar a un contrabandista que va por tierra usa esta Plantilla. Para representar un contrabandista que vaya por mar cambia Conducir Vehículo (Ligero) 1 por Pilotar (Barco) 1 y Montar 1 por Nadar 1.</p><p>Habilidades: Agilidad 2, Armas a 1 Mano 1, Armas de Pólvora 2, Atención 2, Conducir Vehículo (Ligero) 1, Delito 1, Engañar 0, Esquivar 2, intimidar 1, Montar 1, Pelea 2, Sigilo 1, Supervivencia 1, Vigor 2.</p><p>Talentos: Escoge un Talento de entre: Escala Positiva (7 PD), Favores Debidos (7 PD), Puños / Pies de Acero (7 PD), Reflejos Rápidos (7 PD), Resistencia al Daño (7 PD) o Veloz (7 PD).</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 64",
+  "epoca": "nt5",
+  "coste": 75,
+  "habilidades": [
+   {
+    "nombre": "Agilidad",
+    "clave": "agilidad",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Armas a 1 Mano",
+    "clave": "armas1M",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Armas de Pólvora",
+    "clave": "armasPolvora",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Atención",
+    "clave": "atencion",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Conducir Vehículo (Ligero)",
+    "clave": "conducir",
+    "especialidad": "Ligero",
+    "nivel": 1
+   },
+   {
+    "nombre": "Delito",
+    "clave": "delito",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Engañar",
+    "clave": "enganar",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Esquivar",
+    "clave": "esquivar",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "intimidar",
+    "clave": "intimidar",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Montar",
+    "clave": "montar",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Pelea",
+    "clave": "pelea",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Sigilo",
+    "clave": "sigilo",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Supervivencia",
+    "clave": "supervivencia",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Vigor",
+    "clave": "vigor",
+    "especialidad": "",
+    "nivel": 2
+   }
+  ],
+  "talentos": "Escoge un Talento de entre: Escala Positiva (7 PD), Favores Debidos (7 PD), Puños / Pies de Acero (7 PD), Reflejos Rápidos (7 PD), Resistencia al Daño (7 PD) o Veloz (7 PD).",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "16LA12gDqlcXtQ69",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "_id": "Ufr3Lu4MhKXkaLnd",
+ "_key": "!items!Ufr3Lu4MhKXkaLnd",
+ "name": "Inmóvil",
+ "type": "limitacion",
+ "img": "systems/cdb-engine/assets/icons/limitacion.svg",
+ "system": {
+  "descripcion": "<p>Aquel personaje (o raza) que posea esta Limitación no puede moverse por sí mismo (su MoV pasa a ser 0). Pero, si el DJ lo permite, puede ser transportado por otro. Es útil para plantas aunque también para biomods (implantes vivos) o para los clásicos alienígenos controladores de mentes...</p><p>Para aquellos que no puedan sobrevivir fuera del cuerpo de un portador compra la Limitación Parásito.</p><p>Modificación:</p><p>Paralizar o Petrificar: El personaje</p><p>no puede actuar de ninguna forma.</p><p>Proporciona 15 PD adicionales.</p><p>Proporciona 10 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 218",
+  "pd": 15,
+  "nivel": 1,
+  "nivelMax": 2,
+  "efecto": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

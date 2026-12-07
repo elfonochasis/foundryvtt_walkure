@@ -1,0 +1,302 @@
+{
+ "_id": "hx63QM01FrYtlGI9",
+ "_key": "!actors!hx63QM01FrYtlGI9",
+ "name": "Insectoide: corrosivos",
+ "type": "pnj",
+ "img": "systems/cdb-engine/assets/icons/enemigo.svg",
+ "system": {
+  "nivelPoder": "normal",
+  "epoca": "nt1_4",
+  "nacionalidad": "",
+  "rango": "",
+  "ocupacion": "",
+  "edad": "",
+  "sexo": "",
+  "altura": "",
+  "peso": "",
+  "expediente": "",
+  "secundario": false,
+  "pd": {
+   "recibidos": 0,
+   "experiencia": 0
+  },
+  "destino": {
+   "value": 1
+  },
+  "humanidad": {
+   "comprada": 0,
+   "perdida": 0
+  },
+  "estres": 0,
+  "heridas": {
+   "marcadas": 0
+  },
+  "fatiga": {
+   "marcadas": 0
+  },
+  "combate": {
+   "acGastadas": 0,
+   "ataques": 0,
+   "defensas": 0,
+   "apuntado": 0
+  },
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 7,
+   "dano": 5,
+   "danoPelea": 0,
+   "escala": 0
+  },
+  "dinero": 0,
+  "biografia": "<p>Ficha del libro (CdB Engine, Manual del DJ, pág. 173). Las habilidades de la tabla ya están en la hoja; los modificadores manuales ajustan AC, INI, MOV, RD y daño a los valores publicados.</p><table class=\"wk-tabla\"><tr><th>Coste</th><td>150</td></tr><tr><th>Agilidad</th><td>+3</td></tr><tr><th>Ataque Energético</th><td>+3</td></tr><tr><th>Atención</th><td>+2 (0 Olfato y Oído) -</td></tr><tr><th>Esquivar</th><td>+1 +3</td></tr><tr><th>Intimidar</th><td>+1 +1</td></tr><tr><th>Supervivencia</th><td>0 (+2 vs Escala 3) +1</td></tr><tr><th>Voluntad</th><td>+4 +3</td></tr><tr><th>INI / AC</th><td>+3 / 8 AC / 4</td></tr><tr><th>RD Fatiga</th><td>+7 (+4 vs Escala 3)</td></tr><tr><th>Bono Daño</th><td>+5 (+2 vs Escala 3)</td></tr><tr><th>Daño Ataques (con todo aplicado)</th><td>+5 (+2 vs Escala 3) Aliento de Fuego (Daño +5 Fuego) Patada (Daño +6, +3 vs Escala 3) 8 / 9 / 10 7 / 8 / 9 Don Ataque Energético (Daño +5, Modificaciones Solo Cono 10x5 y Daño de Ácido) Don Escala 3 (+3 Daño, +3 RD, -1</td></tr></table><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "notas": "<p><b>Ataques:</b> +5 (+2 vs Escala 3) Aliento de Fuego (Daño +5 Fuego) Patada (Daño +6, +3 vs Escala 3) 8 / 9 / 10 7 / 8 / 9 Don Ataque Energético (Daño +5, Modificaciones Solo Cono 10x5 y Daño de Ácido) Don Escala 3 (+3 Daño, +3 RD, -1</p><p></p>"
+ },
+ "items": [
+  {
+   "_id": "Lz9qCwmMq8c4M547",
+   "_key": "!actors.items!hx63QM01FrYtlGI9.Lz9qCwmMq8c4M547",
+   "name": "Agilidad",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "agilidad",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 3,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "ORJrKhH0Q7TGdrhy",
+   "_key": "!actors.items!hx63QM01FrYtlGI9.ORJrKhH0Q7TGdrhy",
+   "name": "Atencion",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "atencion",
+    "especialidad": "",
+    "categoria": "percepcion",
+    "entrenada": true,
+    "nivel": 2,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "kBxAgHMwcgphBVG7",
+   "_key": "!actors.items!hx63QM01FrYtlGI9.kBxAgHMwcgphBVG7",
+   "name": "Esquivar",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "esquivar",
+    "especialidad": "",
+    "categoria": "combate",
+    "entrenada": true,
+    "nivel": 1,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "QzWtOw5LXKFc9LEQ",
+   "_key": "!actors.items!hx63QM01FrYtlGI9.QzWtOw5LXKFc9LEQ",
+   "name": "Intimidar",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "intimidar",
+    "especialidad": "",
+    "categoria": "social",
+    "entrenada": true,
+    "nivel": 1,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "0FDNTjy7HotrLURA",
+   "_key": "!actors.items!hx63QM01FrYtlGI9.0FDNTjy7HotrLURA",
+   "name": "Supervivencia",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "supervivencia",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 0,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "KWkb2ADq4P0xSrY1",
+   "_key": "!actors.items!hx63QM01FrYtlGI9.KWkb2ADq4P0xSrY1",
+   "name": "Voluntad",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "voluntad",
+    "especialidad": "",
+    "categoria": "mental",
+    "entrenada": true,
+    "nivel": 4,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  }
+ ],
+ "effects": [],
+ "folder": "MNG2S6Se2hqRnOOh",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Insectoide: corrosivos",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/icons/enemigo.svg"
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pv"
+  },
+  "bar2": {
+   "attribute": "pf"
+  }
+ }
+}

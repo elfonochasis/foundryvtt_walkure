@@ -1,0 +1,35 @@
+{
+ "_id": "UcIhY7Y8K7Ce6ZOG",
+ "_key": "!items!UcIhY7Y8K7Ce6ZOG",
+ "name": "Primeros Auxilios",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>La capacidad y el conocimiento para administrar tratamiento médico de emergencias. Solo se puede usar Primeros Auxilios durante la hora siguiente a haber recibido el daño, y solo se puede usar para tratar Rasguños y Heridas.</p><p>un resultado de 9 en la habilidad de Primeros Auxilios, cura un Punto de Vida, más otro PV por cada Grado de Éxito de la Tirada.</p><p>A un personaje sólo se le puede aplicar la tirada de Primeros Auxilios una vez por combate, y si el daño no se cura por completo se necesitará una tirada de Ciencia (Biología, Medicina o Xenología). Además, las Heridas Graves, Incapacitados y Moribundos siempre requieren el uso de Ciencia (Biología, Medicina o Xenología) para poder ser curadas.</p><p>La Dificultad es 9, aunque esto puede cambiar en ambientaciones con tecnología muy elevada. Las condiciones de trabajo afectan también a la tirada:</p><p>Trabajando en una instalación preparada,</p><p>como una ambulancia o un hospital: La</p><p>dificultad disminuye en 2.</p><p>utilizando el botiquín estándar: sin</p><p>modificar.</p><p>Trabajar sin botiquín, en circunstancias di-</p><p>fíciles (en medio de una tormenta, en trajes</p><p>de vacío), etc.: La dificultad aumenta en 2.</p><p>Esta Habilidad tal y como se presenta aquí supone el uso de un botiquín básico, no mucho más avanzado que los botiquines que llevan los ejércitos modernos. En ciertas ambientaciones la tecnología permite realizar curaciones de campo mucho mejores que las que se describen en esta habilidad. Para ver cómo funcionan estas distintas tecnologías leer el Capítulo 9: Combate, Heridas y Curación.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 101",
+  "clave": "primerosAuxilios",
+  "especialidad": "",
+  "categoria": "tecnica",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": true,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

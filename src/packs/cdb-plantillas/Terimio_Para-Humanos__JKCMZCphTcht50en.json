@@ -1,0 +1,32 @@
+{
+ "_id": "JKCMZCphTcht50en",
+ "_key": "!items!JKCMZCphTcht50en",
+ "name": "Terimio (Para-Humanos)",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Coste: 13 PD</p><p>Los terimio son una raza para-humana anfibia que evolucionó en un planeta (llamado Esii) cubierto en un 70% por el agua (un poco menos que la Tierra). Los terimio son anfibios, pudiendo vivir tanto en un entorno cómo en el otro sin necesidad de soporte adicional de ningún tipo. Su piel es escamosa y verdeazulada, y tienen una gran similitud con las ranas, ya que sus bocas son grandes y sus ojos saltones (protegidos tras una membrana ocular retráctil).</p><p>Los terimio tienen manos palmeadas y sus manos tienen solo 4 dedos, lo que se representa con la Limitación Manos Torpes (Manos Palmeadas), por lo que necesitan objetos diseñados específicamente para sus manos o tienen un -1 a todas las tiradas en las que el uso de los dedos sea importante. Afecta a disparar, pero no a conducir un coche (ya que esto no necesita precisión con los dedos). Los objetos diseñados para ellos cuestan un 20% más que el objeto normal.</p><p>Los terimio pueden tener psiónicos, pero son extremadamente raros, siempre tienen escamas de color blanco y están estigmatizados en su sociedad, cuando no son directamente asesinados por los padres.</p><p>Origen: Esii.</p><p>Aspectos: Muchos terimio tienen Fobia a los Espacios Abiertos o alguna clase de Aspecto similar.</p><p>Habilidades Entrenadas: Los terimio se marcarán como Habilidades Entrenadas:</p><p>Agilidad.</p><p>Atención.</p><p>Esquivar.</p><p>Nadar.</p><p>Pelea.</p><p>Supervivencia.</p><p>Vigor.</p><p>Voluntad.</p><p>Escoge una de entre: Armas Cortas, Armas</p><p>Largas, Computadora, Comunicaciones,</p><p>Etiqueta o Sensores.</p><p>Escoge un Conocimiento o Ciencia</p><p>cualesquiera.</p><p>Dones Raciales: Anfibio (4 PD), Branquias (3 PD), Membrana ocular (3 PD), Resistencia al Frío (8 PD)</p><p>Limitación Racial: Manos Torpes (Manos Palmeadas) (-5 PD).</p><p>Lenguajes: Vulnus.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 54",
+  "epoca": "",
+  "coste": 13,
+  "habilidades": [],
+  "talentos": "",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "sZbjjHCn7tQFD462",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

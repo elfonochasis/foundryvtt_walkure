@@ -1,0 +1,93 @@
+{
+ "_id": "ZnwTat5QERLqJ9Q7",
+ "_key": "!items!ZnwTat5QERLqJ9Q7",
+ "name": "Mecánico",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Coste: 50 PD</p><p>Representara un mecánico capaz de reparar desde vehículos a ascensores.</p><p>Habilidades: Agilidad 1, Atención 1, Averiguar intenciones 0, Ciencia (ingeniería) 1, Computadora 1, Conducir Vehículos (Ligeros) 1, Electrónica 1, Mecánica 3, Vigor 2, Voluntad 1.</p><p>Talentos: Manitas (6 PD).</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 72",
+  "epoca": "nt7_10",
+  "coste": 50,
+  "habilidades": [
+   {
+    "nombre": "Agilidad",
+    "clave": "agilidad",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Atención",
+    "clave": "atencion",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Averiguar intenciones",
+    "clave": "averiguarIntenciones",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Ciencia (ingeniería)",
+    "clave": "ciencia",
+    "especialidad": "ingeniería",
+    "nivel": 1
+   },
+   {
+    "nombre": "Computadora",
+    "clave": "computadora",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Conducir Vehículos (Ligeros)",
+    "clave": "conducir",
+    "especialidad": "Ligeros",
+    "nivel": 1
+   },
+   {
+    "nombre": "Electrónica",
+    "clave": "electronica",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Mecánica",
+    "clave": "mecanica",
+    "especialidad": "",
+    "nivel": 3
+   },
+   {
+    "nombre": "Vigor",
+    "clave": "vigor",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Voluntad",
+    "clave": "voluntad",
+    "especialidad": "",
+    "nivel": 1
+   }
+  ],
+  "talentos": "Manitas (6 PD).",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "QsUkuTBGOTAbrsoC",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

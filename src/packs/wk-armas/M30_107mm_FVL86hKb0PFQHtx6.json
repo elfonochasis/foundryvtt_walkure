@@ -1,0 +1,60 @@
+{
+ "_id": "FVL86hKb0PFQHtx6",
+ "_key": "!items!FVL86hKb0PFQHtx6",
+ "name": "M30 107mm",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
+ "system": {
+  "descripcion": "",
+  "referencia": "Manual básico de Walküre, pág. 261-321",
+  "categoria": "pesada",
+  "habilidad": "",
+  "dano": "7",
+  "alcance": "100/1.500/3.500",
+  "cdf": "1",
+  "cargador": "-",
+  "municion": {
+   "value": 0,
+   "max": 0
+  },
+  "energia": "",
+  "area": 2,
+  "vigorMin": 0,
+  "penalizadorAC": -2,
+  "costeAC": 0,
+  "estorbo": 9.0,
+  "nacionalidad": "Reino Unido, EE.UU.",
+  "nt": "6",
+  "coste": "800",
+  "notas": "Cuesta 6 AC recargarlo (puede hacerse entre 2 personas a 3 AC cada uno). Solo se puede disparar usando la Habilidad Observador.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "55OQInz55pxd3tUM",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -4,7 +4,7 @@
  "name": "Nuevo turno: restaurar AC de los seleccionados",
  "type": "script",
  "command": "for (const t of canvas.tokens.controlled) await t.actor?.nuevoTurno();",
- "img": "systems/walkure/assets/icons/maniobra.svg",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
  "scope": "global",
  "folder": null,
  "sort": 0,

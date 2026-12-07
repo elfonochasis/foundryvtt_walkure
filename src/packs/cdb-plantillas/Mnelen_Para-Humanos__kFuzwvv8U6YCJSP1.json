@@ -1,0 +1,32 @@
+{
+ "_id": "kFuzwvv8U6YCJSP1",
+ "_key": "!items!kFuzwvv8U6YCJSP1",
+ "name": "Mnelen (Para-Humanos)",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Coste: 3 PD</p><p>Los mnelen son muy similares a los humanos de la Tierra, y solo tienen una diferencia con ellos. Y es que los mnelen viven en un planeta de Atmósfera Enrarecida llamado como ellos y tienen un sistema biológico de filtrado de impurezas. Aquellos especialistas en genética humana que han estudiado a los mnelen dicen que sus filtros biológicos han sido diseñado a propósito, y las leyendas Mnelen hablan de una criatura que los “condujo por un mar oscuro y frío” hasta una nueva tierra, donde “gracias a sus brujerías” les cambió para que pudiesen sobrevivir en él.</p><p>Origen: Mnelen.</p><p>Habilidades Entrenadas: Los mnelen se marcarán como Habilidades Entrenadas:</p><p>Agilidad.</p><p>Atención.</p><p>Escalar.</p><p>Esquivar.</p><p>Pelea.</p><p>Vigor.</p><p>Voluntad.</p><p>Escoge una de entre: Armas Cortas,</p><p>Armas Largas o Etiqueta.</p><p>Escoge una de entre: un Conocimiento</p><p>o Ciencia cualesquiera, Computadora,</p><p>Comunicaciones o Sensores.</p><p>Escoge una de entre: Conducir Vehículo</p><p>(Ligeros) o Pilotar (Aeronave o Astronave).</p><p>Dones Raciales: Filtros (3 PD).</p><p>Lenguajes: Greath y Mnelenad (una evolución del Greath distinta al Vulnus).</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 51",
+  "epoca": "",
+  "coste": 3,
+  "habilidades": [],
+  "talentos": "",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "sZbjjHCn7tQFD462",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

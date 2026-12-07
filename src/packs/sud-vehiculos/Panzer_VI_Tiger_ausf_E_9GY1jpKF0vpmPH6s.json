@@ -3,7 +3,7 @@
  "_key": "!actors!9GY1jpKF0vpmPH6s",
  "name": "Panzer VI Tiger ausf. E",
  "type": "vehiculo",
- "img": "systems/walkure/assets/retratos/vehiculo-battle-tank.svg",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-battle-tank.svg",
  "system": {
   "tipo": "pesado",
   "subtipo": "",
@@ -40,7 +40,7 @@
    "_key": "!actors.items!9GY1jpKF0vpmPH6s.vuW6zsrw39UGmWTO",
    "name": "Cañón KwK36, 88mm",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/arma.svg",
+   "img": "systems/cdb-engine/assets/icons/arma.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 193",
@@ -100,7 +100,7 @@
    "_key": "!actors.items!9GY1jpKF0vpmPH6s.BVZ6VV9qNyz4h49R",
    "name": "MG 34 (x2), 7,92 x 57 mm",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/ametralladora.svg",
+   "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 193",
@@ -178,7 +178,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "systems/walkure/assets/retratos/vehiculo-battle-tank.svg"
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-battle-tank.svg"
   },
   "disposition": 0,
   "displayBars": 20,

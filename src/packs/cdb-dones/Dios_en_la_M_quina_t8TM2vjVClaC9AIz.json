@@ -1,0 +1,47 @@
+{
+ "_id": "t8TM2vjVClaC9AIz",
+ "_key": "!items!t8TM2vjVClaC9AIz",
+ "name": "Dios en la Máquina",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Implante, Psiónico, Racial, Superheroico y Tecnológico.</p><p>Requiere Habilidad: Dios en la Máquina (Origen). Si el origen es Tecnológico para manejarlo será necesario tener la Habilidad Ciencia (Informática), o el objeto tendrá la Habilidad Dios en la Máquina (Tecnológico) a un nivel, cuyo coste en PD se añadirá al Coste del Don.</p><p>El personaje con este Don puede, sea por medio de psiónica, de alguna habilidad racial o incluso por medio de algún aparato tecnológico, dominar completamente aquellos aparatos tecnológicos que estén controlados por alguna clase de sistema informático, incluyendo robots, droides y similares.</p><p>Para usar este Don personaje debe ver al aparato objetivo y estar a 3 metros como máximo de él. Tras esto debe realizar una Acción Mental y superar una Tirada de la Habilidad Dios en la Máquina (Origen) contra dificultad 13. Si la supera el personaje tendrá completo control de la máquina objetivo (aunque esta, obviamente, solo podrá hacer cosas que ya pudiese hacer antes).</p><p>Mientras usa este Don el personaje solo puede realizar Acciones Mentales, hablar y moverse. La máquina está dominada, pero si el personaje quiere que haga algo que va contra los principios o sentimientos de la máquina dominada (en el caso de que los tenga), esta tiene derecho a una Acción opuesta para no realizarlo. Si el personaje se ve forzado a realizar una maniobra distinta a moverse o hablar (como combatir) pierde automáticamente el control.</p><p>Los efectos del Don duran 1 minuto + el Grado de Éxito de la Tirada en minutos. Si el origen es Psiónico o el objetivo es una criatura inteligente puede hacer una Tirada de Voluntad para intentar bloquear el ataque, pero deberá realizar una Acción Mental (y tener AC disponibles para hacerla) para resistirse.</p><p>Si se combina con la Limitación Causa Fatiga se considerará uso del Don a efectos de obtener Fatiga cada intento de usar Dios en la Máquina, tenga efecto o no.</p><p>Modificaciones: En la mayoría de casos se deberán definir antes de comprar el Don, pero algunos orígenes pueden admitir modificaciones posteriores de este, a voluntad del DJ.</p><p>Horas en lugar de minutos: La duración</p><p>la Limitación es de 1 hora + el Grado de</p><p>Éxito de la Tirada en horas. +5 PD.</p><p>Días en lugar de horas: La duración</p><p>la Limitación es de 1 día + el Grado de</p><p>Éxito de la Tirada en días. +15 PD.</p><p>Alcance Extendido: Es necesario</p><p>adquirir cada aumento por separado, en</p><p>el orden que se presentan. El personaje</p><p>podrá usar el Don en personajes que se</p><p>encuentren en la distancia en metros</p><p>indicada.</p><p>Alcance 6 m.: +1 PD.</p><p>Alcance 9 m.: +1 PD.</p><p>Alcance 12 m.: +1 PD.</p><p>Cuesta 15 Puntos de Desarrollo, más el coste de las Modificaciones elegidas.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 173",
+  "origen": "implante",
+  "origenes": "implante, psiónico, racial, superheroico, tecnológico",
+  "coste": 15,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 15,
+  "requiereHabilidad": "Dios en la Máquina (Origen)",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

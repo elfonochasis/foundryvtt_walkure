@@ -1,0 +1,47 @@
+{
+ "_id": "Uyy5dXyxbnNxZsfI",
+ "_key": "!items!Uyy5dXyxbnNxZsfI",
+ "name": "Almacenador de Oxígeno",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Biomod, Implante, Mágico, Psiónico, Racial, Superheroico y Tecnológico.</p><p>Este Don suelen tenerlo razas enteras, pero un individuo puede adquirirlo como implante o biomod.</p><p>Aquellos que tengan el Don pueden almacenar en el interior de su cuerpo suficiente oxígeno (u otro gas) para una hora de actividad o una hora y media de reposo total por nivel. Para rellenar las reservas se debe estar 5 minutos por nivel accediendo a oxígeno (o más si no se accede de manera continuada).</p><p>Si se combina con la Limitación Causa Fatiga cada hora de uso del Don causa 1 Punto de Fatiga al personaje usando el Don, aparte del Punto de Fatiga que pierde por activarlo.</p><p>Modificaciones: Deben aplicarse al adquirir el Don, aunque el DJ puede permitir que alguna se aplique después, si narrativamente se dan las circunstancias adecuadas.</p><p>Afecta a otro: El personaje puede hacer</p><p>que su Don afecte a otra persona en lugar</p><p>de a él (aunque seguirá siendo el personaje</p><p>quien pague los costes de Fatiga del Don,</p><p>si hay alguno). El receptor de los efectos</p><p>del Don debe tocar al personaje y desear</p><p>que el Don le afecte para recibir los</p><p>beneficios de este. +2 PD por nivel.</p><p>Afecta a un Grupo: El personaje puede</p><p>hacer que el Don afecte a otras personas,</p><p>no solo a él, pero nunca puede afectar a</p><p>más personas que su nivel de Voluntad.</p><p>Si se combina con Causa Fatiga se</p><p>obtendrá la Fatiga correspondiente a una</p><p>activación o mantenimiento por cada</p><p>persona que se beneficie del Don. Los</p><p>receptores de los efectos del Don deben</p><p>tocar al personaje y desear que el Don</p><p>les afecte para recibir los beneficios de</p><p>este. +2 PD por cada persona adicional</p><p>a la que puede afectar el Don, hasta un</p><p>máximo de 8 personas adicionales (lo que</p><p>sería +16 PD por nivel).</p><p>Cuesta 3 Puntos de Desarrollo por nivel.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 153",
+  "origen": "biomod",
+  "origenes": "biomod, implante, mágico, psiónico, racial, superheroico, tecnológico",
+  "coste": 3,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 3,
+  "requiereHabilidad": "",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

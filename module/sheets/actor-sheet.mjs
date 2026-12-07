@@ -41,6 +41,7 @@ class WalkureBaseActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
     context.source = actor.system._source ?? actor._source.system;
     context.fields = actor.system.schema.fields;
     context.config = WALKURE;
+    context.textos = WALKURE.amb?.textos ?? {};
     context.editable = this.isEditable;
     context.owner = actor.isOwner;
     context.isGM = game.user.isGM;
@@ -181,12 +182,15 @@ export class PersonajeSheet extends WalkureBaseActorSheet {
       ignorarDano: PersonajeSheet.#onIgnorarDano,
       pd: PersonajeSheet.#onPD,
       toggleDesc: PersonajeSheet.#onToggleDesc,
-      estado: PersonajeSheet.#onEstado
+      estado: PersonajeSheet.#onEstado,
+      usarDon: PersonajeSheet.#onUsarDon,
+      recuperarMana: PersonajeSheet.#onRecuperarMana,
+      descansoVanciano: PersonajeSheet.#onDescansoVanciano
     }
   };
 
   static PARTS = {
-    sheet: { template: "systems/walkure/templates/actor/personaje.hbs", scrollable: [".wk-tab"] }
+    sheet: { template: "systems/cdb-engine/templates/actor/personaje.hbs", scrollable: [".wk-tab"] }
   };
 
   _verNoEntrenadas = true;
@@ -240,7 +244,9 @@ export class PersonajeSheet extends WalkureBaseActorSheet {
     ctx.epocas = Object.fromEntries(Object.entries(WALKURE.epocas).map(([k, v]) => [k, v.label]));
     ctx.np = WALKURE.nivelesPoder[sys.nivelPoder] ?? WALKURE.nivelesPoder.normal;
     ctx.epocaInfo = WALKURE.epocas[sys.epoca];
-    ctx.epocasCortas = { "2gm": "II GM", guerraFria: "G. Fría", "2075": "2075" };
+    ctx.epocasCortas = { "2gm": "II GM", guerraFria: "G. Fría", "2075": "2075", nt1_4: "NT 1-4", nt5: "NT 5", nt6: "NT 6", nt7_10: "NT 7-10",
+      africanos: "Afroam.", europeos: "Europeo", nativos: "Nativo", orientales: "Oriental",
+      ...Object.fromEntries(Object.entries(WALKURE.epocas).map(([k, v]) => [k, v.corta ?? v.label])) };
     ctx.cont = sys.contabilidad;
     ctx.enCombate = !!actor.combatiente;
     ctx.combatiente = actor.combatiente;
@@ -254,7 +260,7 @@ export class PersonajeSheet extends WalkureBaseActorSheet {
       return { id, name: e.name, img: e.img, activo: actor.statuses?.has(id) ?? false };
     });
     ctx.puedeIgnorarDano = !!actor.combatiente && sys.heridas.marcadas > (sys.combate.heridasInicio ?? 0);
-    ctx.sello = sys.secundario ? "SECUNDARIO" : (actor.type === "pnj" ? "PNJ" : "CLASIFICADO");
+    ctx.sello = sys.secundario ? "SECUNDARIO" : (actor.type === "pnj" ? "PNJ" : (WALKURE.amb?.textos?.selloPJ ?? "CLASIFICADO"));
     ctx.tabs = [
       { id: "expediente", label: "Expediente" },
       { id: "habilidades", label: "Habilidades" },
@@ -264,6 +270,18 @@ export class PersonajeSheet extends WalkureBaseActorSheet {
       { id: "psique", label: "Psique" },
       { id: "notas", label: "Biografía" }
     ];
+    // Poderes: magia, fe, psiónica y superpoderes (CdB Engine, cap. 6)
+    const vanciana = game.settings.get("cdb-engine", "magiaVanciana");
+    ctx.vanciana = vanciana;
+    ctx.poderes = ctx.dones.filter(d => WALKURE.origenesPoder.includes(d.system.origen)).map(d => ({
+      it: d, id: d.id, name: d.name, img: d.img, sys: d.system,
+      origen: WALKURE.origenesDon[d.system.origen] ?? "",
+      consumo: d.system.consumo?.tipo === "ninguno" ? "—" : `${d.system.consumo?.cantidad ?? 1} ${d.system.consumo?.tipo === "mana" ? "maná" : "fatiga"}`,
+      habilidad: d.system.requiereHabilidad ? (items.find(i => i.type === "habilidad" && i.system.clave === "poder" && i.system.especialidad.toLowerCase().startsWith(d.name.toLowerCase())) ?? null) : null
+    })).map(p => ({ ...p, tirada: p.habilidad ? signed(actor.nivelTirada(p.habilidad)) : (p.sys.requiereHabilidad ? "−4" : "") }));
+    ctx.mostrarPoderes = WALKURE.ambientacion === "cdb" || sys.tienePoderes;
+    if (ctx.mostrarPoderes) ctx.tabs.splice(5, 0, { id: "poderes", label: "Poderes" });
+    ctx.limiteDonesPoder = (sys.base?.voluntad ?? 0) * 2;
     return ctx;
   }
 
@@ -398,7 +416,20 @@ export class PersonajeSheet extends WalkureBaseActorSheet {
     this.document.update({ "system.destino.value": v });
   }
 
-  static #onEstres() { this.document.tirarEstres(); }
+  static #onUsarDon(event, target) {
+    const id = target.closest("[data-item-id]")?.dataset.itemId;
+    const don = this.document.items.get(id);
+    if (don) this.document.usarDon(don);
+  }
+  static #onRecuperarMana() { this.document.recuperarMana(); }
+  static async #onDescansoVanciano() {
+    // Nuevo día: se olvidan los hechizos preparados para elegirlos de nuevo
+    const ids = this.document.items.filter(i => i.type === "don" && i.system.preparado).map(i => ({ _id: i.id, "system.preparado": false }));
+    if (ids.length) await this.document.updateEmbeddedDocuments("Item", ids);
+    ui.notifications.info("Hechizos olvidados: prepara los de hoy repartiendo tus Puntos de Poder.");
+  }
+
+  static #onEstres(event, target) { this.document.tirarEstres(target?.dataset?.tipo ?? "estres"); }
   static #onCuracion() { this.document.tirarCuracion(); }
   static #onLiderazgo() { this.document.tirarLiderazgo(); }
 
@@ -478,6 +509,25 @@ export class PersonajeSheet extends WalkureBaseActorSheet {
       if (ok && creado) await this.document.aplicarPlantilla(creado);
       return creado;
     }
+    // Dones con varios orígenes posibles: se elige el origen al adquirirlo (CdB Engine, cap. 6)
+    if (doc.type === "don") {
+      const norm = t => t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").trim();
+      const porNombre = Object.fromEntries(Object.entries(WALKURE.origenesDon).map(([k, v]) => [norm(v), k]));
+      const posibles = [...new Set((doc.system.origenes || "").split(/,|;|\sy\s/).map(t => porNombre[norm(t)]).filter(Boolean))];
+      if (posibles.length > 1) {
+        const opts = posibles.map(k => `<option value="${k}" ${k === doc.system.origen ? "selected" : ""}>${WALKURE.origenesDon[k]}</option>`).join("");
+        const r = await foundry.applications.api.DialogV2.prompt({
+          window: { title: `Origen de ${doc.name}` }, classes: ["walkure", "walkure-dialog"],
+          content: `<div class="wk-dialog"><div class="wk-row"><label>Origen</label><select name="origen">${opts}</select></div><p class="wk-hint">El origen determina cómo funciona el don: los mágicos y biomods causan fatiga al usarse; los implantes requieren mantenimiento.</p></div>`,
+          ok: { label: "Añadir", callback: (ev, b) => b.form.elements.origen.value }, rejectClose: false
+        });
+        if (!r) return false;
+        const data = doc.toObject();
+        data.system.origen = r;
+        if (["magico", "biomod"].includes(r) && (data.system.consumo?.tipo ?? "ninguno") === "ninguno") data.system.consumo = { tipo: "fatiga", cantidad: 1 };
+        return this.document.createEmbeddedDocuments("Item", [data]);
+      }
+    }
     return super._onDropItem?.(event, item);
   }
 }
@@ -497,7 +547,7 @@ export class VehiculoSheet extends WalkureBaseActorSheet {
   };
   static TAB_INICIAL = "ficha";
   static PARTS = {
-    sheet: { template: "systems/walkure/templates/actor/vehiculo.hbs", scrollable: [".wk-tab"] }
+    sheet: { template: "systems/cdb-engine/templates/actor/vehiculo.hbs", scrollable: [".wk-tab"] }
   };
 
   async _prepareContext(options) {

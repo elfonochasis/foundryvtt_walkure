@@ -1,0 +1,47 @@
+{
+ "_id": "pkx2kmMbzS3uLoSk",
+ "_key": "!items!pkx2kmMbzS3uLoSk",
+ "name": "Escala",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Mágico, Racial Religioso, Superheroico y Tecnológico.</p><p>El personaje tiene una masa mayor de la normal, lo que va acompañado de un aumento en la fuerza. Cada +1 de Escala proporciona +1 a la Bonificación al Daño cuerpo a cuerpo y +1 a Resistencia al Daño, pero el nivel de dificultad para impactarle (ya sea cuerpo a cuerpo o a distancia) se reduce en uno por cada 2 niveles de Escala.</p><p>Básicamente al ser más grande al atacar se hace más daño, los ataques de los demás le afectan menos, y el tamaño hace que sea más fácil impactarle. un humano puede tener entre escala -2 y +2, pero la gran mayoría de los humanos tienen Escala -1, 0 o +1 y para ello usan el Talento Escala. Este Don se usa para mostrar cambios de Escala provenientes de poderes, tecnología, dones divinos o similares.</p><p>Ver la Tabla 6.13: Escala para ver los efectos concretos de cada Escala, así como su coste en PD. Ver el Capítulo 9: Combate, Heridas y Curación para ver su uso en combate.</p><p>La Escala también puede afectar al MOV de las criaturas “naturales” (no vehículos ni bases, sean del tipo que sean), sobre todo cuando se trata de criaturas muy grandes y muy pequeñas. Así pues, de Escala -2 a Escala 4 el MoV no se ve afectado, pero para Escalas mayores o menores el MoV puede verse multiplicado o dividido (después de aplicar todos los modificadores provenientes de otros Talentos y Dones), tal como se ve en la columna Multiplicador del MOV de la Tabla 6.13: Escala. Esto afectará siempre a los Dones de origen Racial, y afectando habitualmente a Dones de origen Mágico, Psiónico, Religioso o Superheroico, pero nunca a los Dones de origen Tecnológico.</p><h4>Tabla 6.13:</h4><p>Coste Modificador Modificador</p><p>Escala</p><p>en PD al Daño a la RD</p><p>-9 -63 -9 -9</p><p>-8 -56 -8 -8</p><p>-7 -49 -7 -7</p><p>-6 -42 -6 -6</p><p>-5 -35 -5 -5</p><p>-4 -28 -4 -4</p><p>-3 -21 -3 -3</p><p>-2 -14 -2 -2</p><p>-1 -7 -1 -1</p><p>0 0 0 0</p><p>1 7 1 1</p><p>2 14 2 2</p><p>3 21 3 3</p><p>4 28 4 4</p><p>5 35 5 5</p><p>6 42 6 6</p><p>7 49 7 7</p><p>8 56 8 8</p><p>9 63 9 9</p><p>10 70 10 10</p><p>11 77 11 11</p><p>12 84 12 12</p><p>13 91 13 13</p><p>14 98 14 14</p><p>15 105 15 15</p><p>16 112 16 16</p><p>17 119 17 17</p><p>18 126 18 18</p><p>19 133 19 19</p><p>20 140 20 20</p><p>Asimismo la Escala afecta a la Habilidad Sigilo, si el personaje con Escala intenta usarla para esconderse el: Los personajes con el Talento Escala (Positiva) o Don Escala restan su Modificador a Dificultad de impactarle a su Habilidad de Sigilo cuando intenten esconderse. Sin embargo, los personajes con la Limitación Escala (Negativa) suman su Modificador a impactarle por Escala a su Habilidad de Sigilo cuando intenten esconderse.</p><p>Cuesta 7 Puntos de Desarrollo por cada +1 a la Escala. Ver la Limitación Escala (Negativa) para reducir la Escala.</p><h4>Escala</h4><p>Modificador a Dificultad de Multiplicador</p><p>Impactarle y a Sigilo del MOV</p><p>4 /5</p><p>4 /4</p><p>3 /3</p><p>3 /3</p><p>2 /2</p><p>2 /2</p><p>1 /2</p><p>1 x1</p><p>0 x1</p><p>0 x1</p><p>0 x1</p><p>-1 x1</p><p>-1 x1</p><p>-2 x1</p><p>-2 x2</p><p>-3 x2</p><p>-3 x2</p><p>-4 x2</p><p>-4 x3</p><p>-5 x3</p><p>-5 x3</p><p>-6 x4</p><p>-6 x4</p><p>-7 x5</p><p>-7 x5</p><p>-8 x6</p><p>-8 x6</p><p>-9 x7</p><p>-9 x7</p><p>-10 x8</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 178",
+  "origen": "magico",
+  "origenes": "mágico, racial, religioso, superheroico, tecnológico",
+  "coste": 7,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

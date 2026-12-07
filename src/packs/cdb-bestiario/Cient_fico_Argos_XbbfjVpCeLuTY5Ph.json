@@ -1,0 +1,512 @@
+{
+ "_id": "XbbfjVpCeLuTY5Ph",
+ "_key": "!actors!XbbfjVpCeLuTY5Ph",
+ "name": "Científico Argos",
+ "type": "pnj",
+ "img": "systems/cdb-engine/assets/icons/enemigo.svg",
+ "system": {
+  "nivelPoder": "normal",
+  "epoca": "nt1_4",
+  "nacionalidad": "",
+  "rango": "",
+  "ocupacion": "",
+  "edad": "",
+  "sexo": "",
+  "altura": "",
+  "peso": "",
+  "expediente": "",
+  "secundario": true,
+  "pd": {
+   "recibidos": 115,
+   "experiencia": 0
+  },
+  "destino": {
+   "value": 0
+  },
+  "humanidad": {
+   "comprada": 0,
+   "perdida": 0
+  },
+  "estres": 0,
+  "heridas": {
+   "marcadas": 0
+  },
+  "fatiga": {
+   "marcadas": 0
+  },
+  "combate": {
+   "acGastadas": 0,
+   "ataques": 0,
+   "defensas": 0,
+   "apuntado": 0
+  },
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  },
+  "dinero": 0,
+  "biografia": "<p>Ficha del libro (CdB Engine, Manual del DJ, pág. 237). Las habilidades de la tabla ya están en la hoja; los modificadores manuales ajustan AC, INI, MOV, RD y daño a los valores publicados.</p><table class=\"wk-tabla\"><tr><th>Coste (PD)</th><td>115</td></tr><tr><th>Agilidad</th><td>+2</td></tr><tr><th>Atención</th><td>+2</td></tr><tr><th>Computadora</th><td>+2</td></tr><tr><th>Comunicaciones</th><td>+1</td></tr><tr><th>Conducir Vehículo</th><td>+1 (Ligeros)</td></tr><tr><th>Escalar</th><td>+1</td></tr><tr><th>Esquivar</th><td>+1</td></tr><tr><th>Etiqueta</th><td>+1</td></tr><tr><th>Pelea</th><td>0</td></tr><tr><th>Sensores</th><td>+2</td></tr><tr><th>Vigor</th><td>+2</td></tr><tr><th>Voluntad</th><td>+2</td></tr><tr><th>INI / AC / MOV</th><td>2 / 6 AC / 2</td></tr><tr><th>RD Fatiga</th><td>+1</td></tr><tr><th>RD</th><td>0</td></tr><tr><th>Bono Daño</th><td>+1</td></tr><tr><th>Daño Ataques (con todo aplicado)</th><td>Puñetazo (Daño +1) Patada (Daño +2)</td></tr><tr><th>Heridas</th><td>6 / 7 / 8</td></tr><tr><th>Fatiga</th><td>6 / 7 / 8</td></tr><tr><th>NOTAS:</th><td>Otras Habilidades: Ciencia (escoge una) +3, Ciencia (escoge una) a +1, Ciencia (escoge una) a +1, Ciencia (escoge una) a 0. Talento Doctorado en (la Ciencia escogida a +3) Talento Investigador (+1 Atención o Computadora buscando información relacionada con Ciencia o Conocimiento) Don Adherencia (MOV x Adherido) Dones Estómago de Acero y Membrana Ocular Don Resistencia a la Radiación (+2 RD) Don Visión Nocturna Limitación No Respira Oxígeno EQUIPO:</td></tr></table><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "notas": "<p><b>Ataques:</b> Puñetazo (Daño +1) Patada (Daño +2)</p><p>Otras Habilidades: Ciencia (escoge una) +3, Ciencia (escoge una) a +1, Ciencia (escoge una) a +1, Ciencia (escoge una) a 0. Talento Doctorado en (la Ciencia escogida a +3) Talento Investigador (+1 Atención o Computadora buscando información relacionada con Ciencia o Conocimiento) Don Adherencia (MOV x Adherido) Dones Estómago de Acero y Membrana Ocular Don Resistencia a la Radiación (+2 RD) Don Visión Nocturna Limitación No Respira Oxígeno EQUIPO:</p>"
+ },
+ "items": [
+  {
+   "_id": "gTN7M6XYLGzFu8rM",
+   "_key": "!actors.items!XbbfjVpCeLuTY5Ph.gTN7M6XYLGzFu8rM",
+   "name": "Agilidad",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "agilidad",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 2,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "5QubX0FxSJy2KuYm",
+   "_key": "!actors.items!XbbfjVpCeLuTY5Ph.5QubX0FxSJy2KuYm",
+   "name": "Atencion",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "atencion",
+    "especialidad": "",
+    "categoria": "percepcion",
+    "entrenada": true,
+    "nivel": 2,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "xI3G971YLvKgILU2",
+   "_key": "!actors.items!XbbfjVpCeLuTY5Ph.xI3G971YLvKgILU2",
+   "name": "Computadora",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "computadora",
+    "especialidad": "",
+    "categoria": "tecnica",
+    "entrenada": true,
+    "nivel": 2,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": true,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "s3RAtYF2wQkNN7HJ",
+   "_key": "!actors.items!XbbfjVpCeLuTY5Ph.s3RAtYF2wQkNN7HJ",
+   "name": "Comunicaciones",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "comunicaciones",
+    "especialidad": "",
+    "categoria": "tecnica",
+    "entrenada": true,
+    "nivel": 1,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": true,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "YeDTsL7ukyzDx1wm",
+   "_key": "!actors.items!XbbfjVpCeLuTY5Ph.YeDTsL7ukyzDx1wm",
+   "name": "Conducir (Ligeros)",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "conducir",
+    "especialidad": "Ligeros",
+    "categoria": "vehiculos",
+    "entrenada": true,
+    "nivel": 1,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": true,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "391OT3D3iT3cZhfz",
+   "_key": "!actors.items!XbbfjVpCeLuTY5Ph.391OT3D3iT3cZhfz",
+   "name": "Escalar",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "escalar",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 1,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "b6WEYgEbNEnXSWR3",
+   "_key": "!actors.items!XbbfjVpCeLuTY5Ph.b6WEYgEbNEnXSWR3",
+   "name": "Esquivar",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "esquivar",
+    "especialidad": "",
+    "categoria": "combate",
+    "entrenada": true,
+    "nivel": 1,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "lNXZAOiApX8KADdp",
+   "_key": "!actors.items!XbbfjVpCeLuTY5Ph.lNXZAOiApX8KADdp",
+   "name": "Etiqueta",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "etiqueta",
+    "especialidad": "",
+    "categoria": "social",
+    "entrenada": true,
+    "nivel": 1,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "Id3QuBaee3ct0MuA",
+   "_key": "!actors.items!XbbfjVpCeLuTY5Ph.Id3QuBaee3ct0MuA",
+   "name": "Pelea",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "pelea",
+    "especialidad": "",
+    "categoria": "combate",
+    "entrenada": true,
+    "nivel": 0,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "7Zt3dQK7HIDQsBbH",
+   "_key": "!actors.items!XbbfjVpCeLuTY5Ph.7Zt3dQK7HIDQsBbH",
+   "name": "Sensores",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "sensores",
+    "especialidad": "",
+    "categoria": "tecnica",
+    "entrenada": true,
+    "nivel": 2,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": true,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "WqlwjGp89RvWPJZR",
+   "_key": "!actors.items!XbbfjVpCeLuTY5Ph.WqlwjGp89RvWPJZR",
+   "name": "Vigor",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "vigor",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 2,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "VRgjkLFzGgMoJMxa",
+   "_key": "!actors.items!XbbfjVpCeLuTY5Ph.VRgjkLFzGgMoJMxa",
+   "name": "Voluntad",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "voluntad",
+    "especialidad": "",
+    "categoria": "mental",
+    "entrenada": true,
+    "nivel": 2,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  }
+ ],
+ "effects": [],
+ "folder": "znnX3NYU3OOrUhpN",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Científico Argos",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/icons/enemigo.svg"
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pv"
+  },
+  "bar2": {
+   "attribute": "pf"
+  }
+ }
+}

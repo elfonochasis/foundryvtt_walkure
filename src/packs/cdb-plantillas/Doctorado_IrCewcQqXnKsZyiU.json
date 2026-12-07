@@ -1,0 +1,32 @@
+{
+ "_id": "IrCewcQqXnKsZyiU",
+ "_key": "!items!IrCewcQqXnKsZyiU",
+ "name": "Doctorado",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Coste: 19 PD</p><p>Esta plantilla representa a una persona que ha cursado estudios universitarios y no solo se ha licenciado, sino que ha obtenido un Doctorado, aunque la Plantilla no representa nada más fuera de dicho doctorado.</p><p>Habilidades: Escoge una Habilidad de entre Ciencia (Biología, Física, Forense, Genética, Geología, informática, ingeniería, Matemáticas, Medicina, Química, Robótica o Xenología) a 3 o Conocimiento (Antropología, Arte, Geografía, Historia, Leyes, Lingüística, Psicología, Sociología o Teología) a 3.</p><p>Talentos: Escoge un Talento de entre Doctorado en (Antropología Arte, Biología, Física, Forense, Genética, Geografía, Geología, Historia, informática, ingeniería, Leyes, Lingüística, Matemáticas, Medicina, Psicología, Química, Robótica, Sociología o Xenología) o Teólogo; evidentemente debe corresponder con la Habilidad escogida (4 PD).</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 72",
+  "epoca": "nt7_10",
+  "coste": 19,
+  "habilidades": [],
+  "talentos": "Escoge un Talento de entre Doctorado en (Antropología Arte, Biología, Física, Forense, Genética, Geografía, Geología, Historia, informática, ingeniería, Leyes, Lingüística, Matemáticas, Medicina, Psicología, Química, Robótica, Sociología o Xenología) o Teólogo; evidentemente debe corresponder con la Habilidad escogida (4 PD).",
+  "aspectos": "",
+  "requisitos": "Escoge una Habilidad de entre Ciencia (Biología, Física, Forense, Genética, Geología, informática, ingeniería, Matemáticas, Medicina, Química, Robótica o Xenología) a 3 o Conocimiento (Antropología, Arte, Geografía, Historia, Leyes, Lingüística, Psicología, Sociología o Teología) a 3"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "QsUkuTBGOTAbrsoC",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

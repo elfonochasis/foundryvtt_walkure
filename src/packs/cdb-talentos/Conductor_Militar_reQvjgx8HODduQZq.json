@@ -1,0 +1,41 @@
+{
+ "_id": "reQvjgx8HODduQZq",
+ "_key": "!items!reQvjgx8HODduQZq",
+ "name": "Conductor Militar",
+ "type": "talento",
+ "img": "systems/cdb-engine/assets/icons/talento.svg",
+ "system": {
+  "descripcion": "<p>El personaje ha recibido entrenamiento en vehículos en situaciones de combate, obteniendo un +1 todas las tiradas de Conducir Vehículos (Ligeros y Pesados) cuando esté conduciendo un vehículo de ruedas u orugas en un combate por cada nivel de Conductor Militar que se tenga (hasta un máximo de 2):</p><h4>Conductor Militar</h4><p>Requisito: Estar Entrenado en Conducir Vehículos (Ligeros) y Conducir Vehículos (Pesados).</p><p>El primer nivel de Conductor Militar proporciona un +1 a las tiradas de Conducir Vehículos (Pesados) y Conducir Vehículos (Ligeros) cuando se esté conduciendo un vehículo de ruedas u orugas en un combate.</p><p>Cuesta 5 Puntos de Desarrollo.</p><h4>Conductor Militar Experimentado</h4><p>Requisitos: Conductor Militar. Tener las Habilidades Conducir Vehículos (Ligeros) y Conducir Vehículos (Pesados) a +3 o más.</p><p>El personaje ha aprendido a sacar provecho de su entrenamiento, obteniendo un bono de +1 adicional a las tiradas de Conducir Vehículos (Pesados) y Conducir Vehículos (Ligeros) bajo las mismas condiciones.</p><p>Cuesta 5 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 108",
+  "coste": 5,
+  "nivel": 1,
+  "nivelMax": 2,
+  "efecto": "Requisitos: Estar Entrenado en Conducir Vehículos (Ligeros) y Conducir Vehículos (Pesados). Costes por nivel: 5, 5 PD.",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

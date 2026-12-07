@@ -3,7 +3,7 @@
  "_key": "!actors!QNZO0F5B330qWtPv",
  "name": "Heinkel He 277",
  "type": "vehiculo",
- "img": "systems/walkure/assets/retratos/vehiculo-bomber.svg",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-bomber.svg",
  "system": {
   "tipo": "aeronave",
   "subtipo": "",
@@ -40,7 +40,7 @@
    "_key": "!actors.items!QNZO0F5B330qWtPv.UvZJA1alJyDF3nye",
    "name": "MG 151 (x8), 20 mm",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/arma.svg",
+   "img": "systems/cdb-engine/assets/icons/arma.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 253",
@@ -100,7 +100,7 @@
    "_key": "!actors.items!QNZO0F5B330qWtPv.kHbvoUqqcA5ITkES",
    "name": "MG131 (x4), 13mm",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/ametralladora.svg",
+   "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 253",
@@ -178,7 +178,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "systems/walkure/assets/retratos/vehiculo-bomber.svg"
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-bomber.svg"
   },
   "disposition": 0,
   "displayBars": 20,

@@ -1,0 +1,35 @@
+{
+ "_id": "3E9SyJaId1FQ9YmU",
+ "_key": "!items!3E9SyJaId1FQ9YmU",
+ "name": "Conocimiento",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Esta Habilidad es realmente un grupo de habilidades. Sirve para representar todos los conocimientos de “letras”. Las especializaciones de Conocimiento son: Antropología, Arte, Historia, Leyes, Lingüística, Psicología, Sociología y Teología. El uso de estas Habilidades es muy variado, teniendo tanto aspectos teóricos como prácticos. Nótese que el DJ puede crear más especialidades de Conocimiento para adecuarlo a su ambientación, creando conocimientos mucho más específicos si lo necesita, o directamente de campos propios y únicos de la ambientación.</p><p>Vamos a ver cada especialidad de manera separada:</p><p>Antropología: Conocimiento que estudia</p><p>al ser humano combinando en una sola</p><p>disciplina enfoques de las ciencias natura-</p><p>les, sociales y humanas. Estudia los com-</p><p>portamientos sociales a través del tiempo.</p><p>Disponible de NT 6 a 10.</p><p>Arte: Conocimiento de las obras artísti-</p><p>cas, así como conocimientos necesarios para crear obras de arte. Disponible en todos los NTs.</p><p>Geografía: Conocimiento del mundo en el que se vive, de los accidentes geográficos del mismo, así como los límites políticos actuales. Disponible en todos los NTs.</p><p>Historia: Conocimiento sobre el pasado de las razas o sociedades de la ambientación. Disponible en todos los NTs.</p><p>Leyes: Conocimiento sobre las leyes de las razas o sociedades de la ambientación. Disponible en todos los NTs.</p><p>Lingüística: Conocimiento sobre la naturaleza y las leyes que gobiernan el lenguaje. Estudia también las relaciones entre lenguas, pero más orientada al estudio del sistema que a su uso. No sirve para hablar una lengua, para eso está la Habilidad Lenguajes, aunque sí se utiliza para descifrar un lenguaje desconocido. Disponible en todos los NTs.</p><p>Psicología: Conocimiento sobre la mente y la conducta, abarcando todos los aspectos de la experiencia. Disponible de NT 6 a 10.</p><p>Saber Arcano: Conocimiento teórico (e incluso práctico) sobre la magia, sobre su origen y sobre su uso. Disponible de NT 1 a 4 (aunque se puede encontrar con el nombre de Ocultismo en NTs más elevados).</p><p>Sociología: Conocimiento sobre las dis-tintas sociedades de la ambientación, sus sistemas de organización y los distintos grupos que las conforman. Estudia su creación, cambio y desaparición, así como el efecto que tienen sobre las personas que la integran. Disponible de NT 6 a 10.</p><p>Teología: Conocimiento sobre las religiones. Disponible en todos los NTs.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 95",
+  "clave": "conocimiento",
+  "especialidad": "",
+  "categoria": "conocimiento",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": true,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

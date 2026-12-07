@@ -1,0 +1,41 @@
+{
+ "_id": "mlhMoXdpGijS4GHL",
+ "_key": "!items!mlhMoXdpGijS4GHL",
+ "name": "Escala (Positiva)",
+ "type": "talento",
+ "img": "systems/cdb-engine/assets/icons/talento.svg",
+ "system": {
+  "descripcion": "<p>El personaje tiene una masa mayor de la normal, lo que va acompañado de un aumento en la fuerza. Cada +1 de Escala proporciona +1 a la Bonificación al Daño cuerpo a cuerpo y +1 a Resistencia al Daño, pero el nivel de dificultad para impactarle (ya sea cuerpo a cuerpo o a distancia) y su Habilidad de Sigilo se reduce en uno por cada 2 niveles de Escala.</p><h4>De Escala (Positiva)</h4><p>Ejemplo</p><p>Perro grande. Niño.</p><p>Humano joven.</p><p>Humano medio. Bicicleta. Moto pequeña.</p><p>Humano alto. León.</p><p>Jugador de Baloncesto.</p><p>Básicamente al ser más grande al atacar se</p><p>hace más daño pero los ataques de los demás le</p><p>afectan menos, y el tamaño hace que sea más</p><p>fácil verle e impactarle. un humano puede</p><p>tener entre Escala -2 y +2, pero la gran mayoría</p><p>de los humanos tienen Escala -1, 0 o +1.</p><p>Asimismo la Escala afecta a la Habilidad</p><p>Sigilo: Los personajes con el Talento</p><p>Escala (Positiva) o Don Escala restan su</p><p>Modificador a impactarle por Escala a su</p><p>Habilidad cuando intenten esconderse.</p><p>Ver la Tabla 5.1: Talento de Escala</p><p>(Positiva) para una comparativa de alturas</p><p>de Escalas entre el +2 y el -2 y ver el Don</p><p>Escala para ver la Tabla 6.13: Escala</p><p>y una explicación más comprehensiva</p><p>del funcionamiento de la misma. Ver el</p><p>Capítulo 9: Combate, Heridas y Curación</p><p>para ver su uso en combate.</p><p>Cuesta 7 Puntos de Desarrollo por +1 a</p><p>la Escala. Ver Limitación Escala (Negativa)</p><p>para reducir la Escala.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 113",
+  "coste": 7,
+  "nivel": 1,
+  "nivelMax": 1,
+  "efecto": "",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

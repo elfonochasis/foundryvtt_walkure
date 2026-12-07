@@ -3,7 +3,7 @@
  "_key": "!actors!95nvQBD9YZuAaDjP",
  "name": "T-40",
  "type": "vehiculo",
- "img": "systems/walkure/assets/retratos/vehiculo-battle-tank.svg",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-battle-tank.svg",
  "system": {
   "tipo": "pesado",
   "subtipo": "",
@@ -40,7 +40,7 @@
    "_key": "!actors.items!95nvQBD9YZuAaDjP.yU2z0DByYeAq6DXG",
    "name": "Ametralladora DshK, 12,7x108mm",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/ametralladora.svg",
+   "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 209",
@@ -100,7 +100,7 @@
    "_key": "!actors.items!95nvQBD9YZuAaDjP.7RrK2Zi1Gbs2ndEk",
    "name": "Ametralladora DT, 7,62mm",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/ametralladora.svg",
+   "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 209",
@@ -178,7 +178,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "systems/walkure/assets/retratos/vehiculo-battle-tank.svg"
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-battle-tank.svg"
   },
   "disposition": 0,
   "displayBars": 20,

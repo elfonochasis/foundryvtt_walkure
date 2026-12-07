@@ -1,0 +1,47 @@
+{
+ "_id": "3uBW2848Genzui44",
+ "_key": "!items!3uBW2848Genzui44",
+ "name": "Memoria Digital",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Implante, Racial, Superheroico y Tecnológico.</p><p>El personaje tiene una memoria perfecta. Recuerda todo lo que vea y lea durante la partida. Nunca olvida una cara, un nombre, cómo llegar a un sitio, etc. Pero además, y a diferencia de la Memoria Eidética, puede acceder a sus recuerdos como si de imágenes grabadas fuesen, reproduciéndolos, parándolos, e incluso descubrir cosas que en un principio no había visto.</p><p>Si un personaje con este Don tiene tiempo para revisar lo que ha visto con tiempo y tranquilidad, puede hacer una tirada de Atención para descubrir algo que haya visto, pero se le haya pasado por alto (con lo que puede repetir tiradas de Atención que haya fallado en su momento).</p><p>Cuesta 7 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 187",
+  "origen": "implante",
+  "origenes": "implante, racial, superheroico, tecnológico",
+  "coste": 7,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 7,
+  "requiereHabilidad": "",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

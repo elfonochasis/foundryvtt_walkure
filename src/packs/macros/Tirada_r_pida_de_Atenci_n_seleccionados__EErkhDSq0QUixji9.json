@@ -4,7 +4,7 @@
  "name": "Tirada rápida de Atención (seleccionados)",
  "type": "script",
  "command": "for (const t of canvas.tokens.controlled) { const a = t.actor; if (a?.getHabilidad) await a.tirarHabilidad('atencion', { rapida: true, dificultad: 9 }); }",
- "img": "systems/walkure/assets/icons/habilidad.svg",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
  "scope": "global",
  "folder": null,
  "sort": 0,

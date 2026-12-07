@@ -1,0 +1,35 @@
+{
+ "_id": "GuA34Ol8w5i8MsnE",
+ "_key": "!items!GuA34Ol8w5i8MsnE",
+ "name": "Supervivencia",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Esta habilidad implica el conocimiento de técnicas que nos permitirán sobrevivir en ambientes hostiles. Se puede utilizar para obtener información sobre el mundo natural. También, cuando un personaje es amenazado por la naturaleza puede hacer una tirada de la habilidad para ver si toma inmediatamente la decisión adecuada. Y cuando un personaje está en un ambiente hostil puede utilizar la habilidad para encontrar lo necesario para sobrevivir, como un buen refugio, comida, encender un fuego, etc.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 102",
+  "clave": "supervivencia",
+  "especialidad": "",
+  "categoria": "fisica",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": false,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

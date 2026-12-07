@@ -1,0 +1,47 @@
+{
+ "_id": "ZDYyWnFJ2Jh7glfL",
+ "_key": "!items!ZDYyWnFJ2Jh7glfL",
+ "name": "Ataque Mental",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Mágico, Psiónico, Racial, Religioso y Superheroico.</p><p>Requiere Habilidad: Ataque Mental (Origen), aunque el DJ puede dejar personalizar los nombres de estas, por ejemplo permitiendo que un hechicero llame a la Habilidad de alguna forma que refleje su origen o le de color al personaje.</p><p>El personaje puede hacer un ataque mental. Puede que se trate de una raza capaz de atacar las mentes de otros, un hechicero invocando su magia, un psiónico, o un clérigo canalizando el poder de su dios.</p><p>Al adquirir el Don por 13 PD se obtiene un ataque de Daño 2 + el Grado de Éxito (Daño de Fatiga) con un Alcance de 1 /2 /10 (aunque es necesario ver el objetivo) que ignora la RD (Física o Energética, no la proveniente de Súper-Resistencia ni la RD Psiónica o Mágica) de la víctima, salvo que provenga de un Don con el mismo origen. El personaje puede lanzar todos los ataques que quiera por turno, siempre que tenga suficientes AC, pero por cada ataque adicional sufre un -1 a todas las acciones que realice ese turno. Los Ataques Mentales se hacen con la Habilidad Ataque Mental (Origen). El objetivo puede hacer una Tirada de Voluntad para intentar bloquear el ataque, pero deberá realizar una Acción Mental (y tener AC disponibles para hacerla) para realizar el bloqueo.</p><p>Si se combina con la Limitación Causa Fatiga se considerará uso del Don a efectos de obtener Fatiga cada intento de atacar con el Don Ataque Mental, tenga efecto o no el ataque.</p><p>Modificaciones: En la mayoría de casos se deberán definir antes de comprar el Don, pero algunos orígenes pueden admitir modificaciones posteriores de este, a voluntad del DJ.</p><p>+1 Daño. Cada +1 Daño cuesta 1 Punto</p><p>de Desarrollo, pudiendo adquirir hasta 8</p><p>niveles, con un máximo de Daño 10. La</p><p>cantidad de +1 al Daño que se pueden</p><p>adquirir nunca podrá ser superior a la</p><p>Voluntad del personaje.</p><p>Daño Cerebral: El ataque causa Puntos</p><p>de Vida o Puntos de Fatiga, a elegir por el</p><p>personaje cuando hace un ataque. +2 PD.</p><p>Aumentos de Alcance: Es necesario</p><p>adquirir cada aumento por separado, en</p><p>el orden que se presentan.</p><p>Alcance 1 /15 / 50: +1 PD.</p><p>Alcance 1 /50 /100: +1 PD</p><p>Alcance 3 /100 /500: +1 PD.</p><p>Causa Fatiga: Si el origen del Don no</p><p>obliga a adquirir la Limitación Causa</p><p>Fatiga, se puede asociar al Don de manera</p><p>independiente, reduciendo su coste.</p><p>Cuesta 13 Puntos de Desarrollo más el coste de las Modificaciones elegidas.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 157",
+  "origen": "magico",
+  "origenes": "mágico, psiónico, racial, religioso, superheroico",
+  "coste": 13,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Ataque Mental (Origen), aunque el DJ puede dejar personalizar los nombres de estas, por ejemplo permitiendo que un hechicero llame a la Habilidad de alguna forma que refleje su origen o le de color al personaje",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

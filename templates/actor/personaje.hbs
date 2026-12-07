@@ -5,16 +5,16 @@
   {{!-- ================= MEMBRETE ================= --}}
   <header class="wk-membrete">
     <div class="wk-membrete-izq">
-      <span class="wk-mini-lbl">Archivo central · Sección de personal</span>
-      <span class="wk-linea">Expediente Nº <input type="text" name="system.expediente" value="{{system.expediente}}" placeholder="W-0000" class="wk-input-exp"></span>
+      <span class="wk-mini-lbl">{{textos.archivo}}</span>
+      <span class="wk-linea">{{textos.numero}} <input type="text" name="system.expediente" value="{{system.expediente}}" placeholder="{{textos.placeholder}}" class="wk-input-exp"></span>
     </div>
     <div class="wk-titulo">
-      <h1>WALKÜRE</h1>
-      <span class="wk-subtitulo">{{#if (wkEq actor.type "pnj")}}Ficha de personal no jugador{{else}}Hoja de servicio y expediente personal{{/if}}</span>
+      <h1>{{textos.titulo}}</h1>
+      <span class="wk-subtitulo">{{#if (wkEq actor.type "pnj")}}{{textos.subPNJ}}{{else}}{{textos.subPJ}}{{/if}}</span>
     </div>
     <div class="wk-membrete-der">
       <label>Nivel de poder <select name="system.nivelPoder">{{wkOptions nivelesPoder system.nivelPoder}}</select></label>
-      <label>Época <select name="system.epoca">{{wkOptions epocas system.epoca}}</select></label>
+      <label>{{config.amb.etiquetaEpoca}} <select name="system.epoca">{{wkOptions epocas system.epoca}}</select></label>
       {{#if editable}}<a class="wk-btn-mini" data-action="asistente" data-tooltip="Nivel de poder, época, destino y dinero inicial"><i class="fa-solid fa-wand-magic-sparkles"></i> Asistente</a>{{/if}}
     </div>
   </header>
@@ -24,12 +24,12 @@
     <figure class="wk-foto">
       <span class="wk-clip"></span>
       <img src="{{actor.img}}" alt="{{actor.name}}" {{#if editable}}data-action="editImage" data-edit="img"{{/if}}>
-      <figcaption>Fotografía</figcaption>
+      <figcaption>{{textos.foto}}</figcaption>
     </figure>
     <div class="wk-datos">
       <div class="wk-campo wk-campo-nombre"><label>Apellidos y nombre</label><input type="text" name="name" value="{{actor.name}}"></div>
-      <div class="wk-campo"><label>Nacionalidad</label><input type="text" name="system.nacionalidad" value="{{system.nacionalidad}}"></div>
-      <div class="wk-campo"><label>Rango / cargo</label><input type="text" name="system.rango" value="{{system.rango}}"></div>
+      <div class="wk-campo"><label>{{textos.origen}}</label><input type="text" name="system.nacionalidad" value="{{system.nacionalidad}}"></div>
+      <div class="wk-campo"><label>{{textos.cargo}}</label><input type="text" name="system.rango" value="{{system.rango}}"></div>
       <div class="wk-campo"><label>Profesión / plantilla</label><input type="text" name="system.ocupacion" value="{{system.ocupacion}}"></div>
       <div class="wk-campo wk-c4"><label>Edad</label><input type="text" name="system.edad" value="{{system.edad}}"></div>
       <div class="wk-campo wk-c4"><label>Sexo</label><input type="text" name="system.sexo" value="{{system.sexo}}"></div>
@@ -97,9 +97,9 @@
 
       <div class="wk-col">
         <h3 class="wk-h3">Heridas <span class="wk-h3-nota">Vigor {{system.base.vigor}} · {{system.pv.value}}/{{system.pv.max}} PV</span></h3>
-        {{> "systems/walkure/templates/partials/pista.hbs" track=system.pistaHeridas nombre="heridas" clase="heridas"}}
+        {{> "systems/cdb-engine/templates/partials/pista.hbs" track=system.pistaHeridas nombre="heridas" clase="heridas"}}
         <h3 class="wk-h3">Fatiga <span class="wk-h3-nota">Voluntad {{system.base.voluntad}} · {{system.pf.value}}/{{system.pf.max}} PF</span></h3>
-        {{> "systems/walkure/templates/partials/pista.hbs" track=system.pistaFatiga nombre="fatiga" clase="fatiga" final="inconsciente"}}
+        {{> "systems/cdb-engine/templates/partials/pista.hbs" track=system.pistaFatiga nombre="fatiga" clase="fatiga" final="inconsciente"}}
 
         <div class="wk-destino">
           <div class="wk-destino-lbl">Puntos de destino</div>
@@ -193,11 +193,11 @@
         {{else}}<li class="wk-vacio">Se recomiendan dos aspectos.</li>{{/each}}
       </ul>
     </div>
-    {{> "systems/walkure/templates/partials/lista-rasgos.hbs" titulo="Plantillas" tipo="plantilla" lista=plantillas}}
-    {{> "systems/walkure/templates/partials/lista-rasgos.hbs" titulo="Talentos" tipo="talento" lista=talentos}}
-    {{> "systems/walkure/templates/partials/lista-rasgos.hbs" titulo="Dones" tipo="don" lista=dones}}
-    {{> "systems/walkure/templates/partials/lista-rasgos.hbs" titulo="Implantes y biomods" tipo="implante" lista=implantes}}
-    {{> "systems/walkure/templates/partials/lista-rasgos.hbs" titulo="Limitaciones" tipo="limitacion" lista=limitaciones}}
+    {{> "systems/cdb-engine/templates/partials/lista-rasgos.hbs" titulo="Plantillas" tipo="plantilla" lista=plantillas}}
+    {{> "systems/cdb-engine/templates/partials/lista-rasgos.hbs" titulo="Talentos" tipo="talento" lista=talentos}}
+    {{> "systems/cdb-engine/templates/partials/lista-rasgos.hbs" titulo="Dones" tipo="don" lista=dones}}
+    {{> "systems/cdb-engine/templates/partials/lista-rasgos.hbs" titulo="Implantes y biomods" tipo="implante" lista=implantes}}
+    {{> "systems/cdb-engine/templates/partials/lista-rasgos.hbs" titulo="Limitaciones" tipo="limitacion" lista=limitaciones}}
   </section>
 
   {{!-- ================= COMBATE ================= --}}
@@ -303,11 +303,68 @@
       </table>
     </div>
     {{#if maniobrasPropias.length}}
-    {{> "systems/walkure/templates/partials/lista-rasgos.hbs" titulo="Maniobras anotadas" tipo="maniobra" lista=maniobrasPropias}}
+    {{> "systems/cdb-engine/templates/partials/lista-rasgos.hbs" titulo="Maniobras anotadas" tipo="maniobra" lista=maniobrasPropias}}
     {{/if}}
   </section>
 
   {{!-- ================= PSIQUE ================= --}}
+  {{#if mostrarPoderes}}
+  <section class="wk-tab" data-tab="poderes">
+    <div class="wk-cols">
+      <div class="wk-col">
+        <h3 class="wk-h3">Maná</h3>
+        <div class="wk-estres">
+          <label>PD invertidos <input type="number" name="system.mana.pd" value="{{system.mana.pd}}" class="wk-mini" min="0"></label>
+          <label>Gastado <input type="number" name="system.mana.gastado" value="{{system.mana.gastado}}" class="wk-mini" min="0"></label>
+          <span>Disponible: <b>{{system.manaValor}}</b> / {{system.manaMax}}</span>
+          {{#if editable}}<a class="wk-btn" data-action="recuperarMana"><i class="fa-solid fa-hourglass-half"></i> Recuperar</a>{{/if}}
+        </div>
+        <p class="wk-pie">Variante de Maná: 2 puntos por PD. Los dones con la limitación Gasta Maná consumen maná en lugar de fatiga; se recupera según la zona de maná (CdB Engine, pág. 147).</p>
+      </div>
+      <div class="wk-col">
+        {{#if vanciana}}
+        <h3 class="wk-h3">Magia vanciana</h3>
+        <div class="wk-estres">
+          <span>Puntos de Poder preparados: <b class="{{#if (wkGt system.puntosPoder.usados system.puntosPoder.max)}}rojo{{/if}}">{{system.puntosPoder.usados}}</b> / {{system.puntosPoder.max}}</span>
+          {{#if editable}}<a class="wk-btn" data-action="descansoVanciano" data-tooltip="Desmarca todos los hechizos para preparar los de un nuevo día"><i class="fa-solid fa-book-open"></i> Nuevo día</a>{{/if}}
+        </div>
+        <p class="wk-pie">Cada mañana se preparan hechizos memorizados cuyo coste en PD no supere Voluntad × 10. Solo se pueden lanzar los preparados (CdB Engine, pág. 146).</p>
+        {{else}}
+        <h3 class="wk-h3">Límite de poderes</h3>
+        <p class="wk-pie">Puedes tener hasta <b>{{limiteDonesPoder}}</b> dones de origen mágico, psiónico o religioso (el doble de tu Voluntad). Los dones mágicos exigen Voluntad 3 o más.</p>
+        {{/if}}
+      </div>
+    </div>
+    <div class="wk-bloque">
+      <h3 class="wk-h3">Poderes y hechizos
+        {{#if editable}}<a class="wk-add" data-action="itemCreate" data-type="don" data-tooltip="Añadir don"><i class="fa-solid fa-plus"></i></a>{{/if}}
+      </h3>
+      <table class="wk-tabla">
+        <thead><tr><th class="wk-c-nombre">Don</th><th>Origen</th><th>Nivel</th><th>PD</th><th>Habilidad</th><th>Coste de uso</th>{{#if vanciana}}<th>Preparado</th>{{/if}}<th></th><th class="wk-c-ctrl"></th></tr></thead>
+        <tbody>
+        {{#each poderes as |p|}}
+          <tr class="draggable" data-item-id="{{p.id}}">
+            <td class="wk-c-nombre"><a class="wk-desplegar" data-action="toggleDesc" data-tooltip="Ver descripción"><i class="fa-solid fa-caret-down"></i></a><a data-action="itemEdit"><img src="{{p.img}}" class="wk-ico" alt=""> {{p.name}}</a>{{#if p.sys.inestable}} <i class="fa-solid fa-bolt rojo" data-tooltip="Poder inestable"></i>{{/if}}</td>
+            <td>{{p.origen}}</td>
+            <td><input type="number" class="wk-mini" value="{{p.sys.nivel}}" min="1" data-item-field="system.nivel" data-dtype="Number" {{#unless @root.editable}}disabled{{/unless}}></td>
+            <td>{{wkMul p.sys.coste p.sys.nivel}}</td>
+            <td>{{#if p.habilidad}}{{p.tirada}}{{else}}{{#if p.sys.requiereHabilidad}}<span class="wk-hint">sin entrenar</span>{{else}}—{{/if}}{{/if}}</td>
+            <td>{{p.consumo}}</td>
+            {{#if @root.vanciana}}<td><input type="checkbox" {{checked p.sys.preparado}} data-item-field="system.preparado" {{#unless @root.editable}}disabled{{/unless}}></td>{{/if}}
+            <td><a class="wk-btn-mini" data-action="usarDon"><i class="fa-solid fa-hand-sparkles"></i> Usar</a></td>
+            <td class="wk-c-ctrl"><a data-action="itemChat" data-tooltip="Mostrar en el chat"><i class="fa-solid fa-comment"></i></a>{{#if @root.editable}}<a data-action="itemDelete" data-tooltip="Eliminar"><i class="fa-solid fa-trash"></i></a>{{/if}}</td>
+          </tr>
+          <tr class="wk-desc-fila"><td colspan="9">{{{p.sys.descripcion}}}{{#if p.sys.referencia}} <em class="wk-ref">{{p.sys.referencia}}</em>{{/if}}</td></tr>
+        {{else}}
+          <tr class="wk-vacio"><td colspan="9">— Sin poderes. Arrastra dones mágicos, psiónicos, religiosos o superheroicos desde los compendios —</td></tr>
+        {{/each}}
+        </tbody>
+      </table>
+      <p class="wk-pie">«Usar» tira la habilidad del don si la requiere (se crea sin entrenar al añadir el don), aplica su coste de fatiga o maná y avisa de los fenómenos inestables (un 8 en los dados).</p>
+    </div>
+  </section>
+  {{/if}}
+
   <section class="wk-tab" data-tab="psique">
     <div class="wk-columnas">
       <div class="wk-col">
@@ -326,6 +383,20 @@
           <a class="wk-btn" data-action="estres"><i class="fa-solid fa-brain"></i> Tirada de estrés</a>
         </div>
         <p class="wk-pie">Cuando el estrés supera la humanidad, el personaje enloquece y deja de ser jugable (pág. 219).</p>
+        {{#if (wkEq config.ambientacion "cdb")}}
+        <h3 class="wk-h3">Locura y corrupción</h3>
+        <div class="wk-estres">
+          <label>Puntos de locura <input type="number" name="system.locura" value="{{system.locura}}" class="wk-mini"></label>
+          <span>Humanidad − Locura: <b class="{{#if (wkGt 0 system.estabilidadLocura)}}rojo{{/if}}">{{system.estabilidadLocura}}</b></span>
+          <a class="wk-btn" data-action="estres" data-tipo="locura"><i class="fa-solid fa-eye"></i> Tirada de locura</a>
+        </div>
+        <div class="wk-estres">
+          <label>Puntos de corrupción <input type="number" name="system.corrupcion" value="{{system.corrupcion}}" class="wk-mini"></label>
+          <span>Humanidad − Corrupción: <b class="{{#if (wkGt 0 system.estabilidadCorrupcion)}}rojo{{/if}}">{{system.estabilidadCorrupcion}}</b></span>
+          <a class="wk-btn" data-action="estres" data-tipo="corrupcion"><i class="fa-solid fa-skull"></i> Tirada de corrupción</a>
+        </div>
+        <p class="wk-pie">Locura y corrupción se comparan con la Humanidad igual que el estrés (CdB Engine, cap. 8).</p>
+        {{/if}}
       </div>
       <div class="wk-col">
         <h3 class="wk-h3">Usos del destino</h3>

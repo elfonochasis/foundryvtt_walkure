@@ -1,0 +1,41 @@
+{
+ "_id": "tvGeMDsSngN9n0OM",
+ "_key": "!items!tvGeMDsSngN9n0OM",
+ "name": "Consumo incrementado",
+ "type": "limitacion",
+ "img": "systems/cdb-engine/assets/icons/limitacion.svg",
+ "system": {
+  "descripcion": "<p>Necesita comer un 50 % más por nivel (solo modificados, parahumanos o sintéticos).</p><p>Las limitaciones son defectos físicos o sociales; los rasgos de carácter se reflejan con aspectos, que no dan PD.</p>",
+  "referencia": "Manual básico de Walküre, pág. 203-211",
+  "pd": 3,
+  "nivel": 1,
+  "nivelMax": 3,
+  "efecto": "Necesita comer un 50 % más por nivel (solo modificados, parahumanos o sintéticos).",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

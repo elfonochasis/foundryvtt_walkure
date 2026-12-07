@@ -1,0 +1,35 @@
+{
+ "_id": "1PZ0XfPBs8XbMz6j",
+ "_key": "!items!1PZ0XfPBs8XbMz6j",
+ "name": "Persuadir",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>La capacidad de convencer a un individuo de tu punto de vista, de hacer que la gente crea en algún plan o producto sobre el que uno se está esforzando, para regatear y negociar un precio, e incluso para interrogar a alguien por medio de argumentos (intentando convencerle para que te revele información).</p><p>un personaje utiliza su habilidad para persuadir a un Personaje No Jugador (o PNJ, personajes controlados por el DJ) de que haga algo que no va, necesariamente, en su interés. Persuadir implica utilizar argumentos. Se usa para negociar el precio de algo, en situaciones diplomáticas, para sobornar o seducir a alguien. Se trata de una Acción opuesta contra la Habilidad de Voluntad del oponente.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 100",
+  "clave": "persuadir",
+  "especialidad": "",
+  "categoria": "social",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": false,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

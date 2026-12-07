@@ -1,0 +1,41 @@
+{
+ "_id": "BqelAWIjMVHYdMV2",
+ "_key": "!items!BqelAWIjMVHYdMV2",
+ "name": "Táctico",
+ "type": "talento",
+ "img": "systems/cdb-engine/assets/icons/talento.svg",
+ "system": {
+  "descripcion": "<p>Requisito: Estar Entrenado en Liderazgo.</p><p>El personaje recibido instrucción y posee conocimientos aplicados, amén de talento innato, que le permite organizar, comandar y conducir operaciones militares con unidades pequeñas de combate hasta nivel de compañía (unos 100 efectivos). El personaje tiene un +1 a todas las Tiradas de Liderazgo que haga cuando se encuentre en combate liderando sus tropas.</p><p>Consulta el uso de Liderazgo en Combate en el Capítulo 9: Combate, Heridas y Curación.</p><p>Cuesta 4 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 123",
+  "coste": 4,
+  "nivel": 1,
+  "nivelMax": 1,
+  "efecto": "Requisitos: Estar Entrenado en Liderazgo. ",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

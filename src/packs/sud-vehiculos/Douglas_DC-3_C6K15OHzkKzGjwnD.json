@@ -3,7 +3,7 @@
  "_key": "!actors!C6K15OHzkKzGjwnD",
  "name": "Douglas DC-3",
  "type": "vehiculo",
- "img": "systems/walkure/assets/retratos/vehiculo-airplane.svg",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-airplane.svg",
  "system": {
   "tipo": "aeronave",
   "subtipo": "",
@@ -57,7 +57,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "systems/walkure/assets/retratos/vehiculo-airplane.svg"
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-airplane.svg"
   },
   "disposition": 0,
   "displayBars": 20,

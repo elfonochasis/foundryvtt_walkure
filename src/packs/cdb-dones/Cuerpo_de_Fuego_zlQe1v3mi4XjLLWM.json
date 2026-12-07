@@ -1,0 +1,47 @@
+{
+ "_id": "zlQe1v3mi4XjLLWM",
+ "_key": "!items!zlQe1v3mi4XjLLWM",
+ "name": "Cuerpo de Fuego",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Mágico, Psiónico, Racial, Religioso y Superheroico.</p><p>El cuerpo del personaje se ve envuelto en llamas, pero sus ropas y su cuerpo no se ven afectados por estas. Mientras este envuelto en llamas es inmune a todo tipo de fuego, deflagraciones (aunque no a la metralla de que estas provoquen, claro), etc.</p><p>Activar el Cuerpo de Fuego requiere una Acción Mental, y para cuando esta acaba, el cuerpo del personaje está en llamas, sin requerir tirada alguna. Los ataques cuerpo a cuerpo del personaje ven su Daño aumentado en 2, salvo que el oponente también esté utilizando el poder Cuerpo de Fuego, o lleva protecciones contra el fuego. También le prende fuego a todo material inflamable que toque, y las personas que intenten tocarle (o le ataquen) sufren Daño 2 por quemaduras, aunque sus pies no incendian el suelo por el que camina. El efecto del Don dura 5 turnos. Puede ser mantenido activo, pero proporciona un Punto de Fatiga por cada 5 turnos que se mantenga activo.</p><p>Si se combina con la Limitación Causa Fatiga cada 5 turnos adicionales de uso del Don causan 2 Puntos de Fatiga al personaje usando el Don, aparte del Punto de Fatiga que pierde por activarlo.</p><p>Modificación: Solo disponible para los orígenes Racial y Superheroico.</p><p>Cuerpo Permanente: El efecto del</p><p>Don es permanente. No es necesario</p><p>mantenerlo activo. +10 PD.</p><p>Cuesta 12 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 171",
+  "origen": "magico",
+  "origenes": "mágico, psiónico, racial, religioso, superheroico",
+  "coste": 12,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

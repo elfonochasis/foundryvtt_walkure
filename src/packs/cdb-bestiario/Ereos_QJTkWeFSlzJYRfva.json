@@ -1,0 +1,477 @@
+{
+ "_id": "QJTkWeFSlzJYRfva",
+ "_key": "!actors!QJTkWeFSlzJYRfva",
+ "name": "Ereos",
+ "type": "pnj",
+ "img": "systems/cdb-engine/assets/icons/enemigo.svg",
+ "system": {
+  "nivelPoder": "normal",
+  "epoca": "nt1_4",
+  "nacionalidad": "",
+  "rango": "",
+  "ocupacion": "",
+  "edad": "",
+  "sexo": "",
+  "altura": "",
+  "peso": "",
+  "expediente": "",
+  "secundario": false,
+  "pd": {
+   "recibidos": 697,
+   "experiencia": 0
+  },
+  "destino": {
+   "value": 1
+  },
+  "humanidad": {
+   "comprada": 0,
+   "perdida": 0
+  },
+  "estres": 0,
+  "heridas": {
+   "marcadas": 0
+  },
+  "fatiga": {
+   "marcadas": 0
+  },
+  "combate": {
+   "acGastadas": 0,
+   "ataques": 0,
+   "defensas": 0,
+   "apuntado": 0
+  },
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 9,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  },
+  "dinero": 0,
+  "biografia": "<p>Ficha del libro (CdB Engine, Manual del DJ, pág. 212). Las habilidades de la tabla ya están en la hoja; los modificadores manuales ajustan AC, INI, MOV, RD y daño a los valores publicados.</p><table class=\"wk-tabla\"><tr><th>Coste (PD)</th><td>697</td></tr><tr><th>Agilidad</th><td>+6</td></tr><tr><th>Ataque</th><td>Melé +3</td></tr><tr><th>Ataque Distancia</th><td>+4</td></tr><tr><th>Atención</th><td>+6</td></tr><tr><th>Averiguar Intenciones</th><td>+3</td></tr><tr><th>Computadora</th><td>+3</td></tr><tr><th>Comunicaciones</th><td>+3</td></tr><tr><th>Demoliciones</th><td>+3</td></tr><tr><th>Esquivar</th><td>+4</td></tr><tr><th>Etiqueta</th><td>+3</td></tr><tr><th>Intimidar</th><td>+3</td></tr><tr><th>Engañar</th><td>+4</td></tr><tr><th>Poderes Psiónicos</th><td>Pelea +6 +6 Regeneración</td></tr><tr><th>Sensores</th><td>+4 +3</td></tr><tr><th>Supervivencia</th><td>Sigilo +3 +3</td></tr><tr><th>Voluntad</th><td>Vigor +6 +6</td></tr><tr><th>INI / AC</th><td>/ MOV +10 / 14 AC / 5</td></tr><tr><th>RD Fatiga</th><td>+9</td></tr><tr><th>Bono Daño</th><td>RD +6 +3</td></tr><tr><th>Daño Ataques (con todo aplicado)</th><td>Absorber Salud (Daño +5, Ignora RD) Ataque Mental (Daño +8 Cerebral)</td></tr><tr><th>Heridas</th><td>10 / 17 / 21 / 24 / 26</td></tr><tr><th>NOTAS:</th><td>Fatiga 10 / 17 / 21 / 24 / 26 Don Absorber Salud (Daño +2, Ignora RD, cura los PV que haya hecho) Dones Cronómetro Perfecto, Longevo, Membrana Ocular, Nativo de NT 10 y No Duerme Don Membrana Ocular (protege los ojos) Don Metamorfo (Cambio Instantáneo) Don Regeneración (Regenera Miembros 1 y 2, Súper-Regeneración [cura 1PV por AC invertida]) Don Sobrevive en el Vacío (No Respira, Resistencia al Frío 2: RD 4 vs Frío) Don Súper-Resistencia 3 (+6 RD) Don Visión ´Nocturna (Oscuridad Total) Don Volar 3 (MOV 50 Volando, Espacial) Don Ataque Mental (Origen Psiónico, Daño +8 Cerebral, Alcance 1/50/100) Don Camaleón 2 (Origen Psiónico Invisibilidad, +4 Sigilo) Don Campo de Fuerza (Origen Psiónico) Don Control Mental (Horas en lugar de Minutos, 12 m.) Don Dominación (Origen Psiónico, Dominación Mental, Horas en lugar de Minutos, 9 m) Limitación Causa Fatiga (Dones de Origen Psiónico)</td></tr></table><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "notas": "<p><b>Ataques:</b> Absorber Salud (Daño +5, Ignora RD) Ataque Mental (Daño +8 Cerebral)</p><p>Fatiga 10 / 17 / 21 / 24 / 26 Don Absorber Salud (Daño +2, Ignora RD, cura los PV que haya hecho) Dones Cronómetro Perfecto, Longevo, Membrana Ocular, Nativo de NT 10 y No Duerme Don Membrana Ocular (protege los ojos) Don Metamorfo (Cambio Instantáneo) Don Regeneración (Regenera Miembros 1 y 2, Súper-Regeneración [cura 1PV por AC invertida]) Don Sobrevive en el Vacío (No Respira, Resistencia al Frío 2: RD 4 vs Frío) Don Súper-Resistencia 3 (+6 RD) Don Visión ´Nocturna (Oscuridad Total) Don Volar 3 (MOV 50 Volando, Espacial) Don Ataque Mental (Origen Psiónico, Daño +8 Cerebral, Alcance 1/50/100) Don Camaleón 2 (Origen Psiónico Invisibilidad, +4 Sigilo) Don Campo de Fuerza (Origen Psiónico) Don Control Mental (Horas en lugar de Minutos, 12 m.) Don Dominación (Origen Psiónico, Dominación Mental, Horas en lugar de Minutos, 9 m) Limitación Causa Fatiga (Dones de Origen Psiónico)</p>"
+ },
+ "items": [
+  {
+   "_id": "uLx20Bu6NNA4Fd62",
+   "_key": "!actors.items!QJTkWeFSlzJYRfva.uLx20Bu6NNA4Fd62",
+   "name": "Agilidad",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "agilidad",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 6,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "o07LUvsek23EMUUs",
+   "_key": "!actors.items!QJTkWeFSlzJYRfva.o07LUvsek23EMUUs",
+   "name": "Atencion",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "atencion",
+    "especialidad": "",
+    "categoria": "percepcion",
+    "entrenada": true,
+    "nivel": 6,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "3qsDWHAC5N8B8aMP",
+   "_key": "!actors.items!QJTkWeFSlzJYRfva.3qsDWHAC5N8B8aMP",
+   "name": "Averiguar Intenciones",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "averiguarIntenciones",
+    "especialidad": "",
+    "categoria": "social",
+    "entrenada": true,
+    "nivel": 3,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "PqubQ8QsKGf3Ixju",
+   "_key": "!actors.items!QJTkWeFSlzJYRfva.PqubQ8QsKGf3Ixju",
+   "name": "Computadora",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "computadora",
+    "especialidad": "",
+    "categoria": "tecnica",
+    "entrenada": true,
+    "nivel": 3,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": true,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "zLETmEdxrRTJpWKM",
+   "_key": "!actors.items!QJTkWeFSlzJYRfva.zLETmEdxrRTJpWKM",
+   "name": "Comunicaciones",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "comunicaciones",
+    "especialidad": "",
+    "categoria": "tecnica",
+    "entrenada": true,
+    "nivel": 3,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": true,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "K61v2vOLCb6JsBD5",
+   "_key": "!actors.items!QJTkWeFSlzJYRfva.K61v2vOLCb6JsBD5",
+   "name": "Demoliciones",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "demoliciones",
+    "especialidad": "",
+    "categoria": "tecnica",
+    "entrenada": true,
+    "nivel": 3,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": true,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "ezqbPJ372iX8u1ri",
+   "_key": "!actors.items!QJTkWeFSlzJYRfva.ezqbPJ372iX8u1ri",
+   "name": "Esquivar",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "esquivar",
+    "especialidad": "",
+    "categoria": "combate",
+    "entrenada": true,
+    "nivel": 4,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "h3DHxv2a7LPCJO7n",
+   "_key": "!actors.items!QJTkWeFSlzJYRfva.h3DHxv2a7LPCJO7n",
+   "name": "Etiqueta",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "etiqueta",
+    "especialidad": "",
+    "categoria": "social",
+    "entrenada": true,
+    "nivel": 3,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "4hcfi8Mc7ixnH7z0",
+   "_key": "!actors.items!QJTkWeFSlzJYRfva.4hcfi8Mc7ixnH7z0",
+   "name": "Intimidar",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "intimidar",
+    "especialidad": "",
+    "categoria": "social",
+    "entrenada": true,
+    "nivel": 3,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "442stgjU4MpvINCI",
+   "_key": "!actors.items!QJTkWeFSlzJYRfva.442stgjU4MpvINCI",
+   "name": "Enganar",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "enganar",
+    "especialidad": "",
+    "categoria": "social",
+    "entrenada": true,
+    "nivel": 4,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "IPaJrryEcTSRzouN",
+   "_key": "!actors.items!QJTkWeFSlzJYRfva.IPaJrryEcTSRzouN",
+   "name": "Sensores",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "sensores",
+    "especialidad": "",
+    "categoria": "tecnica",
+    "entrenada": true,
+    "nivel": 4,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": true,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  }
+ ],
+ "effects": [],
+ "folder": "MNG2S6Se2hqRnOOh",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Ereos",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/icons/enemigo.svg"
+  },
+  "disposition": -1,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pv"
+  },
+  "bar2": {
+   "attribute": "pf"
+  }
+ }
+}

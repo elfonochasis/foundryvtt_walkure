@@ -1,0 +1,28 @@
+{
+ "_id": "aMG0PHcef2rhDkQu",
+ "_key": "!items!aMG0PHcef2rhDkQu",
+ "name": "Hablas Demasiado",
+ "type": "aspecto",
+ "img": "systems/cdb-engine/assets/icons/aspecto.svg",
+ "system": {
+  "descripcion": "<p>El personaje no calla. Nunca. Jamás. Quizás es un Bocazas, un Mentiroso Compulsivo o está Siempre Diciendo Algo Inoportuno. o directamente el Aspecto se llama ¿Quién es esa Foca?, mostrando lo patoso de su manera de hablar.</p><p>Este es un Aspecto difícil de interpretar, si no solo por lo cansado que resulta, si por las muchas posibilidades que da de fastidiar por completo una partida, así que puede ser recomendable que antes que alguien lo coja, el grupo esté de acuerdo con que haya un personaje así.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 81",
+  "aplicacion": "",
+  "invocacion": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -3,7 +3,7 @@
  "_key": "!actors!YwPBHwh5TjG2TSHt",
  "name": "Focke-Wulf Ta 400",
  "type": "vehiculo",
- "img": "systems/walkure/assets/retratos/vehiculo-bomber.svg",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-bomber.svg",
  "system": {
   "tipo": "aeronave",
   "subtipo": "",
@@ -40,7 +40,7 @@
    "_key": "!actors.items!YwPBHwh5TjG2TSHt.qMR4PerQOHrEUv0G",
    "name": "MG 151 (x10), 20 mm",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/arma.svg",
+   "img": "systems/cdb-engine/assets/icons/arma.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 253",
@@ -118,7 +118,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "systems/walkure/assets/retratos/vehiculo-bomber.svg"
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-bomber.svg"
   },
   "disposition": 0,
   "displayBars": 20,

@@ -1,0 +1,40 @@
+{
+ "_id": "cWiXRWpTU96mQodM",
+ "_key": "!items!cWiXRWpTU96mQodM",
+ "name": "Ciclo Vital Corto",
+ "type": "limitacion",
+ "img": "systems/cdb-engine/assets/icons/limitacion.svg",
+ "system": {
+  "descripcion": "<p>El ciclo vital de los que tengan esta Limitación es mucho más corto que el de un humano. Asimismo alcanzan la madurez mucho antes. La duración del ciclo vital depende de los niveles que se compren. Con un nivel el ciclo vital es de 35 años. Con 2 dura 18 años, con 3 niveles 9 años, con 4 niveles el ciclo vital es de 4 años. Como en muchas partidas esta Limitación no tendrá ningún efecto negativo el DJ puede decidir tratarla como una Rareza (sin que proporcione Puntos de Desarrollo).</p><p>Proporciona 1 Punto de Desarrollo por nivel.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 215",
+  "pd": 1,
+  "nivel": 1,
+  "nivelMax": 1,
+  "efecto": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

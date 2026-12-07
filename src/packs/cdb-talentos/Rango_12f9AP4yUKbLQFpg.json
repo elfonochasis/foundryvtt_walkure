@@ -1,0 +1,41 @@
+{
+ "_id": "12f9AP4yUKbLQFpg",
+ "_key": "!items!12f9AP4yUKbLQFpg",
+ "name": "Rango",
+ "type": "talento",
+ "img": "systems/cdb-engine/assets/icons/talento.svg",
+ "system": {
+  "descripcion": "<p>El personaje dirige a otros en un cuerpo organizado de soldados o policías. Por cada nivel que se compre del Talento, el Rango aumenta en uno. Nótese que el DJ puede subir de rango a un personaje durante la partida sin que a éste le cueste nada como parte del transcurso de la misma, aunque es posible que el DJ le haga pasar por algún tipo de tarea para conseguirlo. No recomendamos que ningún jugador comience con Rango 3 o +.</p><p>En realidad cada nación tendrá su propio sistema de Rangos, y de hecho es posible que un país tenga, por ejemplo, más de un cuerpo de policía, cada uno con su propio sistema de rangos. Es incluso posible que en sociedades con elevado Nivel Legal existan Rangos para todos los aspectos de la sociedad, un síntoma más del elevado control que las autoridades ejercen en esas sociedades. A continuación proporcionamos dos listas de Rangos, pero son meras sugerencias que el DJ debe adaptar a sus necesidades:</p><p>La lista de Rangos para militares es la si-</p><p>guiente: Soldado Raso (Rango 1), Cabo</p><p>(Rango 2), Sargento (Rango 3), Teniente</p><p>(Rango 4), Capitán (Rango 5), Comandan-</p><p>te (Rango 6), Teniente Coronel (Rango 7),</p><p>Coronel (Rango 8) y Almirante o General</p><p>(Rango 9). Podría existir un Rango 10 po-</p><p>lítico (Ministro de Defensa o similar).</p><p>La lista de Rangos para miembros de</p><p>fuerzas del orden es la siguiente: Agente</p><p>(Rango 1), Agente de Primera (Rango 2),</p><p>Detective o Sargento (Rango 3), Teniente</p><p>(Rango 4), Subinspector (Rango 5), ins-</p><p>pector (Rango 6), Subcomisario (Rango</p><p>7), Comisario (Rango 8) y Jefe de Poli-</p><p>cía (Rango 9). Podría existir un Rango</p><p>10 político (Ministro de interior, de Paz</p><p>o similar).</p><p>El Coste del Talento depende del nivel que se quiera adquirir: Cuesta 3 Puntos de Desarrollo de Rango 1 a Rango 3. Cuesta 5 Puntos de Desarrollo de Rango 4 a Rango 6. Cuesta 7 Puntos de Desarrollo de Rango 7 a Rango 10.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 120",
+  "coste": 3,
+  "nivel": 1,
+  "nivelMax": 3,
+  "efecto": "Costes por nivel: 3, 5, 7 PD.",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

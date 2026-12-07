@@ -1,0 +1,47 @@
+{
+ "_id": "zyv82QcO2UISo1Lw",
+ "_key": "!items!zyv82QcO2UISo1Lw",
+ "name": "Disminuir de Tamaño",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Mágico, Psiónico, Racial, Religioso y Superheroico.</p><p>El personaje puede disminuir su tamaño en una cantidad de disminuciones de Escala que se elija al adquirir el Don. Tanto disminuir de tamaño como volver al tamaño original del personaje requiere que este realice una Acción Mental, y el cambio se produce de manera inmediata (el equipo que lleve cambia de tamaño con él). El personaje mantendrá su nueva Escala durante 5 turnos (o menos, si quiere volver a su Escala normal antes), pudiendo mantenerlo pero obteniendo 1 Punto de Fatiga por cada 5 turnos adicionales que se mantenga.</p><p>Cada -1 de Escala que se adquiera proporciona -1 a la Bonificación al Daño cuerpo a cuerpo y -1 a Resistencia al Daño, pero el nivel de dificultad para impactarle (ya sea cuerpo a cuerpo o a distancia) aumenta en uno por cada 2 niveles de Escala hasta Escala -9 (-9 Daño, -9 RD, +5 a la dificultad para impactarle). Además, recibe un bono a las tiradas que haga para esconderse iguales a su nivel de Escala Negativa. Salvo que el origen del Don sea Superheroico no se pueden tener más Disminuciones de Tamaño que Voluntad, así un personaje con Voluntad 3 podrá disminuir su Escala en -3 sobre su valor original.</p><p>Si se combina con la Limitación Causa Fatiga cada 5 turnos adicionales de uso del Don causan 2 Puntos de Fatiga al personaje usando el Don, y activarlo proporciona otros 2 Puntos de Fatiga.</p><p>Modificaciones: Deben aplicarse al adquirir el Don, aunque el DJ puede permitir que alguna se aplique después, si narrativamente se dan las circunstancias adecuadas.</p><p>Disminuir la Escala de Otro: El persona-</p><p>je puede disminuir la Escala de otro perso-</p><p>naje que se ofrezca voluntariamente a ello,</p><p>aunque los costes en Fatiga los seguirá pa-</p><p>gando el personaje con el Don. +2 PD</p><p>Disminución de Escala Graduable: El</p><p>personaje puede disminuir su Escala a</p><p>cualquiera de los valores intermedios que</p><p>hay entre su Escala normal y su Escala</p><p>disminuida. +1 PD por cada -1 a la Escala.</p><p>Duración Extendida: Es necesario</p><p>adquirir cada aumento por separado, en</p><p>el orden que se presentan.</p><p>Minutos en lugar de turnos: La du-</p><p>ración es de 5 minutos en lugar de 5</p><p>turnos. Si se mantiene, también se</p><p>mantiene 5 minutos. +5 PD.</p><p>Horas en lugar de minutos: La dura-</p><p>ción es de 5 horas en lugar de 5 minu-</p><p>tos. Si se mantiene, también se mantie-</p><p>ne 5 horas más. +15 PD.</p><p>Cuesta 7 Puntos de Desarrollo por cada -1 a la Escala, más las Modificaciones elegidas.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 174",
+  "origen": "magico",
+  "origenes": "mágico, psiónico, racial, religioso, superheroico",
+  "coste": 7,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

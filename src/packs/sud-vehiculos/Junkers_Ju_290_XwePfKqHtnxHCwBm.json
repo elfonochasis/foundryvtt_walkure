@@ -3,7 +3,7 @@
  "_key": "!actors!XwePfKqHtnxHCwBm",
  "name": "Junkers Ju 290",
  "type": "vehiculo",
- "img": "systems/walkure/assets/retratos/vehiculo-bomber.svg",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-bomber.svg",
  "system": {
   "tipo": "aeronave",
   "subtipo": "",
@@ -40,7 +40,7 @@
    "_key": "!actors.items!XwePfKqHtnxHCwBm.HYYDgGtFeQ5e1Cj5",
    "name": "MG 151 (x6), 20 mm",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/arma.svg",
+   "img": "systems/cdb-engine/assets/icons/arma.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 255",
@@ -100,7 +100,7 @@
    "_key": "!actors.items!XwePfKqHtnxHCwBm.oTxWTKVAmSe7ZVky",
    "name": "MG131 (x2), 13mm",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/ametralladora.svg",
+   "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 255",
@@ -178,7 +178,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "systems/walkure/assets/retratos/vehiculo-bomber.svg"
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-bomber.svg"
   },
   "disposition": 0,
   "displayBars": 20,

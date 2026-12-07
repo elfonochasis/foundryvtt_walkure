@@ -3,7 +3,7 @@
  "_key": "!actors!3QeTqGr0qdU4BADU",
  "name": "SdKfz 233",
  "type": "vehiculo",
- "img": "systems/walkure/assets/retratos/vehiculo-apc.svg",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-apc.svg",
  "system": {
   "tipo": "ligero",
   "subtipo": "",
@@ -40,7 +40,7 @@
    "_key": "!actors.items!3QeTqGr0qdU4BADU.mSm1WU32yV29gH8E",
    "name": "Cañón 7.5 cm KwK 37, 75x243R",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/arma.svg",
+   "img": "systems/cdb-engine/assets/icons/arma.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 197",
@@ -100,7 +100,7 @@
    "_key": "!actors.items!3QeTqGr0qdU4BADU.zmzlsxW7t4vKelAu",
    "name": "MG 34, 7,92 x 57 mm",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/ametralladora.svg",
+   "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 197",
@@ -178,7 +178,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "systems/walkure/assets/retratos/vehiculo-apc.svg"
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-apc.svg"
   },
   "disposition": 0,
   "displayBars": 20,

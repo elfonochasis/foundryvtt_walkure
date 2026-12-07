@@ -1,0 +1,47 @@
+{
+ "_id": "l6g8pJun9esfscxX",
+ "_key": "!items!l6g8pJun9esfscxX",
+ "name": "Visión Nocturna",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Biomod, Implante, Mágico, Psiónico, Racial, Religioso, Superheroico y Tecnológico.</p><p>El personaje (o raza) ve bien en condiciones de escasa luz, pero no en absoluta oscuridad. Cuando el DJ imponga una penalización por mala iluminación se sufre la mitad de la penalización.</p><p>Si el Don tiene Origen Mágico, Psiónico o Religioso y se quiere usar en combate el DJ puede solicitar que el personaje que pretenda usar el Don gaste 3 AC y realice una tirada de Conocimiento (Saber Arcano), Voluntad o Conocimiento (Teología) (según corresponda) contra dificultad 7 para representar que el personaje ha usado un hechizo, poder u oración.</p><h4>Venenoso</h4><p>Efecto Duración Superando Superando Tirada Tirada (Intervalo)</p><p>- -</p><p>- -</p><p>Daño 1 -</p><p>muy fuerte: -1 a la</p><p>1 hora</p><p>Acción</p><p>- -</p><p>muy fuerte: -1 a la</p><p>1 hora</p><p>Acción</p><p>incapacitado 2 horas</p><p>- - Dolor extremadamente</p><p>5 horas</p><p>fuerte: -2 a la Acción</p><p>Si se combina con la Limitación Causa Fatiga cada 5 minutos de uso del Don causan 1 Punto de Fatiga al personaje usando el Don, aparte del Punto de Fatiga que pierde por activarlo.</p><p>Modificaciones:</p><p>Absoluta Oscuridad: El personaje ve</p><p>también en la más absoluta oscuridad</p><p>aunque no haya ninguna fuente de luz.</p><p>+2 PD.</p><p>Afecta a otro: El personaje puede hacer</p><p>que su Don afecte a otra persona en lugar</p><p>de a él (aunque seguirá siendo el personaje</p><p>quien pague los costes de Fatiga del Don,</p><p>si hay alguno). El receptor de los efectos</p><p>del Don debe tocar al personaje y desear</p><p>que el Don le afecte para recibir los</p><p>beneficios de este. +2 PD.</p><p>Afecta a un Grupo: El personaje puede</p><p>hacer que el Don afecte a otras personas,</p><p>no solo a él, pero nunca puede afectar a</p><p>más personas que su nivel de Voluntad. Si</p><p>se combina con Causa Fatiga se obtendrá</p><p>la Fatiga correspondiente a una activación</p><p>o mantenimiento por cada persona que se</p><p>beneficie del Don. Los receptores de los</p><p>efectos del Don deben tocar al personaje</p><p>y desear que el Don les afecte para recibir</p><p>los beneficios de este. +2 PD por cada</p><p>persona adicional a la que puede afectar</p><p>el Don, hasta un máximo de 8 personas</p><p>adicionales.</p><p>Cuesta 5 Puntos de Desarrollo.</p><h4>Tabla 6.14: Don Venenoso</h4><p>Duración Fallando</p><p>Efecto Fallando Tirada</p><p>(Intervalo)</p><p>Daño 2 8 horas (1</p><p>Daño 5 Automático</p><p>Daño 3 6 horas (1</p><p>-1 a la Acción y Daño 3 8 horas (1</p><p>Daño 6 6 horas (1</p><p>Daño 5 24 horas (2</p><p>Exhausto 12 horas</p><p>incapacitado 6 minutos (1</p><p>Daño 8 y Parálisis 1 hora (5 minutos)</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 206",
+  "origen": "biomod",
+  "origenes": "biomod, implante, mágico, psiónico, racial, religioso, superheroico, tecnológico",
+  "coste": 5,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 5,
+  "requiereHabilidad": "",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

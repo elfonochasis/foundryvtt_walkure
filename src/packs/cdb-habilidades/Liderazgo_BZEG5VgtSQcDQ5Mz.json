@@ -1,0 +1,35 @@
+{
+ "_id": "BZEG5VgtSQcDQ5Mz",
+ "_key": "!items!BZEG5VgtSQcDQ5Mz",
+ "name": "Liderazgo",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Engloba no sólo la capacidad de dirigir adecuadamente, sino también otros aspectos como el conocimiento de la escala de mando y del protocolo adecuado, el conocimiento de tácticas de combate, etc.</p><p>El liderazgo se utiliza para conseguir que un Personaje No Jugador (o PNJ, personajes controlados por el DJ) haga lo que quiere el jugador que utiliza la habilidad. Cuando se tiene éxito, la víctima reacciona de inmediato y hace lo que se le ordena. Visto de otra manera, un personaje con un liderazgo alto puede hacerse cargo de una situación donde es necesario el orden, y conseguir que otros personajes cooperen sin discutir ni preguntar.</p><p>Además, en Combate, la Habilidad de Liderazgo puede ser de gran uso, tal como se explica en el Capítulo 9: Combate, Heridas y Curación.</p><p>La dificultad depende de:</p><p>Dificultad 3: Los PNJ tienen todas las</p><p>razones para obedecer (un soldado cree que</p><p>eres almirante, o directamente lo eres).</p><p>Dificultad 7: Los PNJ tienen algunas</p><p>razones para obedecer (un soldado de</p><p>una unidad distinta pero de tu mismo</p><p>ejército, teniendo tú mayor rango).</p><p>Dificultad 11: Los PNJ no tienen</p><p>ninguna razón para desobedecer (como</p><p>civiles durante un accidente).</p><p>Dificultad 13: Los PNJ son escépticos o</p><p>sospechan (te llevan cautivo).</p><p>Dificultad 17: Los PNJ tienen todas las ra-</p><p>zones del mundo para sospechar (enemigos).</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 98",
+  "clave": "liderazgo",
+  "especialidad": "",
+  "categoria": "social",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": false,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

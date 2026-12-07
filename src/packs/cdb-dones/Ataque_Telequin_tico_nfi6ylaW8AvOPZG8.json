@@ -1,0 +1,47 @@
+{
+ "_id": "nfi6ylaW8AvOPZG8",
+ "_key": "!items!nfi6ylaW8AvOPZG8",
+ "name": "Ataque Telequinético",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Mágico, Psiónico, Racial, Religioso, Superheroico y Tecnológico.</p><p>Requiere Habilidad: Ataque Telequinético (Origen).</p><p>El personaje puede pinzar nervios, o agarrar telequinéticamente la garganta de sus enemigos para asfixiarles, lo que le permite elegir si el daño que hace con el Ataque Telequinético es normal o de Fatiga.</p><p>Para lanzar a otras personas por los aires se usa el Don Telequinesis. El Ataque Telequinético, a diferencia de los Ataques Energéticos, Físicos y Mentales, no deja rastro alguno, salvo para sociedades de NT 9 o 10.</p><p>Al adquirir el Don por 17 PD se obtiene un ataque de Daño 4 + el Grado de Éxito (Daño normal o de Fatiga) con un Alcance de 1 /2 /10 (aunque es necesario ver el objetivo) que ignora la RD (incluso la proveniente de Súper-Resistencia) de la víctima, incluso si proviene de un Don con el mismo Origen. Puede lanzar todos los ataques que quiera por turno, siempre que tenga suficientes AC, pero por cada ataque adicional sufre un -1 a todas las acciones que realice ese turno. Los Ataques Telequinéticos se hacen con la Habilidad Ataque Telequinético (Origen). El objetivo puede hacer una Tirada de Voluntad para intentar bloquear el ataque, pero deberá realizar una Acción Mental (y tener AC disponibles para hacerla) para realizar el bloqueo.</p><p>Si se combina con la Limitación Causa Fatiga se considerará uso del Don a efectos de obtener Fatiga cada intento de atacar con el Don Ataque Mental, tenga efecto o no el ataque.</p><p>Modificaciones: En la mayoría de casos se deberán definir antes de comprar el Don, pero algunos orígenes pueden admitir modificaciones posteriores de este, a voluntad del DJ.</p><p>Aumentos de Alcance: Es necesario</p><p>adquirir cada aumento por separado, en</p><p>el orden que se presentan.</p><p>Alcance 1 /15 / 50: +1 PD.</p><p>Alcance 1 /50 /100: +1 PD</p><p>Alcance 3 /100 /500: +1 PD.</p><p>Causa Fatiga: Si el origen del Don no</p><p>obliga a adquirir la Limitación Causa</p><p>Fatiga, se puede asociar al Don de manera</p><p>independiente, reduciendo su coste.</p><p>Cuesta 17 Puntos de Desarrollo más el coste de las Modificaciones elegidas.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 157",
+  "origen": "magico",
+  "origenes": "mágico, psiónico, racial, religioso, superheroico, tecnológico",
+  "coste": 17,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Ataque Telequinético (Origen)",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

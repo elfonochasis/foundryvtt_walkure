@@ -1,0 +1,87 @@
+{
+ "_id": "2HsL60xPpdqqzHIF",
+ "_key": "!items!2HsL60xPpdqqzHIF",
+ "name": "Mecánico",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Esta plantilla sirve para representar a un mecánico clásico de un garaje de vehículos o similar de la época.</p><p><b>Habilidades:</b> Agilidad 1, Atención 1, Averiguar Intenciones 0, Ciencia (Ingeniería) 0, Conducir Vehículos (Ligeros) 1, Electrónica 0, Mecánica 2, Vigor 2, Voluntad 1</p><p><b>Talentos:</b> Manitas.</p><p>Arrastra la plantilla a la ficha para aplicar sus habilidades: quedan entrenadas sin coste adicional, porque el coste de la plantilla ya lo incluye (pág. 120).</p>",
+  "referencia": "Manual básico de Walküre, pág. 121-125",
+  "epoca": "2gm",
+  "coste": 35,
+  "habilidades": [
+   {
+    "nombre": "Agilidad",
+    "clave": "agilidad",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Atención",
+    "clave": "atencion",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Averiguar Intenciones",
+    "clave": "averiguarIntenciones",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Ciencia (Ingeniería)",
+    "clave": "ciencia",
+    "especialidad": "Ingeniería",
+    "nivel": 0
+   },
+   {
+    "nombre": "Conducir Vehículos (Ligeros)",
+    "clave": "conducir",
+    "especialidad": "Ligeros",
+    "nivel": 1
+   },
+   {
+    "nombre": "Electrónica",
+    "clave": "electronica",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Mecánica",
+    "clave": "mecanica",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Vigor",
+    "clave": "vigor",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Voluntad",
+    "clave": "voluntad",
+    "especialidad": "",
+    "nivel": 1
+   }
+  ],
+  "talentos": "Manitas",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "AHMrBoZDfwUzzkFa",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

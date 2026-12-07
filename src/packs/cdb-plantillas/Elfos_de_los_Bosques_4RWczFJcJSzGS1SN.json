@@ -1,0 +1,32 @@
+{
+ "_id": "4RWczFJcJSzGS1SN",
+ "_key": "!items!4RWczFJcJSzGS1SN",
+ "name": "Elfos de los Bosques",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Coste: 16 PD</p><p>Esta plantilla representa a los elfos de los bosques, que son aquellos elfos que viven más en armonía con el mundo que les rodea, habiendo perdido parte de la naturaleza mágica de sus primos los altos elfos. Son los elfos que mejor se llevan con el resto de especies, ya que no son tan altivos como sus primos los altos elfos. Sin embargo esto no quiere decir que muchos humanos que viven cerca de bosques habitados por ellos haya dejado de ver dichos bosques como encantados, simplemente los humanos ven a los elfos de los bosques como una clase de elfos con la que por lo menos se puede tratar.</p><p>Habilidades Entrenadas: Los elfos de los bosques se marcarán como Habilidades</p><p>Entrenadas:</p><p>Agilidad.</p><p>Atención.</p><p>Escalar.</p><p>Esquivar.</p><p>Etiqueta.</p><p>Pelea.</p><p>Supervivencia.</p><p>Vigor.</p><p>Voluntad.</p><p>Escoge una de entre: Arcos, Armas</p><p>Arrojadizas o Armas a 1 Mano.</p><p>Dones Raciales: No Duerme (3 PD), Visión Nocturna (5 PD) y Visión Telescópica (8 PD).</p><p>Opcional: Pueden adquirir los Dones Raciales Longevo (18 PD), Empatía (Animal, 8 PD) y/o Empatía (Vegetal, 8 PD) pagando los correspondientes Puntos de Desarrollo aparte, y obteniendo sus beneficios.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 38",
+  "epoca": "",
+  "coste": 16,
+  "habilidades": [],
+  "talentos": "",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "xoPrFCfsCoT9aKgF",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

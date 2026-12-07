@@ -1,0 +1,40 @@
+{
+ "_id": "cEXpDIRijVwmaaFQ",
+ "_key": "!items!cEXpDIRijVwmaaFQ",
+ "name": "Reprogramable",
+ "type": "limitacion",
+ "img": "systems/cdb-engine/assets/icons/limitacion.svg",
+ "system": {
+  "descripcion": "<p>El personaje con esta Limitación es un ser sintético, con un ordenador en lugar de cerebro, por lo que sus conocimientos y su personalidad son programadas y se pueden cambiar, incluso contra su voluntad. Si está consciente tiene un +1 Voluntad para resistirse a la reprogramación. Si está inconsciente (desconectado) no puede resistirse, y al despertar aceptará su nueva programación como algo natural. una nueva reprogramación no solo afecta a la personalidad (cambia Aspectos), sino que puede afectar también a Habilidades y Dones, a discreción del DJ.</p><p>Proporciona 11 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 220",
+  "pd": 11,
+  "nivel": 1,
+  "nivelMax": 1,
+  "efecto": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

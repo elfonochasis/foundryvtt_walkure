@@ -3,7 +3,7 @@
  "_key": "!actors!OiN9a1xDCUvUyaJB",
  "name": "SdKfz 232B (8-RAD)",
  "type": "vehiculo",
- "img": "systems/walkure/assets/retratos/vehiculo-apc.svg",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-apc.svg",
  "system": {
   "tipo": "ligero",
   "subtipo": "",
@@ -40,7 +40,7 @@
    "_key": "!actors.items!OiN9a1xDCUvUyaJB.A0tZwvva57iYl2O5",
    "name": "Cañón Automático KWK 30, 20mm",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/arma.svg",
+   "img": "systems/cdb-engine/assets/icons/arma.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 197",
@@ -100,7 +100,7 @@
    "_key": "!actors.items!OiN9a1xDCUvUyaJB.8UnmYFckOAmRJ8IM",
    "name": "MG 34, 7,92 x 57 mm",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/ametralladora.svg",
+   "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 197",
@@ -178,7 +178,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "systems/walkure/assets/retratos/vehiculo-apc.svg"
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-apc.svg"
   },
   "disposition": 0,
   "displayBars": 20,

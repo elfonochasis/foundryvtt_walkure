@@ -1,0 +1,32 @@
+{
+ "_id": "shacwgyYUovZFNti",
+ "_key": "!items!shacwgyYUovZFNti",
+ "name": "Avianos (Alienígenas)",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Coste: 41 PD</p><p>Los avianos son una raza de la que se sabe poco. Pocos han visto sus naves, pero su existencia es conocida, y se dice que poseen NT 9 en todos los campos de conocimiento. Su planeta de origen es desconocido. Lo poco que se sabe de ellos es porque se les ha visto explorando sistemas solares, pero aunque siempre se ha intentado entrar en contacto dichos intentos han sido infructuosos, y los conocidos como avianos permanecen como un misterio. Entre los avianos hay psiónicos, aunque son muy raros.</p><p>Origen: Desconocido.</p><p>Habilidades Entrenadas: Los avianos se marcarán como Habilidades Entrenadas:</p><p>Agilidad.</p><p>Atención.</p><p>Esquivar.</p><p>Etiqueta.</p><p>Pelea.</p><p>Vigor.</p><p>Voluntad.</p><p>Escoge una de entre: Computadora,</p><p>Comunicaciones o Sensores.</p><p>Escoge un Conocimiento o Ciencia</p><p>cualesquiera.</p><p>Escoge una de entre: Conducir Vehículo</p><p>(Ligeros) o Pilotar (Astronave).</p><p>Dones Raciales: Filtros (3 PD), Membrana ocular (3 PD), Ataque Físico (Pico) (10 PD), Garras (Espolones, 10 PD), Visión Periférica (6 PD), Visión Telescópica (8 PD), Volar 2 (20 PD).</p><p>Limitaciones Raciales: Ciclo Vital Corto (-1 PD), Escala Negativa (-1) (-7 PD), Manos Torpes (-5 PD), Sentido Deficiente (olfato) (-6 PD).</p><p>Lenguaje: Aviano.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 48",
+  "epoca": "",
+  "coste": 41,
+  "habilidades": [],
+  "talentos": "",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "sZbjjHCn7tQFD462",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

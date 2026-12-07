@@ -1,0 +1,47 @@
+{
+ "_id": "41R37zSWqkXOrVeu",
+ "_key": "!items!41R37zSWqkXOrVeu",
+ "name": "Aumentar de Tamaño",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Mágico, Psiónico, Racial, Religioso y Superheroico.</p><p>El personaje puede aumentar su tamaño en una cantidad de aumentos de Escala que se dé al adquirir el Don. Tanto aumentar de tamaño como volver al tamaño original del personaje requiere que este realice una Acción Mental, y el cambio se produce de manera inmediata. El personaje mantendrá su nueva Escala durante 5 turnos (o menos, si quiere volver a su Escala normal antes), pudiendo mantenerlo pero obteniendo 1 Punto de Fatiga por cada 5 turnos adicionales que se mantenga.</p><p>Cada +1 de Escala que se adquiera proporciona +1 a la Bonificación al Daño cuerpo a cuerpo y +1 a Resistencia al Daño, pero el nivel de dificultad para impactarle (ya sea cuerpo a cuerpo o a distancia) se reduce en uno por cada 2 niveles de Escala.</p><p>Si el Don tiene Origen Mágico, Psiónico o Religioso y se quiere usar en combate el DJ puede solicitar que el personaje que pretenda usar el Don gaste 3 AC y realice una tirada de Conocimiento (Saber Arcano), Voluntad o Conocimiento (Teología) (según corresponda) contra dificultad 7 para representar que el personaje lo ha activado. Salvo que el origen del Don sea Superheroico no se pueden tener más Aumentos de Tamaño que Voluntad, así un personaje con Voluntad 3 podrá Aumentar su Escala en +3 sobre su valor original.</p><p>Si se combina con la Limitación Causa Fatiga cada 5 turnos adicionales de uso del Don causan 2 Puntos de Fatiga al personaje usando el Don, y activarlo proporciona otros 2 Puntos de Fatiga.</p><p>Modificaciones: Deben aplicarse al adquirir el Don, aunque el DJ puede permitir que alguna se aplique después, si narrativamente se dan las circunstancias adecuadas.</p><p>Aumentar la Escala de Otro: El perso-</p><p>naje puede aumentar la Escala de otro</p><p>personaje que se ofrezca voluntariamente a</p><p>ello, aunque los costes en Fatiga los seguirá</p><p>pagando el personaje con el Don. +2 PD</p><p>Aumento de Escala Graduable: El perso-</p><p>naje puede aumentar su escala a cualquiera</p><p>de los valores intermedios que hay entre su</p><p>Escala normal y su Escala aumentada. +1</p><p>PD por cada +1 a la Escala.</p><p>Duración Extendida: Es necesario</p><p>adquirir cada aumento por separado, en</p><p>el orden que se presentan.</p><p>Minutos en lugar de turnos: La du-</p><p>ración del Aumento de Tamaño es de 5</p><p>minutos en lugar de 5 turnos. Si se man-</p><p>tiene, también dura 5 minutos. +5 PD.</p><p>Horas en lugar de minutos: La dura-</p><p>ción del Aumento de Tamaño es de 5</p><p>horas en lugar de 5 minutos. Si se man-</p><p>tiene, también dura 5 horas. +15 PD.</p><p>Cuesta 9 Puntos de Desarrollo por cada +1 a la Escala, más las Modificaciones elegidas.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 158",
+  "origen": "magico",
+  "origenes": "mágico, psiónico, racial, religioso, superheroico",
+  "coste": 9,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

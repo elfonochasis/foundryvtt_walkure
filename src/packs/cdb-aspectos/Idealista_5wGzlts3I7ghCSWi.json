@@ -1,0 +1,28 @@
+{
+ "_id": "5wGzlts3I7ghCSWi",
+ "_key": "!items!5wGzlts3I7ghCSWi",
+ "name": "Idealista",
+ "type": "aspecto",
+ "img": "systems/cdb-engine/assets/icons/aspecto.svg",
+ "system": {
+  "descripcion": "<p>Sigue unos ideales y se cree las cosas que se hacen en nombre de esos ideales. Puede que simplemente Luche para Destruir al Imperio, puede que sea un Nazi Convencido. o en el sentido opuesto puede que sea un Rebelde Sin Causa o incluso que quiera Liberar a su País de la Opresión Capitalista. Sea como fuere, todos estos Aspectos suelen marcar muy claramente las situaciones en las que un uso positivo y negativo de los Aspectos es posible.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 82",
+  "aplicacion": "",
+  "invocacion": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

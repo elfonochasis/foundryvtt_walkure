@@ -1,0 +1,35 @@
+{
+ "_id": "kH1uykDwzQ9IwalG",
+ "_key": "!items!kH1uykDwzQ9IwalG",
+ "name": "Vigor",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Esta habilidad se utiliza para todas las actividades físicas que impliquen potencia muscular y resistencia, como cargar pesos, correr durante mucho rato o saltar. No solo implica mayor resistencia y aguante, sino también el conocimiento necesario para no realizar tanto esfuerzo al llevar a cabo una actividad física.</p><p>En el caso concreto de correr, si sacas una tirada de Vigor ese turno tu MoV se multiplica (solo un turno si se usa en combate). Esto no afecta al coste en AC de moverse, pues tu MoV es mayor, pero si proporciona -1 a la acción ese turno y 1 punto de Fatiga (y dicha tirada se hace antes de mover nada, para saber cuál será el MoV del personaje ese turno). El DJ puede pedir tiradas de Vigor para determinar la resistencia ante largas caminatas, sobre todo si se lleva peso o se está herido.</p><p>La Dificultad depende de lo que se quiera hacer:</p><p>Dificultad 5: Ponerse una mochila de</p><p>25 kg, subir una escalera saltando varios</p><p>escalones a la vez.</p><p>Dificultad 9: Llevar a una persona</p><p>durante 10 minutos, multiplicar tu MoV</p><p>por 1.5, saltar una distancia de 2-3 metros.</p><p>Dificultad 11: Cargar con 25 kg durante</p><p>8 horas, multiplicar tu MoV por 1.75,</p><p>saltar una distancia de 4-6 metros.</p><p>Dificultad 13: Cargar con 100 kg durante</p><p>varias horas, multiplicar tu MoV por 2,</p><p>saltar una distancia de 7-8 metros.</p><p>Dificultad 15: Multiplica tu MoV por 2.25.</p><p>Dificultad 17: Multiplica tu MoV por 2.5, saltar más de 8 metros.</p><p>Dificultad 19: Multiplica tu MoV por 3.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 102",
+  "clave": "vigor",
+  "especialidad": "",
+  "categoria": "fisica",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": false,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

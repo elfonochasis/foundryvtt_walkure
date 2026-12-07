@@ -1,0 +1,28 @@
+{
+ "_id": "hixgTPi2RtNt78Vy",
+ "_key": "!items!hixgTPi2RtNt78Vy",
+ "name": "Envidioso",
+ "type": "aspecto",
+ "img": "systems/cdb-engine/assets/icons/aspecto.svg",
+ "system": {
+  "descripcion": "<p>El personaje necesita ser el centro de atención de los que le rodean. Le Gusta ser el Líder, o simplemente Hace Todo lo Posible Para Llamar la Atención. Y claro, siempre puede tener Envidia de Otro Personaje en concreto, sea un Personaje Jugador (con el consenso de jugador correspondiente, pues tiene que ser divertido para todos) o un Personaje No Jugador.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 80",
+  "aplicacion": "",
+  "invocacion": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

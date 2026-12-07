@@ -3,7 +3,7 @@
  "_key": "!actors!LfLbxqHkrOAncLlM",
  "name": "Mitsubishi J2M Raiden",
  "type": "vehiculo",
- "img": "systems/walkure/assets/retratos/vehiculo-airplane.svg",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-airplane.svg",
  "system": {
   "tipo": "aeronave",
   "subtipo": "",
@@ -40,7 +40,7 @@
    "_key": "!actors.items!LfLbxqHkrOAncLlM.rWVt28ETKDhJPRDH",
    "name": "Tipo 99-1 (x2), 20x72mm",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/arma.svg",
+   "img": "systems/cdb-engine/assets/icons/arma.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 233",
@@ -100,7 +100,7 @@
    "_key": "!actors.items!LfLbxqHkrOAncLlM.5PAjxLrgtg4QaHTT",
    "name": "Tipo 97 (x2), 7,92 x 33",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/ametralladora.svg",
+   "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 233",
@@ -178,7 +178,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "systems/walkure/assets/retratos/vehiculo-airplane.svg"
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-airplane.svg"
   },
   "disposition": 0,
   "displayBars": 20,

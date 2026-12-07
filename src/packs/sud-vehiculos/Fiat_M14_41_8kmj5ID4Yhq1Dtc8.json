@@ -3,7 +3,7 @@
  "_key": "!actors!8kmj5ID4Yhq1Dtc8",
  "name": "Fiat M14/41",
  "type": "vehiculo",
- "img": "systems/walkure/assets/retratos/vehiculo-battle-tank.svg",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-battle-tank.svg",
  "system": {
   "tipo": "pesado",
   "subtipo": "",
@@ -40,7 +40,7 @@
    "_key": "!actors.items!8kmj5ID4Yhq1Dtc8.W6eZCe648qzNMViL",
    "name": "Cañón 37mm",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/arma.svg",
+   "img": "systems/cdb-engine/assets/icons/arma.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 151",
@@ -100,7 +100,7 @@
    "_key": "!actors.items!8kmj5ID4Yhq1Dtc8.1sYQkbzyJNARctm5",
    "name": "Breda M38 (x4)",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/ametralladora.svg",
+   "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 151",
@@ -178,7 +178,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "systems/walkure/assets/retratos/vehiculo-battle-tank.svg"
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-battle-tank.svg"
   },
   "disposition": 0,
   "displayBars": 20,

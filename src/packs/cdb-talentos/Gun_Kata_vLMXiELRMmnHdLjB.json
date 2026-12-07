@@ -1,0 +1,41 @@
+{
+ "_id": "vLMXiELRMmnHdLjB",
+ "_key": "!items!vLMXiELRMmnHdLjB",
+ "name": "Gun Kata",
+ "type": "talento",
+ "img": "systems/cdb-engine/assets/icons/talento.svg",
+ "system": {
+  "descripcion": "<p>Requisito: Tener la Habilidad Armas Cortas, Armas de Pólvora o Armas Largas a +3 o más.</p><p>El personaje ha recibido un intenso entrenamiento para el uso de armas de fuego especialmente en combate cerrado, o es un maestro de las artes marciales aplicadas a las armas de fuego. Este Talento es altamente cinematográfico y solo debería usarse en partidas muy heroicas.</p><p>Este Talento permite realizar las Maniobras Disparo en el Aire, Disparo Simultáneo, Esquivar Disparos, Mover y Disparar y Sentidos de Combate, que solo pueden ser realizadas por aquellos que tengan el Talento Gun Kata. Además la maniobras Disparar Armas Cortas o Disparar Armas Largas cuestan 1 AC menos (escoge una de las dos al adquirir el Talento; se puede adquirir dos veces para tener las AC reducidas con ambas armas). Consulta el Capítulo 9: Combate, Heridas y Curación para ver el uso de las Maniobras indicadas.</p><p>Cuesta 8 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 115",
+  "coste": 8,
+  "nivel": 1,
+  "nivelMax": 1,
+  "efecto": "Requisitos: Tener la Habilidad Armas Cortas, Armas de Pólvora o Armas Largas a +3 o más. ",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

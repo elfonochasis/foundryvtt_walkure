@@ -1,0 +1,40 @@
+{
+ "_id": "eULCZ0BnmXxOQ4cc",
+ "_key": "!items!eULCZ0BnmXxOQ4cc",
+ "name": "Parásito",
+ "type": "limitacion",
+ "img": "systems/cdb-engine/assets/icons/limitacion.svg",
+ "system": {
+  "descripcion": "<p>Aquel personaje (o raza) que posea esta Limitación depende de otro cuerpo para vivir. Si pasa más de 1 hora fuera de un cuerpo se muere, aunque el DJ es libre de ampliar o disminuir el tiempo que puede aguantar fuera de un cuerpo. Es especialmente útil para biomods aunque también para los clásicos alienígenos controladores de mentes... Esto no quiere decir que no se pueda mover, para eso compra la Limitación Inmóvil.</p><p>Proporciona 6 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 220",
+  "pd": 6,
+  "nivel": 1,
+  "nivelMax": 1,
+  "efecto": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

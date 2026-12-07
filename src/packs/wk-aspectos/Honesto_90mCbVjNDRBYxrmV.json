@@ -1,0 +1,28 @@
+{
+ "_id": "90mCbVjNDRBYxrmV",
+ "_key": "!items!90mCbVjNDRBYxrmV",
+ "name": "Honesto",
+ "type": "aspecto",
+ "img": "systems/cdb-engine/assets/icons/aspecto.svg",
+ "system": {
+  "descripcion": "<p>Odia romper la ley o mentir.</p><p><b>Ejemplos de formulación:</b> Las Leyes Están para Cumplirlas · Incapaz de Mentir.</p><p>Aplicar un aspecto cuesta 1 Destino (+3 a la tirada, o 2 Destino para repetirla). Invocarlo da 1 Destino a cambio de una complicación negociada con el DJ.</p>",
+  "referencia": "Manual básico de Walküre, pág. 151-157",
+  "aplicacion": "Cuando la honradez inspira confianza.",
+  "invocacion": "Cuando la verdad le pone en apuros."
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

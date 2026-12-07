@@ -4,7 +4,7 @@
  "name": "Conceder PD de sesión",
  "type": "script",
  "command": "game.walkure.concederPD();",
- "img": "systems/walkure/assets/icons/plantilla.svg",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
  "scope": "global",
  "folder": null,
  "sort": 0,

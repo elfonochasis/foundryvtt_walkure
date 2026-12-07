@@ -3,7 +3,7 @@
  "_key": "!actors!5NgGi5qNWrlyMifM",
  "name": "Carro Veloce CV-35",
  "type": "vehiculo",
- "img": "systems/walkure/assets/retratos/vehiculo-battle-tank.svg",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-battle-tank.svg",
  "system": {
   "tipo": "pesado",
   "subtipo": "",
@@ -40,7 +40,7 @@
    "_key": "!actors.items!5NgGi5qNWrlyMifM.TkB9vKNO55Qql3TF",
    "name": "Breda M38 (x2)",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/ametralladora.svg",
+   "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 151",
@@ -118,7 +118,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "systems/walkure/assets/retratos/vehiculo-battle-tank.svg"
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-battle-tank.svg"
   },
   "disposition": 0,
   "displayBars": 20,

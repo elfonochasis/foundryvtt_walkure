@@ -1,0 +1,47 @@
+{
+ "_id": "Fun4bOhduZDIMPUC",
+ "_key": "!items!Fun4bOhduZDIMPUC",
+ "name": "Teleportación",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Mágico, Psiónico, Superheroico y Tecnológico.</p><p>Requiere Habilidad: Teleportación (Origen).</p><p>El personaje puede, sea por medio de magia, de poderes mentales, divinos, o por medio de algún aparato tecnológico, teleportarse y aparecer en otro lugar.</p><p>Para Teleportarse el personaje debe concentrarse (gastando 3 AC para realizar una Acción Mental) y debe superar una Tirada de la Habilidad Teleportación (Origen) contra dificultad 15. Por cada turno más allá del primero en que se concentre (realizando una Acción Mental) reducirá la dificultad en 1, con un máximo de 6 turnos (para tirar contra dificultad 9). El personaje se puede teleportar hasta 50 metros de distancia, teniendo que ser un lugar que pueda ver, o que conozca lo suficiente (habiendo pasado como mínimo 1 hora en el). El personaje puede teleportarse llevando a otro ser vivo encima, pero cuenta como Estorbo (cada 2 kg 1 punto de Estorbo) a efectos de tener negativos para usar el poder.</p><p>Si se combina con la Limitación Causa Fatiga se considerará uso del Don a efectos de obtener Fatiga cada intento de teleportarse, se consiga o no, y dicho intento proporcionará 2 Puntos de Fatiga al personaje.</p><p>Modificaciones: Deben aplicarse al adquirir el Don, aunque el DJ puede permitir que alguna se aplique después, si narrativamente se dan las circunstancias adecuadas.</p><p>Intuir Destino: El personaje puede</p><p>teleportarse a lugares que solo haya visto</p><p>en fotografías o similares, aunque la</p><p>dificultad aumenta en 2. +4 PD.</p><p>Explorador: El personaje puede telepor-</p><p>tarse a lugares que no haya visto, aunque</p><p>la dificultad aumenta en 6. +10 PD.</p><p>Alcance Mejorado: Es necesario adquirir</p><p>cada aumento por separado, en el orden</p><p>que se presentan, y si no se adquieren</p><p>junto a intuir Destino o Explorador el</p><p>personaje solo podrá teleportarse a un</p><p>lugar que se pueda ver.</p><p>Alcance 100 m.: El personaje puede tele-</p><p>portarse hasta 100 m de distancia. +1 PD.</p><p>Alcance 500 m.: El personaje puede tele-</p><p>portarse hasta 500 m de distancia. +1 PD.</p><p>Alcance 2 km.: El personaje puede tele-</p><p>portarse hasta 2 km de distancia. +1 PD.</p><p>Alcance 10 km.: El personaje puede</p><p>teleportarse hasta 10 km de distancia.</p><p>Requiere tener la Modificación Ex-</p><p>plorador. +1 PD.</p><p>Alcance 50 km.: El personaje puede tele-</p><p>portarse hasta 50 km de distancia. +1 PD.</p><p>Alcance 200 km.: El personaje puede</p><p>teleportarse hasta 200 km de distan-</p><p>cia. +1 PD.</p><p>Cualquier lugar del Planeta: El per-</p><p>sonaje puede teleportarse a cualquier</p><p>lugar del Planeta. +7 PD.</p><p>Cualquier lugar del Sistema Solar:</p><p>El personaje puede teleportarse a cual-</p><p>quier lugar del Sistema Solar en el que</p><p>se encuentre. +10 PD.</p><p>Cualquier Sistema Solar de la Ga-</p><p>laxia: El personaje puede teleportarse</p><p>a cualquier Sistema Solar de la Ga-</p><p>laxia en la que se encuentre. +15 PD.</p><p>Causa Fatiga: Si el origen del Don no</p><p>obliga a adquirir la Limitación Causa</p><p>Fatiga, se puede asociar al Don de manera</p><p>independiente, reduciendo su coste.</p><p>Cuesta 13 Puntos de Desarrollo más el coste de las Modificaciones elegidas.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 204",
+  "origen": "magico",
+  "origenes": "mágico, psiónico, superheroico, tecnológico",
+  "coste": 13,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Teleportación (Origen)",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

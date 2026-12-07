@@ -1,0 +1,60 @@
+{
+ "_id": "ZoBn81zfGNwF7Kvu",
+ "_key": "!items!ZoBn81zfGNwF7Kvu",
+ "name": "Norinco 25B",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
+ "system": {
+  "descripcion": "",
+  "referencia": "Manual básico de Walküre, pág. 261-321",
+  "categoria": "pesada",
+  "habilidad": "",
+  "dano": "10",
+  "alcance": "5/200/800",
+  "cdf": "2S",
+  "cargador": "5",
+  "municion": {
+   "value": 5,
+   "max": 5
+  },
+  "energia": "",
+  "area": 1,
+  "vigorMin": 0,
+  "penalizadorAC": -1,
+  "costeAC": 0,
+  "estorbo": 2.9,
+  "nacionalidad": "China",
+  "nt": "7",
+  "coste": "2.200",
+  "notas": "Utiliza granadas de 20-25mm.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "SOkoqTVLIwX66J9p",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "_id": "Wflpwk9LWifz4dJD",
+ "_key": "!items!Wflpwk9LWifz4dJD",
+ "name": "Manitas",
+ "type": "talento",
+ "img": "systems/cdb-engine/assets/icons/talento.svg",
+ "system": {
+  "descripcion": "<p>El personaje tiene siempre una virtud innata para reparar y tratar con tecnología y objetos mecánicos, por lo que sumará +1 por nivel a cualquier tirada de Electrónica y Mecánica que haga para Reparar un objeto de naturaleza electrónica o mecánica, hasta un máximo de 3:</p><h4>Manitas</h4><p>Requisitos: Estar Entrenado en Electrónica y Mecánica.</p><p>El personaje tiene un +1 a las tiradas de Electrónica y Mecánica que haga para Reparar un objeto de naturaleza electrónica o mecánica.</p><p>Cuesta 6 Puntos de Desarrollo.</p><h4>Reparador</h4><p>Requisitos: Manitas. Tener las Habilidades Electrónica y Mecánica a +3 o más.</p><p>El personaje ha aprendido a sacar un gran provecho de sus capacidades innatas, obteniendo un bono de +1 adicional a las tiradas de Electrónica y Mecánica, bajo las mismas condiciones.</p><p>Cuesta 6 Puntos de Desarrollo.</p><h4>Arreglalotodo</h4><p>Requisitos: Reparador. Tener las Habilidades Electrónica y Mecánica a +6 o más.</p><p>El personaje es la clase de persona capaz de reparar cualquier cosa, incluso tecnologías que desconozca, obteniendo un bono de +1 adicional a las tiradas de Electrónica y Mecánica, bajo las mismas condiciones.</p><p>Cuesta 6 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 117",
+  "coste": 6,
+  "nivel": 1,
+  "nivelMax": 3,
+  "efecto": "Requisitos: Estar Entrenado en Electrónica y Mecánica. Costes por nivel: 6, 6, 6 PD.",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

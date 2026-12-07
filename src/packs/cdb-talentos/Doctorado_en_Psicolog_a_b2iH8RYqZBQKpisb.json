@@ -1,0 +1,41 @@
+{
+ "_id": "b2iH8RYqZBQKpisb",
+ "_key": "!items!b2iH8RYqZBQKpisb",
+ "name": "Doctorado en Psicología",
+ "type": "talento",
+ "img": "systems/cdb-engine/assets/icons/talento.svg",
+ "system": {
+  "descripcion": "<p>Requisito: Tener la Habilidad Conocimiento (Psicología) a +3 o más.</p><p>Al adquirir este Talento el personaje debe escoger un campo concreto de Psicología (Anormal, Biológica, Cognitiva, Comparativa, Cultural, Evolutiva, Matemática y Social) en el que el personaje se ha especializado, y sumará +1 a cualquier tirada de Conocimiento (Psicología) que haga acerca de ese tema. Es posible adquirir este Talento hasta tres veces, especializándose en distintos campos de la Psicología.</p><p>Cuesta 4 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 112",
+  "coste": 4,
+  "nivel": 1,
+  "nivelMax": 1,
+  "efecto": "Requisitos: Tener la Habilidad Conocimiento (Psicología) a +3 o más. ",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "_id": "dTVzM8HffcF74ZSr",
+ "_key": "!items!dTVzM8HffcF74ZSr",
+ "name": "Parpadeo",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Mágico, Psiónico, Religioso, Superheroico y Tecnológico.</p><p>Requiere Habilidad: Parpadeo (Origen). Si el origen es Tecnológico el DJ puede utilizar la Habilidad Navegación en lugar de Parpadeo (Origen).</p><p>El personaje con este Don puede teleportarse hasta 10 metros en cualquier dirección, por lo general debido al uso de hechizos o poderes mentales, pero también es posible que existan razas con este Don, e incluso aparatos que permitan al portador usarlo. El personaje desaparece del lugar en el que se encuentra y aparece en otro lugar que se encuentre a una distancia de hasta 10 metros, vea o no el lugar al que se transporta. No puede llevar a ningún otro ser vivo con el (salvo que sea un simbionte o esté integrado en su cuerpo de alguna manera), pero si puede teleportar todo el equipo que pueda llevar.</p><p>Para realizar un Parpadeo el personaje debe concentrarse (gastando una cantidad de AC que variará según la cantidad que se desplacen) y debe superar una Tirada de la Habilidad Parpadeo (Origen) contra dificultad 9 si pueden ver al lugar al que se teleportan, o contra dificultad 13 si el personaje no puede ver al lugar al que se teleporta. Cada intento de realizar un Parpadeo, tenga efecto o no, proporciona 1 Punto de Fatiga.</p><p>Las Acciones de Combate que requiere este Don para ser usado dependen de los metros que se quiera teleportar el personaje:</p><p>Se desplaza hasta 3 metros: 1 AC.</p><p>Se desplaza hasta 6 metros: 2 AC.</p><p>Se desplaza hasta 10 metros: 3 AC.</p><p>Parpadeo se puede usar para esquivar ataques, usando Parpadeo en lugar de Esquiva. Para esto el personaje no puede realizar un Parpadeo de más de 3 metros (1 AC). El personaje que quiere esquivar con un Parpadeo deberá igualar o superar la tirada del ataque que quiere esquivar, aparte de la dificultad del propio Parpadeo.</p><p>Modificación:</p><p>Ataque Parpadeante: Puede Parpadear para</p><p>hacer Cargas o Golpes en el Aire. +7 PD.</p><p>Si se combina con la Limitación Causa Fatiga se considerará uso del Don a efectos de obtener Fatiga cada intento de Parpadear, se consiga o no, y dicho intento proporcionará 2 Puntos de Fatiga al personaje.</p><p>Cuesta 10 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 193",
+  "origen": "magico",
+  "origenes": "mágico, psiónico, religioso, superheroico, tecnológico",
+  "coste": 10,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Parpadeo (Origen)",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

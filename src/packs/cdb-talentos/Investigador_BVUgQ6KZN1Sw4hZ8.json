@@ -1,0 +1,41 @@
+{
+ "_id": "BVUgQ6KZN1Sw4hZ8",
+ "_key": "!items!BVUgQ6KZN1Sw4hZ8",
+ "name": "Investigador",
+ "type": "talento",
+ "img": "systems/cdb-engine/assets/icons/talento.svg",
+ "system": {
+  "descripcion": "<p>Requisitos: Estar Entrenado en una Habilidad de Ciencia o Conocimiento, además de Atención. Computadora es requisito también en sociedades de NT 7 o más.</p><p>El personaje que tenga este Talento es especialmente habilidoso buscando información en bases de datos informáticas. Recibe un +1 a la Habilidad Atención (para búsquedas en bibliotecas y búsquedas físicas) y Computadora (para búsquedas informáticas) cuando busque e investigue información relacionada con una Habilidad de Ciencia (Especialidad) o Conocimiento (Especialidad) que tenga Entrenada.</p><p>Cuesta 5 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 115",
+  "coste": 5,
+  "nivel": 1,
+  "nivelMax": 1,
+  "efecto": "Requisitos: Estar Entrenado en una Habilidad de Ciencia o Conocimiento, además de Atención. ",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

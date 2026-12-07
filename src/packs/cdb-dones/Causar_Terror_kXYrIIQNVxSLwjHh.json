@@ -1,0 +1,47 @@
+{
+ "_id": "kXYrIIQNVxSLwjHh",
+ "_key": "!items!kXYrIIQNVxSLwjHh",
+ "name": "Causar Terror",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Mágico, Psiónico, Racial, Religioso y Superheroico.</p><p>Requiere Habilidad: Causar Terror (Origen).</p><p>El personaje provoca un efecto aterrador a quienes lo vean si el Don está activado.</p><p>Para activar este Don el personaje debe realizar una Acción Mental y superar una Tirada de la Habilidad Causar Terror (Origen) contra dificultad 9. Si la supera durante 5 minutos + el Grado de Éxito de la Tirada en minutos todos los que vean al personaje deberán hacer una Tirada de Locura cuya dificultad será el nivel al que se encuentre el Don Terror (7 con Terror 1, 9 con Terror 2, 11 con Terror 3, etc.). Si se falla se deben sufrir los efectos correspondientes a fallar una Tirada de Locura sumando el Grado de Fracaso a un aumento en Puntos de Locura que dependerá del nivel del Don, tal como se ve en la Tabla 6.12: Niveles de Terror.</p><p>Si se combina con la Limitación Causa Fatiga cada 5 minutos de uso del Don causan 1 Punto de Fatiga al personaje usando el Don, aparte del Punto de Fatiga que pierde por activarlo.</p><p>Modificaciones: En la mayoría de casos se deberán definir antes de comprar el Don, pero algunos orígenes pueden admitir modificaciones posteriores de este, a voluntad del DJ.</p><p>El Terror Corrompe: Es necesario ser una</p><p>criatura del Caos, la Corrupción, la Mancha</p><p>o lo que sea que proporcione Corrupción en</p><p>la ambientación (si hay algo así) para poder</p><p>adquirir este Modificación. El personaje</p><p>si usa de manera efectiva su Don Terror</p><p>provoca una Tirada de Corrupción con un</p><p>Nivel de Corrupción (y una ganancia de</p><p>Puntos de Corrupción) equivalente al Nivel</p><p>de su Don Terror. + 11 PD por nivel.</p><p>Cuesta 9 Puntos de Desarrollo por nivel.</p><h4>Tabla 6.12: Niveles</h4><p>Nivel de Tirada de Locura de Aumento</p><p>Terror Dificultad</p><p>1 7</p><p>2 9</p><p>3 11</p><p>4 13</p><p>5 15</p><p>6 17</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 166",
+  "origen": "magico",
+  "origenes": "mágico, psiónico, racial, religioso, superheroico",
+  "coste": 9,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Causar Terror (Origen)",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

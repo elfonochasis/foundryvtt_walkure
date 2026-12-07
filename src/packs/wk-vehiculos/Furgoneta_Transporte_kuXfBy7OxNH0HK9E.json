@@ -1,0 +1,71 @@
+{
+ "_id": "kuXfBy7OxNH0HK9E",
+ "_key": "!actors!kuXfBy7OxNH0HK9E",
+ "name": "Furgoneta Transporte",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-surfer-van.svg",
+ "system": {
+  "tipo": "ligero",
+  "subtipo": "",
+  "nt": 6,
+  "nacionalidad": "Todos",
+  "autonomia": "640 km",
+  "carga": "300",
+  "coste": "9.000",
+  "blindaje": 1,
+  "maniobrabilidad": 1,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 40,
+  "velMax": 160,
+  "mov": 0,
+  "tripulantes": "1",
+  "pasajeros": "2",
+  "escala": 6,
+  "modDano": 6,
+  "rd": 5,
+  "multAlcance": "x1",
+  "modDificultad": -3,
+  "sistemas": "Piloto",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "",
+  "descripcion": "<p>Ficha técnica del manual básico de Walküre, pág. 372.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "5VuJIFNYAi9433tn",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Furgoneta Transporte",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-surfer-van.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

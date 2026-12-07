@@ -1,0 +1,41 @@
+{
+ "_id": "6Ervf31OKqQE9zAR",
+ "_key": "!items!6Ervf31OKqQE9zAR",
+ "name": "Veloz",
+ "type": "talento",
+ "img": "systems/cdb-engine/assets/icons/talento.svg",
+ "system": {
+  "descripcion": "<p>El personaje tiene un Talento natural para correr, o quizás entrenaba para las olimpiadas. Se obtiene un +1 a Movimiento (MoV) por nivel, hasta un máximo de 2 niveles.</p><h4>Veloz</h4><p>Requisitos: Estar Entrenado en Agilidad y Atención.</p><p>El personaje corre a grandes velocidades, obteniendo un bono de +1 MoV.</p><p>Cuesta 7 Puntos de Desarrollo.</p><h4>Extremadamente Veloz</h4><p>Requisitos: Veloz. Tener las Habilidades Agilidad y Atención a +3 o más.</p><p>El personaje ha aprendido a sacar un gran provecho de sus capacidades, obteniendo un bono de +1 MoV adicional.</p><p>Cuesta 7 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 124",
+  "coste": 7,
+  "nivel": 1,
+  "nivelMax": 2,
+  "efecto": "Requisitos: Estar Entrenado en Agilidad y Atención. Costes por nivel: 7, 7 PD.",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

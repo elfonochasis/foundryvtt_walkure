@@ -3,7 +3,7 @@
  "_key": "!actors!3Ow7lFF0RzwpSMHH",
  "name": "Panzerkampfwagen VII Löwe",
  "type": "vehiculo",
- "img": "systems/walkure/assets/retratos/vehiculo-battle-tank.svg",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-battle-tank.svg",
  "system": {
   "tipo": "pesado",
   "subtipo": "",
@@ -40,7 +40,7 @@
    "_key": "!actors.items!3Ow7lFF0RzwpSMHH.qrvnHGgPt5HgzoAr",
    "name": "MG 151 (x2)",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/ametralladora.svg",
+   "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 195",
@@ -100,7 +100,7 @@
    "_key": "!actors.items!3Ow7lFF0RzwpSMHH.OE52dR56hfIwA1LP",
    "name": "Cañón105mm",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/arma.svg",
+   "img": "systems/cdb-engine/assets/icons/arma.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 195",
@@ -160,7 +160,7 @@
    "_key": "!actors.items!3Ow7lFF0RzwpSMHH.WaJoLhJpaIcGaehw",
    "name": "MG 42 (x2), 7,92 x 57 mm",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/ametralladora.svg",
+   "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 195",
@@ -238,7 +238,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "systems/walkure/assets/retratos/vehiculo-battle-tank.svg"
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-battle-tank.svg"
   },
   "disposition": 0,
   "displayBars": 20,

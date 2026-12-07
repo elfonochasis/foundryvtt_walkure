@@ -3,7 +3,7 @@
  "_key": "!actors!i1f6jVaUe6xUvoCA",
  "name": "Gebirgsjäger",
  "type": "pnj",
- "img": "systems/walkure/assets/retratos/sud-gebirgsjager.svg",
+ "img": "systems/cdb-engine/assets/retratos/sud-gebirgsjager.svg",
  "system": {
   "nivelPoder": "normal",
   "epoca": "2gm",
@@ -60,7 +60,7 @@
    "_key": "!actors.items!i1f6jVaUe6xUvoCA.UwAUNcTCf1bprXK0",
    "name": "Agilidad",
    "type": "habilidad",
-   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
    "system": {
     "descripcion": "",
     "referencia": "",
@@ -95,7 +95,7 @@
    "_key": "!actors.items!i1f6jVaUe6xUvoCA.oPNRciTRJAqJxWAP",
    "name": "Arcos",
    "type": "habilidad",
-   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
    "system": {
     "descripcion": "",
     "referencia": "",
@@ -130,7 +130,7 @@
    "_key": "!actors.items!i1f6jVaUe6xUvoCA.iMdtcmkRyuSfE98L",
    "name": "Armas Cortas",
    "type": "habilidad",
-   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
    "system": {
     "descripcion": "",
     "referencia": "",
@@ -165,7 +165,7 @@
    "_key": "!actors.items!i1f6jVaUe6xUvoCA.CZUHq6Zvdz6jjXgB",
    "name": "Armas Largas",
    "type": "habilidad",
-   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
    "system": {
     "descripcion": "",
     "referencia": "",
@@ -200,7 +200,7 @@
    "_key": "!actors.items!i1f6jVaUe6xUvoCA.fQqqRNW1fIL7wsR1",
    "name": "Armas Arrojadizas",
    "type": "habilidad",
-   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
    "system": {
     "descripcion": "",
     "referencia": "",
@@ -235,7 +235,7 @@
    "_key": "!actors.items!i1f6jVaUe6xUvoCA.dyUrO5KoXPkMGiUy",
    "name": "Armas Cuerpo a Cuerpo",
    "type": "habilidad",
-   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
    "system": {
     "descripcion": "",
     "referencia": "",
@@ -270,7 +270,7 @@
    "_key": "!actors.items!i1f6jVaUe6xUvoCA.nExKUih1lVgQ5rYL",
    "name": "Armas Montadas",
    "type": "habilidad",
-   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
    "system": {
     "descripcion": "",
     "referencia": "",
@@ -305,7 +305,7 @@
    "_key": "!actors.items!i1f6jVaUe6xUvoCA.vj0W0DZBq4WKYNqw",
    "name": "Armas Pesadas",
    "type": "habilidad",
-   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
    "system": {
     "descripcion": "",
     "referencia": "",
@@ -340,7 +340,7 @@
    "_key": "!actors.items!i1f6jVaUe6xUvoCA.DrcMBOjLA2gvQaz4",
    "name": "Atención",
    "type": "habilidad",
-   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
    "system": {
     "descripcion": "",
     "referencia": "",
@@ -375,7 +375,7 @@
    "_key": "!actors.items!i1f6jVaUe6xUvoCA.6S8dQYT660aSQJdO",
    "name": "Averiguar Intenciones",
    "type": "habilidad",
-   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
    "system": {
     "descripcion": "",
     "referencia": "",
@@ -410,7 +410,7 @@
    "_key": "!actors.items!i1f6jVaUe6xUvoCA.9AdsCuL2kyiXSTWB",
    "name": "Computadora",
    "type": "habilidad",
-   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
    "system": {
     "descripcion": "",
     "referencia": "",
@@ -445,7 +445,7 @@
    "_key": "!actors.items!i1f6jVaUe6xUvoCA.PtEsWOlFc5kKmE8j",
    "name": "Comunicaciones",
    "type": "habilidad",
-   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
    "system": {
     "descripcion": "",
     "referencia": "",
@@ -480,7 +480,7 @@
    "_key": "!actors.items!i1f6jVaUe6xUvoCA.efXFIq7pIW8r5nNn",
    "name": "Delito",
    "type": "habilidad",
-   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
    "system": {
     "descripcion": "",
     "referencia": "",
@@ -515,7 +515,7 @@
    "_key": "!actors.items!i1f6jVaUe6xUvoCA.PmSWpUf5VY7uuHyV",
    "name": "Demoliciones",
    "type": "habilidad",
-   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
    "system": {
     "descripcion": "",
     "referencia": "",
@@ -550,7 +550,7 @@
    "_key": "!actors.items!i1f6jVaUe6xUvoCA.G6CsI9wIhaYawx8g",
    "name": "Disfraz",
    "type": "habilidad",
-   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
    "system": {
     "descripcion": "",
     "referencia": "",
@@ -585,7 +585,7 @@
    "_key": "!actors.items!i1f6jVaUe6xUvoCA.TatelXzG4O3prdXE",
    "name": "Electrónica",
    "type": "habilidad",
-   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
    "system": {
     "descripcion": "",
     "referencia": "",
@@ -620,7 +620,7 @@
    "_key": "!actors.items!i1f6jVaUe6xUvoCA.vB7suFSmEB5ArBbJ",
    "name": "Engañar",
    "type": "habilidad",
-   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
    "system": {
     "descripcion": "",
     "referencia": "",
@@ -655,7 +655,7 @@
    "_key": "!actors.items!i1f6jVaUe6xUvoCA.McJXveEER0fiUcXf",
    "name": "Escalar",
    "type": "habilidad",
-   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
    "system": {
     "descripcion": "",
     "referencia": "",
@@ -690,7 +690,7 @@
    "_key": "!actors.items!i1f6jVaUe6xUvoCA.YN5FJncJNcflJNKB",
    "name": "Esquivar",
    "type": "habilidad",
-   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
    "system": {
     "descripcion": "",
     "referencia": "",
@@ -725,7 +725,7 @@
    "_key": "!actors.items!i1f6jVaUe6xUvoCA.mukE2efmiIFI51Fc",
    "name": "Etiqueta",
    "type": "habilidad",
-   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
    "system": {
     "descripcion": "",
     "referencia": "",
@@ -760,7 +760,7 @@
    "_key": "!actors.items!i1f6jVaUe6xUvoCA.RlwgENtpexv6Wrnj",
    "name": "Instrucción",
    "type": "habilidad",
-   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
    "system": {
     "descripcion": "",
     "referencia": "",
@@ -795,7 +795,7 @@
    "_key": "!actors.items!i1f6jVaUe6xUvoCA.r4nYSNwGZougu2Z2",
    "name": "Intimidar",
    "type": "habilidad",
-   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
    "system": {
     "descripcion": "",
     "referencia": "",
@@ -830,7 +830,7 @@
    "_key": "!actors.items!i1f6jVaUe6xUvoCA.UXIUs2lT6NwmxAez",
    "name": "Liderazgo",
    "type": "habilidad",
-   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
    "system": {
     "descripcion": "",
     "referencia": "",
@@ -865,7 +865,7 @@
    "_key": "!actors.items!i1f6jVaUe6xUvoCA.ORrSHJ6eP9XFBXsN",
    "name": "Mecánica",
    "type": "habilidad",
-   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
    "system": {
     "descripcion": "",
     "referencia": "",
@@ -900,7 +900,7 @@
    "_key": "!actors.items!i1f6jVaUe6xUvoCA.xzmdWZdIEGfz69bX",
    "name": "Nadar",
    "type": "habilidad",
-   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
    "system": {
     "descripcion": "",
     "referencia": "",
@@ -935,7 +935,7 @@
    "_key": "!actors.items!i1f6jVaUe6xUvoCA.YWngFiESWlCp4OUm",
    "name": "Navegación",
    "type": "habilidad",
-   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
    "system": {
     "descripcion": "",
     "referencia": "",
@@ -970,7 +970,7 @@
    "_key": "!actors.items!i1f6jVaUe6xUvoCA.3erNxVjkPcTZQJ7M",
    "name": "Observador",
    "type": "habilidad",
-   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
    "system": {
     "descripcion": "",
     "referencia": "",
@@ -1005,7 +1005,7 @@
    "_key": "!actors.items!i1f6jVaUe6xUvoCA.CVOuHuxIk9RMxfHi",
    "name": "Pelea",
    "type": "habilidad",
-   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
    "system": {
     "descripcion": "",
     "referencia": "",
@@ -1040,7 +1040,7 @@
    "_key": "!actors.items!i1f6jVaUe6xUvoCA.0KCA9SfP14UgZuGO",
    "name": "Persuadir",
    "type": "habilidad",
-   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
    "system": {
     "descripcion": "",
     "referencia": "",
@@ -1075,7 +1075,7 @@
    "_key": "!actors.items!i1f6jVaUe6xUvoCA.L5O2dJwNB0fcpYLU",
    "name": "Primeros Auxilios",
    "type": "habilidad",
-   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
    "system": {
     "descripcion": "",
     "referencia": "",
@@ -1110,7 +1110,7 @@
    "_key": "!actors.items!i1f6jVaUe6xUvoCA.TizqEv4vDLnrncXO",
    "name": "Sensores",
    "type": "habilidad",
-   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
    "system": {
     "descripcion": "",
     "referencia": "",
@@ -1145,7 +1145,7 @@
    "_key": "!actors.items!i1f6jVaUe6xUvoCA.U1nSCzlKkSHnJZAw",
    "name": "Sigilo",
    "type": "habilidad",
-   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
    "system": {
     "descripcion": "",
     "referencia": "",
@@ -1180,7 +1180,7 @@
    "_key": "!actors.items!i1f6jVaUe6xUvoCA.cR86I2DFNeiSC6Q0",
    "name": "Supervivencia",
    "type": "habilidad",
-   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
    "system": {
     "descripcion": "",
     "referencia": "",
@@ -1215,7 +1215,7 @@
    "_key": "!actors.items!i1f6jVaUe6xUvoCA.BI3XSZSNqmNA9XiA",
    "name": "Vigor",
    "type": "habilidad",
-   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
    "system": {
     "descripcion": "",
     "referencia": "",
@@ -1250,7 +1250,7 @@
    "_key": "!actors.items!i1f6jVaUe6xUvoCA.3pTbM4M6R6Bp04LC",
    "name": "Voluntad",
    "type": "habilidad",
-   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
    "system": {
     "descripcion": "",
     "referencia": "",
@@ -1285,7 +1285,7 @@
    "_key": "!actors.items!i1f6jVaUe6xUvoCA.ziOv0CIHoVJ4chSd",
    "name": "Conducir Vehículos (Ligeros)",
    "type": "habilidad",
-   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
    "system": {
     "descripcion": "",
     "referencia": "",
@@ -1320,7 +1320,7 @@
    "_key": "!actors.items!i1f6jVaUe6xUvoCA.9rD08Tb6x9bgc5ss",
    "name": "Lenguaje (Alemán, materna)",
    "type": "habilidad",
-   "img": "systems/walkure/assets/icons/habilidad.svg",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
    "system": {
     "descripcion": "",
     "referencia": "",
@@ -1355,7 +1355,7 @@
    "_key": "!actors.items!i1f6jVaUe6xUvoCA.5OzWjy3OG8E0RoQi",
    "name": "Mauser Kar 98k",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/fusil.svg",
+   "img": "systems/cdb-engine/assets/icons/fusil.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 286-301",
@@ -1415,7 +1415,7 @@
    "_key": "!actors.items!i1f6jVaUe6xUvoCA.VLBIsLr6LnGFAKFw",
    "name": "Stielhandgranate M24",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/granada.svg",
+   "img": "systems/cdb-engine/assets/icons/granada.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 275-280",
@@ -1493,7 +1493,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "systems/walkure/assets/retratos/sud-gebirgsjager.svg"
+   "src": "systems/cdb-engine/assets/retratos/sud-gebirgsjager.svg"
   },
   "disposition": -1,
   "displayBars": 20,

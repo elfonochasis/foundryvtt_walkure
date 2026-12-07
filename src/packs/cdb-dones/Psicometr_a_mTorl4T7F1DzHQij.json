@@ -1,0 +1,47 @@
+{
+ "_id": "mTorl4T7F1DzHQij",
+ "_key": "!items!mTorl4T7F1DzHQij",
+ "name": "Psicometría",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Mágico, Psiónico, Racial, Religioso y Superheroico.</p><p>Requiere Habilidad: Psicometría (Origen).</p><p>Puede ser usado para ver el pasado. Se tiene que estar en el lugar cuyo pasado se quiere ver, o tener el objeto cuya historia se quiere conocer. Requiere condiciones tranquilas y un mínimo de 5 minutos de uso, no puede ser usado en combate.</p><p>El DJ interpretará lo que el personaje ve dependiendo del grado de éxito de la Tirada de la Habilidad Psicometría (Origen). Aunque por muy buena que sea la tirada nunca verá los hechos completos, tal como sucedieron, sino que siempre le faltará información a lo que vea. La dificultad de la tirada depende de qué momento del pasado se quiera ver:</p><p>Ver lo que ha pasado hace menos de un día: 9.</p><p>Ver lo que ha pasado hace una semana: 11.</p><p>Ver lo que ha pasado hace un mes: 13.</p><p>Ver lo que ha pasado hace un año: 17.</p><p>Ver lo que ha pasado hace más de un año: 19.</p><p>Si se combina con la Limitación Causa Fatiga se considerará uso del Don a efectos de obtener Fatiga cada intento de usar el Don Psicometría, se tenga éxito o no.</p><p>Cuesta 9 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 194",
+  "origen": "magico",
+  "origenes": "mágico, psiónico, racial, religioso, superheroico",
+  "coste": 9,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Psicometría (Origen)",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

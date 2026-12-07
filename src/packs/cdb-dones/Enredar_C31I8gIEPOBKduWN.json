@@ -1,0 +1,47 @@
+{
+ "_id": "C31I8gIEPOBKduWN",
+ "_key": "!items!C31I8gIEPOBKduWN",
+ "name": "Enredar",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Implante, Mágico, Psiónico, Racial, Religioso, Superheroico y Tecnológico.</p><p>Requiere Habilidad: Enredar (Origen) para hacer Maniobras de Agarrón y Asfixiar en lugar de Pelea, salvo que el Don tenga Origen Implante, en cuyo caso se usará Pelea.</p><p>El personaje (o raza) que tenga este Don tiene un implante que emite zarcillos metálicos que agarran, o invoca una mano que sale del suelo, o se trata de un arma que lanza una espuma que paraliza.</p><p>Al adquirir el Don por X PD el personaje puede hacer las Maniobras de Agarrón y Asfixiar a distancia con un Alcance de 1 /2 /10. Cada uso se considera una maniobra de ataque de 3 AC. Puede intentar enredar todas las veces que quiera por turno, siempre que tenga suficientes AC, y recordando que por cada maniobra de ataque adicional proporciona un -1 a todas las acciones que realice ese turno.</p><p>Las Maniobras de Agarrón y Asfixiar que se hagan con el Don Enredar se hacen con la Habilidad Enredar (Origen), que sustituye a Pelea para dichas maniobras a efectos prácticos, y dichas maniobras funcionan igual, solo que no añaden la Bonificación de Daño del personaje, solo harán daño por el Grado de Éxito, y por las Modificaciones al Daño que se adquieran.</p><p>Si se combina con la Limitación Causa Fatiga se considerará uso del Don a efectos de obtener Fatiga cada intento de Agarrar o Asfixiar usando el Don Enredar, tenga efecto o no la Maniobra.</p><p>Modificaciones: En la mayoría de casos se deberán definir antes de comprar el Don, pero algunos orígenes pueden admitir modificaciones posteriores de este, a voluntad del DJ.</p><p>+1 Daño. Cada +1 Daño cuesta 1 Punto</p><p>de Desarrollo, pudiendo adquirir hasta 8</p><p>niveles, con un máximo de Daño 8. La</p><p>cantidad de +1 al Daño que se pueden</p><p>adquirir nunca podrá ser superior a la</p><p>Voluntad del personaje.</p><p>Aumentos de Alcance: Es necesario</p><p>adquirir cada aumento por separado, en</p><p>el orden que se presentan.</p><p>Alcance 1 /5 / 10: +1 PD.</p><p>Alcance 1 /7 / 15: +1 PD.</p><p>Alcance 1 /10 / 20: +1 PD.</p><p>Alcance 1 /15 / 25: +1 PD.</p><p>Engullir: Si Enredar se adquiere con</p><p>esta Modificación al conseguir realizar</p><p>la maniobra de Agarrón se introduce a</p><p>la víctima en el interior del cuerpo (que</p><p>debe ser de su Escala o inferior) y todo</p><p>el daño que se cause con el Enredar se</p><p>considera daño de Ácido. +10 PD.</p><p>Causa Fatiga: Si el origen del Don no</p><p>obliga a adquirir la Limitación Causa</p><p>Fatiga, se puede asociar al Don de manera</p><p>independiente, reduciendo su coste.</p><p>Cuesta 9 Puntos de Desarrollo más el coste de las Modificaciones elegidas.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 178",
+  "origen": "implante",
+  "origenes": "implante, mágico, psiónico, racial, religioso, superheroico, tecnológico",
+  "coste": 9,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 9,
+  "requiereHabilidad": "Enredar (Origen) para hacer Maniobras de Agarrón y Asfixiar en lugar de Pelea, salvo que el Don tenga Origen Implante, en cuyo caso se usará Pelea",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

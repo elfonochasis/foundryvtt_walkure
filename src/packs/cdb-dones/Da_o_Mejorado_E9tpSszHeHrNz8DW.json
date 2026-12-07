@@ -1,0 +1,47 @@
+{
+ "_id": "E9tpSszHeHrNz8DW",
+ "_key": "!items!E9tpSszHeHrNz8DW",
+ "name": "Daño Mejorado",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Biomod, Implante, Mágico, Psiónico, Racial, Religioso, Superheroico y Tecnológico.</p><p>Daño Mejorado aumenta en 2 la Bonificación al Daño del personaje por nivel (y si se tienen Cola, Cuernos o Garras aumenta también el Daño de estos Dones), hasta un máximo de 3 niveles. El DJ no debería dejar que se combine con Ataque Físico o Puños/Pies de Acero, salvo que el origen del Don sea Racial o Superheroico.</p><p>Si se combina con la Limitación Causa Fatiga se considerará uso del Don a efectos de obtener Fatiga cada intento de atacar usando el Don Daño Mejorado, tenga efecto o no el ataque.</p><p>Modificaciones:</p><p>Imbuir Arma: En lugar de afectar al</p><p>Daño Cuerpo a Cuerpo del personaje,</p><p>este puede imbuir su poder en un Arma</p><p>Cuerpo a Cuerpo, y es dicha arma la</p><p>que tiene el Daño Mejorado (y quien la</p><p>porta quien se beneficia de esto, debiendo</p><p>gastar el portador la Fatiga necesaria, si</p><p>es el caso). Eso sí, el personaje no puede</p><p>usar este poder él mismo mientras esté</p><p>imbuido en un arma. Aumenta el Coste</p><p>del Don en 2 PD por nivel.</p><p>Hechizar Arma: Es necesario haber</p><p>adquirido antes Imbuir Arma para</p><p>adquirir esta Modificación. El personaje</p><p>puede usar el Don de Daño Mejorado</p><p>mientras esté imbuido también en un</p><p>arma, aunque si el mismo personaje usa</p><p>su poder y el poder imbuido en un arma</p><p>no se apila. Aumenta el Coste del Don en</p><p>3 PD más por nivel.</p><p>Cuesta 10 Puntos de Desarrollo por nivel, hasta un máximo de 3 niveles.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 172",
+  "origen": "biomod",
+  "origenes": "biomod, implante, mágico, psiónico, racial, religioso, superheroico, tecnológico",
+  "coste": 10,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 10,
+  "requiereHabilidad": "",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

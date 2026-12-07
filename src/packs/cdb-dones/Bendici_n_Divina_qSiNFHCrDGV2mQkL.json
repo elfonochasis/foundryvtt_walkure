@@ -1,0 +1,47 @@
+{
+ "_id": "qSiNFHCrDGV2mQkL",
+ "_key": "!items!qSiNFHCrDGV2mQkL",
+ "name": "Bendición Divina",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Religioso y Superheroico.</p><p>El personaje sirve fielmente a un dios o entidad cósmica de algún tipo, y este reconoce su servicio. El personaje perderá este Don temporalmente si actúa en contra de los preceptos de la entidad que le ha dado la Bendición (incluso aunque el origen sea Superheroico).</p><p>Cuando se adquiere el Don se escoge 1 Habilidad que tenga una clara relación con la entidad que le da la Bendición al personaje: una habilidad de combate para Dioses que tengan ese portfolio, Engañar para un seguidor del Dios de las Mentiras, Ciencia [Medicina] para un seguidor de una entidad que represente la curación, etc. El personaje 1 vez por partida puede añadir 1D6 a una tirada de dicha Habilidad, y sumar el resultado de ese dado al de los 2D6 de la tirada.</p><p>Si se combina con la Limitación Causa Fatiga se perderán 5 Puntos de Fatiga cuando se active el Don.</p><p>Modificaciones:</p><p>Bendecir a otro: El personaje puede</p><p>Bendecir a otra persona en lugar de a él</p><p>(aunque seguirá siendo él quien pague los</p><p>costes de Fatiga del Don, si hay alguno).</p><p>El personaje debe tocar al receptor de los</p><p>efectos del Don en la cabeza, y este debe</p><p>desear que el Don le afecte. +2 PD.</p><p>Bendecir a un Grupo: El personaje</p><p>puede dar la Bendición de su Dios a otras</p><p>personas, no solo a él, pero nunca puede</p><p>afectar a más personas que su nivel de</p><p>Voluntad. Si se combina con Causa</p><p>Fatiga se perderán 5 Puntos de Fatiga por</p><p>cada persona a la que afecte el Don. Los</p><p>receptores de los efectos del Don deben</p><p>tocar al personaje y desear que el Don</p><p>les afecte para recibir los beneficios de</p><p>este. +2 PD por cada persona adicional</p><p>a la que puede afectar el Don, hasta un</p><p>máximo de 8 personas adicionales.</p><p>Cuesta 9 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 159",
+  "origen": "religioso",
+  "origenes": "religioso, superheroico",
+  "coste": 9,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

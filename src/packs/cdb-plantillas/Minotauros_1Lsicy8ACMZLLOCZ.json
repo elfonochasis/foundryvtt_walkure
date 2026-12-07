@@ -1,0 +1,32 @@
+{
+ "_id": "1Lsicy8ACMZLLOCZ",
+ "_key": "!items!1Lsicy8ACMZLLOCZ",
+ "name": "Minotauros",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Coste: 40 PD</p><p>Esta plantilla representa a un minotauro, mitad hombre mitad toro, así como puede representar los clásicos hombres-bestia. Como sucede con los hombres-lagarto, en algunas narraciones los encontramos como poco más que bestias, cuando en otras aparecen como nobles guerreros con poderosos imperios.</p><p>Habilidades Entrenadas: Los minotauros se marcarán como Habilidades Entrenadas:</p><p>Agilidad.</p><p>Atención.</p><p>Escalar.</p><p>Esquivar.</p><p>Pelea.</p><p>Supervivencia.</p><p>Vigor.</p><p>Voluntad.</p><p>Escoge una de entre: Arcos o Armas</p><p>Arrojadizas.</p><p>Escoge una de entre: Armas a 1 Mano o</p><p>Armas a 2 Manos.</p><p>Talento Racial: Tolerancia al Dolor (9 PD)</p><p>Dones Raciales: Cuernos (12 PD), Escala 2 (14 PD) y Visión Nocturna (5 PD).</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 42",
+  "epoca": "",
+  "coste": 40,
+  "habilidades": [],
+  "talentos": "",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "xoPrFCfsCoT9aKgF",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

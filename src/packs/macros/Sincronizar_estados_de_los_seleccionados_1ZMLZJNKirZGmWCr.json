@@ -4,7 +4,7 @@
  "name": "Sincronizar estados de los seleccionados",
  "type": "script",
  "command": "for (const t of canvas.tokens.controlled) await t.actor?.sincronizarEstados?.();",
- "img": "systems/walkure/assets/icons/medicina.svg",
+ "img": "systems/cdb-engine/assets/icons/medicina.svg",
  "scope": "global",
  "folder": null,
  "sort": 0,

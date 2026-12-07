@@ -1,0 +1,47 @@
+{
+ "_id": "Mc9wUQm7DZAuEcTZ",
+ "_key": "!items!Mc9wUQm7DZAuEcTZ",
+ "name": "Campo de Fuerza",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Biomod, Implante, Mágico, Psiónico, Racial, Religioso, Superheroico y Tecnológico.</p><p>Requiere Habilidad: Campo de Fuerza (Origen).</p><p>El personaje es capaz de crear un campo de fuerza alrededor de su cuerpo. Este campo puede parar ataques, impedir que le aplasten rocas, etc. Pero no para gases ni nada que vaya más lento de 0.2 m/s (1 m/turno).</p><p>Para activar el Campo de Fuerza se debe superar una Tirada de la Habilidad Campo de Fuerza (Origen) contra dificultad 9, y este tendrá una duración de 5 turnos. El campo aumenta el RD del personaje en 2 + el Grado de Éxito de la Tirada. Puede ser mantenido activo, proporcionando 1 Punto de Fatiga adicional por cada 5 turnos. El RD servirá contra todas los tipos de arma, excepto las que tengan efectos sonoros o neuronales, así como contra todos los Ataques Energéticos y Físicos. El Campo de Fuerza es de 0.5 metros de radio (1m de diámetro), o el cuerpo del personaje si este es más grande. Solo servirá contra los Ataques Mentales y Telequinéticos que tengan el mismo origen que el Don Campo de Fuerza que tiene el personaje.</p><p>Si se combina con la Limitación Causa Fatiga cada 5 turnos adicionales de uso del Don causan 2 Puntos de Fatiga al personaje usando el Don, y activarlo proporciona otros 2 Puntos de Fatiga.</p><p>Modificaciones: En la mayoría de casos se deberán definir antes de comprar el Don, pero algunos orígenes pueden admitir modificaciones posteriores de este, a voluntad del DJ.</p><p>Proteger a otros: El personaje puede</p><p>hacer que su campo de fuerza proteja a otra</p><p>persona en lugar de a él, o esté centrado</p><p>en otra persona si se adquiere esta Modi-</p><p>ficación con la Modificación de Campo de</p><p>Fuerza Extendido (aunque seguirá siendo</p><p>el personaje quien pague los costes de</p><p>Fatiga del Don, si hay alguno). +2 PD.</p><p>Campo de Fuerza Extendido: Es nece-</p><p>sario adquirir cada aumento por separado,</p><p>en el orden que se presentan. El personaje</p><p>podrá extender su campo de Fuerza a su</p><p>alrededor (centrado en el), protegiendo a</p><p>los que se encuentren dentro del campo.</p><p>Radio 1 m.: El campo tiene un diáme-</p><p>tro de 2 metros. +1 PD.</p><p>Radio 2 m.: El campo tiene un diáme-</p><p>tro de 4 metros. +1 PD.</p><p>Radio 3 m.: El campo tiene un diáme-</p><p>tro de 6 metros. +2 PD.</p><p>Radio 4 m.: El campo tiene un diáme-</p><p>tro de 8 metros. +3 PD.</p><p>Radio 5 m.: El campo tiene un diáme-</p><p>tro de 10 metros. +3 PD.</p><p>Cuesta 10 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 164",
+  "origen": "biomod",
+  "origenes": "biomod, implante, mágico, psiónico, racial, religioso, superheroico, tecnológico",
+  "coste": 10,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 10,
+  "requiereHabilidad": "Campo de Fuerza (Origen)",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "_id": "PJexvDQpQ3hJMjrh",
+ "_key": "!items!PJexvDQpQ3hJMjrh",
+ "name": "Ariliscoroi (Para-Humanos)",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Coste: 18 PD</p><p>Los ariliscoroi son una raza para-humana especialmente saludable y hermosa, llegando a vivir hasta 120 años. Los terrestres que los han encontrado les llaman “elfos”, y es cierto que suelen ser de cabellos dorados o plateados, ojos azules o almendrados y tienen orejas un poco más en punta que los humanos (aunque es fácil encontrar en la Tierra humanos con las mismas orejas). El planeta natal de los ariliscoroi se llama Aerilar, y su lengua es el Etherel. Existen psiónicos entre los ariliscoroi, y son relativamente comunes.</p><p>Origen: Aerilar.</p><p>Aspectos: Es habitual escoger algún Aspecto que represente lo vanidosa que es la raza.</p><p>Habilidades Entrenadas: Los ariliscoroi se marcarán como Habilidades Entrenadas:</p><p>Agilidad.</p><p>Atención.</p><p>Esquivar.</p><p>Etiqueta.</p><p>Pelea.</p><p>Vigor.</p><p>Voluntad.</p><p>Escoge una de entre: Armas Cortas, Armas</p><p>Largas, Computadora, Comunicaciones,</p><p>Conducir Vehículo (Ligeros), Pilotar</p><p>(Aeronave o Astronave) o Sensores.</p><p>Escoge un Conocimiento o Ciencia</p><p>cualesquiera.</p><p>Escoge una de entre: Engañar o Persuadir</p><p>Talentos Raciales: Atractivo 1 (6 PD) y Equilibrio Perfecto (4 PD).</p><p>Dones Raciales: Resistencia a Enfermedades (8 PD).</p><p>Lenguajes: Etherel.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 47",
+  "epoca": "",
+  "coste": 18,
+  "habilidades": [],
+  "talentos": "Atractivo 1 (6 PD) y Equilibrio Perfecto (4 PD).",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "sZbjjHCn7tQFD462",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "_id": "FnbQtgLQcyQSwfbR",
+ "_key": "!items!FnbQtgLQcyQSwfbR",
+ "name": "Medianos",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Coste: 14 PD</p><p>Los medianos son una raza que se confunden con facilidad con niños humanos. No suele gustarles la aventura, pero tienen entre ellos a muchos más aventureros famosos de los que les gustaría reconocer. Quizás sea porque su tamaño y su buena suerte innata les hace ideales para la vida de aventuras que tantos de ellos desprecian.</p><p>Habilidades Entrenadas: Los medianos se marcarán como Habilidades Entrenadas:</p><p>Agilidad.</p><p>Armas Arrojadizas.</p><p>Atención.</p><p>Escalar.</p><p>Esquivar.</p><p>Etiqueta.</p><p>Sigilo.</p><p>Supervivencia.</p><p>Vigor.</p><p>Voluntad.</p><p>Dones Raciales: Afortunado (8 PD) Camaleón (8 PD) y Visión Nocturna (5 PD).</p><p>Limitación Racial: Escala -1 (-7 PD).</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 41",
+  "epoca": "",
+  "coste": 14,
+  "habilidades": [],
+  "talentos": "",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "xoPrFCfsCoT9aKgF",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

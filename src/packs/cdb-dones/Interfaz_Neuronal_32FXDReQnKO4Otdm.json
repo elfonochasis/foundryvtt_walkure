@@ -1,0 +1,47 @@
+{
+ "_id": "32FXDReQnKO4Otdm",
+ "_key": "!items!32FXDReQnKO4Otdm",
+ "name": "Interfaz Neuronal",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Implante, Psiónico (solo Interfaz Mental), Racial, Superheroico y Tecnológico.</p><p>Requiere Habilidad: Computadora y Ciencia (Informática) para poder hacer algo una vez se ha accedido al ordenador o red.</p><p>El personaje es capaz de leer los datos de un ordenador, es capaz de acceder a redes de datos y navegar por ellas sin necesidad de interfaz. Pero necesita conectarse físicamente a un cable por el que pase la red, un punto de acceso de la misma, una entrada del ordenador o disco duro, etc. Dicho cable se conectará directamente a su implante o al aparato que tiene el Don interfaz Neuronal.</p><p>Activar y desactivar el interfaz Neuronal requiere una Acción Mental. una vez activado permite utilizar Computadora y Ciencia (Informática) para buscar datos directamente en la red, ordenador o disco duro, pero mientras se usa no se percibe el mundo real. Cualquier programa que se quiera ejecutar tiene que ser accesible al personaje, por ejemplo puede llevar pro-gramas en un implante, o en una unidad de datos externa a la que también puede acceder por medio del interfaz. El interfaz permite acceder hasta 3 dispositivos o redes al mismo tiempo.</p><p>Si se combina con la Limitación Causa Fatiga cada 30 minutos de uso del Don causan 1 Punto de Fatiga al personaje usando el Don, aparte del Punto de Fatiga que pierde por activarlo (que proporciona 5 minutos de acceso si no se amplía).</p><p>Modificaciones: En la mayoría de casos se deberán definir antes de comprar el Don, pero algunos orígenes pueden admitir modificaciones posteriores de este, a voluntad del DJ.</p><p>Interfaz Multitarea: Si se adquiere esta</p><p>Modificación el personaje puede conectarse</p><p>hasta 6 dispositivos o redes a la vez. +5 PD.</p><p>Métodos de Conexión: Es necesario</p><p>adquirir cada aumento por separado, en</p><p>el orden que se presentan.</p><p>Interfaz Táctil: Si se adquiere esta</p><p>Modificación el personaje puede co-</p><p>nectarse a cualquier ordenador o red</p><p>sin necesidad de cables o ningún tipo</p><p>de conexión física, sino que solo nece-</p><p>sita tocar el ordenador, o el cable por el</p><p>que pase la información. +5 PD.</p><p>Interfaz Mental: Si se adquiere esta</p><p>Modificación el personaje puede conec-</p><p>tarse a cualquier ordenador o red cuya</p><p>CPu o cable por el que pase información</p><p>se encuentre a 10 metros de él. +5 PD.</p><p>Cuesta 5 Puntos de Desarrollo, más el coste de las Modificaciones elegidas.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 183",
+  "origen": "implante",
+  "origenes": "implante, psiónico, racial, superheroico, tecnológico",
+  "coste": 5,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 5,
+  "requiereHabilidad": "Computadora y Ciencia (Informática) para poder hacer algo una vez se ha accedido al ordenador o red",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

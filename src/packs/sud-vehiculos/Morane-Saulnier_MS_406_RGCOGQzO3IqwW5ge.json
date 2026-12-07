@@ -3,7 +3,7 @@
  "_key": "!actors!RGCOGQzO3IqwW5ge",
  "name": "Morane-Saulnier MS.406",
  "type": "vehiculo",
- "img": "systems/walkure/assets/retratos/vehiculo-airplane.svg",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-airplane.svg",
  "system": {
   "tipo": "aeronave",
   "subtipo": "",
@@ -40,7 +40,7 @@
    "_key": "!actors.items!RGCOGQzO3IqwW5ge.4nT3drBZD15VWiNq",
    "name": "Hispano HS.404, 20 mm",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/arma.svg",
+   "img": "systems/cdb-engine/assets/icons/arma.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 221",
@@ -100,7 +100,7 @@
    "_key": "!actors.items!RGCOGQzO3IqwW5ge.lzeVkibkzUUwY2zQ",
    "name": "MAC 1934 (x2), 7,5x54mm",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/ametralladora.svg",
+   "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 221",
@@ -178,7 +178,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "systems/walkure/assets/retratos/vehiculo-airplane.svg"
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-airplane.svg"
   },
   "disposition": 0,
   "displayBars": 20,

@@ -1,0 +1,47 @@
+{
+ "_id": "1BexU4buTwRLT27g",
+ "_key": "!items!1BexU4buTwRLT27g",
+ "name": "Visión Telescópica",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Biomod, Implante, Mágico, Psiónico,</p><p>Racial, Religioso, Superheroico y Tecnológico.</p><p>Sea porque el personaje tiene ojos ciberné-</p><p>ticos, porque no es de raza humana, o porque</p><p>ha sido modificado genéticamente para tener</p><p>esta capacidad, su visión puede enfocarse en</p><p>un objeto lejano y acercarse a él como si uti-</p><p>lizara unos binoculares.</p><h4>(Continuación)</h4><p>Tirada Coste</p><p>Notas</p><p>(PD) hora) 10</p><p>20 hora) 10 hora) 30 Veneno de Áspid hora) 30 Veneno de Cobra horas) 30 Veneno de Escorpión</p><p>10 minuto) 20</p><p>Veneno de Rana</p><p>50</p><p>(batracotoxina)</p><p>Tiene un alcance de 1 kilómetro. Cuando activa el Don gastando 5 AC (sin realizar tirada alguna) y lo usa puede realizar tiradas de Atención para ver aquello que esté a más de 10 metros de él, y hasta 1 kilómetro, pero mientras usa el Don no puede hacer tiradas de Atención para aquello que esté a 10 metros de él. Además, si mientras lo usa realiza una maniobra de Apuntar obtiene un +2 en lugar de un +1.</p><p>Si se combina con la Limitación Causa Fatiga cada hora de uso del Don causa 1 Punto de Fatiga al personaje usando el Don, aparte del Punto de Fatiga que pierde por activarlo.</p><p>Modificaciones: Deben aplicarse al adquirir el Don, aunque el DJ puede permitir que alguna se aplique después, si narrativamente se dan las circunstancias adecuadas.</p><p>Alcance Mejorado: Es necesario</p><p>adquirir cada aumento por separado, en</p><p>el orden que se presentan.</p><p>Alcance 2 km.: La Visión Telescópica</p><p>alcanza los 2 km. +4 PD.</p><p>Alcance 4 km.: La Visión Telescópica</p><p>alcanza los 4 km. +4 PD.</p><p>Alcance 8 km.: La Visión Telescópica</p><p>alcanza los 8 km. +4 PD.</p><p>Alcance 16 km.: La Visión Telescópi-</p><p>ca alcanza los 16 km. +4 PD.</p><p>Alcance 32 km.: La Visión Telescópi-</p><p>ca alcanza los 32 km. +4 PD.</p><p>Cuesta 8 Puntos de Desarrollo más el coste de las Modificaciones elegidas.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 207",
+  "origen": "biomod",
+  "origenes": "biomod, implante, mágico, psiónico, racial, religioso, superheroico, tecnológico",
+  "coste": 8,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 8,
+  "requiereHabilidad": "",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -3,7 +3,7 @@
  "_key": "!actors!jbuuvnf4NxXEaC4G",
  "name": "Petliakov Pe-8",
  "type": "vehiculo",
- "img": "systems/walkure/assets/retratos/vehiculo-bomber.svg",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-bomber.svg",
  "system": {
   "tipo": "aeronave",
   "subtipo": "",
@@ -40,7 +40,7 @@
    "_key": "!actors.items!jbuuvnf4NxXEaC4G.Hqdx62wzk0ZDBpEM",
    "name": "ShVAK (x2), 25x137mm",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/arma.svg",
+   "img": "systems/cdb-engine/assets/icons/arma.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 263",
@@ -100,7 +100,7 @@
    "_key": "!actors.items!jbuuvnf4NxXEaC4G.TSC5HlI825TqjGGP",
    "name": "Berezin UBS (x2), 12,7x108 mm",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/ametralladora.svg",
+   "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 263",
@@ -160,7 +160,7 @@
    "_key": "!actors.items!jbuuvnf4NxXEaC4G.W0jbjBiT3ydYY52t",
    "name": "ShKAS (x2), 7,62 mm x 54 R",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/ametralladora.svg",
+   "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 263",
@@ -238,7 +238,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "systems/walkure/assets/retratos/vehiculo-bomber.svg"
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-bomber.svg"
   },
   "disposition": 0,
   "displayBars": 20,

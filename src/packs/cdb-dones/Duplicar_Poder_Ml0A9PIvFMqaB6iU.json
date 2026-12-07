@@ -1,0 +1,47 @@
+{
+ "_id": "Ml0A9PIvFMqaB6iU",
+ "_key": "!items!Ml0A9PIvFMqaB6iU",
+ "name": "Duplicar Poder",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Mágico, Psiónico, Racial, Religioso y Superheroico.</p><p>Requiere Habilidad: Duplicar Poder (Origen).</p><p>El personaje con este Don puede usar los Dones de otros personajes (siempre que sean del mismo origen que el que se haya usado para adquirir el Don Duplicar Poder) durante cortos periodos de tiempo. Cada uso se considera una maniobra de ataque cuerpo a cuerpo de 2 AC (aunque en lugar de Pelea el personaje con el Don utiliza la habilidad Duplicar Poder (Origen) contra el Esquivar de su objetivo). Si el personaje tiene éxito en la Tirada podrá duplicar un Don que tenga su objetivo (si no los conoce elegirá el DJ) y cuyo Coste en PD sea igual al Grado de Éxito de la Tirada +6, durante 5 turnos, pudiendo mantenerlo pero obteniendo 1 Punto de Fatiga por cada 5 turnos que se mantenga. Si el poder duplicado requiere una Habilidad para ser usado se usará Duplicar Poder (Origen) en su lugar. un personaje puede Duplicar a la vez tantos Dones como su valor de Voluntad.</p><p>Si se combina con la Limitación Causa Fatiga cada 5 turnos adicionales de uso del Don causan 2 Puntos de Fatiga al personaje usando el Don, y activarlo proporciona otros 2 Puntos de Fatiga.</p><p>Modificaciones: Deben aplicarse al adquirir el Don, aunque el DJ puede permitir que alguna se aplique después, si narrativamente se dan las circunstancias adecuadas.</p><p>Absorber Poder: El personaje le puede</p><p>quitar el Don a su objetivo mientras dure</p><p>la absorción, negándole el acceso a los</p><p>beneficios de dicho Don (lo que en ciertas</p><p>circunstancias puede ser muy peligroso</p><p>para el objetivo). +10 PD</p><p>Duración Extendida: Es necesario</p><p>adquirir cada aumento por separado, en</p><p>el orden que se presentan.</p><p>Minutos en lugar de turnos: El per-</p><p>sonaje duplica (o absorbe) el Don du-</p><p>rante 5 minutos en lugar de 5 turnos.</p><p>Si se mantiene, también se mantiene 5</p><p>minutos. +10 PD.</p><p>Horas en lugar de minutos: El perso-</p><p>naje duplica (o absorbe) el Don duran-</p><p>te 5 horas en lugar de 5 minutos. Si se</p><p>mantiene, también se mantiene 5 horas</p><p>más. +15 PD.</p><p>Cuesta 15 Puntos de Desarrollo más el coste de las Modificaciones elegidas.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 176",
+  "origen": "magico",
+  "origenes": "mágico, psiónico, racial, religioso, superheroico",
+  "coste": 15,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Duplicar Poder (Origen)",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

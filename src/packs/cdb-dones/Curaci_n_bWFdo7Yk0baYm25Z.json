@@ -1,0 +1,47 @@
+{
+ "_id": "bWFdo7Yk0baYm25Z",
+ "_key": "!items!bWFdo7Yk0baYm25Z",
+ "name": "Curación",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Mágico, Psiónico, Racial, Religioso, Superheroico y Tecnológico.</p><p>Requiere Habilidad: Curación (Origen). Si el origen es Tecnológico para manejarlo será necesario tener la Habilidad Ciencia (Medicina), Ciencia (Xenología) o Primeros Auxilios (solo para curar hasta Heridas Leves), o el objeto tendrá la Habilidad Curación (Tecnológica) a un nivel, cuyo coste en PD se añadirá al Coste del Don. En ambos casos el que use el objeto será quien sufrirá el daño de Fatiga.</p><p>El personaje con este Don puede curar las Heridas de otro personaje. El personaje puede curar 1 Punto de Vida cada turno si supera una Tirada de Curación (Origen) contra dificultad 9, aunque no devuelve a la vida al otro si ha muerto. El personaje no se puede curar a sí mismo, para eso adquiere el Don Regeneración.</p><p>Si por medio del Don Curación cambias de Categoría de Herida antes de que se puedan aplicar los efectos de la Curación Natural de la Categoría de Heridas en la que te encontrabas por curarte antes de tiempo, no aplicas los efectos de esa Curación Natural. En su lugar empiezas a contar el tiempo de Curación Natural que corresponda a la Categoría de Herida a la que acabas de entrar en el momento en que se produce el cambio.</p><p>Si se adquiere junto con la Limitación Causa Fatiga cada Punto de Vida que cure le causará 1 Punto de Fatiga al personaje, aunque estos se podrán recuperar de manera normal, descansando, que es mucho más rápido que la curación natural. Cualquiera de los otros usos del Don (unir Miembros, Curar Enfermedades y Venenos) causará 5 Puntos de Fatiga al ser usados (si se han adquirido las Modificaciones apropiadas).</p><p>Modificaciones:</p><p>Unir Miembros 1: El personaje puede</p><p>reenganchar miembros cortados en una hora,</p><p>durante la que tendrá que estar atendiendo</p><p>continuamente al herido. +3 PD.</p><p>Unir Miembros 2: Es necesario haber</p><p>adquirido antes Unir Miembros 1 para</p><p>adquirir esta Modificación. El personaje</p><p>puede reenganchar miembros cortados</p><p>en 1 minuto. +5 PD.</p><p>Curación Rápida: El personaje Cura</p><p>heridas a un ritmo de 5 Puntos de Vida</p><p>cada turno. +10 PD.</p><p>Curar Enfermedades: El personaje</p><p>permite al objetivo de una Enfermedad</p><p>hacer sus tiradas para resistirla con un</p><p>bono igual a su nivel en la habilidad</p><p>Curación (Origen). +5 PD.</p><p>Curar Venenos: El personaje permite al</p><p>objetivo de un Veneno hacer sus tiradas</p><p>para resistirlo con un bono igual a su nivel</p><p>en la habilidad Curación (Origen). +5 PD.</p><p>Cuesta 15 Puntos de Desarrollo más las Modificaciones elegidas.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 172",
+  "origen": "magico",
+  "origenes": "mágico, psiónico, racial, religioso, superheroico, tecnológico",
+  "coste": 15,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Curación (Origen)",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

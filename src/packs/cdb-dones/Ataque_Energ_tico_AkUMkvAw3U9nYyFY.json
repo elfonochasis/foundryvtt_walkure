@@ -1,0 +1,47 @@
+{
+ "_id": "AkUMkvAw3U9nYyFY",
+ "_key": "!items!AkUMkvAw3U9nYyFY",
+ "name": "Ataque Energético",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Biomod, Implante, Mágico, Psiónico, Racial, Religioso y Superheroico.</p><p>Requiere Habilidad: Si el origen es Biomod, Implante o Racial se usará la Habilidad Armas Arrojadizas para realizar los ataques. Si el origen es Mágico, Psiónico, Religioso o Superheroico se usará la Habilidad Ataque Energético (Origen), aunque el DJ puede dejar personalizar los nombres de estas, por ejemplo permitiendo que un hechicero llame a la Habilidad Proyectil Mágico y otro Rayo de Fuego.</p><p>El personaje puede hacer un ataque energético (sea electricidad, plasma, etc.) que debe definirse al crear el Don, y provocará efectos adicionales según el tipo de ataque, tal como se muestra en la sección otros Peligros del</p><p>Capítulo 9: Combate, Heridas y Curación). Puede que se trate de una raza capaz de dar descargas eléctricas, un implante capaz de lanzar rayos, un hechicero invocando sus poderes de fuego, un clérigo canalizando el poder de su dios y por supuesto las muchas variantes de fuentes de energía que se pueden encontrar en los orígenes Superheroicos.</p><p>Al adquirir el Don por 11 PD se obtiene un ataque de Daño 2 + el Grado de Éxito con un Alcance de 1 /2 /10. Cada uso se considera una maniobra de ataque a distancia de 3 AC. Puede lanzar todos los ataques que quiera por turno, siempre que tenga suficientes AC, y recordando que por cada ataque adicional sufre un -1 a todas las acciones que realice ese turno. Los Ataques Energéticos se hacen con la Habilidad Armas Arrojadizas, o con otra Habilidad, dependiendo del origen. Los Ataques Energéticos se pueden esquivar poniéndose a cubierto como cualquier otro ataque a distancia.</p><p>Si se combina con la Limitación Causa Fatiga se considerará uso del Don a efectos de obtener Fatiga cada intento de atacar usando el Don Ataque Energético, tenga efecto o no el ataque.</p><p>Modificaciones: En la mayoría de casos se deberán definir antes de comprar el Don, pero algunos orígenes pueden admitir modificaciones posteriores de este, a voluntad del DJ. +1 Daño. Cada +1 Daño cuesta 1 Punto de Desarrollo, pudiendo adquirir hasta 8 niveles, con un máximo de Daño 10. La cantidad de +1 al Daño que se pueden adquirir nunca podrá ser superior a la Voluntad del personaje.</p><p>Ataque de Área: Los Ataques Energéticos pueden tomar formas de Ataques de Área por medio de las siguientes Modificaciones, que permiten hacer Ataques de Área en lugar de su ataque normal (se debe indicar el tipo de ataque que se hace antes de realizar la tirada).</p><p>Ataque de Cono 10: El personaje lan-</p><p>za un Ataque de Cono (que sale de la</p><p>palma de su mano, su boca o similar)</p><p>de 10 metros de largo por 5 metros</p><p>de ancho (independientemente de los</p><p>Modificadores de Aumento de Alcan-</p><p>ce que se tengan en el ataque normal).</p><p>Todo el que se encuentre dentro de</p><p>dicha zona (sea amigo o enemigo) su-</p><p>frirá un Daño 1 + el Grado de Éxito,</p><p>que será considerado Daño de Área, y se</p><p>aplicarán las reglas de este tipo de ar-</p><p>mas, aunque al no tener atributo de Área</p><p>propiamente dicho, el Cono no disminu-</p><p>ye su daño con la distancia. +5 PD, +0</p><p>PD si el personaje solo puede hacer Ata-</p><p>ques de Cono y no puede hacer Ataques</p><p>Energéticos normales.</p><p>Ataque de Cono 20: Se debe tener</p><p>Ataque de Cono 10 para adquirir esta</p><p>Modificación. El Ataque de Cono del</p><p>personaje llega hasta 20 metros de lar-</p><p>go y 7 de ancho. +10 PD.</p><p>Ataque de Área 1: El personaje, antes</p><p>de lanzar el ataque, puede indicar que</p><p>este es un ataque de Área 1. El Ataque</p><p>de Área tendrá el mismo alcance que</p><p>el normal, y hará el mismo daño, pero</p><p>se regirá por las reglas de Ataque de</p><p>Área, afectando tanto a amigos como</p><p>a enemigos dentro del área afectada,</p><p>decrecerá con la distancia según las</p><p>reglas de Armas de Área, y solo po-</p><p>drá ser evitado saliendo de la zona de</p><p>efecto. +5 PD.</p><p>Ataque de Área 2: Se debe tener Ata-</p><p>que de Área 1 para adquirir esta Modi-</p><p>ficación. El personaje, antes de lanzar</p><p>el ataque, puede indicar que este es un</p><p>ataque de Área 2 en lugar de 1. +10 PD.</p><p>Ataque de Área 3: Se debe tener Ata-</p><p>que de Área 2 para adquirir esta Modi-</p><p>ficación. El personaje, antes de lanzar el</p><p>ataque, puede indicar que este es un ata-</p><p>que de Área 3 en lugar de 2 o 1. +10 PD.</p><p>Ataque de Área 4: Se debe tener Ata-</p><p>que de Área 3 para adquirir esta Modi-</p><p>ficación. El personaje, antes de lanzar</p><p>el ataque, puede indicar que este es un</p><p>ataque de Área 4 en lugar de 3, 2 o 1.</p><p>+15 PD.</p><p>Ataque de Área 5: Se debe tener Ata-</p><p>que de Área 4 para adquirir esta Modi-</p><p>ficación. El personaje, antes de lanzar</p><p>el ataque, puede indicar que este es un</p><p>ataque de Área 5 en lugar de 4, 3, 2 o</p><p>1. +15 PD.</p><p>Ataque Discriminador: Se debe tener</p><p>otro Ataque de Área para adquirir esta</p><p>Modificación. Los ataques de Área de</p><p>quien la tenga pueden discriminar en-</p><p>tre amigos y enemigos, atacando solo</p><p>a quien en lanzador desee dentro del</p><p>área de su ataque. +25 PD.</p><p>Aumentos de Alcance: Es necesario adquirir cada aumento por separado, en el orden que se presentan.</p><p>Alcance 1 /15 / 50: +1 PD.</p><p>Alcance 1 /50 /100: +1 PD</p><p>Alcance 3 /100 /500: +1 PD.</p><p>Efecto Secundario: El Ataque Energético que se adquiera con esta Modificación tiene un efecto secundario además del daño propiamente dicho:</p><p>Daño Ácido: El Daño que causa el</p><p>Ataque Energético se considera daño</p><p>de Ácido (ver la sección de otros Peli-</p><p>gros en el Capítulo 9: Combate, He-</p><p>ridas y Curación). +10 PD.</p><p>Daño de Electricidad: El Daño que</p><p>causa el Ataque Energético se conside-</p><p>ra Eléctrico de Alto Voltaje (ver la sec-</p><p>ción de otros Peligros en el Capítulo 9:</p><p>Combate, Heridas y Curación). +2 PD.</p><p>Daño de Frío: El Daño que causa el</p><p>Ataque Energético se considera daño</p><p>de Frío (ver la sección de otros Peli-</p><p>gros en el Capítulo 9: Combate, He-</p><p>ridas y Curación). +2 PD.</p><p>Daño de Fuego: El Daño que causa el</p><p>Ataque Energético se considera daño de</p><p>Fuego (ver la sección de otros Peligros</p><p>en el Capítulo 9: Combate, Heridas</p><p>y Curación), y además durante los si-</p><p>guientes turnos todo aquello que haya</p><p>sufrido Daño que sea susceptible de in-</p><p>flamar sufrirá la mitad del Daño que ha</p><p>sufrido el turno anterior, hasta que ya</p><p>no haga daño, o sea apagado. +3 PD.</p><p>Daño de Plasma: El Daño que cau-</p><p>sa el Ataque Energético se considera</p><p>daño de Fuego (ver la sección de otros</p><p>Peligros en el Capítulo 9: Comba-</p><p>te, Heridas y Curación), y además</p><p>durante los siguientes 3 turnos todo</p><p>aquello que haya sufrido Daño que sea</p><p>susceptible de inflamar sufrirá la mi-</p><p>tad del Daño original. +6 PD.</p><p>Daño de Radiación: El Daño que cau-</p><p>sa el Ataque Energético se considera</p><p>daño de Radiación (ver la sección de</p><p>otros Peligros en el Capítulo 9: Com-</p><p>bate, Heridas y Curación). +4 PD.</p><p>Causa Fatiga: Si el origen del Don no</p><p>obliga a adquirir la Limitación Causa</p><p>Fatiga, se puede asociar al Don de manera</p><p>independiente, reduciendo su coste.</p><p>Cuesta 11 Puntos de Desarrollo más el coste de las Modificaciones elegidas.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 154",
+  "origen": "biomod",
+  "origenes": "biomod, implante, mágico, psiónico, racial, religioso, superheroico",
+  "coste": 11,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 11,
+  "requiereHabilidad": "Si el origen es Biomod, Implante o Racial se usará la Habilidad Armas Arrojadizas para realizar los ataques",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

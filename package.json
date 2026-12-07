@@ -1,12 +1,12 @@
 {
-  "name": "foundryvtt-walkure",
+  "name": "foundryvtt-cdb-engine",
   "private": true,
   "type": "module",
   "description": "Sistema Walk\u00fcre para Foundry VTT",
   "scripts": {
     "build": "node tools/compile-packs.mjs",
     "extract": "node tools/extract-packs.mjs",
-    "check": "for f in walkure.mjs $(find module -name '*.mjs'); do node --check $f || exit 1; done",
+    "check": "for f in cdb-engine.mjs $(find module -name '*.mjs'); do node --check $f || exit 1; done",
     "retratos": "node tools/build-retratos.mjs"
   },
   "devDependencies": {

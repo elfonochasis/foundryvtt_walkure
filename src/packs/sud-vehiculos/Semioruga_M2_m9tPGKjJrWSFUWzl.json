@@ -3,7 +3,7 @@
  "_key": "!actors!m9tPGKjJrWSFUWzl",
  "name": "Semioruga M2",
  "type": "vehiculo",
- "img": "systems/walkure/assets/retratos/vehiculo-apc.svg",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-apc.svg",
  "system": {
   "tipo": "pesado",
   "subtipo": "",
@@ -40,7 +40,7 @@
    "_key": "!actors.items!m9tPGKjJrWSFUWzl.1WSfxYluVLvKO0kY",
    "name": "Browning M1919",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/ametralladora.svg",
+   "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 139",
@@ -100,7 +100,7 @@
    "_key": "!actors.items!m9tPGKjJrWSFUWzl.KrVVhr2RQFcdR3zS",
    "name": "Browning M2 calibre .50",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/ametralladora.svg",
+   "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 139",
@@ -178,7 +178,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "systems/walkure/assets/retratos/vehiculo-apc.svg"
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-apc.svg"
   },
   "disposition": 0,
   "displayBars": 20,

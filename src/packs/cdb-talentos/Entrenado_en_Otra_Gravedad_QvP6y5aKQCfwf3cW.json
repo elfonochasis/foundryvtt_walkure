@@ -1,0 +1,41 @@
+{
+ "_id": "QvP6y5aKQCfwf3cW",
+ "_key": "!items!QvP6y5aKQCfwf3cW",
+ "name": "Entrenado en Otra Gravedad",
+ "type": "talento",
+ "img": "systems/cdb-engine/assets/icons/talento.svg",
+ "system": {
+  "descripcion": "<p>El personaje ha recibido entrenamiento para saber moverse y actuar en otra Gravedad. una persona que se encuentra en una Gravedad distinta a su gravedad de origen puede tener negativos a Agilidad, Atención y Vigor, dependiendo de qué Gravedad provenga y en qué Gravedad se encuentre. Cuando adquieras este Talento se escoge una gravedad distinta de aquella en la que has nacido, los negativos que se tienen a Agilidad por estar en esa gravedad se ignoran, pero sí se sufren los de Atención y Vigor (si son aplicables). La Gravedad a la que la mayoría de soldados suele recibir entrenamiento es Entre 0G y 0,5G, esto es, entrenados para baja Gravedad o la ausencia esta.</p><p>Cuesta 7 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 113",
+  "coste": 7,
+  "nivel": 1,
+  "nivelMax": 1,
+  "efecto": "",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

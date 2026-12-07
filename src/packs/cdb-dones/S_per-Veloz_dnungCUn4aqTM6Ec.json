@@ -1,0 +1,47 @@
+{
+ "_id": "dnungCUn4aqTM6Ec",
+ "_key": "!items!dnungCUn4aqTM6Ec",
+ "name": "Súper-Veloz",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Biomod, Implante, Mágico, Psiónico, Racial, Religioso, Superheroico y Tecnológico.</p><p>El personaje es excepcionalmente rápido.</p><p>Se obtiene un +3 a MoV por nivel, con un máximo de 3 niveles. Este Don solo puede combinarse con el Talento Veloz si el origen del Don es Superheroico.</p><p>Si el Don tiene Origen Mágico, Psiónico o Religioso y se quiere usar en combate el DJ puede solicitar que el personaje que pretenda usar el Don gaste 3 AC y realice una tirada de Conocimiento (Saber Arcano), Voluntad o Conocimiento (Teología) (según corresponda) contra dificultad 7 para representar que el personaje ha usado un hechizo, poder u oración.</p><p>Si se combina con la Limitación Causa Fatiga cada turno de combate en que se use del Don causa 1 Punto de Fatiga al personaje usando el Don.</p><p>Cuesta 9 Puntos de Desarrollo por nivel hasta un máximo de 3 niveles.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 201",
+  "origen": "biomod",
+  "origenes": "biomod, implante, mágico, psiónico, racial, religioso, superheroico, tecnológico",
+  "coste": 9,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 9,
+  "requiereHabilidad": "",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

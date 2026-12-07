@@ -1,0 +1,47 @@
+{
+ "_id": "gtKJrk0gFX6Uhe6L",
+ "_key": "!items!gtKJrk0gFX6Uhe6L",
+ "name": "Abrir Portal",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Mágico, Psiónico, Religioso, Superheroico y Tecnológico.</p><p>Requiere Habilidad: Abrir Portal (Origen).</p><p>El personaje puede abrir un portal que puede ser atravesado por otras personas, sea por medio de magia, de poderes mentales, divinos, o por medio de algún aparato tecnológico.</p><p>Para abrir el Portal el personaje debe concentrarse (gastando 3 AC para realizar una Acción Mental) y debe superar una Tirada de la Habilidad Abrir Portal (Origen) contra dificultad 17. Por cada turno más allá del primero en que se concentre (realizando una Acción Mental) reducirá la Dificultad en 1, con un máximo de 10 turnos (para tirar contra dificultad 7). El portal puede tener hasta 5 metros de radio (a voluntad del lanzador), y llega hasta 50 metros de distancia, teniendo que ser un lugar que pueda ver el personaje que crea el Portal, o que conozca lo suficiente (habiendo pasado como mínimo 1 hora en el).</p><p>Mientras el Portal está abierto el personaje solo puede moverse y gastar AC para realizar Acciones Mentales. Sí puede utilizar otros Dones, siempre que no requieran gasto de AC en algo que no sea una Acción Mental. El Portal se mantiene abierto mientras el personaje se concentre (gastando 3 AC por la Acción Mental) y sufriendo 2 Puntos de Fatiga por cada turno que se mantenga abierto. El Portal funciona en los dos sentidos y permanece abierto mientras el personaje lo mantiene, o hasta que lo cruza, pues el Portal se colapsa justo tras su creador.</p><p>Si se combina con la Limitación Causa Fatiga se considerará uso del Don a efectos de obtener Fatiga cada intento de crear un Portal, se consiga o no, y dicho intento proporcionará 2 Puntos de Fatiga al personaje. Mantener el Portal abierto cuesta 4 Puntos de Fatiga por cada turno que se mantenga abierto.</p><p>Modificaciones: Deben aplicarse al adquirir el Don, aunque el DJ puede permitir que alguna se aplique después, si narrativamente se dan las circunstancias adecuadas.</p><p>Intuir Destino: El personaje puede abrir</p><p>portales a lugares que solo haya visto en</p><p>fotografías o similares, aunque la dificultad</p><p>de crear el Portal aumenta en 2. +4 PD</p><p>Explorador: El personaje puede abrir</p><p>portales a lugares que no haya visto,</p><p>aunque la dificultad de crear el Portal</p><p>aumenta en 6. +10 PD</p><p>Alcance del Portal: Es necesario adquirir</p><p>cada aumento por separado, en el orden</p><p>que se presentan, y si no se adquieren</p><p>junto a intuir Destino o Explorador los</p><p>portales solo podrán ser realizados a un</p><p>lugar que se pueda ver.</p><p>Alcance 100 m.: El personaje puede</p><p>crear portales que lleguen hasta 100</p><p>metros de distancia. +1 PD.</p><p>Alcance 500 m.: +1 PD.</p><p>Alcance 2 km.: +1 PD.</p><p>Alcance 10 km.: Requiere tener la</p><p>Modificación Explorador. +1 PD.</p><p>Alcance 50 km.: +1 PD.</p><p>Alcance 200 km.: +1 PD.</p><p>Cualquier lugar del Planeta: +7 PD.</p><p>Cualquier lugar del Sistema Solar: +10 PD.</p><p>Cualquier Sistema Solar de la Ga-</p><p>laxia: +15 PD.</p><p>Causa Fatiga: Si el origen del Don no</p><p>obliga a adquirir la Limitación Causa</p><p>Fatiga, se puede asociar al Don de manera</p><p>independiente, reduciendo su coste.</p><p>Cuesta 15 Puntos de Desarrollo más el coste de las Modificaciones elegidas.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 151",
+  "origen": "magico",
+  "origenes": "mágico, psiónico, religioso, superheroico, tecnológico",
+  "coste": 15,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Abrir Portal (Origen)",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

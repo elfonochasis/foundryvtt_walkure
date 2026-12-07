@@ -3,7 +3,7 @@
  "_key": "!actors!JuENIr12vC1VwKmy",
  "name": "SdKfz.251",
  "type": "vehiculo",
- "img": "systems/walkure/assets/retratos/vehiculo-apc.svg",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-apc.svg",
  "system": {
   "tipo": "ligero",
   "subtipo": "",
@@ -40,7 +40,7 @@
    "_key": "!actors.items!JuENIr12vC1VwKmy.30iH2nGlTQA3h5Ot",
    "name": "MG 34 (x3), 7,92 x 57 mm",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/ametralladora.svg",
+   "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 197",
@@ -118,7 +118,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "systems/walkure/assets/retratos/vehiculo-apc.svg"
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-apc.svg"
   },
   "disposition": 0,
   "displayBars": 20,

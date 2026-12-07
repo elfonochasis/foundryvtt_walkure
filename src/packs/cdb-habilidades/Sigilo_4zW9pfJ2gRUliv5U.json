@@ -1,0 +1,35 @@
+{
+ "_id": "4zW9pfJ2gRUliv5U",
+ "_key": "!items!4zW9pfJ2gRUliv5U",
+ "name": "Sigilo",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>La habilidad de moverse sin hacer ruido ni ser visto, de esconderse, ocultarse y desaparecer a simple vista. Se realiza la tirada contra las habilidades de Atención del oponente (aunque una tirada de Atención [Reconocimiento] solo indicará que hay algo extraño en la zona).</p><p>La Dificultad depende del resultado de la tirada de la persona a la que se sigue o de la que el personaje se oculta. Los personajes con el Talento Escala (Positiva) o Don Escala restan su Modificador a impactarle por Escala a su Habilidad. Los personajes con la Limitación Escala (Negativa) suman su Modificador a impactarle por Escala a su Habilidad. Si nadie te está buscando activamente, o no está especialmente atento a si le siguen puedes utilizar estas dificultades como ejemplo.</p><p>Dificultad 5: Pasar desapercibido en una</p><p>multitud de miles de personas, evitar</p><p>ser oído en una zona de obras llena de</p><p>maquinaria pesada, esconderse en una</p><p>zona selvática densa de alguien que te</p><p>busca en avión.</p><p>Dificultad 7: Pasar desapercibido en una</p><p>calle algo llena, evitar ser oído en una calle con algo de tráfico, esconderse tras una roca.</p><p>Dificultad 11: Pasar desapercibido en una calle casi vacía, evitar ser oído al aire libre, esconderse en un portal en la calle, esconderse tras una mesa.</p><p>Dificultad 13: Pasar desapercibido en una calle vacía de día, evitar ser oído en un túnel sin otras fuentes de ruido.</p><p>Dificultad 17: Seguir a alguien en una zona sin ruido, de día y sin lugares en los que ocultarse, esconderse en el único árbol de toda la zona en la que estás.</p><p>Dificultad 21: Desaparecer delante de un grupo de personas que te están mirando.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 102",
+  "clave": "sigilo",
+  "especialidad": "",
+  "categoria": "fisica",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": false,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

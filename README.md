@@ -1,6 +1,16 @@
-# Walküre para Foundry VTT
+# CdB Engine para Foundry VTT · Walküre · Peacemaker
 
-Sistema **no oficial** para jugar a *Walküre* (CdB Engine) en Foundry Virtual Tabletop v13 y v14. Necesitas el manual básico para el texto completo de las reglas: los compendios incluyen resúmenes y la página de referencia de cada elemento.
+Sistema **no oficial** para jugar con el **CdB Engine** en Foundry Virtual Tabletop v13 y v14. Cada mundo elige su **ambientación** en los ajustes del sistema:
+
+| Ambientación | Qué cambia |
+|---|---|
+| **CdB Engine (genérico)** | Fantasía, ciencia ficción o cualquier época de NT 1 a 10: habilidades por NT, razas, magia, psiónica y fe con maná y magia vanciana opcional, y hoja de estilo neutro. |
+| **Walküre** | La ucronía de la II Guerra Mundial y 2075, con el suplemento *Sturm und Drang*. Hoja con estética de expediente militar. |
+| **Peacemaker** | El Salvaje Oeste (1800-1899): procedencias, habilidades de época, fiabilidad de las armas y hoja de cartel de «Se busca». |
+
+La ambientación ajusta las habilidades disponibles, las épocas o procedencias de creación, el aspecto de las hojas y los compendios visibles (se pueden mostrar todos con un ajuste).
+
+Los textos de **CdB Engine** y **Peacemaker** se publican bajo licencia [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) y sus compendios incluyen el texto de las reglas. Los de *Walküre* son resúmenes propios con la página de referencia: necesitas el manual.
 
 <p align="center"><img src="docs/img/expediente.webp" alt="Hoja de personaje: expediente" width="720"></p>
 
@@ -14,8 +24,18 @@ https://github.com/elfonochasis/foundryvtt_walkure/releases/latest/download/syst
 
 Instalación manual:
 
-1. Descarga `walkure.zip` de la [última release](https://github.com/elfonochasis/foundryvtt_walkure/releases/latest) y descomprímelo dentro de la carpeta `Data/systems/` de tu instalación de Foundry (debe quedar `Data/systems/walkure/system.json`).
-2. Reinicia Foundry y crea un mundo con el sistema **Walküre**.
+1. Descarga `cdb-engine.zip` de la [última release](https://github.com/elfonochasis/foundryvtt_walkure/releases/latest) y descomprímelo dentro de `Data/systems/cdb-engine/`.
+2. Reinicia Foundry, crea un mundo con el sistema **CdB Engine** y elige la ambientación en *Configurar ajustes → Ajustes del sistema*.
+
+### Pasar un mundo del antiguo sistema «Walküre»
+
+Hasta la versión 1.3 el sistema se llamaba `walkure`. Para seguir usando un mundo creado con él:
+
+1. Instala este sistema (CdB Engine) por manifiesto.
+2. Con Foundry cerrado, edita `Data/worlds/<tu-mundo>/world.json` y cambia `"system": "walkure"` por `"system": "cdb-engine"`.
+3. Abre el mundo como DJ: el sistema convierte automáticamente rutas de imágenes y datos, fija la ambientación Walküre y recarga. Si hiciera falta repetirlo, ejecuta `game.cdb.migrarDesdeWalkure()` en la consola.
+
+Haz una copia de seguridad del mundo antes. Los ajustes del mundo antiguo (no los datos) vuelven a sus valores por defecto.
 
 ## Capturas
 
@@ -71,7 +91,7 @@ Todos los PNJ del bestiario y de las tropas de *Sturm und Drang*, los personajes
 - Curación natural, primeros auxilios y medicina, liderazgo en combate y reacción de PNJ.
 - Vehículos: integridad por blindaje, averías, conducción limitada por la maniobrabilidad, armas montadas con daño y alcance de la escala de vehículo.
 
-### Compendios
+### Compendios de Walküre
 
 | Compendio | Contenido |
 |---|---|
@@ -90,6 +110,20 @@ Todos los PNJ del bestiario y de las tropas de *Sturm und Drang*, los personajes
 | Tablas del DJ | Reacción de PNJ, dinero inicial y localización de impacto (opcional) |
 | Macros | Reacción, estrés, curación, nuevo turno, iniciativa, atención en grupo, tirada enfrentada, conceder PD y sincronizar estados |
 | Personajes relevantes | Los siete personajes del anexo (Anke Jegen, Dina Savin, Dr. Schimana, Nigel Bold, Bela Cstary, «Fu-Manchú», Viv Pistone) con estadísticas propuestas |
+
+### Compendios de CdB Engine
+
+Con el texto del *Manual del Jugador* y el *Manual del Director de Juego* (CC BY-SA 4.0):
+
+| Compendio | Contenido |
+|---|---|
+| Habilidades | Las 46 habilidades, con su disponibilidad por NT |
+| Talentos | 79 talentos con coste y requisitos |
+| Dones | Los 101 dones con sus orígenes posibles; al arrastrarlos se elige el origen |
+| Limitaciones | 41 limitaciones, incluidas Causa Fatiga, Gasta Maná y Poder Inestable |
+| Aspectos | 29 aspectos de ejemplo |
+| Plantillas | Plantillas raciales de fantasía y ciencia ficción y plantillas profesionales de NT 1 a 10 |
+| Bestiario del DJ | 161 animales, criaturas y PNJ humanoides |
 
 ## Suplemento *Sturm und Drang*
 
@@ -116,8 +150,19 @@ Los buques de guerra solo se describen como trasfondo en el libro y no tienen fi
 - **Tirada enfrentada** entre dos tokens; el empate favorece al que se defiende.
 - **Hoja**: asistente de creación (nivel de poder, época, destino y dinero inicial), buscador de habilidades, botones ± de PD y descripciones desplegables en rasgos y aspectos.
 
+## Poderes (CdB Engine)
+
+La pestaña **Poderes** aparece en la ambientación genérica o cuando un personaje tiene dones de origen mágico, psiónico, religioso o superheroico:
+
+- **Usar** un don tira su propia habilidad («Don (Origen)», que se crea sin entrenar al añadir el don), aplica su coste de fatiga (Causa Fatiga) o de maná (Gasta Maná) y avisa de los fenómenos de los poderes inestables (un 8 en los dados).
+- **Maná** propio (2 puntos por PD) con recuperación según la zona de maná.
+- **Magia vanciana** (ajuste opcional): Puntos de Poder = Voluntad × 10 para preparar hechizos cada día; solo se usan los preparados.
+- Límite de dones de poder: el doble de la Voluntad.
+
 ## Ajustes
 
+- **Ambientación** y **Mostrar compendios de todas las ambientaciones** (mundo).
+- **Magia vanciana** (mundo).
 - **Reiniciar AC e iniciativa cada turno** (mundo).
 - **Dificultad 7 contra secundarios**, **Fatiga por combate cuerpo a cuerpo** y **Estados de token automáticos** (mundo).
 - **Envejecer documentos** (cliente): desactívalo si prefieres hojas limpias sin manchas.
@@ -131,7 +176,7 @@ Los buques de guerra solo se describen como trasfondo en el libro y no tienen fi
 
 ## Licencia
 
-El código y los estilos de este sistema se distribuyen bajo licencia MIT. Las fuentes incluidas conservan sus licencias (ver `fonts/`). Los retratos de `assets/retratos` usan iconos de [game-icons.net](https://game-icons.net) bajo [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), recoloreados y compuestos; los autores de cada icono figuran en `assets/retratos/CREDITOS.md`. *Walküre* y sus contenidos pertenecen a sus autores y editores; los datos de los compendios se incluyen para uso personal con el manual.
+El código y los estilos de este sistema se distribuyen bajo licencia MIT. Los textos de *CdB Engine* (Pablo Jaime Conill «Zonk-PJ») y *Peacemaker* (Pedro Gil, Cristóbal Sánchez y Zonk-PJ, Nosolorol Ediciones) incluidos en sus compendios se distribuyen bajo [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), igual que los originales; se han reformateado para Foundry. Las fuentes incluidas conservan sus licencias (ver `fonts/`). Los retratos de `assets/retratos` usan iconos de [game-icons.net](https://game-icons.net) bajo [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), recoloreados y compuestos; los autores de cada icono figuran en `assets/retratos/CREDITOS.md`. *Walküre* y sus contenidos pertenecen a sus autores y editores; los datos de los compendios se incluyen para uso personal con el manual.
 
 ## Desarrollo
 

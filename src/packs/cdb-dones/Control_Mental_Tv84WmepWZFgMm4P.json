@@ -1,0 +1,47 @@
+{
+ "_id": "Tv84WmepWZFgMm4P",
+ "_key": "!items!Tv84WmepWZFgMm4P",
+ "name": "Control Mental",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Mágico, Psiónico, Racial, Superheroico y Tecnológico.</p><p>Requiere Habilidad: Control Mental (Origen).</p><p>El personaje con este Don puede, sea por medio de magia, de psiónica, de alguna extraña habilidad racial o incluso por medio de algún aparato tecnológico, afectar a las mentes de otras personas (pero no controlar a otras personas, para eso adquiere el Don Dominación con la Modificación Dominación Mental). El personaje puede provocar cambios en recuerdos de menos de un año, puede parecer otra persona a los ojos del objetivo, o incluso provocar alucinaciones sobre los sentidos para convencerles de que lo que dices es cierto, etc.</p><p>Para usar este Don personaje debe ver al objetivo y estar a 3 metros como máximo de él. Tras esto debe realizar una Acción Mental y superar una Tirada de la Habilidad Control Mental (Origen) contra dificultad 9. Si la supera el personaje podrá afectar a la mente del objetivo, cambiando breves recuerdos (para que crea que le conoce), hacerle creer que es otra persona, como un superior, o simplemente provocar una alucinación sobre sus sentidos para que piense que esos no son los droides que busca. Los efectos del Don duran 1 minuto + el Grado de Éxito de la Tirada en minutos, pero luego el objetivo recuerda todo lo que ha sucedido y lo que ha hecho. Si el origen es Psiónico el objetivo puede hacer una Tirada de Voluntad para intentar bloquear el ataque, pero deberá realizar una Acción Mental (y tener AC disponibles para hacerla) para realizar el bloqueo.</p><p>Si se combina con la Limitación Causa Fatiga se considerará uso del Don a efectos de obtener Fatiga cada intento de realzar un Control Mental, tenga efecto o no.</p><p>Modificaciones: En la mayoría de casos se deberán definir antes de comprar el Don, pero algunos orígenes pueden admitir modificaciones posteriores de este, a voluntad del DJ.</p><p>Horas en lugar de minutos: La duración</p><p>la Limitación es de 1 hora + el Grado de</p><p>Éxito de la Tirada en horas. +5 PD</p><p>Días en lugar de horas: La duración</p><p>la Limitación es de 1 día + el Grado de</p><p>Éxito de la Tirada en días. +15 PD</p><p>Alcance Extendido: Es necesario</p><p>adquirir cada aumento por separado, en</p><p>el orden que se presentan. El personaje</p><p>podrá usar el Don en personajes que se</p><p>encuentren en la distancia en metros</p><p>indicada.</p><p>Alcance 6 m.: +1 PD.</p><p>Alcance 9 m.: +1 PD</p><p>Alcance 12 m.: +1 PD.</p><p>Cuesta 9 Puntos de Desarrollo, más el coste de las Modificaciones elegidas.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 167",
+  "origen": "magico",
+  "origenes": "mágico, psiónico, racial, superheroico, tecnológico",
+  "coste": 9,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Control Mental (Origen)",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

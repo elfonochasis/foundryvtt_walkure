@@ -1,0 +1,93 @@
+{
+ "_id": "A9qGRIS02KWGd9My",
+ "_key": "!items!A9qGRIS02KWGd9My",
+ "name": "Político",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Coste: 62 PD</p><p>El personaje no solo es miembro de un partido político, sino que puede tener un cierto nivel dentro del partido, no demasiado, pero si lo suficiente como para hacerse notar más.</p><p>Habilidades: Agilidad 1, Atención 1, Averiguar intenciones 2, Conocimiento (Leyes) 2, Engañar 2, Etiqueta 2, Liderazgo 1, Persuadir 2, Vigor 1, Voluntad 1.</p><p>Talentos: Carismático (7 PD).</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 73",
+  "epoca": "nt7_10",
+  "coste": 62,
+  "habilidades": [
+   {
+    "nombre": "Agilidad",
+    "clave": "agilidad",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Atención",
+    "clave": "atencion",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Averiguar intenciones",
+    "clave": "averiguarIntenciones",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Conocimiento (Leyes)",
+    "clave": "conocimiento",
+    "especialidad": "Leyes",
+    "nivel": 2
+   },
+   {
+    "nombre": "Engañar",
+    "clave": "enganar",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Etiqueta",
+    "clave": "etiqueta",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Liderazgo",
+    "clave": "liderazgo",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Persuadir",
+    "clave": "persuadir",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Vigor",
+    "clave": "vigor",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Voluntad",
+    "clave": "voluntad",
+    "especialidad": "",
+    "nivel": 1
+   }
+  ],
+  "talentos": "Carismático (7 PD).",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "QsUkuTBGOTAbrsoC",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

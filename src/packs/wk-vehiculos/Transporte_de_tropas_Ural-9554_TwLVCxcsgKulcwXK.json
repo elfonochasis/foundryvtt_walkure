@@ -1,0 +1,132 @@
+{
+ "_id": "TwLVCxcsgKulcwXK",
+ "_key": "!actors!TwLVCxcsgKulcwXK",
+ "name": "Transporte de tropas Ural-9554",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-apc.svg",
+ "system": {
+  "tipo": "pesado",
+  "subtipo": "",
+  "nt": 7,
+  "nacionalidad": "China, Unión Soviética",
+  "autonomia": "640",
+  "carga": "220",
+  "coste": "92.000",
+  "blindaje": 3,
+  "maniobrabilidad": 2,
+  "sensores": 0,
+  "tieneSensores": true,
+  "vel": 40,
+  "velMax": 160,
+  "mov": 0,
+  "tripulantes": "3",
+  "pasajeros": "25",
+  "escala": 7,
+  "modDano": 7,
+  "rd": 7,
+  "multAlcance": "x2",
+  "modDificultad": -3,
+  "sistemas": "Piloto/Comunicaciones, Artillero y Artillero/Sensores",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Telecomunicación Tecnológica (200 km o Red de Telecomunicaciones).</p>",
+  "descripcion": "<p>Ficha técnica del manual básico de Walküre, pág. 403.</p>"
+ },
+ "items": [
+  {
+   "_id": "52z90CYSwI6SedPA",
+   "_key": "!actors.items!TwLVCxcsgKulcwXK.52z90CYSwI6SedPA",
+   "name": "Norinco Maiching 10B (x2)",
+   "type": "arma",
+   "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "Manual básico de Walküre, pág. 403",
+    "categoria": "pesada",
+    "habilidad": "",
+    "dano": "7",
+    "alcance": "10/1.000/3.000",
+    "cdf": "20A",
+    "cargador": "",
+    "municion": {
+     "value": 0,
+     "max": 0
+    },
+    "energia": "",
+    "area": 0,
+    "vigorMin": 0,
+    "penalizadorAC": 0,
+    "costeAC": 0,
+    "estorbo": 0,
+    "nacionalidad": "",
+    "nt": "7",
+    "coste": "",
+    "notas": "",
+    "danoFatiga": false,
+    "dosManos": false,
+    "montada": true,
+    "equipada": true,
+    "mods": {
+     "ac": 0,
+     "ini": 0,
+     "mov": 0,
+     "rd": 0,
+     "rdFatiga": 0,
+     "dano": 0,
+     "danoPelea": 0,
+     "escala": 0
+    }
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  }
+ ],
+ "effects": [],
+ "folder": "dKKlQHELTcIT8QL6",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Transporte de tropas Ural-9554",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-apc.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

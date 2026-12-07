@@ -1,0 +1,32 @@
+{
+ "_id": "muOeJHUpLp5qGKDp",
+ "_key": "!items!muOeJHUpLp5qGKDp",
+ "name": "Hombres-Lagarto",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Coste: 24 PD</p><p>Esta plantilla representa a los hombreslagarto, criaturas de sangre fría que se pueden encontrar en lugares pantanosos y húmedos. En algunas ambientaciones los muestran como poco más que animales sanguinarios capaces de construir herramientas rudimentarias, pero en otras son lo que queda de antiguos imperios que dominaron el mundo hace siglos.</p><p>Habilidades Entrenadas: Los hombreslagarto se marcarán como Habilidades</p><p>Entrenadas:</p><p>Agilidad.</p><p>Atención.</p><p>Esquivar.</p><p>intimidar.</p><p>Pelea.</p><p>Sigilo.</p><p>Supervivencia.</p><p>Vigor.</p><p>Voluntad.</p><p>Escoge una de entre: Arcos, Armas</p><p>Arrojadizas, Armas a 1 Mano o Armas</p><p>a 2 Manos.</p><p>Dones Raciales: Cola (11 PD), Visión Nocturna (5 PD) y además escoge uno de entre: Adherencia (8 PD), Camaleón (8 PD) o Resistencia al Daño Físico (8 PD).</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 41",
+  "epoca": "",
+  "coste": 24,
+  "habilidades": [],
+  "talentos": "",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "xoPrFCfsCoT9aKgF",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "_id": "e5DlYydwPZswY8Wm",
+ "_key": "!items!e5DlYydwPZswY8Wm",
+ "name": "M16A4, 5,56 OTAN",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/fusil.svg",
+ "system": {
+  "descripcion": "",
+  "referencia": "Manual básico de Walküre, pág. 261-321",
+  "categoria": "larga",
+  "habilidad": "",
+  "dano": "4",
+  "alcance": "2/550/1.000",
+  "cdf": "15A, 3R, 4S",
+  "cargador": "20, 30 o 100",
+  "municion": {
+   "value": 20,
+   "max": 20
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 2.3,
+  "nacionalidad": "EE.UU.",
+  "nt": "6",
+  "coste": "750",
+  "notas": "El Estorbo depende del Cargador que se lleve.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "n7ZdMYoyFpvmDHsc",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

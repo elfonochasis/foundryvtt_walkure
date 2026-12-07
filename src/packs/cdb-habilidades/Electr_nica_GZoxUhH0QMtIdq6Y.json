@@ -1,0 +1,35 @@
+{
+ "_id": "GZoxUhH0QMtIdq6Y",
+ "_key": "!items!GZoxUhH0QMtIdq6Y",
+ "name": "Electrónica",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Disponible: NT 6 a 10.</p><p>Conocimiento y habilidad en el manejo y mantenimiento de aparatos electrónicos. Sirve también para forzar cerraduras electrónicas, arreglar cualquier cosa que funcione con electricidad, diseñar y construir instalaciones eléctricas (probablemente unido a una tirada de Ingeniería o Mecánica), etc. En el Capítulo 7: Resolución de Acciones se tratan las reparaciones con mayor profundidad.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 97",
+  "clave": "electronica",
+  "especialidad": "",
+  "categoria": "tecnica",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": true,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

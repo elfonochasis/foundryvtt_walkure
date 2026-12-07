@@ -1,0 +1,60 @@
+{
+ "_id": "9FFoNAgh10RfCNzW",
+ "_key": "!items!9FFoNAgh10RfCNzW",
+ "name": "Armalite NR-7 Needler Rifle",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/fusil.svg",
+ "system": {
+  "descripcion": "",
+  "referencia": "Manual básico de Walküre, pág. 261-321",
+  "categoria": "larga",
+  "habilidad": "",
+  "dano": "3",
+  "alcance": "3/150/300",
+  "cdf": "5S, 3R",
+  "cargador": "100",
+  "municion": {
+   "value": 100,
+   "max": 100
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 1.0,
+  "nacionalidad": "Reino Unido, EE.UU.",
+  "nt": "7",
+  "coste": "850",
+  "notas": "Utiliza munición de 3mm",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Q5HbxjCUfiwcOT56",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

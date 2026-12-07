@@ -1,0 +1,28 @@
+{
+ "_id": "vQYAt5CYR0aomzRI",
+ "_key": "!items!vQYAt5CYR0aomzRI",
+ "name": "Quijotesco",
+ "type": "aspecto",
+ "img": "systems/cdb-engine/assets/icons/aspecto.svg",
+ "system": {
+  "descripcion": "<p>El personaje lucha vigorosamente por causas perdidas: ayudar a los necesitados, a los pobres y a las abuelas que cruzan la calle (solo en los casos más graves). Puede que sea El Último Boy-Scout. o quizás tenga una Delusión por la que Siga el Código de los Jedi. o simplemente No Soporta Ver Sufrir a la Gente.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 83",
+  "aplicacion": "",
+  "invocacion": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

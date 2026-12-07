@@ -1,0 +1,42 @@
+{
+ "_id": "X2AIqbXFUDfuirGq",
+ "_key": "!items!X2AIqbXFUDfuirGq",
+ "name": "Munición 12,7 x 99 mm (.50 BMG)",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/municion.svg",
+ "system": {
+  "descripcion": "<p>Coste por proyectil: 4 cr (multiplica por 5 o 10 si se compran sueltos).</p>",
+  "referencia": "Manual básico de Walküre, pág. 314-315",
+  "categoria": "munición",
+  "cantidad": 0,
+  "estorbo": 0,
+  "nt": "6",
+  "coste": "4 cr/u",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "9AyBHBDJUOaKJ6Lb",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

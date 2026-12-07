@@ -42,6 +42,9 @@ export class PersonajeData extends foundry.abstract.TypeDataModel {
         perdida: num(0)
       }),
       estres: num(0, { min: 0 }),
+      locura: num(0, { min: 0 }),
+      corrupcion: num(0, { min: 0 }),
+      mana: new F.SchemaField({ pd: num(0, { min: 0 }), gastado: num(0, { min: 0 }) }),
       heridas: new F.SchemaField({ marcadas: num(0, { min: 0 }) }),
       fatiga: new F.SchemaField({ marcadas: num(0, { min: 0 }) }),
       combate: new F.SchemaField({
@@ -189,9 +192,18 @@ export class PersonajeData extends foundry.abstract.TypeDataModel {
     this.humanidadPerdidaRasgos = perdidaRasgos;
     this.humanidadValor = Math.max(0, Math.min(99, humBase + this.humanidad.comprada * 5 - perdidaRasgos - this.humanidad.perdida));
     this.estabilidad = this.humanidadValor - this.estres;
+    this.estabilidadLocura = this.humanidadValor - (this.locura ?? 0);
+    this.estabilidadCorrupcion = this.humanidadValor - (this.corrupcion ?? 0);
+    // Maná propio (variante de Maná, CdB Engine pág. 147): 2 puntos por PD
+    this.manaMax = (this.mana?.pd ?? 0) * 2;
+    this.manaValor = Math.max(0, this.manaMax - (this.mana?.gastado ?? 0));
+    // Magia vanciana (CdB Engine pág. 146): Puntos de Poder = Voluntad × 10; se reparten entre los hechizos preparados
+    const poderes = (this.parent?.items ?? []).filter(i => i.type === "don" && WALKURE.origenesPoder.includes(i.system.origen));
+    this.tienePoderes = poderes.length > 0 || (this.mana?.pd ?? 0) > 0;
+    this.puntosPoder = { max: Math.max(0, (this.base?.voluntad ?? 0)) * 10, usados: poderes.filter(i => i.system.preparado).reduce((a, i) => a + (i.system.coste ?? 0) * (i.system.nivel ?? 1), 0) };
 
     // Contabilidad de Puntos de Desarrollo (creación y experiencia)
-    const coste = { habilidades: 0, talentos: 0, dones: 0, limitaciones: 0, plantillas: 0, implantes: 0, humanidad: this.humanidad.comprada };
+    const coste = { habilidades: 0, talentos: 0, dones: 0, limitaciones: 0, plantillas: 0, implantes: 0, humanidad: this.humanidad.comprada, mana: this.mana?.pd ?? 0 };
     let gratis = 0;
     for (const s of skills) {
       const sy = s.system;
@@ -207,7 +219,7 @@ export class PersonajeData extends foundry.abstract.TypeDataModel {
       if (it.type === "plantilla") coste.plantillas += sy.coste ?? 0;
       if (it.type === "implante") coste.implantes += sy.costePD ?? 0;
     }
-    const gastados = coste.habilidades + coste.talentos + coste.dones + coste.plantillas + coste.implantes + coste.humanidad - coste.limitaciones;
+    const gastados = coste.habilidades + coste.talentos + coste.dones + coste.plantillas + coste.implantes + coste.humanidad + coste.mana - coste.limitaciones;
     const disponibles = this.pd.recibidos + this.pd.experiencia;
     const np = WALKURE.nivelesPoder[this.nivelPoder] ?? WALKURE.nivelesPoder.normal;
     this.contabilidad = {
@@ -345,6 +357,10 @@ export class DonData extends BaseItemData {
       modificaciones: str(""),
       efecto: str(""),
       activo: bool(true),
+      consumo: new F.SchemaField({ tipo: str("ninguno"), cantidad: num(1, { min: 0 }) }),
+      inestable: bool(false),
+      preparado: bool(false),
+      dificultad: num(0, { min: 0 }),
       especial: str(""),
       mods: modsField()
     };
@@ -401,6 +417,8 @@ export class ArmaData extends BaseItemData {
       alcance: str(""),
       cdf: str("1"),
       cargador: str(""),
+      fiabilidad: num(0, { min: 0 }),
+      acRecarga: str(""),
       municion: new F.SchemaField({ value: num(0, { min: 0 }), max: num(0, { min: 0 }) }),
       energia: str(""),
       area: num(0),

@@ -1,0 +1,32 @@
+{
+ "_id": "LqvfI8HIu3pU5ThQ",
+ "_key": "!items!LqvfI8HIu3pU5ThQ",
+ "name": "Arlar (Alienígenas)",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Coste: 15 PD</p><p>Los arlar son una raza alienígena de aspecto humanoide proveniente de herbívoros rumiantes. Los arlar son un pueblo paciente y pacífico. Los psiónicos son poco comunes entre los Arlar, pero no desconocidos.</p><p>Origen: Arlarit.</p><p>Aspectos: Pacifista es un Aspecto común entre los arlar, pero también lo es todo tipo de Aspectos que denoten una disposición tranquila. Pero por otro lado, y quizás como contrapunto, los arlar son muy tercos, y suelen tener también algún Aspecto que refleje dicha tozudez.</p><p>Habilidades Entrenadas: Los arlar se marcarán como Habilidades Entrenadas:</p><p>Agilidad.</p><p>Atención.</p><p>Esquivar.</p><p>Etiqueta.</p><p>Persuadir.</p><p>Vigor.</p><p>Voluntad.</p><p>Escoge una de entre: Computadora, Co-</p><p>municaciones o Sensores.</p><p>Escoge un Conocimiento o Ciencia cua-</p><p>lesquiera.</p><p>Escoge una de entre: Conducir Vehículo</p><p>(Ligeros) o Pilotar (Aeronave o Astronave).</p><p>Dones Raciales: Cuernos (12 PD), Estómago de Acero (3 PD).</p><p>Lenguaje: Arlaran.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 47",
+  "epoca": "",
+  "coste": 15,
+  "habilidades": [],
+  "talentos": "",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "sZbjjHCn7tQFD462",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "_id": "XYPpvYo4osLLFYaY",
+ "_key": "!items!XYPpvYo4osLLFYaY",
+ "name": "Sin Brazos",
+ "type": "limitacion",
+ "img": "systems/cdb-engine/assets/icons/limitacion.svg",
+ "system": {
+  "descripcion": "<p>El personaje (o su raza) no tiene brazos ni manos, lo que le impedirá manipular objetos. Adquirir esta Limitación no impide tener un Don como Telequinesis, pero debería estar justificado requiere el permiso del DJ. Es posible que existan razas completas de Telequinéticos sin brazos, pero de nuevo queda a opción del DJ.</p><p>Proporciona 13 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 222",
+  "pd": 13,
+  "nivel": 1,
+  "nivelMax": 1,
+  "efecto": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

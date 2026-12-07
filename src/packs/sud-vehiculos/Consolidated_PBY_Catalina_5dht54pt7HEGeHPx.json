@@ -3,7 +3,7 @@
  "_key": "!actors!5dht54pt7HEGeHPx",
  "name": "Consolidated PBY Catalina",
  "type": "vehiculo",
- "img": "systems/walkure/assets/retratos/vehiculo-bomber.svg",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-bomber.svg",
  "system": {
   "tipo": "aeronave",
   "subtipo": "",
@@ -40,7 +40,7 @@
    "_key": "!actors.items!5dht54pt7HEGeHPx.5tsA4b5RTeZJHG5V",
    "name": "Browning M2 (x3) calibre .50",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/arma.svg",
+   "img": "systems/cdb-engine/assets/icons/arma.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 219",
@@ -100,7 +100,7 @@
    "_key": "!actors.items!5dht54pt7HEGeHPx.u9eqo9e1cl8OPS3y",
    "name": "Browning M1919 (x2), 7,62x51",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/arma.svg",
+   "img": "systems/cdb-engine/assets/icons/arma.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 219",
@@ -178,7 +178,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "systems/walkure/assets/retratos/vehiculo-bomber.svg"
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-bomber.svg"
   },
   "disposition": 0,
   "displayBars": 20,

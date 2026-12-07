@@ -3,7 +3,7 @@
  "_key": "!actors!FGX7DNGxbzJv2bMV",
  "name": "Tractor M4",
  "type": "vehiculo",
- "img": "systems/walkure/assets/retratos/vehiculo-city-car.svg",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-city-car.svg",
  "system": {
   "tipo": "ligero",
   "subtipo": "",
@@ -40,7 +40,7 @@
    "_key": "!actors.items!FGX7DNGxbzJv2bMV.LcxhCIkSzByEefGp",
    "name": "Browning M2HB",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/ametralladora.svg",
+   "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 139",
@@ -118,7 +118,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "systems/walkure/assets/retratos/vehiculo-city-car.svg"
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-city-car.svg"
   },
   "disposition": 0,
   "displayBars": 20,

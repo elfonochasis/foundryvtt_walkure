@@ -1,0 +1,57 @@
+{
+ "_id": "0ljbq7u9Eso0lQX5",
+ "_key": "!items!0ljbq7u9Eso0lQX5",
+ "name": "Erudito",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Coste: 60 PD</p><p>Esta Plantilla sirve para representar a aquellas personas versadas en varios campos de conocimiento y que viven de enseñar ese conocimiento, o ponerlo en servicio de otros.</p><p>Habilidades: Averiguar intenciones 1, Engañar 0, Etiqueta 2, oficio (Escribano) 1, Persuadir 1. Escoge 1 Habilidad a 3, 2 Habilidades a 2 y 1 Habilidad a 0 de la siguiente lista: Ciencia (Filosofía Natural), Ciencia (ingeniería), Ciencia (Matemáticas), Ciencia (Medicina), Conocimiento (Arte), Conocimiento (Geografía), Conocimiento (Historia), Conocimiento (Leyes) y Conocimiento (Lingüística).</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 59",
+  "epoca": "nt1_4",
+  "coste": 60,
+  "habilidades": [
+   {
+    "nombre": "Averiguar intenciones",
+    "clave": "averiguarIntenciones",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Engañar",
+    "clave": "enganar",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Etiqueta",
+    "clave": "etiqueta",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "oficio (Escribano)",
+    "clave": "oficio",
+    "especialidad": "Escribano",
+    "nivel": 1
+   }
+  ],
+  "talentos": "",
+  "aspectos": "",
+  "requisitos": "Persuadir 1. Escoge 1 Habilidad a 3"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "1eCmOL992wTcYBiB",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

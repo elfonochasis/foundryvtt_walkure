@@ -3,7 +3,7 @@
  "_key": "!actors!h6fvTeiy6tmhWGTq",
  "name": "M26 Pershing",
  "type": "vehiculo",
- "img": "systems/walkure/assets/retratos/vehiculo-battle-tank.svg",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-battle-tank.svg",
  "system": {
   "tipo": "pesado",
   "subtipo": "",
@@ -40,7 +40,7 @@
    "_key": "!actors.items!h6fvTeiy6tmhWGTq.zVJ7ROWBeJJyUMIF",
    "name": "Cañón M3 90mm",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/arma.svg",
+   "img": "systems/cdb-engine/assets/icons/arma.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 139",
@@ -100,7 +100,7 @@
    "_key": "!actors.items!h6fvTeiy6tmhWGTq.ffzlYoMDj2szhES2",
    "name": "Browning M2 calibre .50",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/ametralladora.svg",
+   "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 139",
@@ -160,7 +160,7 @@
    "_key": "!actors.items!h6fvTeiy6tmhWGTq.lhLYIVGpKvdGqSKu",
    "name": "Browning M1919 (x2)",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/ametralladora.svg",
+   "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 139",
@@ -238,7 +238,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "systems/walkure/assets/retratos/vehiculo-battle-tank.svg"
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-battle-tank.svg"
   },
   "disposition": 0,
   "displayBars": 20,

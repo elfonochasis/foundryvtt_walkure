@@ -1,0 +1,41 @@
+{
+ "_id": "pAK5xk6KJowL2FSn",
+ "_key": "!items!pAK5xk6KJowL2FSn",
+ "name": "Puños/Pies de Acero",
+ "type": "talento",
+ "img": "systems/cdb-engine/assets/icons/talento.svg",
+ "system": {
+  "descripcion": "<p>Los distintos niveles del Talento Puños / Pies de Acero permiten al personaje pegar puñetazos o patadas haciendo más daño del que sería normal. Puños de Acero aumenta en 1 la Bonificación al Daño por nivel del personaje al pegar puñetazos cada vez que se adquiere (y si se tiene el Don Garras aumenta también el Daño de estas). Pies de Acero aumenta en 1 la Bonificación al Daño por nivel al pegar patadas (y si se tiene el Don Garras en los pies aumenta también el Daño de estas). Si se quieren tener los dos se deben comprar por separado. Los dos Talentos tienen un máximo de 3 niveles.</p><h4>Puños de Hierro</h4><p>Requisitos: Estar Entrenado en Pelea.</p><p>El personaje tiene un +1 a la Bonificación al Daño al atacar con sus manos (o garras), como en la Maniobra Puñetazo.</p><p>Cuesta 7 Puntos de Desarrollo.</p><h4>Puños de Acero</h4><p>Requisitos: Puños de Hierro. Tener la Habilidad Pelea a +3 o más.</p><p>El personaje ha aprendido a golpear de forma mucho más efectiva, aprovechándose de sus capacidades innatas, y obteniendo un bono adicional de +1 a la Bonificación al Daño, bajo las mismas condiciones.</p><p>Cuesta 7 Puntos de Desarrollo.</p><h4>Puños de Diamante</h4><p>Requisitos: Puños de Acero. Tener la Habilidad Pelea a +6 o más.</p><p>Los puñetazos del personaje son más efectivos aún si cabe, obteniendo un bono adicional de +1 a la Bonificación al Daño, bajo las mismas condiciones.</p><p>Cuesta 7 Puntos de Desarrollo.</p><h4>Pies de Hierro</h4><p>Requisitos: Estar Entrenado en Pelea.</p><p>El personaje tiene un +1 a la Bonificación al Daño al atacar con sus pies (o garras), como en la Maniobra Patada.</p><p>Cuesta 7 Puntos de Desarrollo.</p><h4>Pies de Acero</h4><p>Requisitos: Pies de Hierro. Tener la Habilidad Pelea a +3 o más.</p><p>El personaje ha aprendido a golpear de forma mucho más efectiva, aprovechándose de sus capacidades innatas, y obteniendo un bono adicional de +1 a la Bonificación al Daño, bajo las mismas condiciones.</p><p>Cuesta 7 Puntos de Desarrollo.</p><h4>Pies de Diamante</h4><p>Requisitos: Pies de Acero. Tener la Habilidad Pelea a +6 o más.</p><p>Las patadas del personaje son más efectivas aún si cabe, obteniendo un bono adicional de +1 a la Bonificación al Daño, bajo las mismas condiciones.</p><p>Cuesta 7 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 119",
+  "coste": 7,
+  "nivel": 1,
+  "nivelMax": 6,
+  "efecto": "Requisitos: Estar Entrenado en Pelea. Costes por nivel: 7, 7, 7, 7, 7, 7 PD.",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

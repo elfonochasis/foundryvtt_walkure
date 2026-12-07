@@ -1,0 +1,47 @@
+{
+ "_id": "0Nqu1SsH5R40fVTD",
+ "_key": "!items!0Nqu1SsH5R40fVTD",
+ "name": "Servidores",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Mágico, Racial y Superheroico.</p><p>El personaje puede “infectar” a otras personas con una enfermedad de origen supernatural (vampirismo, licantropía, zombificación), o implantar huevos de donde salen crías.</p><p>Cuando se adquiere el Don Servidores debe especificarse un ataque (sea garras, un mordisco, etc.) que transmite la enfermedad. Cuando el personaje cause una Herida o superior a alguien con dicho ataque este deberá igualar o superar una tirada de Vigor contra una dificultad igual a 7+ el daño recibido o se verá infectado por la enfermedad.</p><p>Aquellos que fallen la tirada recibirán inmediatamente la Plantilla de la criatura sobrenatural en la que se transforma. El Coste en PD de dicha Plantilla debe ser aprobado por el DJ, y recomendamos que no supere 1 tercera parte del Nivel de Poder de la Campaña.</p><p>Si se combina con la Limitación Causa Fatiga se considerará uso del Don a efectos de obtener Fatiga cada intento de infectar a alguien con la enfermedad, tenga efecto o no el ataque.</p><p>Modificaciones: En la mayoría de casos se deberán definir antes de comprar el Don, pero algunos orígenes pueden admitir modificaciones posteriores de este, a voluntad del DJ.</p><p>Dominar Servidores: El personaje que</p><p>adquiera esta Modificación puede tener</p><p>bajo su control personajes que no sumen</p><p>más del doble de sus propios Puntos de</p><p>Desarrollo. Así un personaje de 150 PD</p><p>con esta Modificación podrá transformar</p><p>y controlar hasta 300PD en Servidores.</p><p>una vez llegue a esta cantidad los ataques</p><p>seguirán creando Servidores, pero no</p><p>estarán bajo su control. +13 PD.</p><p>Transmisor Adicional: Permite tener un</p><p>tipo de ataque o efecto de transmisión de la</p><p>enfermedad adicional (como por ejemplo</p><p>compartir fluidos). +1 PD por Transmisor.</p><p>Implantar Huevos: En lugar de</p><p>proporcionar una enfermedad coloca de 1</p><p>a 3 huevos en la víctima, que crecen desde</p><p>dentro y la matan (tras 3d6+6 horas) si no</p><p>son extirpados a tiempo (con una tirada</p><p>de Ciencia [Medicina o Xenología] hecha</p><p>en un quirófano de NT 6 o más contra</p><p>dificultad 13). Cuesta +8 PD el primer</p><p>huevo, +5 PD por cada huevo adicional</p><p>hasta un máximo de 3.</p><p>Cuesta 22 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 198",
+  "origen": "magico",
+  "origenes": "mágico, racial, superheroico",
+  "coste": 22,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

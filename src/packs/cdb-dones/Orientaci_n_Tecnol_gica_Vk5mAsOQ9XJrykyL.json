@@ -1,0 +1,47 @@
+{
+ "_id": "Vk5mAsOQ9XJrykyL",
+ "_key": "!items!Vk5mAsOQ9XJrykyL",
+ "name": "Orientación Tecnológica",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Biomod, Implante, Psiónico, Superheroico y Tecnológico.</p><p>Este Don tiene 2 niveles. Si se adquiere el primer nivel siempre se sabe en qué dirección está el Norte, y se puede desandar todo lo que se ha andado durante el último mes.</p><p>Si se adquiere el segundo nivel el personaje siempre sabe en qué punto en las 3 dimensiones se encuentra, con un margen de error de medio metro, y siempre se recuerda dónde se encuentra un lugar una vez se visita. Esto es muy útil en la Navegación, permitiendo a los que tengan dos niveles en este Don pueden hacer tiradas de Navegación para astrogar sin necesidad de utilizar un ordenador.</p><p>Si se combina con la Limitación Causa Fatiga cada hora de uso del Don causa 1 Punto de Fatiga al personaje usando el Don, aparte del Punto de Fatiga que pierde por activarlo.</p><p>Cuesta 4 Puntos de Desarrollo por nivel.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 193",
+  "origen": "biomod",
+  "origenes": "biomod, implante, psiónico, superheroico, tecnológico",
+  "coste": 4,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 4,
+  "requiereHabilidad": "",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

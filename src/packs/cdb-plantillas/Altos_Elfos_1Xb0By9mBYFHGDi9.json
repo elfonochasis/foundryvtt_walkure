@@ -1,0 +1,32 @@
+{
+ "_id": "1Xb0By9mBYFHGDi9",
+ "_key": "!items!1Xb0By9mBYFHGDi9",
+ "name": "Altos Elfos",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Coste: 16 PD</p><p>Esta plantilla representa a los altos elfos, que son los elfos más cultos y los más cercanos a la magia, lo que les permite tener una empatía sobrenatural con animales o plantas.</p><p>Estos elfos en los que uno piensa cuando dice la expresión Primeros Nacidos, ligeramente más altos de media que los humanos,</p><p>rACIALES hermosos, de orejas puntiagudas y ojos almendrados, pero justo por eso suelen tratar al resto de especies (incluso al resto de elfos) con un cierto grado de condescendencia.</p><p>Habilidades Entrenadas: Los altos elfos se marcarán como Habilidades Entrenadas:</p><p>Agilidad.</p><p>Atención.</p><p>Etiqueta.</p><p>Esquivar.</p><p>Pelea.</p><p>Supervivencia.</p><p>Vigor.</p><p>Voluntad.</p><p>Escoge una de entre: Conocimiento (Arte),</p><p>Conocimiento (Historia), Conocimiento</p><p>(Saber Arcano) o Conocimiento</p><p>(Teología).</p><p>Escoge una de entre: Arcos o Armas a 1</p><p>Mano.</p><p>Dones Raciales: No Duerme (3 PD), Visión Nocturna (5 PD) y Empatía (Animal o Vegetal, escoge una) (8 PD).</p><p>Opcional: Puede adquirir el Don Racial Longevo (18 PD) pagando los correspondientes Puntos de Desarrollo aparte, y obteniendo sus beneficios.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 37",
+  "epoca": "",
+  "coste": 16,
+  "habilidades": [],
+  "talentos": "",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "xoPrFCfsCoT9aKgF",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

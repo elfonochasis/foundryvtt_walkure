@@ -3,7 +3,7 @@
  "_key": "!actors!W7KhxhlqDVnImZHj",
  "name": "M38 Wolfhound",
  "type": "vehiculo",
- "img": "systems/walkure/assets/retratos/vehiculo-battle-tank.svg",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-battle-tank.svg",
  "system": {
   "tipo": "pesado",
   "subtipo": "",
@@ -40,7 +40,7 @@
    "_key": "!actors.items!W7KhxhlqDVnImZHj.ROvj4iNCqrTDBLS2",
    "name": "Cañón M6 37mm",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/arma.svg",
+   "img": "systems/cdb-engine/assets/icons/arma.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 139",
@@ -100,7 +100,7 @@
    "_key": "!actors.items!W7KhxhlqDVnImZHj.PM6IXa8oV2C4NotX",
    "name": "Browning M2 calibre .50",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/ametralladora.svg",
+   "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 139",
@@ -160,7 +160,7 @@
    "_key": "!actors.items!W7KhxhlqDVnImZHj.lkIB7q3vIbnjKhoW",
    "name": "Browning M1919",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/ametralladora.svg",
+   "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 139",
@@ -238,7 +238,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "systems/walkure/assets/retratos/vehiculo-battle-tank.svg"
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-battle-tank.svg"
   },
   "disposition": 0,
   "displayBars": 20,

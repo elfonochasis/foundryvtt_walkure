@@ -1,0 +1,312 @@
+{
+ "_id": "V72HPzeEZjoKZPtA",
+ "_key": "!actors!V72HPzeEZjoKZPtA",
+ "name": "Tànxiän Zhě-3 / Issledovatel-3",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-battle-mech.svg",
+ "system": {
+  "tipo": "andador",
+  "subtipo": "",
+  "nt": 8,
+  "nacionalidad": "China, Unión Soviética",
+  "autonomia": "910",
+  "carga": "35",
+  "coste": "511.000",
+  "blindaje": 3,
+  "maniobrabilidad": 3,
+  "sensores": 2,
+  "tieneSensores": true,
+  "vel": 0,
+  "velMax": 0,
+  "mov": 7,
+  "tripulantes": "1",
+  "pasajeros": "0",
+  "escala": 3,
+  "modDano": 3,
+  "rd": 3,
+  "multAlcance": "x1",
+  "modDificultad": -1,
+  "sistemas": "Todos",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Escudos 1 (16). Geolocalizador (solo funciona en un planeta). Radar 2km. Soporte Vital.Telecomunicación Tecnológica (200 km o Red de Telecomunicaciones).</p>",
+  "descripcion": "<p>Ficha técnica del manual básico de Walküre, pág. 390.</p>"
+ },
+ "items": [
+  {
+   "_id": "tSMzN7mPJUDKw5lc",
+   "_key": "!actors.items!V72HPzeEZjoKZPtA.tSMzN7mPJUDKw5lc",
+   "name": "Tipo 320 (700 disparos)",
+   "type": "arma",
+   "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "Manual básico de Walküre, pág. 390",
+    "categoria": "pesada",
+    "habilidad": "",
+    "dano": "6",
+    "alcance": "8/750/1.500",
+    "cdf": "20A",
+    "cargador": "",
+    "municion": {
+     "value": 0,
+     "max": 0
+    },
+    "energia": "",
+    "area": 0,
+    "vigorMin": 0,
+    "penalizadorAC": 0,
+    "costeAC": 0,
+    "estorbo": 0,
+    "nacionalidad": "",
+    "nt": "8",
+    "coste": "",
+    "notas": "",
+    "danoFatiga": false,
+    "dosManos": false,
+    "montada": true,
+    "equipada": true,
+    "mods": {
+     "ac": 0,
+     "ini": 0,
+     "mov": 0,
+     "rd": 0,
+     "rdFatiga": 0,
+     "dano": 0,
+     "danoPelea": 0,
+     "escala": 0
+    }
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "uBUMmHQCtauy1rsh",
+   "_key": "!actors.items!V72HPzeEZjoKZPtA.uBUMmHQCtauy1rsh",
+   "name": "Cañón Gauss",
+   "type": "arma",
+   "img": "systems/cdb-engine/assets/icons/arma.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "Manual básico de Walküre, pág. 390",
+    "categoria": "montada",
+    "habilidad": "",
+    "dano": "16",
+    "alcance": "100/5km/25km",
+    "cdf": "5S - 3R",
+    "cargador": "",
+    "municion": {
+     "value": 0,
+     "max": 0
+    },
+    "energia": "",
+    "area": 0,
+    "vigorMin": 0,
+    "penalizadorAC": 0,
+    "costeAC": 0,
+    "estorbo": 0,
+    "nacionalidad": "",
+    "nt": "8",
+    "coste": "",
+    "notas": "",
+    "danoFatiga": false,
+    "dosManos": false,
+    "montada": true,
+    "equipada": true,
+    "mods": {
+     "ac": 0,
+     "ini": 0,
+     "mov": 0,
+     "rd": 0,
+     "rdFatiga": 0,
+     "dano": 0,
+     "danoPelea": 0,
+     "escala": 0
+    }
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "G6WmFLTv8fRKUqQb",
+   "_key": "!actors.items!V72HPzeEZjoKZPtA.G6WmFLTv8fRKUqQb",
+   "name": "Misil Antitanque Guiado (ATGM) (x2)",
+   "type": "arma",
+   "img": "systems/cdb-engine/assets/icons/arma.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "Manual básico de Walküre, pág. 390",
+    "categoria": "montada",
+    "habilidad": "",
+    "dano": "11",
+    "alcance": "10/1km/5km",
+    "cdf": "1S",
+    "cargador": "",
+    "municion": {
+     "value": 0,
+     "max": 0
+    },
+    "energia": "",
+    "area": 3,
+    "vigorMin": 0,
+    "penalizadorAC": 0,
+    "costeAC": 0,
+    "estorbo": 0,
+    "nacionalidad": "",
+    "nt": "8",
+    "coste": "",
+    "notas": "",
+    "danoFatiga": false,
+    "dosManos": false,
+    "montada": true,
+    "equipada": true,
+    "mods": {
+     "ac": 0,
+     "ini": 0,
+     "mov": 0,
+     "rd": 0,
+     "rdFatiga": 0,
+     "dano": 0,
+     "danoPelea": 0,
+     "escala": 0
+    }
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "3qm3q9kFXvTSVV4s",
+   "_key": "!actors.items!V72HPzeEZjoKZPtA.3qm3q9kFXvTSVV4s",
+   "name": "Misil Tierra Aire (GTAM) (x2)",
+   "type": "arma",
+   "img": "systems/cdb-engine/assets/icons/arma.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "Manual básico de Walküre, pág. 390",
+    "categoria": "montada",
+    "habilidad": "",
+    "dano": "12",
+    "alcance": "10/4km/12km",
+    "cdf": "1S",
+    "cargador": "",
+    "municion": {
+     "value": 0,
+     "max": 0
+    },
+    "energia": "",
+    "area": 1,
+    "vigorMin": 0,
+    "penalizadorAC": 0,
+    "costeAC": 0,
+    "estorbo": 0,
+    "nacionalidad": "",
+    "nt": "8",
+    "coste": "",
+    "notas": "",
+    "danoFatiga": false,
+    "dosManos": false,
+    "montada": true,
+    "equipada": true,
+    "mods": {
+     "ac": 0,
+     "ini": 0,
+     "mov": 0,
+     "rd": 0,
+     "rdFatiga": 0,
+     "dano": 0,
+     "danoPelea": 0,
+     "escala": 0
+    }
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  }
+ ],
+ "effects": [],
+ "folder": "UM8fTerETT0jIEOZ",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Tànxiän Zhě-3 / Issledovatel-3",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-battle-mech.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "_id": "cqYWVElDkvCmiLHw",
+ "_key": "!items!cqYWVElDkvCmiLHw",
+ "name": "Ataque Físico",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Biomod, Implante, Mágico, Psiónico, Racial, Religioso y Superheroico.</p><p>Requiere Habilidad: Si el origen es Biomod, implante o Racial se usará la Habilidad Pelea para realizar los ataques. Si el origen es Mágico, Psiónico, Religioso o Superheroico se usará la Habilidad Ataque Físico (Origen), aunque el DJ puede dejar personalizar los nombres de estas, por ejemplo permitiendo que un psiónico cuyos brazos se transformen en espadas llame a la Habilidad Filo Psicometabólico.</p><p>El personaje puede hacer un ataque físico no representado por los Dones Cola, Cuernos o Garras. Este puede ser un ataque de púas, un Biomod que se recubra la piel del usuario de filos, un superhéroe que puede estirarse para golpear a sus adversarios a distancia, una espada creada con energía mental del personaje, etc.</p><p>Al adquirir el Don por 10 PD se obtiene un ataque de Daño 2 + el Grado de Éxito con un Alcance de Cuerpo a Cuerpo. Cada uso se considera una maniobra de ataque cuerpo a cuerpo de 2 AC. Puede lanzar todos los ataques que quiera por turno, siempre que tenga suficientes AC, pero por cada ataque adicional sufre un -1 a todas las acciones que realice ese turno. Los Ataques Físicos se hacen con la Habilidad Pelea, o quizás otra Habilidad, dependiendo del origen y según considere el DJ apropiado para su ambientación. Los Ataques Físicos se pueden esquivar o parar como cualquier otro ataque cuerpo a cuerpo.</p><p>Si se combina con la Limitación Causa Fatiga se considerará uso del Don a efectos de obtener Fatiga cada intento de atacar usando el Don Ataque Físico, tenga efecto o no el ataque.</p><p>Modificaciones: En la mayoría de casos se deberán definir antes de comprar el Don, pero algunos orígenes pueden admitir modificaciones posteriores de este, a voluntad del DJ.</p><p>+1 Daño. Cada +1 Daño cuesta 1 Punto</p><p>de Desarrollo, pudiendo adquirir hasta 8</p><p>niveles, con un máximo de Daño 10. La</p><p>cantidad de +1 al Daño que se pueden</p><p>adquirir nunca podrá ser superior a la</p><p>Voluntad del personaje.</p><p>Aumentos de Alcance: Es necesario ad-</p><p>quirir cada aumento por separado, en el</p><p>orden que se presentan. Los ataques se</p><p>seguirán considerando Cuerpo a Cuerpo,</p><p>y podrán ser esquivados como tales., pero</p><p>usan la regla de alcances de tal forma que</p><p>el Alcance Mínimo tiene dificultad 7, el</p><p>Alcance Efectivo dificultad 9, y el Alcan-</p><p>ce Máximo dificultad 15 y -2 Daño.</p><p>Alcance 1 /5 / 10: +1 PD.</p><p>Alcance 1 /7 / 15: +1 PD.</p><p>Alcance 1 /10 / 20: +1 PD.</p><p>Alcance 1 /15 / 25: +1 PD.</p><p>Causa Fatiga: Si el origen del Don no</p><p>obliga a adquirir la Limitación Causa</p><p>Fatiga, se puede asociar al Don de manera</p><p>independiente, reduciendo su coste.</p><p>Cuesta 10 Puntos de Desarrollo más el coste de las Modificaciones elegidas.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 156",
+  "origen": "biomod",
+  "origenes": "biomod, implante, mágico, psiónico, racial, religioso, superheroico",
+  "coste": 10,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 10,
+  "requiereHabilidad": "Si el origen es Biomod, implante o Racial se usará la Habilidad Pelea para realizar los ataques",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

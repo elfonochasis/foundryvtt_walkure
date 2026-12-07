@@ -1,0 +1,47 @@
+{
+ "_id": "o8EdwxCZvLJszmZU",
+ "_key": "!items!o8EdwxCZvLJszmZU",
+ "name": "Médium",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Mágico, Psiónico, Religioso y Superheroico.</p><p>Requiere Habilidad: Atención.</p><p>El personaje puede ver el mundo espiritual (o el plano astral, o equivalente en la ambientación) superpuesto sobre el mundo real, y también hablar con los espíritus. Pero ver dicho mundo puede tener sus riesgos, y muchos de los que saben cómo mirar en el mundo de los espíritus lo hacen a sabiendas de que lo que pueden ver en él les puede volver locos, o algo peor.</p><p>Para usar este Don personaje debe realizar una Acción Mental, tras lo que pasará a ver el mundo espiritual, astral o equivalente de la ambientación (si lo hay) impuesto sobre su visión del mundo real. Deberá hacer tiradas de Atención para percibir cosas en el mundo espiritual, igual que lo haría en el real.</p><p>El DJ puede decidir que los usuarios de magia, poderes religiosos o superpoderes son claramente distinguibles del resto de personas a través del uso de este Don. Eso sí, también puede decidir que muchas de las cosas que vea a través de este Don pueden resultar dañinas para su mente, así que no le interesará ir con el Don continuamente activado.</p><p>Si se combina con la Limitación Causa Fatiga cada 5 minutos de uso del Don causan 1 Punto de Fatiga al personaje usando el Don, aparte del Punto de Fatiga que pierde por activarlo.</p><p>Cuesta 9 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 187",
+  "origen": "magico",
+  "origenes": "mágico, psiónico, religioso, superheroico",
+  "coste": 9,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Atención",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

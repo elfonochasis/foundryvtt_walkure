@@ -1,0 +1,32 @@
+{
+ "_id": "cT0TQM6d8c4yDoFp",
+ "_key": "!items!cT0TQM6d8c4yDoFp",
+ "name": "Constructos Vivientes",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Coste: 31 PD</p><p>Esta Plantilla sirve para representar a constructos mágicos que de alguna forma se han vuelto inteligentes. Sea porque fueron creados para una guerra por poderosos magos, o sean el designio de un dios caprichoso. Debido que han sido fabricados suelen tener características muy distintas entre sí, lo que representamos con una Plantilla que no solo permite realizar una selección de Dones, sino que además da acceso a una lista de Dones de Origen Racial de la que solo se puede escoger uno y que debe ser adquirido al crear el personaje.</p><p>Habilidades Entrenadas: Los constructos vivientes se marcarán como Habilidades</p><p>Entrenadas:</p><p>Agilidad.</p><p>Atención.</p><p>Escalar.</p><p>Esquivar.</p><p>Etiqueta.</p><p>Pelea.</p><p>Supervivencia.</p><p>Vigor.</p><p>Voluntad.</p><p>Escoge una de entre: Arcos, Armas</p><p>Arrojadizas o Armas a 1 Mano.</p><p>Dones Raciales: Cronómetro Perfecto (3 PD), No Duerme (3 PD), No Respira (7 PD), Reactor interno (3 PD), Súper-Resistencia (10 PD), y además escoge uno de entre: infravisión (5 PD) o Visión Nocturna (5 PD).</p><p>Opcional: Puede adquirir uno de los siguientes Dones de Origen Racial: Brazos de Hierro (12 PD), Cuernos (12 PD), Daño Mejorado (10 PD), Garras (10 PD), Súper-Veloz (9 PD) o Súper-Salto (11 PD) pagando los correspondientes Puntos de Desarrollo aparte.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 38",
+  "epoca": "",
+  "coste": 31,
+  "habilidades": [],
+  "talentos": "",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "xoPrFCfsCoT9aKgF",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

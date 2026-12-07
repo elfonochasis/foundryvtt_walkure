@@ -1,0 +1,47 @@
+{
+ "_id": "wU1dca21fQKQPBak",
+ "_key": "!items!wU1dca21fQKQPBak",
+ "name": "Resistencia a",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Biomod, Implante, Mágico, Psiónico, Racial, Religioso, Superheroico y Tecnológico.</p><p>Este Don se puede configurar de muy distintas maneras para obtener Resistencia a distintos peligros como calor, enfermedades, frío, fuego, magia, psiónica, radiación, etc.</p><p>Al adquirir el don tienes que especificar a qué peligro o tipo de daño tienes Resistencia (con la correspondiente aprobación del DJ). El Don proporciona un +2 a tiradas para resistir el peligro, RD 2 u otra opción similar para resistir el peligro elegido. Cada nivel que se adquiera añade 2 a ese bono, hasta un máximo de 3 niveles. Es posible que el Don proporcione alguna pequeña bonificación distinta, como en el caso de Resistencia al Calor y Resistencia al Frío, pero esto queda a discreción de DJ.</p><p>Existen muchas versiones de este Don, vamos a ver los ejemplos más comunes:</p><p>Resistencia al Calor: El personaje tolera</p><p>especialmente bien el calor, sea de manera</p><p>natural o por entrenamiento. Todas las</p><p>criaturas que no tengan este Don tienen un</p><p>rango de confort de temperatura de 40ºC</p><p>(los humanos están confortables entre</p><p>los -12ºC y los 27ºC). Cada nivel que se</p><p>adquiera este Don se obtiene un +2 a las</p><p>tiradas de Vigor para resistir los efectos del</p><p>calor fuera de su zona de confort. Además</p><p>ésta aumenta en 20ºC por el lado positivo.</p><p>Resistencia al Daño Físico: El personaje</p><p>es especialmente resistente al Daño Físico</p><p>(esto es, el proveniente de Armas Cuerpo a</p><p>Cuerpo, Pelea, y aquellas armas que dispa-</p><p>ren proyectiles físicos). Se obtiene +2 RD</p><p>contra daño producido por armas cuerpo a</p><p>cuerpo, pelea y proyectiles físicos por cada</p><p>nivel que se adquiera. No se puede combi-</p><p>nar con el Talento Resistencia al Daño, ni</p><p>con el Don Súper-Resistencia salvo que el</p><p>origen de ambos sea Racial o Superheroico.</p><p>Resistencia a las Enfermedades: El</p><p>personaje resiste mejor las enfermedades</p><p>que los demás, sea porque los anticuerpos</p><p>de su raza son más efectivos, porque usa</p><p>magia o psiónicos que los refuerzan, se</p><p>ha implantado anticuerpos, etc. Cuando</p><p>se haga una tirada para evitar o librarse</p><p>de efectos de una enfermedad se recibe</p><p>un +2 por nivel a esa tirada.</p><p>Resistencia al Frío: El personaje es especialmente resistente al frío. Todas las criaturas que no tengan este Don tienen un rango de confort de temperatura de 40ºC (los humanos están confortables entre los -12ºC y los 27ºC). Cada nivel que se adquiera este Don se obtiene un +2 a las tiradas de Vigor para resistir los efectos del frío fuera de su zona de confort. Además ésta aumenta en 20ºC por el lado negativo.</p><p>Resistencia al Fuego: El personaje es especialmente resistente al Fuego. Se obtiene +2 RD contra daño producido por Fuego por cada nivel que se adquiera. Además, una vez se haya recibido daño de fuego se divide por la mitad el Daño antes de aplicar los efectos secundarios del Fuego (ver la sección Otros Peligros del Capítulo 9: Combate, Heridas y Curación). No se puede combinar con el Don Súper-Resistencia salvo que el origen de ambos sea Racial o Superheroico, pero sí con el Talento Resistencia al Daño.</p><p>Resistencia a la Magia: Siempre que el personaje sea objetivo de un Don con origen Mágico que permita una tirada para resistir sus efectos el personaje tendrá un +2 a dicha tirada (por lo general con Voluntad). Si es objetivo de un Don con origen Mágico que no permite tirada pero causa daño, tendrá un +2 RD contra dicho Don. Si es objetivo de un Don con origen Mágico que no permite tirada ni causa daño tendrá derecho a una tirada de Voluntad contra dificultad 11 ; si la supera el hechizo no le afectará. No se puede combinar con el Talento Resistencia al Daño ni con el Don Súper- Resistencia salvo que el origen de ambos sea Racial o Superheroico.</p><p>Resistencia al Plasma: El personaje es especialmente resistente al Plasma. Se obtiene +2 RD contra daño producido por armas de Plasma por cada nivel que se adquiera. Además, una vez se haya recibido daño de plasma se divide por la mitad el Daño antes de aplicar los efectos secundarios de Fuego</p><p>(ver la sección Otros Peligros del Capítu-</p><p>lo 9: Combate, Heridas y Curación). No</p><p>se puede combinar con el Don Súper-Re-</p><p>sistencia salvo que el origen de ambos sea</p><p>Racial o Superheroico, pero sí con el Talen-</p><p>to Resistencia al Daño.</p><p>Resistencia a la Psiónica: Siempre que el</p><p>personaje sea objetivo de un Don con ori-</p><p>gen Psiónico que permita una tirada para</p><p>resistir sus efectos el personaje tendrá un</p><p>+2 a dicha tirada (por lo general con Volun-</p><p>tad). Si es objetivo de un Don con origen</p><p>Psiónico que no permite tirada pero causa</p><p>daño, tendrá un +2 RD contra dicho Don.</p><p>Si es objetivo de un Don con origen Psió-</p><p>nico que no permite tirada ni causa daño</p><p>tendrá derecho a una tirada de Voluntad</p><p>contra dificultad 11 ; si la supera el hechizo</p><p>no le afectará. No se puede combinar con el</p><p>Talento Resistencia al Daño ni con el Don</p><p>Súper-Resistencia salvo que el origen de</p><p>ambos sea Racial o Superheroico.</p><p>Resistencia a la Radiación: El</p><p>personaje es especialmente resistente a la</p><p>radiación. Se obtiene +2 RD contra daño</p><p>producido por radiación por cada nivel</p><p>que se adquiera. Además, una vez se</p><p>haya recibido daño de radiación se divide</p><p>por la mitad el Daño antes de aplicar los</p><p>efectos secundarios de la Radiación (ver</p><p>la sección Otros Peligros del Capítulo</p><p>9: Combate, Heridas y Curación). No</p><p>se puede combinar con el Don Súper-</p><p>Resistencia salvo que el origen de ambos</p><p>sea Racial o Superheroico, pero sí con el</p><p>Talento Resistencia al Daño.</p><p>Resistencia al Veneno: El personaje re-</p><p>siste mejor el veneno que los demás. Los</p><p>venenos no le afectan de manera natural</p><p>a su raza, quizá ha estado tomando pe-</p><p>queñas dosis de venenos a lo largo de tu</p><p>vida, usa hechizos que le protegen, etc.</p><p>Cuando haga una tirada para evitar o li-</p><p>brarse de efectos de un veneno recibe un</p><p>+2 a esa tirada (por lo general de Vigor).</p><p>Si se combina con la Limitación Causa Fatiga cada vez que se aplique el Don el personaje recibirá 1 Punto de Fatiga.</p><p>Modificaciones:</p><p>Fortalecer a otro: El personaje puede hacer</p><p>que su Resistencia afecte a otra persona</p><p>en lugar de a él (aunque seguirá siendo el</p><p>personaje quien pague los costes de Fatiga</p><p>del Don, si hay alguno). El receptor de los</p><p>efectos debe tocar al personaje y desear que</p><p>el Don le afecte para recibir los beneficios</p><p>de este. +2 PD por nivel.</p><p>Afecta a un Grupo: El personaje puede</p><p>hacer que el Resistencia afecte a otras</p><p>personas, no solo a él, pero nunca puede</p><p>afectar a más personas que su nivel de</p><p>Voluntad. Si se combina con Cuesta</p><p>Fatiga se obtendrá la Fatiga correspon-</p><p>diente a una activación o mantenimiento</p><p>por cada persona que se beneficie del</p><p>Don. Los receptores de los efectos del Don</p><p>deben tocar al personaje y desear que el</p><p>Don les afecte para recibir los beneficios</p><p>de este. +3 PD por nivel por cada persona</p><p>adicional a la que puede afectar el Don,</p><p>hasta un máximo de 8 personas adicionales</p><p>(lo que sería +24 PD por nivel).</p><p>Cuesta 8 Puntos de Desarrollo por nivel más Modificaciones, hasta un máximo de 3 niveles por peligro.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 196",
+  "origen": "biomod",
+  "origenes": "biomod, implante, mágico, psiónico, racial, religioso, superheroico, tecnológico",
+  "coste": 8,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 8,
+  "requiereHabilidad": "",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "_id": "nnD5WphgHCF14c45",
+ "_key": "!items!nnD5WphgHCF14c45",
+ "name": "Sorud (Alienígenas)",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Coste: 10 PD</p><p>Los sorud, se dice, son la primera raza que alcanzó las estrellas. Tienen la piel verde (aunque se pueden encontrar muchos tonos de verde entre los Sorud), sin nada de vello corporal y sus enormes ojos sin pupilas suelen ser rojos, amarillos o anaranjados. Su oído es peor que el humano. De aspecto humanoide; tienen 2 sexos y un esquema mental muy similar al de los humanos. Los Sorud pueden tener psiónicos.</p><p>Origen: orud.</p><p>Habilidades Entrenadas: Los sorud se marcarán como Habilidades Entrenadas:</p><p>Agilidad.</p><p>Atención.</p><p>Esquivar.</p><p>Etiqueta.</p><p>Pelea.</p><p>Pilotar (Astronave).</p><p>Vigor.</p><p>Voluntad.</p><p>Escoge una de entre: Computadora,</p><p>Comunicaciones o Sensores.</p><p>Escoge una de entre: un Conocimiento o</p><p>Ciencia cualesquiera, Conducir Vehículo</p><p>(Ligeros) o Pilotar (Aeronave).</p><p>Talento Racial: orientación (4 PD).</p><p>Dones Raciales: Cronómetro Perfecto (3 PD), Membrana ocular (3 PD).</p><p>Lenguajes: Sorud y Vulnus.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 54",
+  "epoca": "",
+  "coste": 10,
+  "habilidades": [],
+  "talentos": "",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "sZbjjHCn7tQFD462",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

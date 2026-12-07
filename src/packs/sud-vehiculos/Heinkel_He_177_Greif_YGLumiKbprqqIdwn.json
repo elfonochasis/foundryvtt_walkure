@@ -3,7 +3,7 @@
  "_key": "!actors!YGLumiKbprqqIdwn",
  "name": "Heinkel He 177 Greif",
  "type": "vehiculo",
- "img": "systems/walkure/assets/retratos/vehiculo-bomber.svg",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-bomber.svg",
  "system": {
   "tipo": "aeronave",
   "subtipo": "",
@@ -40,7 +40,7 @@
    "_key": "!actors.items!YGLumiKbprqqIdwn.1JVTmH6yyN2ffc1D",
    "name": "MG 151 (x2), 20 mm",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/arma.svg",
+   "img": "systems/cdb-engine/assets/icons/arma.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 253",
@@ -100,7 +100,7 @@
    "_key": "!actors.items!YGLumiKbprqqIdwn.AGv33TQIegQsDb2Z",
    "name": "MG 81, 7,92 x 57mm",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/ametralladora.svg",
+   "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 253",
@@ -160,7 +160,7 @@
    "_key": "!actors.items!YGLumiKbprqqIdwn.3SL7zMjjLh03zZmj",
    "name": "MG131 (x3), 13mm",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/ametralladora.svg",
+   "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 253",
@@ -238,7 +238,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "systems/walkure/assets/retratos/vehiculo-bomber.svg"
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-bomber.svg"
   },
   "disposition": 0,
   "displayBars": 20,

@@ -1,0 +1,60 @@
+{
+ "_id": "S86C4UvslmN6AOJP",
+ "_key": "!items!S86C4UvslmN6AOJP",
+ "name": "L4A6 Bren, 7,62 x 51 mm",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
+ "system": {
+  "descripcion": "",
+  "referencia": "Manual básico de Walküre, pág. 261-321",
+  "categoria": "pesada",
+  "habilidad": "",
+  "dano": "5",
+  "alcance": "5/550/1.100",
+  "cdf": "15A, 3R",
+  "cargador": "30 o 100",
+  "municion": {
+   "value": 30,
+   "max": 30
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 4.0,
+  "nacionalidad": "Reino Unido",
+  "nt": "6",
+  "coste": "5.000",
+  "notas": "El Estorbo depende del Cargador que se lleve.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "55OQInz55pxd3tUM",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

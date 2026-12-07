@@ -1,0 +1,32 @@
+{
+ "_id": "N92K2KIFmHVzaLNO",
+ "_key": "!items!N92K2KIFmHVzaLNO",
+ "name": "Uu'man (Para-Humanos)",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Coste: 20 PD</p><p>Los uu’man dicen ser los descendientes directos de los Primeros Humanos, los Antiguos o el nombre que se le dé a la especie o especies que manipuló a los humanos hace muchos años. Todos los uu’man son psiónicos, siendo la única raza para-humana en la que todos los miembros tienen poderes. Además tienen una especial resistencia, y tienden a vivir muchos años.</p><p>Origen: Ter’Rae.</p><p>Habilidades Entrenadas: Los uu’man se marcarán como Habilidades Entrenadas:</p><p>Agilidad.</p><p>Atención.</p><p>Esquivar.</p><p>Etiqueta.</p><p>Pelea.</p><p>Vigor.</p><p>Voluntad.</p><p>Escoge una de entre: Computadora,</p><p>Comunicaciones, Conducir Vehículo</p><p>(Ligero) o Sensores.</p><p>Escoge un Conocimiento o Ciencia</p><p>cualesquiera.</p><p>Escoge otro Conocimiento o Ciencia</p><p>cualesquiera.</p><p>Talentos Raciales: Atractivo (6 PD) y Equilibrio Perfecto (4 PD).</p><p>Dones Raciales: Súper-Resistencia (10 PD).</p><p>Opcional: Puede adquirir el Don Longevo (18 PD) pagando los correspondientes Puntos de Desarrollo aparte, y obteniendo sus beneficios.</p><p>Psiónicos: Todos los uu’man empiezan con un Don de Origen Psiónico, siguiendo las reglas de Dones de Origen Psiónico, tal como se explican en el Capítulo 6: Dones, y deberán añadir el coste de dicho Don al coste final de la Plantilla.</p><p>Lenguajes: Greath y Vulnus (este último es la versión moderna del lenguaje de los Primeros Humanos).</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 56",
+  "epoca": "",
+  "coste": 20,
+  "habilidades": [],
+  "talentos": "Atractivo (6 PD) y Equilibrio Perfecto (4 PD).",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "sZbjjHCn7tQFD462",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "_id": "fW5zpA6dCvvyXCBF",
+ "_key": "!items!fW5zpA6dCvvyXCBF",
+ "name": "Asesino",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Coste: 80 PD</p><p>A diferencia del Asesino de NT 1 a 4, este usa Armas de Pólvora, y más que infiltrarse en un sitio usando sigilo e intrusión lo hacen disfrazándose y haciéndose pasar por otro. También sabe algo de Química, lo justo para manejar un veneno que haya comprado.</p><p>Habilidades: Agilidad 2, Armas a 1 Mano 2, Armas de Pólvora 1, Atención 2, Averiguar intenciones 0, Ciencia (Química) 1, Delito 1, Disfraz 2, Engañar 3, Esquivar 1, Pelea 2, Sigilo 1, Supervivencia 1, Vigor 2, Voluntad 1.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 64",
+  "epoca": "nt5",
+  "coste": 80,
+  "habilidades": [
+   {
+    "nombre": "Agilidad",
+    "clave": "agilidad",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Armas a 1 Mano",
+    "clave": "armas1M",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Armas de Pólvora",
+    "clave": "armasPolvora",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Atención",
+    "clave": "atencion",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Averiguar intenciones",
+    "clave": "averiguarIntenciones",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Ciencia (Química)",
+    "clave": "ciencia",
+    "especialidad": "Química",
+    "nivel": 1
+   },
+   {
+    "nombre": "Delito",
+    "clave": "delito",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Disfraz",
+    "clave": "disfraz",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Engañar",
+    "clave": "enganar",
+    "especialidad": "",
+    "nivel": 3
+   },
+   {
+    "nombre": "Esquivar",
+    "clave": "esquivar",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Pelea",
+    "clave": "pelea",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Sigilo",
+    "clave": "sigilo",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Supervivencia",
+    "clave": "supervivencia",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Vigor",
+    "clave": "vigor",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Voluntad",
+    "clave": "voluntad",
+    "especialidad": "",
+    "nivel": 1
+   }
+  ],
+  "talentos": "",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "16LA12gDqlcXtQ69",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

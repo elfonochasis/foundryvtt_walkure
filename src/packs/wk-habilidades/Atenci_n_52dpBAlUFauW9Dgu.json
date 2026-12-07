@@ -1,0 +1,35 @@
+{
+ "_id": "52dpBAlUFauW9Dgu",
+ "_key": "!items!52dpBAlUFauW9Dgu",
+ "name": "Atención",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Percepción general: encontrar lo oculto, oír lo que no debería oírse. Suele oponerse al Sigilo. El reconocimiento (1 AC) solo indica si algo no cuadra; la búsqueda completa cuesta 3 AC.</p><p><b>Dificultades orientativas:</b> Dif. 3: sabes dónde está. 7: localización aproximada. 11: información vieja o algo bien escondido. 13: muy bien oculto. 17+: casi invisible. Ruido o multitudes suben uno o dos niveles.</p>",
+  "referencia": "Manual básico de Walküre, pág. 159",
+  "clave": "atencion",
+  "especialidad": "",
+  "categoria": "percepcion",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": false,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "HWzbADKozJFtl2fh",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

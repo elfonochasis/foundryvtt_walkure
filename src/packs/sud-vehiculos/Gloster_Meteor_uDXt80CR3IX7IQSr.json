@@ -3,7 +3,7 @@
  "_key": "!actors!uDXt80CR3IX7IQSr",
  "name": "Gloster Meteor",
  "type": "vehiculo",
- "img": "systems/walkure/assets/retratos/vehiculo-airplane.svg",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-airplane.svg",
  "system": {
   "tipo": "aeronave",
   "subtipo": "",
@@ -40,7 +40,7 @@
    "_key": "!actors.items!uDXt80CR3IX7IQSr.rjM1xDRNZpbAtM4k",
    "name": "Hispano HS.404 (x4), 20 mm",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/arma.svg",
+   "img": "systems/cdb-engine/assets/icons/arma.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 241",
@@ -118,7 +118,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "systems/walkure/assets/retratos/vehiculo-airplane.svg"
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-airplane.svg"
   },
   "disposition": 0,
   "displayBars": 20,

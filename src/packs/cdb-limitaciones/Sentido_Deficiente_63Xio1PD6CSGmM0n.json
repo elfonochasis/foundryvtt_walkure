@@ -1,0 +1,40 @@
+{
+ "_id": "63Xio1PD6CSGmM0n",
+ "_key": "!items!63Xio1PD6CSGmM0n",
+ "name": "Sentido Deficiente",
+ "type": "limitacion",
+ "img": "systems/cdb-engine/assets/icons/limitacion.svg",
+ "system": {
+  "descripcion": "<p>El personaje con esta limitación no tiene (o tiene en malas condiciones) uno de los sentidos de su raza, o pertenece a una raza que no tiene ese sentido. Es posible que no pueda ver, escuchar, oler, que le falte el sentido del tacto o que le falte algún sentido distinto y único de tu raza. Cada sentido que no se tenga proporciona una cantidad distinta de Puntos de Desarrollo dependiendo del sentido. Esta Limitaciones son muy inconvenientes, y el DJ debería pensarlo antes de dejársela a ningún jugador. Estos son los sentidos deficientes más comunes:</p><h4>Sentido Deficiente (Olfato)</h4><p>El personaje no tiene sentido del olfato, tiene vegetaciones y la nariz siempre taponada, o su raza no tiene ningún sistema físico para oler. Tiene un -2 a todas las tiradas de Atención en las que el sentido del olfato sea relevante.</p><p>Proporciona 6 Puntos de Desarrollo.</p><h4>Sentido Deficiente (Tacto)</h4><p>El personaje no tiene sentido del tacto, sea porque tiene un exoesqueleto que cubre todo su cuerpo, por una malformación genética o porque simplemente no ha desarrollado sentido del tacto. Tiene un -1 en todas las Habilidades en las que el sentido del tacto sea importante. Esto implica todas aquellas tiradas en las que el uso de las manos sea necesario.</p><p>Proporciona 9 Puntos de Desarrollo.</p><h4>Sentido Deficiente (Sordera)</h4><p>El personaje está sordo, o casi sordo. Tiene un -2 a todas las tiradas de Atención en las que el sentido del oído sea importante.</p><p>Proporciona 7 Puntos de Desarrollo.</p><h4>Sentido Deficiente (Mal de la Vista)</h4><p>El personaje no ve muy bien; al comprar la Limitación se debe escoger una de estas dos opciones: no se ve nada bien de lejos, o no se ve nada bien de cerca. En las situaciones adecuadas (para la distancia en la que se ha escogido tener mala visión) se tiene -2 a todas las tiradas de Atención que impliquen la vista.</p><p>Proporciona 7 Puntos de Desarrollo.</p><h4>Sentido Deficiente (Ceguera)</h4><p>El personaje no tiene ojos, ni ningún sistema físico de visión. No puede hacer tiradas de Atención en las que el sentido de la vista sea necesario. No puede tener los Dones Sonar o Radar (para criaturas que solo vean con uno de esos Dones lee las entradas correspondientes).</p><p>Proporciona 9 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 221",
+  "pd": 6,
+  "nivel": 1,
+  "nivelMax": 5,
+  "efecto": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

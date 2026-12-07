@@ -1,0 +1,71 @@
+{
+ "_id": "Ibqnn2QKgA3Ceoex",
+ "_key": "!actors!Ibqnn2QKgA3Ceoex",
+ "name": "Jeep (MB y GPW)",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-jeep.svg",
+ "system": {
+  "tipo": "ligero",
+  "subtipo": "",
+  "nt": 6,
+  "nacionalidad": "EE.UU.",
+  "autonomia": "180 km",
+  "carga": "25",
+  "coste": "1.600",
+  "blindaje": 2,
+  "maniobrabilidad": 2,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 30,
+  "velMax": 90,
+  "mov": 0,
+  "tripulantes": "1",
+  "pasajeros": "3",
+  "escala": 4,
+  "modDano": 4,
+  "rd": 4,
+  "multAlcance": "x1",
+  "modDificultad": -2,
+  "sistemas": "Piloto",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "",
+  "descripcion": "<p>Ficha técnica del manual básico de Walküre, pág. 373.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "5VuJIFNYAi9433tn",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Jeep (MB y GPW)",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-jeep.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

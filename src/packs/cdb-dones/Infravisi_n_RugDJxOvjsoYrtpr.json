@@ -1,0 +1,47 @@
+{
+ "_id": "RugDJxOvjsoYrtpr",
+ "_key": "!items!RugDJxOvjsoYrtpr",
+ "name": "Infravisión",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Biomod, Implante, Mágico, Racial, Superheroico y Tecnológico.</p><p>Los personajes con este Don pueden ver el espectro infrarrojo además de poseer visión normal. Este Don puede ser proporcionado por una pieza de equipo, por un implante, inducido genéticamente, por un hechizo o racial. Cambiar de modo de visión requiere una Acción Mental (3AC).</p><p>Si el Don tiene Origen Mágico y se pretende usar en un combate, el DJ puede solicitar que al principio del combate el personaje gaste 3 AC y realice una tirada de Conocimiento (Saber Arcano) contra dificultad 7 para representar que el personaje ha usado un hechizo para activar la infravisión.</p><p>Si se combina con la Limitación Causa Fatiga cada 5 minutos de uso del Don causan 1 Punto de Fatiga al personaje usando el Don, aparte del Punto de Fatiga que pierde por activarlo.</p><p>Modificaciones:</p><p>Afecta a otro: El personaje puede hacer</p><p>que su Don afecte a otra persona en lugar</p><p>de a él (aunque seguirá siendo el personaje</p><p>quien pague los costes de Fatiga del Don,</p><p>si hay alguno). El receptor de los efectos</p><p>del Don debe tocar al personaje y desear</p><p>que el Don le afecte para recibir los</p><p>beneficios de este. +2 PD.</p><p>Afecta a un Grupo: El personaje puede</p><p>hacer que el Don afecte a otras personas,</p><p>no solo a él, pero nunca puede afectar a</p><p>más personas que su nivel de Voluntad. Si</p><p>se combina con Causa Fatiga se obtendrá</p><p>la Fatiga correspondiente a una activación</p><p>o mantenimiento por cada persona que se</p><p>beneficie del Don. Los receptores de los</p><p>efectos del Don deben tocar al personaje</p><p>y desear que el Don les afecte para recibir</p><p>los beneficios de este. +3 PD por cada</p><p>persona adicional a la que puede afectar</p><p>el Don, hasta un máximo de 8 personas</p><p>adicionales.</p><p>Solo Espectro Infrarrojo: Si el</p><p>personaje (o lo más común, su raza) solo</p><p>puede ver el espectro infrarrojo no cuesta</p><p>Puntos de Desarrollo.</p><p>Cuesta 5 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 182",
+  "origen": "biomod",
+  "origenes": "biomod, implante, mágico, racial, superheroico, tecnológico",
+  "coste": 5,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 5,
+  "requiereHabilidad": "",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

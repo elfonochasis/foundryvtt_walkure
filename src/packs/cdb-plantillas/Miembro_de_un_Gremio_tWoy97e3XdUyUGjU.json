@@ -1,0 +1,63 @@
+{
+ "_id": "tWoy97e3XdUyUGjU",
+ "_key": "!items!tWoy97e3XdUyUGjU",
+ "name": "Miembro de un Gremio",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Coste: 40 PD</p><p>Con esta Plantilla representamos a los muchos profesionales de los gremios que se pueden encontrar en las ciudades (o los equivalentes antes de que existan dichos gremios). Es necesario que se escoja una Especialización para la Habilidad de oficio que represente el gremio al que se pertenece, así un zapatero adquirirá oficio (Zapatero), etc.</p><p>Habilidades: Averiguar intenciones 1, Engañar 1, Etiqueta 2, oficio (Especialidad) 3, Persuadir 2.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 61",
+  "epoca": "nt1_4",
+  "coste": 40,
+  "habilidades": [
+   {
+    "nombre": "Averiguar intenciones",
+    "clave": "averiguarIntenciones",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Engañar",
+    "clave": "enganar",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Etiqueta",
+    "clave": "etiqueta",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "oficio (Especialidad)",
+    "clave": "oficio",
+    "especialidad": "Especialidad",
+    "nivel": 3
+   },
+   {
+    "nombre": "Persuadir",
+    "clave": "persuadir",
+    "especialidad": "",
+    "nivel": 2
+   }
+  ],
+  "talentos": "",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "1eCmOL992wTcYBiB",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "_id": "O6suSkgHWQ38cLeB",
+ "_key": "!items!O6suSkgHWQ38cLeB",
+ "name": "Cuerpo de Agua",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Mágico, Racial, Religioso y Superheroico.</p><p>El cuerpo del personaje, las ropas y el equipo que lleve se transforma en agua, lo que le permite resistir el daño físico con gran facilidad, pero sigue teniendo que mantener la forma de su cuerpo, no se transforma en un charco.</p><p>Activar el Cuerpo de Agua requiere una Acción Mental, y para cuando esta acaba, el cuerpo del personaje ya es de agua, sin requerir tirada alguna. El personaje obtiene un RD 10 en sustitución de su RD, pero los ataques de fuego, plasma o que puedan evaporar el agua le causan el doble de daño, y mientras esté transformado en agua obtiene también los Dones Anfibio y No Respira. El efecto del Don dura 5 turnos. Puede ser mantenido activo, pero proporciona un Punto de Fatiga por cada 5 turnos que se mantenga activo.</p><p>Si se combina con la Limitación Causa Fatiga cada 5 turnos adicionales de uso del Don causan 2 Puntos de Fatiga al personaje usando el Don, aparte del Punto de Fatiga que pierde por activarlo.</p><p>Modificación: Solo disponible para los orígenes Racial y Superheroico.</p><p>Cuerpo Permanente: El efecto del</p><p>Don es permanente. No es necesario</p><p>mantenerlo activo. +10 PD.</p><p>Cuesta 16 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 170",
+  "origen": "magico",
+  "origenes": "mágico, racial, religioso, superheroico",
+  "coste": 16,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

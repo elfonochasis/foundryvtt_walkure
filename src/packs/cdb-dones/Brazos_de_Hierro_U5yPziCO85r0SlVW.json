@@ -1,0 +1,47 @@
+{
+ "_id": "U5yPziCO85r0SlVW",
+ "_key": "!items!U5yPziCO85r0SlVW",
+ "name": "Brazos de Hierro",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Biomod, Implante, Mágico, Racial, Superheroico y Tecnológico.</p><p>Requiere Habilidad: Pelea para hacer Maniobras de Agarrón y Asfixiar. Si el Don tiene Origen Mágico el DJ puede solicitar que al principio de un combate el hechicero que pretenda usarlo gaste 3 AC y realice una tirada de Conocimiento (Saber Arcano) contra dificultad 7 para representar que el personaje ha usado un hechizo.</p><p>Los brazos del personaje (o raza) que tenga este Don son muy buenos aplastando a sus oponentes. Sea porque son tentáculos, porque tienen una doble articulación, o porque son mecánicos.</p><p>Cuando se hacen Maniobras de Agarrón y Asfixiar se recibe un +4 al Daño.</p><p>Si se combina con la Limitación Causa Fatiga se considerará uso del Don a efectos de obtener Fatiga cada intento de atacar usando el Don Brazos de Hierro, tenga efecto o no el ataque.</p><p>Modificación:</p><p>+1 Daño. Cada +1 Daño adicional cuesta</p><p>1 Punto de Desarrollo, con un máximo</p><p>de +4 al Daño (para un total de Daño +8).</p><p>La cantidad de +1 al Daño que se pueden</p><p>adquirir nunca podrá ser superior a la</p><p>Voluntad del personaje.</p><p>Cuesta 12 Puntos de Desarrollo más el coste de las Modificaciones elegidas.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 160",
+  "origen": "biomod",
+  "origenes": "biomod, implante, mágico, racial, superheroico, tecnológico",
+  "coste": 12,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 12,
+  "requiereHabilidad": "Pelea para hacer Maniobras de Agarrón y Asfixiar",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

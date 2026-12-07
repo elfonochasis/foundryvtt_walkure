@@ -1,0 +1,47 @@
+{
+ "_id": "N6cDH96W4JlP9jZz",
+ "_key": "!items!N6cDH96W4JlP9jZz",
+ "name": "Causar Limitación",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Mágico, Psiónico, Racial, Religioso y Superheroico.</p><p>Requiere Habilidad: Causar Limitación (Origen), aunque el DJ puede dejar personalizar los nombres de estas, por ejemplo permitiendo que el personaje la llama directamente por la Limitación que causa, por ejemplo, Causar Ceguera.</p><p>El personaje puede causar aflicciones y problemas físicos graves a otros en forma de Limitaciones que duran unas horas. Se adquiere el Don y se le añade las Limitaciones que se quieran causar, añadiendo al coste el PD del Don la mitad de los Puntos de Desarrollo que normalmente proporcionarían las distintas Limitaciones que se quiera que cause el Don (o la Limitación, si solo se quiere causar una Limitación concreta).</p><p>Para usar este Don personaje debe ver al objetivo y estar a 10 metros como máximo de él. Tras esto debe realizar una Acción Mental y superar una Tirada de la Habilidad Causar Limitación (Origen) contra dificultad 9. Si la supera el objetivo obtendrá la Limitación elegida durante 1 hora + el Grado de Éxito de la Tirada en horas. Si el origen es Psiónico el objetivo puede hacer una Tirada de Voluntad para intentar bloquear el ataque, pero deberá realizar una Acción Mental (y tener AC disponibles para hacerla) para realizar el bloqueo.</p><p>Si se combina con la Limitación Causa Fatiga se considerará uso del Don a efectos de obtener Fatiga cada intento de Causar Limitación, tenga efecto o no.</p><p>Modificaciones: En la mayoría de casos se deberán definir antes de comprar el Don, pero algunos orígenes pueden admitir modificaciones posteriores de este, a voluntad del DJ.</p><p>Días en lugar de horas: La duración</p><p>la Limitación es de 1 día + el Grado de</p><p>Éxito de la Tirada en días. +15 PD</p><p>Causar Enfermedad: En lugar de</p><p>escoger una Limitación se puede causar</p><p>una Enfermedad de las que aparecen en la</p><p>Sección de Otros Peligros del Capítulo</p><p>9: Combate, Heridas y Curación. En</p><p>la Tabla 9.6: Ejemplos de Enfermedades</p><p>podrás encontrar el Coste en PD de</p><p>causar dicha enfermedad (a lo que habrá</p><p>que sumarle el Coste propiamente dicho</p><p>del Don).</p><p>Cuesta 11 Puntos de Desarrollo más la mitad de PD que proporcione la Limitación o Limitaciones seleccionadas, más el coste de las Modificaciones elegidas.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 165",
+  "origen": "magico",
+  "origenes": "mágico, psiónico, racial, religioso, superheroico",
+  "coste": 11,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Causar Limitación (Origen), aunque el DJ puede dejar personalizar los nombres de estas, por ejemplo permitiendo que el personaje la llama directamente por la Limitación que causa, por ejemplo, Causar Ceguera",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

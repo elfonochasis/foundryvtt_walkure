@@ -1,0 +1,93 @@
+{
+ "_id": "XMSTgK9dxUmiHyuD",
+ "_key": "!items!XMSTgK9dxUmiHyuD",
+ "name": "Mago",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Coste: 75 PD</p><p>Para representar al clásico hechicero o mago de las ambientaciones de fantasía usaremos esta Plantilla.</p><p>Habilidades: Agilidad 2, Armas a 2 Manos 0, Atención 2, Averiguar intenciones 0, Ciencia (Alquimia) 1, Conocimiento (Saber Arcano) 3, Esquivar 2, Etiqueta 1, Pelea 1, Vigor2, Voluntad 2.</p><p>Dones: El personaje dispone de 18 PD para adquirir Dones de origen Mágico, aunque deberá consultar al DJ antes de nada para conocer el funcionamiento exacto de la magia.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 60",
+  "epoca": "nt1_4",
+  "coste": 75,
+  "habilidades": [
+   {
+    "nombre": "Agilidad",
+    "clave": "agilidad",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Armas a 2 Manos",
+    "clave": "armas2M",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Atención",
+    "clave": "atencion",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Averiguar intenciones",
+    "clave": "averiguarIntenciones",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Ciencia (Alquimia)",
+    "clave": "ciencia",
+    "especialidad": "Alquimia",
+    "nivel": 1
+   },
+   {
+    "nombre": "Conocimiento (Saber Arcano)",
+    "clave": "conocimiento",
+    "especialidad": "Saber Arcano",
+    "nivel": 3
+   },
+   {
+    "nombre": "Esquivar",
+    "clave": "esquivar",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Etiqueta",
+    "clave": "etiqueta",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Pelea",
+    "clave": "pelea",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Voluntad",
+    "clave": "voluntad",
+    "especialidad": "",
+    "nivel": 2
+   }
+  ],
+  "talentos": "",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "1eCmOL992wTcYBiB",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

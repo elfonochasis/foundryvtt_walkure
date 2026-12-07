@@ -1,0 +1,46 @@
+{
+ "_id": "hCqGqQ4qeUoNjkl4",
+ "_key": "!items!hCqGqQ4qeUoNjkl4",
+ "name": "Exoesqueleto Pesado (NT 7)",
+ "type": "armadura",
+ "img": "systems/cdb-engine/assets/icons/armadura.svg",
+ "system": {
+  "descripcion": "<p>Vigor+2. Proporciona los Dones Sobrevives en el Vacío, y Telecomunicación (Tecnológica), ambos con Origen Tecnológico, aunque solo mientras dure la autonomía del Exoesqueleto. Puede ser adaptado a distintos ambientes/misiones por medio de Dones con Origen Tecnológico, pero su duración estará limitada por la Autonomía.</p>",
+  "referencia": "Manual básico de Walküre, pág. 261-266",
+  "rd": 4,
+  "rdLaser": 0,
+  "ac": -2,
+  "estorbo": 0,
+  "autonomia": "100",
+  "cobertura": "torso",
+  "nt": "7",
+  "coste": "25.000 + 500/PD",
+  "notas": "Vigor+2. Proporciona los Dones Sobrevives en el Vacío, y Telecomunicación (Tecnológica), ambos con Origen Tecnológico, aunque solo mientras dure la autonomía del Exoesqueleto. Puede ser adaptado a distintos ambientes/misiones por medio de Dones con Origen Tecnológico, pero su duración estará limitada por la Autonomía.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "PPHUkwuRU7qBmcIA",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

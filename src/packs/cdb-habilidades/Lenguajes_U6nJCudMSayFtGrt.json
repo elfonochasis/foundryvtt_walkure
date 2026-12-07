@@ -1,0 +1,35 @@
+{
+ "_id": "U6nJCudMSayFtGrt",
+ "_key": "!items!U6nJCudMSayFtGrt",
+ "name": "Lenguajes",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>La habilidad de lenguas se utiliza para determinar si un personaje puede entender lo que alguien dice cuando habla en una lengua que no conozca.</p><p>Cada jugador debe adquirir cada lenguaje que conozca por separado, como si fuesen habilidades distintas, salvo su lengua natal que tendrá a +2 sin entrenar ni pagar PD por ello, pero, salvo que vaya a subir dicha Habilidad no recomendamos ni anotarla, ya que todo el mundo habla a +2 su lengua natal. El resto de lenguajes y niveles de su habilidad natal se adquieren de forma normal.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 98",
+  "clave": "lenguaje",
+  "especialidad": "",
+  "categoria": "conocimiento",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": false,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

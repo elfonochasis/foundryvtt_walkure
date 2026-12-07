@@ -1,5 +1,5 @@
 import { WALKURE } from "../config.mjs";
-import { tiradaHabilidad, tiradaEstres, tiradaCuracionNatural, tiradaLiderazgo } from "../dice/rolls.mjs";
+import { tiradaHabilidad, tiradaEstres, tiradaCuracionNatural, tiradaLiderazgo, tiradaDon, recuperarMana } from "../dice/rolls.mjs";
 
 export class WalkureActor extends Actor {
 
@@ -10,7 +10,9 @@ export class WalkureActor extends Actor {
     const updates = {};
     if (["personaje", "pnj"].includes(this.type)) {
       const hasSkills = (data.items ?? []).some(i => i.type === "habilidad");
-      if (!hasSkills) updates.items = WalkureActor.habilidadesIniciales(data.system?.epoca ?? "2075");
+      const epoca = data.system?.epoca && WALKURE.epocas[data.system.epoca] ? data.system.epoca : WALKURE.epocaPorDefecto;
+      if (!hasSkills && (!data.system?.epoca || !WALKURE.epocas[data.system.epoca])) updates["system.epoca"] = epoca;
+      if (!hasSkills) updates.items = WalkureActor.habilidadesIniciales(epoca);
       updates["prototypeToken.actorLink"] = this.type === "personaje";
       updates["prototypeToken.disposition"] = this.type === "personaje" ? CONST.TOKEN_DISPOSITIONS.FRIENDLY : CONST.TOKEN_DISPOSITIONS.HOSTILE;
       updates["prototypeToken.bar1"] = { attribute: "pv" };
@@ -29,16 +31,16 @@ export class WalkureActor extends Actor {
 
   /** Retratos por defecto (iconos de game-icons.net, CC BY 3.0). */
   static RETRATOS = {
-    personaje: "systems/walkure/assets/retratos/personaje.svg",
-    pnj: "systems/walkure/assets/retratos/pnj.svg",
-    vehiculo: "systems/walkure/assets/retratos/vehiculo.svg"
+    personaje: "systems/cdb-engine/assets/retratos/personaje.svg",
+    pnj: "systems/cdb-engine/assets/retratos/pnj.svg",
+    vehiculo: "systems/cdb-engine/assets/retratos/vehiculo.svg"
   };
 
   /** Genera los datos de las habilidades base para una época. */
-  static habilidadesIniciales(epoca = "2075") {
+  static habilidadesIniciales(epoca = WALKURE.epocaPorDefecto) {
     const ep = WALKURE.epocas[epoca];
     const libres = new Set(ep?.entrenadas ?? []);
-    return WALKURE.habilidadesBase.map(code => {
+    return (ep?.base ?? WALKURE.habilidadesBase).map(code => {
       const [clave, esp] = code.split(":");
       const def = WALKURE.habilidades[clave];
       const materna = clave === "lenguaje" && esp === "Materna";
@@ -46,7 +48,7 @@ export class WalkureActor extends Actor {
       return {
         name: esp ? `${def.label} (${esp === "Materna" ? "lengua materna" : esp})` : def.label,
         type: "habilidad",
-        img: "systems/walkure/assets/icons/habilidad.svg",
+        img: "systems/cdb-engine/assets/icons/habilidad.svg",
         system: {
           clave, especialidad: esp && !materna ? esp : (materna ? "Materna" : ""), categoria: def.cat,
           usaNT: !!def.nt, entrenada: free || materna, entrenadaGratis: free || materna,
@@ -101,7 +103,9 @@ export class WalkureActor extends Actor {
     return tiradaHabilidad(this, skill, opts);
   }
 
-  async tirarEstres() { return tiradaEstres(this); }
+  async tirarEstres(tipo = "estres") { return tiradaEstres(this, tipo); }
+  async usarDon(don) { return tiradaDon(this, don); }
+  async recuperarMana() { return recuperarMana(this); }
   async tirarCuracion() { return tiradaCuracionNatural(this); }
   async tirarLiderazgo() { return tiradaLiderazgo(this); }
 
@@ -278,7 +282,7 @@ export class WalkureActor extends Actor {
     const estado = this.type === "vehiculo"
       ? (this.system.pistaIntegridad.cats.filter(c => c.tocada).at(-1)?.label ?? "Intacto")
       : (this.system.pistaHeridas.cats.filter(c => c.tocada).at(-1)?.label ?? "Sin daño");
-    const content = await foundry.applications.handlebars.renderTemplate("systems/walkure/templates/chat/dano.hbs", {
+    const content = await foundry.applications.handlebars.renderTemplate("systems/cdb-engine/templates/chat/dano.hbs", {
       actor: this, dano, rd, total, tipo, estado, nota,
       pen: this.penalizadorAcciones, fatigaTxt: this.type !== "vehiculo" ? (this.system.pistaFatiga.cats.filter(c => c.tocada).at(-1)?.label ?? "") : ""
     });
@@ -345,7 +349,7 @@ export class WalkureActor extends Actor {
         const def = WALKURE.habilidades[h.clave] ?? { label: h.nombre, cat: "fisica" };
         creates.push({
           name: h.especialidad ? `${def.label} (${h.especialidad})` : def.label,
-          type: "habilidad", img: "systems/walkure/assets/icons/habilidad.svg",
+          type: "habilidad", img: "systems/cdb-engine/assets/icons/habilidad.svg",
           system: { clave: h.clave, especialidad: h.especialidad, categoria: def.cat, usaNT: !!def.nt, entrenada: true, entrenadaGratis: true, nivel: h.nivel, nivelGratis: h.nivel }
         });
       }

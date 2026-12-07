@@ -1,0 +1,35 @@
+{
+ "_id": "pYh7plnZC7NMjGdw",
+ "_key": "!items!pYh7plnZC7NMjGdw",
+ "name": "Demoliciones",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Disponible: NT 6 a 10.</p><p>Esta habilidad se utiliza para instalar, activar y desactivar explosivos. El usuario debe disponer de explosivos suficiente para la tarea y un detonador, que puede ser disparado por cable, un reloj o una señal de comunicaciones (entre otros sistemas).</p><p>Cuando un personaje planta un explosivo la dificultad depende del tamaño del objeto que intenta volar:</p><p>Dificultad 5: objetos muy ligeros (puer-</p><p>ta de madera contrachapada).</p><p>Dificultad 7: objeto ligero (puerta de</p><p>madera pesada).</p><p>Dificultad 11: objeto de resistencia me-</p><p>dia (puerta de acero).</p><p>Dificultad 13: objeto ligeramente blin-</p><p>dado (puerta acorazada de una nave).</p><p>Dificultad 17: objeto pesadamente blin-</p><p>dado (el casco de una nave espacial).</p><p>Haz una tirada de habilidad. El éxito significa que la explosión tiene lugar cuando y como se ha planeado. El fracaso significa que la carga ha explotado, pero el lugar en el que se había colocado la carga no era el más adecuado para volar el objeto o abrir una brecha, y solo con los peores resultados no llegará a explotar la carga.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 97",
+  "clave": "demoliciones",
+  "especialidad": "",
+  "categoria": "tecnica",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": true,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

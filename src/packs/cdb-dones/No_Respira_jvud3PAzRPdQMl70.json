@@ -1,0 +1,47 @@
+{
+ "_id": "jvud3PAzRPdQMl70",
+ "_key": "!items!jvud3PAzRPdQMl70",
+ "name": "No Respira",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Biomod, Implante, Mágico, Racial, Religioso, Superheroico y Tecnológico.</p><p>El personaje no necesita respirar, sea porque es un robot, un sintético, o porque es de una especie que no necesita respirar. No puede envenenado por gases ni similares.</p><p>Si el Don tiene Origen Mágico o Religioso y se quiere usar en combate el DJ puede solicitar que el personaje que pretenda usar el Don gaste 3 AC y realice una tirada de Conocimiento (Saber Arcano) o Conocimiento (Teología) (según corresponda) contra dificultad 7.</p><p>Si se combina con la Limitación Causa Fatiga cada 5 minutos de uso del Don causan 1 Punto de Fatiga al personaje usando el Don, aparte del Punto de Fatiga que pierde por activarlo.</p><p>Modificaciones:</p><p>Afecta a otro: El personaje puede hacer</p><p>que su Don afecte a otra persona en lugar</p><p>de a él (aunque seguirá siendo el personaje</p><p>quien pague los costes de Fatiga del Don,</p><p>si hay alguno). El receptor de los efectos</p><p>del Don debe tocar al personaje y desear</p><p>que el Don le afecte para recibir los</p><p>beneficios de este. +2 PD.</p><p>Afecta a un Grupo: El personaje puede</p><p>hacer que el Don afecte a otras personas</p><p>aparte de él, hasta un máximo igual a</p><p>su nivel de Voluntad. Si se combina con</p><p>Cuesta Fatiga se obtendrá la Fatiga co-</p><p>rrespondiente a una activación o manteni-</p><p>miento por cada persona que se beneficie</p><p>del Don. Los receptores de los efectos del</p><p>Don deben tocar al personaje y desear que</p><p>el Don les afecte para recibir los benefi-</p><p>cios de este. +2 PD por cada persona adi-</p><p>cional a la que puede afectar el Don, hasta</p><p>un máximo de 8 personas adicionales.</p><p>Cuesta 7 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 191",
+  "origen": "biomod",
+  "origenes": "biomod, implante, mágico, racial, religioso, superheroico, tecnológico",
+  "coste": 7,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 7,
+  "requiereHabilidad": "",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

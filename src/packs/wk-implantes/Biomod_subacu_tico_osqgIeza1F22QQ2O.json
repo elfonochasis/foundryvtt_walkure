@@ -1,0 +1,32 @@
+{
+ "_id": "osqgIeza1F22QQ2O",
+ "_key": "!items!osqgIeza1F22QQ2O",
+ "name": "Biomod subacuático",
+ "type": "implante",
+ "img": "systems/cdb-engine/assets/icons/implante.svg",
+ "system": {
+  "descripcion": "<p>Adaptación al medio acuático.</p><p><b>Dones a los que da acceso:</b> anfibio, branquias, no respira, resistencia a (frío), sonar.</p><p>Cada don se compra aparte con su origen. Asocia la limitación correspondiente (dependencia o causa fatiga).</p>",
+  "referencia": "Manual básico de Walküre, pág. 320-327",
+  "origen": "biomod",
+  "costePD": 3,
+  "humanidad": 3,
+  "costeCr": "1.500",
+  "dones": "anfibio, branquias, no respira, resistencia a (frío), sonar",
+  "nt": "7"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

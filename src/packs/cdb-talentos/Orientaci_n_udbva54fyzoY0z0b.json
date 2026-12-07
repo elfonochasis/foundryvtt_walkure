@@ -1,0 +1,41 @@
+{
+ "_id": "udbva54fyzoY0z0b",
+ "_key": "!items!udbva54fyzoY0z0b",
+ "name": "Orientación",
+ "type": "talento",
+ "img": "systems/cdb-engine/assets/icons/talento.svg",
+ "system": {
+  "descripcion": "<p>El personaje tiene un talento natural para orientarse, tanto en 2 dimensiones como en 3, por lo que sumará +1 por nivel (hasta un máximo de 3) a cualquier tirada de Navegación que haga para saber dónde se encuentra, aunque no tenga referencias claras.</p><h4>Orientación</h4><p>Requisitos: Estar Entrenado en Navegación.</p><p>Tiene un +1 a las tiradas de Navegación que haga para saber dónde se encuentra.</p><p>Cuesta 4 Puntos de Desarrollo.</p><h4>Guía Innato</h4><p>Requisitos: orientación. Tener la Habilidad Navegación a +3 o más.</p><p>El personaje ha aprendido a sacar un gran provecho de sus capacidades innatas, obteniendo un bono de +1 adicional a las tiradas de Navegación, bajo las mismas condiciones.</p><p>Cuesta 4 Puntos de Desarrollo.</p><h4>Orientación Perfecta</h4><p>Requisitos: Guía innato. Tener la Habilidad Navegación a +6 o más.</p><p>El personaje es capaz de orientarse en cualquier circunstancia, incluso en un planeta que no conoce; obteniendo un bono de +1 adicional a las tiradas de Navegación.</p><p>Cuesta 4 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 117",
+  "coste": 4,
+  "nivel": 1,
+  "nivelMax": 3,
+  "efecto": "Requisitos: Estar Entrenado en Navegación. Costes por nivel: 4, 4, 4 PD.",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

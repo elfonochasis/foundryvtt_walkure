@@ -1,0 +1,47 @@
+{
+ "_id": "gexwUeEKHTol3Hgk",
+ "_key": "!items!gexwUeEKHTol3Hgk",
+ "name": "Brazos Extra",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Biomod, Implante, Mágico, Racial, Superheroico y Tecnológico.</p><p>El personaje (o su raza) tiene uno o dos brazos extra cada vez que escoge este Don. Esto no quiere decir que pueda hacer más maniobras por turno, para eso adquiere Rapidez.</p><p>Cada 1 o 2 brazos adicionales proporcionan +1 a todas las tiradas en las que tener más brazos sea útil, como tareas concretas de Mecánica, Pilotar, Conducir, usar las Maniobras de Agarrón y Asfixiar, etc. El bono se acumula, por lo que se tiene +1 con 3-4 brazos, +2 con 5-6 brazos, etc. Es el DJ el que tiene que decidir si tener más brazos afecta a la tarea en cuestión.</p><p>Si el Don tiene Origen Mágico el DJ puede solicitar que al principio de un combate el hechicero que pretenda tener más brazos gaste 3 AC y realice una tirada de Conocimiento (Saber Arcano) contra dificultad 7 para representar que el personaje ha usado un hechizo para hacer aparecer los brazos adicionales.</p><p>Si tiene también el Talento Ambidiestro y un mínimo de 4 brazos se puede, aparte de los beneficios de ser Ambidiestro, atacar cuerpo a cuerpo a dos enemigos distintos sin sufrir penalizadores por ello.</p><p>Si se combina con la Limitación Causa Fatiga se considerará uso del Don cada vez que se obtenga un +1, por lo que el personaje sufrirá 1 Punto de Fatiga si decide recibir el bono a la tirada.</p><p>Cuesta 10 Puntos de Desarrollo por cada par de brazos, pero comprar solo un brazo cuesta lo mismo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 160",
+  "origen": "biomod",
+  "origenes": "biomod, implante, mágico, racial, superheroico, tecnológico",
+  "coste": 10,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 10,
+  "requiereHabilidad": "",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

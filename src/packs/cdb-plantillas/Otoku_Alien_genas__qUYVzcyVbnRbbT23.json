@@ -1,0 +1,32 @@
+{
+ "_id": "qUYVzcyVbnRbbT23",
+ "_key": "!items!qUYVzcyVbnRbbT23",
+ "name": "Otoku (Alienígenas)",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Coste: 20 PD</p><p>Los otoku son una primitiva raza alienígena que vive relativamente cerca de la Tierra. Los otoku son herbívoros recolectores, muy diestros y procedentes de un planeta de alta gravedad. Son pequeños (1.3 metros), peludos, tienen 4 brazos y un ciclo vital muy corto. Pueden existir psiónicos entre los otoku, aunque son raros.</p><p>Origen: ootok.</p><p>Habilidades Entrenadas: Los otoku se marcarán como Habilidades Entrenadas:</p><p>Agilidad.</p><p>Atención.</p><p>Escalar.</p><p>Esquivar.</p><p>Etiqueta.</p><p>Pelea.</p><p>Vigor.</p><p>Voluntad.</p><p>Escoge una de entre: un Conocimiento</p><p>o Ciencia cualesquiera, Computadora,</p><p>Comunicaciones o Sensores.</p><p>Escoge una de entre: Conducir Vehículo</p><p>(Ligeros) o Pilotar (Aeronave o Astronave).</p><p>Talento Racial: Sentidos Agudos (olfato) (5 PD).</p><p>Dones Raciales: Brazos Extra (10 PD), infravisión (5 PD), Resistencia al Daño Físico (8 PD).</p><p>Limitaciones Raciales: Ciclo Vital Corto 1 (-1 PD), Escala -1 (-7 PD),</p><p>Lenguajes: otoku.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 52",
+  "epoca": "",
+  "coste": 20,
+  "habilidades": [],
+  "talentos": "",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "sZbjjHCn7tQFD462",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -4,7 +4,7 @@
  "name": "Curación natural (token seleccionado)",
  "type": "script",
  "command": "const a = canvas.tokens.controlled[0]?.actor ?? game.user.character;\nif (!a) ui.notifications.warn('Selecciona un token');\nelse a.tirarCuracion();",
- "img": "systems/walkure/assets/icons/medicina.svg",
+ "img": "systems/cdb-engine/assets/icons/medicina.svg",
  "scope": "global",
  "folder": null,
  "sort": 0,

@@ -1,0 +1,35 @@
+{
+ "_id": "b9OOz50KWIcUttcW",
+ "_key": "!items!b9OOz50KWIcUttcW",
+ "name": "Armas a 2 Manos",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Disponible: NT 1 a 5.</p><p>Conocimiento del uso de armas cuerpo a cuerpo que se usan con las dos manos. Palos, lanzas, espadones, hachas de combate, etc.</p><p>Las Armas a 2 Manos hacen más daño, pero requieren las dos manos, lo que puede ser un impedimento en algunas situaciones. Consulta el Capítulo 9: Combate, Heridas y Curación para ver el uso de esta Habilidad.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 90",
+  "clave": "armas2M",
+  "especialidad": "",
+  "categoria": "combate",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": true,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

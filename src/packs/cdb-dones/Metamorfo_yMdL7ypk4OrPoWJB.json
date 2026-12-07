@@ -1,0 +1,47 @@
+{
+ "_id": "yMdL7ypk4OrPoWJB",
+ "_key": "!items!yMdL7ypk4OrPoWJB",
+ "name": "Metamorfo",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Biomod, Mágico, Racial, Religioso, Superheroico y Tecnológico.</p><p>Requiere Habilidad: Metamorfo (Origen).</p><p>Este Don proporciona la capacidad de cambiar de aspecto, imitando cualquier ser de la misma Escala, aunque no adquiere sus Rasgos (salvo de manera puramente estética: puede imitar a un ser con más de dos ojos, pero los ojos extra no le permiten ver).</p><p>Cambiar de aspecto requiere 3 AC, y se realiza por medio de tiradas de la Habilidad Metamorfo (Origen), con una dificultad determinada por el DJ según aquello en lo que se quiera metamorfosear (con dificultad 9 si se transforma en algo similar al personaje, y más dificultad para cambios más grandes). El cambio tarda 10 segundos en producirse, durante cualquiera que mire al personaje ve que está cambiando de aspecto.</p><p>Si se combina con la Limitación Causa Fatiga cada 5 minutos de uso del Don causan 1 Punto de Fatiga al personaje usando el Don, aparte del Punto de Fatiga que pierde por activarlo.</p><p>Modificaciones:</p><p>Cambio Instantáneo: El cambio es</p><p>instantáneo (requiriendo 3 AC, pero sin</p><p>tardar en producirse 10 segundos). +5</p><p>PD.</p><p>Metamorfosear a otro: El personaje</p><p>puede cambiar el aspecto de otra persona</p><p>en lugar de a si mismo (aunque seguirá</p><p>siendo él quien pague los costes de Fatiga</p><p>del Don, no el receptor, si hay alguno).</p><p>El personaje debe tocar al receptor de los</p><p>efectos del Don, que debe ser voluntario,</p><p>para que el cambio de aspecto tenga</p><p>lugar. +3 PD.</p><p>Cuesta 7 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 189",
+  "origen": "biomod",
+  "origenes": "biomod, mágico, racial, religioso, superheroico, tecnológico",
+  "coste": 7,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 7,
+  "requiereHabilidad": "Metamorfo (Origen)",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

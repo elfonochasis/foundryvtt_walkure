@@ -1,0 +1,28 @@
+{
+ "_id": "Tq0FysTNYlKRIQtm",
+ "_key": "!items!Tq0FysTNYlKRIQtm",
+ "name": "Delusiones",
+ "type": "aspecto",
+ "img": "systems/cdb-engine/assets/icons/aspecto.svg",
+ "system": {
+  "descripcion": "<p>El mundo no funciona del modo en que el personaje piensa que lo hace, en algún aspecto importante. El DJ debe aprobar cuál es la delusión, no sea que desestabilice mucho la partida. un personaje puede pensar que Es Inmortal, que La República Galáctica Quiere Matarle, que Los Alienígenas le Abducen, o directamente que Es el Heredero al Trono de Bavaria, etc. En un principio las delusiones no son reales. Pero, claro, al DJ le puede interesar que sean reales sin que nadie lo sepa.</p><p>Aplicación: Este Aspecto se puede invocar para intentar que lo que la Delusión dice suceda, como que no le abduzcan los alienígenas. Claro, que el personaje tendrá que justificar porque cree que lo que está pasando le lleva a Aplicar el Aspecto. Por ejemplo, justificando porque su personaje piensa que son alienígenas los que están intentando secuestrarle, y que tenga sentido narrativo.</p><p>Invocación: Las Delusiones tienden a tener muchas oportunidades de causar problemas, tanto fallando tiradas, como creando situaciones que obliguen al personaje a actuar de una forma concreta.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 80",
+  "aplicacion": "",
+  "invocacion": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

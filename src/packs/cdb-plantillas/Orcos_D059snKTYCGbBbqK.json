@@ -1,0 +1,32 @@
+{
+ "_id": "D059snKTYCGbBbqK",
+ "_key": "!items!D059snKTYCGbBbqK",
+ "name": "Orcos",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Coste: 25 PD</p><p>Esta plantilla representa a los clásicos orcos, criaturas feas, duras y violentas que normalmente encontramos al servicio del señor del mal de turno (pero que en algunas ambientaciones son mostrados como “nobles guerreros”). Son por lo general una cultura violenta, dominada por la ley del más fuerte, y que por distintos agravios y rencillas suele tener un odio ancestral hacia los enanos.</p><p>Habilidades Entrenadas: Los orcos se marcarán como Habilidades Entrenadas:</p><p>Agilidad.</p><p>Atención.</p><p>Escalar.</p><p>Esquivar.</p><p>Pelea.</p><p>Supervivencia.</p><p>Vigor.</p><p>Voluntad.</p><p>Escoge una de entre: Arcos, Armas</p><p>Arrojadizas o Ballestas.</p><p>Escoge una de entre: Armas a 1 Mano o</p><p>Armas a 2 Manos.</p><p>Talento Racial: Tolerancia al Dolor (9 PD)</p><p>Dones Raciales: Estómago de Acero (3 PD), Resistencia al Daño Físico (8 PD) y Visión Nocturna (5 PD).</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 42",
+  "epoca": "",
+  "coste": 25,
+  "habilidades": [],
+  "talentos": "",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "xoPrFCfsCoT9aKgF",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

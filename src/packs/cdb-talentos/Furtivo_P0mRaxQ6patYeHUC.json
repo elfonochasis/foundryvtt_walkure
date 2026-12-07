@@ -1,0 +1,41 @@
+{
+ "_id": "P0mRaxQ6patYeHUC",
+ "_key": "!items!P0mRaxQ6patYeHUC",
+ "name": "Furtivo",
+ "type": "talento",
+ "img": "systems/cdb-engine/assets/icons/talento.svg",
+ "system": {
+  "descripcion": "<p>El personaje se esconde con gran facilidad, obteniendo un modificador de +1 a Sigilo por nivel del Talento cuando intente esconderse, con un máximo de 3 niveles.</p><h4>Furtivo</h4><p>Requisito: Estar Entrenado en Sigilo.</p><p>El personaje tiene un +1 a las tiradas de Sigilo que haga cuando esté intentando esconderse.</p><p>Cuesta 6 Puntos de Desarrollo.</p><h4>Furtivo Experimentado</h4><p>Requisitos: Furtivo. Tener la Habilidad Sigilo a +3 o más.</p><p>El personaje ha aprendido a sacar un gran provecho de sus capacidades innatas, obteniendo un bono de +1 adicional a las tiradas de Sigilo bajo las mismas condiciones.</p><p>Cuesta 6 Puntos de Desarrollo.</p><h4>Cazador Nato</h4><p>Requisitos: Furtivo Experimentado. Tener la Habilidad Sigilo a +6 o más.</p><p>El personaje ha aprendido a conjugar sus conocimientos con sus capacidades innatas de tal forma que cuando se esconde es casi imposible encontrarle, obteniendo un bono de +1 adicional a las tiradas de Sigilo bajo las mismas condiciones.</p><p>Cuesta 6 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 114",
+  "coste": 6,
+  "nivel": 1,
+  "nivelMax": 3,
+  "efecto": "Requisitos: Estar Entrenado en Sigilo. Costes por nivel: 6, 6, 6 PD.",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

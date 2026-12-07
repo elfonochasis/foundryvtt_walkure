@@ -1,0 +1,93 @@
+{
+ "_id": "VnA3gViWf4ijRAcQ",
+ "_key": "!items!VnA3gViWf4ijRAcQ",
+ "name": "Monje",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Coste: 54 PD</p><p>Para representar el clásico monje de estilo oriental que podemos encontrar en muchos juegos de fantasía utilizamos esta Plantilla. Es necesario indicar que aunque esta Plantilla tenga acceso a Dones de origen Religioso no es necesario que se adore a ningún dios, sino que dicho origen Religioso también puede representar una procedencia puramente mística que no tiene origen en ningún dios, sino en la propia fe del monje.</p><p>Habilidades: Agilidad 2, Atención 2, Averiguar intenciones 1, Esquivar 2, Etiqueta 0, Pelea 3, Sigilo 1, Supervivencia 1, Vigor 2, Voluntad 2.</p><p>Dones: El personaje dispone de 21 PD para adquirir Dones de origen Religioso, aunque deberá consultar al DJ antes de nada para conocer el funcionamiento exacto de los Dones de origen Religioso.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 61",
+  "epoca": "nt1_4",
+  "coste": 54,
+  "habilidades": [
+   {
+    "nombre": "Agilidad",
+    "clave": "agilidad",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Atención",
+    "clave": "atencion",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Averiguar intenciones",
+    "clave": "averiguarIntenciones",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Esquivar",
+    "clave": "esquivar",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Etiqueta",
+    "clave": "etiqueta",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Pelea",
+    "clave": "pelea",
+    "especialidad": "",
+    "nivel": 3
+   },
+   {
+    "nombre": "Sigilo",
+    "clave": "sigilo",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Supervivencia",
+    "clave": "supervivencia",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Vigor",
+    "clave": "vigor",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Voluntad",
+    "clave": "voluntad",
+    "especialidad": "",
+    "nivel": 2
+   }
+  ],
+  "talentos": "",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "1eCmOL992wTcYBiB",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -3,7 +3,7 @@
  "_key": "!actors!rBThcTKADlamnqXe",
  "name": "BA-20",
  "type": "vehiculo",
- "img": "systems/walkure/assets/retratos/vehiculo-apc.svg",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-apc.svg",
  "system": {
   "tipo": "ligero",
   "subtipo": "",
@@ -40,7 +40,7 @@
    "_key": "!actors.items!rBThcTKADlamnqXe.Jba2jH3RmB42BduN",
    "name": "Ametralladora DT 7,62mm",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/ametralladora.svg",
+   "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 207",
@@ -118,7 +118,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "systems/walkure/assets/retratos/vehiculo-apc.svg"
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-apc.svg"
   },
   "disposition": 0,
   "displayBars": 20,

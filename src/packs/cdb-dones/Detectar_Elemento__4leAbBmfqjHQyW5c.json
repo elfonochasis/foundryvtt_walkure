@@ -1,0 +1,47 @@
+{
+ "_id": "4leAbBmfqjHQyW5c",
+ "_key": "!items!4leAbBmfqjHQyW5c",
+ "name": "Detectar (Elemento)",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Biomod, implante, Mágico, Psiónico, Racial, Religioso, Superheroico y Tecnológico.</p><p>Requiere Habilidad: Detectar Sentientes (Origen). Si el origen es Tecnológico para manejarlo será necesario tener la Habilidad Sensores, o el objeto tendrá la Habilidad Dios en la Máquina (Tecnológico) a un nivel, cuyo coste en PD se añadirá al Coste del Don.</p><p>El personaje con este Don sea por medio de magia, de psiónica o por una capacidad racial innata, tiene la capacidad de detectar un Elemento. Al adquirir el Don se debe escoger el</p><p>Elemento que se Controla: si el origen es Mágico o Religioso tradicionalmente será Agua, Aire, Fuego o Tierra (e incluso quizás Madera). Si el origen es Biomod, Psiónico o Tecnológico el Elemento a Detectar podrá ser criaturas inteligentes, tecnología o cualquier clase de mineral o material distinto. Con origen Superheroico se puede detectar cualquier cosa que el DJ quiera permitir, incluso Superpoderes.</p><p>El personaje tiene la capacidad de detectar el Elemento escogido en un radio de 100 metros. Para usar el Don es necesario realizar una Acción Mental y superar una tirada de Detectar Elemento (Origen) contra dificultad 9. un éxito le dirá al personaje la cantidad de Fuego, Tierra, Agua, Aire, criaturas con inteligencia, tecnología, o del Elemento escogido que hay en el radio de alcance del Don.</p><p>Si se combina con la Limitación Causa Fatiga se considerará uso del Don a efectos de obtener Fatiga cada intento de Detectar, tenga efecto o no.</p><p>Modificaciones: En la mayoría de casos se deberán definir antes de comprar el Don, pero algunos orígenes pueden admitir modificaciones posteriores de este, a voluntad del DJ.</p><p>Radio Extendido: Es necesario adquirir</p><p>cada aumento por separado, en el orden</p><p>que se presentan.</p><p>Radio 200 m.: El campo tiene un diá-</p><p>metro de 400 metros centrado en el</p><p>lanzador. +1 PD.</p><p>Radio 300 m.: El campo tiene un diá-</p><p>metro de 600 metros centrado en el</p><p>lanzador. +1 PD</p><p>Radio 400 m.: El campo tiene un diá-</p><p>metro de 800 metros centrado en el</p><p>lanzador. +1 PD.</p><p>Radio 500 m.: El campo tiene un diá-</p><p>metro de 1 kilómetro centrado en el</p><p>lanzador. +1 PD</p><p>Radio 1 km.: El campo tiene un diá-</p><p>metro de 2 kilómetros centrado en el</p><p>lanzador. +5 PD.</p><p>Cuesta 9 Puntos de Desarrollo más las Modificaciones elegidas.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 173",
+  "origen": "biomod",
+  "origenes": "biomod, implante, mágico, psiónico, racial, religioso, superheroico, tecnológico",
+  "coste": 9,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 9,
+  "requiereHabilidad": "Detectar Sentientes (Origen)",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

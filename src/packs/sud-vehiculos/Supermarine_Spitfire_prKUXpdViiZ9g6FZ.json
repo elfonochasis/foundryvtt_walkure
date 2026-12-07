@@ -3,7 +3,7 @@
  "_key": "!actors!prKUXpdViiZ9g6FZ",
  "name": "Supermarine Spitfire",
  "type": "vehiculo",
- "img": "systems/walkure/assets/retratos/vehiculo-airplane.svg",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-airplane.svg",
  "system": {
   "tipo": "aeronave",
   "subtipo": "",
@@ -40,7 +40,7 @@
    "_key": "!actors.items!prKUXpdViiZ9g6FZ.WegTmZ5tDpDfdMoA",
    "name": "Hispano Cannon (x2), 25 x 137 mm",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/arma.svg",
+   "img": "systems/cdb-engine/assets/icons/arma.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 241",
@@ -100,7 +100,7 @@
    "_key": "!actors.items!prKUXpdViiZ9g6FZ.tHEBYooH6efLbAWK",
    "name": "Browning M2 (x8) calibre .50",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/ametralladora.svg",
+   "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 241",
@@ -178,7 +178,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "systems/walkure/assets/retratos/vehiculo-airplane.svg"
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-airplane.svg"
   },
   "disposition": 0,
   "displayBars": 20,

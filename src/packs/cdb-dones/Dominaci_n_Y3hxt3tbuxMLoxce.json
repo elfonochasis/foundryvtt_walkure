@@ -1,0 +1,47 @@
+{
+ "_id": "Y3hxt3tbuxMLoxce",
+ "_key": "!items!Y3hxt3tbuxMLoxce",
+ "name": "Dominación",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Mágico, Psiónico, Racial, Religioso, Superheroico y Tecnológico.</p><p>Requiere Habilidad: Dominación Animal (Origen). Si el origen es Tecnológico para manejarlo será necesario que el objeto tenga la Habilidad Dominación Animal (Tecnológico) a un nivel, cuyo coste en PD se añadirá al Coste del Don.</p><p>El personaje con este Don puede, sea por medio de magia, de psiónica, de alguna extraña habilidad racial o incluso por medio de algún aparato tecnológico dominar a criaturas no inteligentes (esto es, animales). Este Don también permite dominar a criaturas inteligentes, pero para eso se debe adquirir una Modificación.</p><p>Para usar este Don personaje debe ver al objetivo y estar a 3 metros como máximo de él. Tras esto debe realizar una Acción Mental y superar una Tirada de la Habilidad Dominación (Origen) contra dificultad 11. Si la supera el personaje obtendrá control total de la mente de su objetivo. Los efectos del Don duran 1 minuto + el Grado de Éxito de la Tirada en minutos, pero luego el objetivo recuerda todo lo que ha sucedido y lo que ha hecho. El objetivo siempre puede hacer una Tirada de Voluntad para intentar bloquear la dominación, pero deberá realizar una Acción Mental (y tener AC disponibles para hacerla) para realizar el bloqueo.</p><p>Mientras usa este poder el psiónico solo puede realizar acciones mentales, hablar y moverse. La dominación dura mientras el psiónico dedique una Acción Mental por turno para controlar a sus víctimas, pero si se ve forzado a realizar una maniobra distinta a moverse o hablar (como combatir) la Dominación se rompe.</p><p>Si se combina con la Limitación Causa Fatiga se considerará uso del Don a efectos de obtener Fatiga cada intento de realzar un Control Mental, tenga efecto o no.</p><p>Modificaciones: En la mayoría de casos se deberán definir antes de comprar el Don, pero algunos orígenes pueden admitir modificaciones posteriores de este, a voluntad del DJ.</p><p>Dominación Mental: Si se adquiere esta</p><p>Modificación el personaje puede dominar</p><p>también a criaturas inteligentes, pero si</p><p>el psiónico quiere que haga algo que va</p><p>contra los principios o sentimientos de</p><p>la persona dominada esta tiene derecho</p><p>a otra Acción opuesta para no realizarlo.</p><p>+10 PD.</p><p>Posesión: Si se adquiere esta Modificación</p><p>el personaje puede dominar a una única</p><p>criatura inteligente, pero si el psiónico</p><p>quiere que haga algo que va contra los</p><p>principios o sentimientos de la persona</p><p>dominada esta tiene derecho a otra</p><p>Acción opuesta para no realizarlo, igual</p><p>que con la Modificación Dominación</p><p>Mental, la diferencia es que al Poseer a</p><p>otro el personaje se introduce dentro del</p><p>poseído, y hasta que no sea expulsado</p><p>(con la muerte del poseído) no se le puede</p><p>afectar salvo con el Don Ataque Mental.</p><p>+27 PD.</p><p>Duración Extendida: Es necesario</p><p>adquirir cada aumento por separado, en</p><p>el orden que se presentan.</p><p>Horas en lugar de minutos: La du-</p><p>ración la Limitación es de 1 hora + el</p><p>Grado de Éxito de la Tirada en horas.</p><p>+10 PD.</p><p>Días en lugar de horas: La duración</p><p>la Limitación es de 1 día + el Grado</p><p>de Éxito de la Tirada en días. +15 PD.</p><p>Alcance Extendido: Es necesario</p><p>adquirir cada aumento por separado, en</p><p>el orden que se presentan. El personaje</p><p>podrá usar el Don en personajes que se</p><p>encuentren en la distancia en metros</p><p>indicada.</p><p>Alcance 6 m.: +1 PD.</p><p>Alcance 9 m.: +1 PD.</p><p>Alcance 12 m.: +1 PD.</p><p>Cuesta 13 Puntos de Desarrollo, más el coste de las Modificaciones elegidas.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 175",
+  "origen": "magico",
+  "origenes": "mágico, psiónico, racial, religioso, superheroico, tecnológico",
+  "coste": 13,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Dominación Animal (Origen)",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "_id": "xgSu8bYyIG7IaNEq",
+ "_key": "!items!xgSu8bYyIG7IaNEq",
+ "name": "Icar (Para-Humanos)",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Coste: 26 PD</p><p>Los icar son una especie humana baja (1.6m los más altos), fuerte y resistente. Famosos por su capacidad marcial. Su idioma es el Maed. Su planeta natal se llama Maedan. Los icar no tienen psiónicos, ni se ha sabido nunca que los hayan tenido, y de hecho no suelen gustarle mucho los psiónicos.</p><p>Origen: Maedan.</p><p>Aspectos: suelen tener Aspectos como Deber, impulsivo, irascible, orgulloso, Patriota Fanático.</p><p>Habilidades Entrenadas: Los icar se marcarán como Habilidades Entrenadas:</p><p>Agilidad.</p><p>Atención.</p><p>Escalar.</p><p>Esquivar.</p><p>Pelea.</p><p>Vigor.</p><p>Voluntad.</p><p>Escoge una de entre: Arcos, Armas</p><p>Arrojadizas, Armas Cortas, Armas Cuerpo</p><p>a Cuerpo, Armas Largas, Armas Pesadas o</p><p>Armas Montadas.</p><p>Escoge una de entre: un Conocimiento</p><p>o Ciencia cualesquiera, Computadora,</p><p>Comunicaciones, Etiqueta o Sensores.</p><p>Escoge una de entre: Conducir Vehículo</p><p>(Ligeros), Pilotar (Aeronave o Astronave)</p><p>o Supervivencia.</p><p>Talentos Raciales: infatigable (9 PD), Tolerancia al Dolor (9 PD).</p><p>Dones Raciales: Regeneración 1 (11 PD),</p><p>Opcional: Puede adquirir el Don Longevo (18 PD) pagando los correspondientes Puntos de Desarrollo aparte, y obteniendo sus beneficios.</p><p>Limitación Racial: Consumo incrementado (-3 PD).</p><p>Lenguajes: Maed.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 50",
+  "epoca": "",
+  "coste": 26,
+  "habilidades": [],
+  "talentos": "infatigable (9 PD), Tolerancia al Dolor (9 PD).",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "sZbjjHCn7tQFD462",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

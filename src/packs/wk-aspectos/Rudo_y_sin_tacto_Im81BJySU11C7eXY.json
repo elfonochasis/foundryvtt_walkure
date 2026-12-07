@@ -1,0 +1,28 @@
+{
+ "_id": "Im81BJySU11C7eXY",
+ "_key": "!items!Im81BJySU11C7eXY",
+ "name": "Rudo y sin tacto",
+ "type": "aspecto",
+ "img": "systems/cdb-engine/assets/icons/aspecto.svg",
+ "system": {
+  "descripcion": "<p>No sabe tratar con la gente.</p><p><b>Ejemplos de formulación:</b> Dice Siempre lo que Piensa · Fácil de Provocar.</p><p>Aplicar un aspecto cuesta 1 Destino (+3 a la tirada, o 2 Destino para repetirla). Invocarlo da 1 Destino a cambio de una complicación negociada con el DJ.</p>",
+  "referencia": "Manual básico de Walküre, pág. 151-157",
+  "aplicacion": "Cuando la franqueza ayuda.",
+  "invocacion": "En situaciones sociales delicadas."
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

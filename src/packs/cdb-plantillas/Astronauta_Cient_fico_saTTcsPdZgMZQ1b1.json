@@ -1,0 +1,141 @@
+{
+ "_id": "saTTcsPdZgMZQ1b1",
+ "_key": "!items!saTTcsPdZgMZQ1b1",
+ "name": "Astronauta Científico",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Coste: 95 PD</p><p>Esta plantilla sirve para representar a astronautas dedicados a la investigación científica de alto nivel. Pero como se encuentran en zonas que en muchos casos pueden ser objetivos militares reciben un cierto grado de entrenamiento militar y de mantenimiento.</p><p>Habilidades: Agilidad 2, Armas Cortas 1, Atención 2, Averiguar intenciones 1, Ciencia (Biología, Física, informática, ingeniería, Medicina, Química o Robótica) 3, Computadora 2, Comunicaciones 1, Electrónica 1, Esquivar 1, Mecánica 0, Navegación 1, Pelea 1, Pilotar (Aeronave) 1, Pilotar (Astronave) 1, Sensores 1, Supervivencia 0, Vigor 2, Voluntad 2.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 70",
+  "epoca": "nt7_10",
+  "coste": 95,
+  "habilidades": [
+   {
+    "nombre": "Agilidad",
+    "clave": "agilidad",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Armas Cortas",
+    "clave": "armasCortas",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Atención",
+    "clave": "atencion",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Averiguar intenciones",
+    "clave": "averiguarIntenciones",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Ciencia (Biología, Física, informática, ingeniería, Medicina, Química o Robótica)",
+    "clave": "ciencia",
+    "especialidad": "Biología, Física, informática, ingeniería, Medicina, Química o Robótica",
+    "nivel": 3
+   },
+   {
+    "nombre": "Computadora",
+    "clave": "computadora",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Comunicaciones",
+    "clave": "comunicaciones",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Electrónica",
+    "clave": "electronica",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Esquivar",
+    "clave": "esquivar",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Mecánica",
+    "clave": "mecanica",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Navegación",
+    "clave": "navegacion",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Pelea",
+    "clave": "pelea",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Pilotar (Aeronave)",
+    "clave": "pilotar",
+    "especialidad": "Aeronave",
+    "nivel": 1
+   },
+   {
+    "nombre": "Pilotar (Astronave)",
+    "clave": "pilotar",
+    "especialidad": "Astronave",
+    "nivel": 1
+   },
+   {
+    "nombre": "Sensores",
+    "clave": "sensores",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Supervivencia",
+    "clave": "supervivencia",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Vigor",
+    "clave": "vigor",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Voluntad",
+    "clave": "voluntad",
+    "especialidad": "",
+    "nivel": 2
+   }
+  ],
+  "talentos": "",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "QsUkuTBGOTAbrsoC",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

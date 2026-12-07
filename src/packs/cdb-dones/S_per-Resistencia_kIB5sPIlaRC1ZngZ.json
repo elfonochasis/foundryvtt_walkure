@@ -1,0 +1,47 @@
+{
+ "_id": "kIB5sPIlaRC1ZngZ",
+ "_key": "!items!kIB5sPIlaRC1ZngZ",
+ "name": "Súper-Resistencia",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Biomod, Implante, Mágico, Psiónico, Racial, Religioso, Superheroico y Tecnológico.</p><p>El personaje es resistente a todo tipo de daño.</p><p>Se obtiene +2 RD por nivel, hasta un máximo de 3 niveles. Esta RD sirve para resistir todo tipo de ataques, sean energéticos, mentales, físicos, etc. y protege de casi todas las fuentes de Daño (excepto del Don Ataque Telequinético). Este Don solo puede combinarse con el Talento Resistencia al Daño, o con el Don Resistencia a si el origen del Don es Superheroico.</p><p>Si el Don tiene Origen Mágico, Psiónico o Religioso y se quiere usar en combate el DJ puede solicitar que el personaje que pretenda usar el Don gaste 3 AC y realice una tirada de Conocimiento (Saber Arcano), Voluntad o Conocimiento (Teología) (según corresponda) contra dificultad 7 para representar que el personaje ha usado un hechizo, poder u oración.</p><p>Si se combina con la Limitación Causa Fatiga cada turno de combate en que se use del Don causa 1 Punto de Fatiga al personaje usando el Don, y debe declararse que se usa al ser objetivo de un ataque, antes de que este se realice.</p><p>Modificaciones:</p><p>Escudo Mágico: El personaje puede</p><p>aumentar la RD de otra persona en lugar de</p><p>la propia, aunque seguirá siendo él quien</p><p>pague los costes de Fatiga del Don, si hay</p><p>alguno, y no quien reciba la protección.</p><p>El personaje debe tocar a quien quiere</p><p>proteger, quien debe querer recibir la</p><p>protección. Nótese que el personaje pierde</p><p>la Súper-Resistencia mientras protege a la</p><p>otra persona. +5 PD por nivel.</p><p>Cuesta 10 Puntos de Desarrollo por nivel hasta un máximo de 3 niveles.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 200",
+  "origen": "biomod",
+  "origenes": "biomod, implante, mágico, psiónico, racial, religioso, superheroico, tecnológico",
+  "coste": 10,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 10,
+  "requiereHabilidad": "",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

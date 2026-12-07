@@ -1,0 +1,35 @@
+{
+ "_id": "aj6KHC0Jnk7bRhXA",
+ "_key": "!items!aj6KHC0Jnk7bRhXA",
+ "name": "Armas Montadas",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Disponible: NT 6 a 10.</p><p>Conocimiento y habilidad en el manejo y mantenimiento de armamento montado en vehículos como naves espaciales, aviones, tanques, etc. Manejar ese tipo de equipo es una cuestión de Percepción más que de Destreza debido a la gran cantidad de información que el usuario de esas armas tiene que asimilar a través de los sensores del vehículo. Consulta el Capítulo 11: Vehículos, Naves y Bases en el Manual de Equipo y Vehículos para ver el uso de esta Habilidad.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 91",
+  "clave": "armasMontadas",
+  "especialidad": "",
+  "categoria": "combate",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": true,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

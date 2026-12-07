@@ -1,0 +1,32 @@
+{
+ "_id": "dx5aOC1p3fqdoNhq",
+ "_key": "!items!dx5aOC1p3fqdoNhq",
+ "name": "Semi-Orcos",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Coste: 14 PD</p><p>Esta plantilla representa a los semi-orcos, fruto de la relación entre un orco y otra especie.</p><p>Habilidades Entrenadas: Los semi-orcos se marcarán como Habilidades Entrenadas:</p><p>Agilidad.</p><p>Atención.</p><p>Escalar.</p><p>Esquivar.</p><p>Sigilo.</p><p>Supervivencia.</p><p>Vigor.</p><p>Voluntad.</p><p>Escoge una de entre: Arcos, Armas</p><p>Arrojadizas, Armas a 1 Mano, Armas a 2</p><p>Manos o Ballestas.</p><p>Escoge una de entre: Etiqueta o Pelea.</p><p>Talento Racial: Tolerancia al Dolor (9 PD)</p><p>Don Racial: Visión Nocturna (5 PD).</p><p>DE CIENCIA</p><p>A continuación ponemos una serie de ejemplos de Plantillas Raciales para ambientaciones de Ciencia-Ficción. Los que hayan jugado al CdB encontrarán las razas que usamos reconocibles. La gran mayoría de las Plantillas Raciales incluyen una lista de Habilidades Entrenadas como las Plantillas Raciales de Fantasía, aunque están basadas en la lista de Habilidades Entrenadas para personajes de NT 7 a 10, pero adaptadas a las particularidades de cada cultura.</p><p>Aquellas que no incluyen Habilidades Entrenadas (las Plantillas de Neo-humanos), usan la lista de Habilidades Entrenadas propia de un personaje humano de NT 7 a 10. A saber:</p><p>Agilidad.</p><p>Atención.</p><p>Escalar.</p><p>Esquivar.</p><p>Pelea.</p><p>Vigor.</p><p>Voluntad.</p><p>Escoge una de entre: Armas Cortas, Armas</p><p>Largas, Computadora, Comunicaciones,</p><p>Etiqueta o Sensores.</p><p>Escoge un Conocimiento o Ciencia</p><p>Cualesquiera.</p><p>Escoge una de entre: Conducir Vehículo</p><p>(Ligeros), Pilotar (Aeronave) o Pilotar</p><p>(Astronave).</p><p>Las Plantillas Raciales están divididas en Alienígenas (especies distintas a la humana), Neo-humanos (humanos modificados genéticamente por la propia especie humana, y que pueden tener descendencia con los propios humanos, incluye el NT necesario para crearlos) y Para-humanos (razas alienígenas que tienen una gran cantidad de genes en común, pero no pueden reproducirse con humanos, o humanos que han sido tan modificados que son una especie en si misma). Estas Plantillas no son más que ejemplos genéricos que pueden ser modificados con gran facilidad por el DJ.</p><p>rACIALES</p><p>fICCIÓN</p><p>Los Talentos, Dones y Limitaciones provenientes de las Plantillas Raciales NO cuentan cara a los límites en Talentos, Dones y Limitaciones que marca el Nivel de Poder.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 43",
+  "epoca": "",
+  "coste": 14,
+  "habilidades": [],
+  "talentos": "",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "xoPrFCfsCoT9aKgF",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

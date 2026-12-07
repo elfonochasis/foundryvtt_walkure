@@ -1,0 +1,41 @@
+{
+ "_id": "PlU07Ctejo2fGVV2",
+ "_key": "!items!PlU07Ctejo2fGVV2",
+ "name": "Dependencia (mantenimiento)",
+ "type": "limitacion",
+ "img": "systems/cdb-engine/assets/icons/limitacion.svg",
+ "system": {
+  "descripcion": "<p>Necesita una sustancia o mantenimiento: semanal (1), diario (2) u horario (3); sin ello pierde PV que no se curan. Ligada a implantes: 6 PD + 1 por don.</p><p>Las limitaciones son defectos físicos o sociales; los rasgos de carácter se reflejan con aspectos, que no dan PD.</p>",
+  "referencia": "Manual básico de Walküre, pág. 203-211",
+  "pd": 7,
+  "nivel": 1,
+  "nivelMax": 3,
+  "efecto": "Necesita una sustancia o mantenimiento: semanal (1), diario (2) u horario (3); sin ello pierde PV que no se curan. Ligada a implantes: 6 PD + 1 por don.",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

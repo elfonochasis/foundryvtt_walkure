@@ -1,0 +1,105 @@
+{
+ "_id": "ERUlaVCLOoNVHgtQ",
+ "_key": "!items!ERUlaVCLOoNVHgtQ",
+ "name": "Policía",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>El personaje es un policía común de los que solemos encontrarnos en coche o moto patrullando.</p><p><b>Habilidades:</b> Agilidad 2, Arma Corta 2, Atención 2, Averiguar Intenciones 2, Conducir Vehículos (Ligeros) 1, Delito 1, Engañar 1, Intimidar 1, Pelea 2, Sigilo 1, Vigor 2, Voluntad 1</p><p><b>Talentos:</b> Elige uno entre Conductor de Alta Velocidad, Equilibrio Perfecto, Puntería Zen o Táctico.</p><p>Arrastra la plantilla a la ficha para aplicar sus habilidades: quedan entrenadas sin coste adicional, porque el coste de la plantilla ya lo incluye (pág. 120).</p>",
+  "referencia": "Manual básico de Walküre, pág. 129-140",
+  "epoca": "2075",
+  "coste": 70,
+  "habilidades": [
+   {
+    "nombre": "Agilidad",
+    "clave": "agilidad",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Arma Corta",
+    "clave": "armasCortas",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Atención",
+    "clave": "atencion",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Averiguar Intenciones",
+    "clave": "averiguarIntenciones",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Conducir Vehículos (Ligeros)",
+    "clave": "conducir",
+    "especialidad": "Ligeros",
+    "nivel": 1
+   },
+   {
+    "nombre": "Delito",
+    "clave": "delito",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Engañar",
+    "clave": "enganar",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Intimidar",
+    "clave": "intimidar",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Pelea",
+    "clave": "pelea",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Sigilo",
+    "clave": "sigilo",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Vigor",
+    "clave": "vigor",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Voluntad",
+    "clave": "voluntad",
+    "especialidad": "",
+    "nivel": 1
+   }
+  ],
+  "talentos": "Elige uno entre Conductor de Alta Velocidad, Equilibrio Perfecto, Puntería Zen o Táctico",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "yrDj7JjXkkh9ttFO",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

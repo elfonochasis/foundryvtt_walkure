@@ -1,0 +1,32 @@
+{
+ "_id": "vbsuaoC7dWHRxkmk",
+ "_key": "!items!vbsuaoC7dWHRxkmk",
+ "name": "Argos (Alienígenas)",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Coste: 20 PD</p><p>Los argos son una raza no-humana procedente del planeta Argosi, de baja Gravedad (0,3 G) y Atmósfera Muy Tenue. Los delgados y aparentemente frágiles argos son bastante diestros, y se mueven con mucha gracilidad en ambientes de baja gravedad. Su piel es completamente blanca, y sus ojos azulados no tienen pupila (aunque cuando bajan su membrana ocular se parecen mucho a unos ojos humanos).</p><p>Su constitución es más ligera que la de un humano normal, pero por otro lado es capaz de soportar la radiación del espacio sin ningún problema. Sus voces son ideales para comunicarse en planetas con Atmósferas Muy Tenues, por lo que en atmósferas normales suenan un poco raras. Asimismo necesitan una Máscara de Aire Comprimido para estar en Atmósferas Estándar.</p><p>Los argos se consideran nativos de Baja Gravedad (entre 0 G y 0,5 G). y tienen psiónicos, aunque no son comunes.</p><p>Origen: Argosi.</p><p>Habilidades Entrenadas: Los argos se marcarán como Habilidades Entrenadas:</p><p>Agilidad.</p><p>Atención.</p><p>Esquivar.</p><p>Etiqueta.</p><p>Pelea.</p><p>Vigor.</p><p>Voluntad.</p><p>Escoge una de entre: Armas Cortas, Armas</p><p>Largas, Computadora, Comunicaciones o</p><p>Sensores.</p><p>Escoge un Conocimiento o Ciencia</p><p>cualesquiera.</p><p>Escoge una de entre: Conducir Vehículo</p><p>(Ligeros) o Pilotar (Aeronave o Astronave).</p><p>Dones Raciales: Adherencia (8 PD), Estómago de Acero (3 PD), Membrana ocular (3 PD), Resistencia a (Radiación) 1 (8 PD), Visión Nocturna (5 PD).</p><p>Limitación Racial: No Respira oxígeno (-7 PD).</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 47",
+  "epoca": "",
+  "coste": 20,
+  "habilidades": [],
+  "talentos": "",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "sZbjjHCn7tQFD462",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

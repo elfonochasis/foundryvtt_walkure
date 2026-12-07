@@ -1,0 +1,47 @@
+{
+ "_id": "N2onwNQvZ7YNRN9c",
+ "_key": "!items!N2onwNQvZ7YNRN9c",
+ "name": "Caída de Pluma",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Biomod, Implante, Mágico, Psiónico, Racial, Religioso, Superheroico y Tecnológico.</p><p>El personaje con este Don puede reducir el daño de una caída, negando hasta 100 metros de una caída (y aterrizando sin problemas si la caída es menor de la cantidad que puede caer).</p><p>Si se combina con la Limitación Causa Fatiga se perderán 5 Puntos de Fatiga cuando se active el Don.</p><p>Modificaciones: Deben aplicarse al adquirir el Don, aunque el DJ puede permitir que alguna se aplique después, si narrativamente se dan las circunstancias adecuadas.</p><p>Caída en Grupo: El personaje puede</p><p>hacer que el Don afecte a otras personas</p><p>también, no solo a él. +2 PD por cada</p><p>persona adicional a la que puede afectar</p><p>el Don, hasta un máximo de 8 personas</p><p>adicionales. Además, un personaje nunca</p><p>puede afectar a más personas que su nivel</p><p>de Voluntad.</p><p>Caída Larga: Es necesario adquirir cada</p><p>aumento por separado, en el orden que se</p><p>presentan.</p><p>Caída 250 m.: El personaje anula el daño</p><p>de una caída de hasta 250 metros. +1 PD.</p><p>Caída 500 m.: El personaje anula el daño</p><p>de una caída de hasta 500 metros. +1 PD.</p><p>Caída 2 km.: El personaje anula el daño</p><p>de una caída de hasta 2 km. +1 PD.</p><p>Caída 10 km.: El personaje anula el daño</p><p>de una caída de hasta 10 km. +1 PD.</p><p>Caída 50 km.: El personaje anula el daño</p><p>de una caída de hasta 50 km. +1 PD. Cuesta 6 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 162",
+  "origen": "biomod",
+  "origenes": "biomod, implante, mágico, psiónico, racial, religioso, superheroico, tecnológico",
+  "coste": 6,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 6,
+  "requiereHabilidad": "",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

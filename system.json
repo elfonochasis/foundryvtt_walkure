@@ -1,8 +1,8 @@
 {
-  "id": "walkure",
-  "title": "Walküre",
-  "description": "Sistema no oficial para jugar a Walküre (CdB Engine) en Foundry VTT: expedientes de personaje con estética de archivo militar de la II Guerra Mundial, tiradas 2D6, momentos de iniciativa y acciones de combate, heridas y fatiga, destino, humanidad y estrés, vehículos, y compendios con habilidades, talentos, dones, limitaciones, plantillas, armamento, equipo, vehículos y un bestiario de tropas.",
-  "version": "1.3.0",
+  "id": "cdb-engine",
+  "title": "CdB Engine · Walküre · Peacemaker",
+  "description": "Sistema no oficial para jugar con el CdB Engine en Foundry VTT, con tres ambientaciones: el CdB Engine genérico (fantasía, ciencia ficción y cualquier nivel tecnológico, con magia, psiónica y criaturas), Walküre (con el suplemento Sturm und Drang) y Peacemaker (Salvaje Oeste). Tiradas 2D6, momentos de iniciativa y acciones de combate, heridas y fatiga, destino, humanidad y estrés, dones y maná, vehículos y compendios para cada ambientación.",
+  "version": "2.0.0",
   "compatibility": {
     "minimum": "13",
     "verified": "14"
@@ -13,10 +13,11 @@
     }
   ],
   "esmodules": [
-    "walkure.mjs"
+    "cdb-engine.mjs"
   ],
   "styles": [
-    "styles/walkure.css"
+    "styles/walkure.css",
+    "styles/temas.css"
   ],
   "languages": [
     {
@@ -106,121 +107,121 @@
   },
   "packs": [
     {
-      "name": "reglas",
+      "name": "wk-reglas",
       "label": "Walküre — Reglamento de referencia",
-      "path": "packs/reglas",
+      "path": "packs/wk-reglas",
       "type": "JournalEntry",
-      "system": "walkure",
+      "system": "cdb-engine",
       "ownership": {
         "PLAYER": "OBSERVER",
         "ASSISTANT": "OWNER"
       }
     },
     {
-      "name": "habilidades",
-      "label": "Habilidades",
-      "path": "packs/habilidades",
+      "name": "wk-habilidades",
+      "label": "Walküre — Habilidades",
+      "path": "packs/wk-habilidades",
       "type": "Item",
-      "system": "walkure",
+      "system": "cdb-engine",
       "ownership": {
         "PLAYER": "OBSERVER",
         "ASSISTANT": "OWNER"
       }
     },
     {
-      "name": "talentos",
-      "label": "Talentos",
-      "path": "packs/talentos",
+      "name": "wk-talentos",
+      "label": "Walküre — Talentos",
+      "path": "packs/wk-talentos",
       "type": "Item",
-      "system": "walkure",
+      "system": "cdb-engine",
       "ownership": {
         "PLAYER": "OBSERVER",
         "ASSISTANT": "OWNER"
       }
     },
     {
-      "name": "dones",
-      "label": "Dones",
-      "path": "packs/dones",
+      "name": "wk-dones",
+      "label": "Walküre — Dones",
+      "path": "packs/wk-dones",
       "type": "Item",
-      "system": "walkure",
+      "system": "cdb-engine",
       "ownership": {
         "PLAYER": "OBSERVER",
         "ASSISTANT": "OWNER"
       }
     },
     {
-      "name": "limitaciones",
-      "label": "Limitaciones",
-      "path": "packs/limitaciones",
+      "name": "wk-limitaciones",
+      "label": "Walküre — Limitaciones",
+      "path": "packs/wk-limitaciones",
       "type": "Item",
-      "system": "walkure",
+      "system": "cdb-engine",
       "ownership": {
         "PLAYER": "OBSERVER",
         "ASSISTANT": "OWNER"
       }
     },
     {
-      "name": "aspectos",
-      "label": "Aspectos de ejemplo",
-      "path": "packs/aspectos",
+      "name": "wk-aspectos",
+      "label": "Walküre — Aspectos de ejemplo",
+      "path": "packs/wk-aspectos",
       "type": "Item",
-      "system": "walkure",
+      "system": "cdb-engine",
       "ownership": {
         "PLAYER": "OBSERVER",
         "ASSISTANT": "OWNER"
       }
     },
     {
-      "name": "plantillas",
-      "label": "Plantillas profesionales",
-      "path": "packs/plantillas",
+      "name": "wk-plantillas",
+      "label": "Walküre — Plantillas profesionales",
+      "path": "packs/wk-plantillas",
       "type": "Item",
-      "system": "walkure",
+      "system": "cdb-engine",
       "ownership": {
         "PLAYER": "OBSERVER",
         "ASSISTANT": "OWNER"
       }
     },
     {
-      "name": "armas",
-      "label": "Armamento",
-      "path": "packs/armas",
+      "name": "wk-armas",
+      "label": "Walküre — Armamento",
+      "path": "packs/wk-armas",
       "type": "Item",
-      "system": "walkure",
+      "system": "cdb-engine",
       "ownership": {
         "PLAYER": "OBSERVER",
         "ASSISTANT": "OWNER"
       }
     },
     {
-      "name": "protecciones",
-      "label": "Protecciones",
-      "path": "packs/protecciones",
+      "name": "wk-protecciones",
+      "label": "Walküre — Protecciones",
+      "path": "packs/wk-protecciones",
       "type": "Item",
-      "system": "walkure",
+      "system": "cdb-engine",
       "ownership": {
         "PLAYER": "OBSERVER",
         "ASSISTANT": "OWNER"
       }
     },
     {
-      "name": "equipo",
-      "label": "Equipo y municiones",
-      "path": "packs/equipo",
+      "name": "wk-equipo",
+      "label": "Walküre — Equipo y municiones",
+      "path": "packs/wk-equipo",
       "type": "Item",
-      "system": "walkure",
+      "system": "cdb-engine",
       "ownership": {
         "PLAYER": "OBSERVER",
         "ASSISTANT": "OWNER"
       }
     },
     {
-      "name": "implantes",
-      "label": "Implantes y biomods",
-      "path": "packs/implantes",
+      "name": "wk-implantes",
+      "label": "Walküre — Implantes y biomods",
+      "path": "packs/wk-implantes",
       "type": "Item",
-      "system": "walkure",
+      "system": "cdb-engine",
       "ownership": {
         "PLAYER": "OBSERVER",
         "ASSISTANT": "OWNER"
@@ -231,29 +232,29 @@
       "label": "Maniobras de combate",
       "path": "packs/maniobras",
       "type": "Item",
-      "system": "walkure",
+      "system": "cdb-engine",
       "ownership": {
         "PLAYER": "OBSERVER",
         "ASSISTANT": "OWNER"
       }
     },
     {
-      "name": "bestiario",
-      "label": "Bestiario — Tropas y PNJ",
-      "path": "packs/bestiario",
+      "name": "wk-bestiario",
+      "label": "Walküre — Bestiario — Tropas y PNJ",
+      "path": "packs/wk-bestiario",
       "type": "Actor",
-      "system": "walkure",
+      "system": "cdb-engine",
       "ownership": {
         "PLAYER": "NONE",
         "ASSISTANT": "OWNER"
       }
     },
     {
-      "name": "vehiculos",
-      "label": "Vehículos, naves y mechs",
-      "path": "packs/vehiculos",
+      "name": "wk-vehiculos",
+      "label": "Walküre — Vehículos, naves y mechs",
+      "path": "packs/wk-vehiculos",
       "type": "Actor",
-      "system": "walkure",
+      "system": "cdb-engine",
       "ownership": {
         "PLAYER": "OBSERVER",
         "ASSISTANT": "OWNER"
@@ -264,7 +265,7 @@
       "label": "Tablas del DJ",
       "path": "packs/tablas",
       "type": "RollTable",
-      "system": "walkure",
+      "system": "cdb-engine",
       "ownership": {
         "PLAYER": "OBSERVER",
         "ASSISTANT": "OWNER"
@@ -272,10 +273,10 @@
     },
     {
       "name": "macros",
-      "label": "Macros de Walküre",
+      "label": "Macros",
       "path": "packs/macros",
       "type": "Macro",
-      "system": "walkure",
+      "system": "cdb-engine",
       "ownership": {
         "PLAYER": "OBSERVER",
         "ASSISTANT": "OWNER"
@@ -286,7 +287,7 @@
       "label": "Sturm und Drang — Guía y cronología",
       "path": "packs/sud-guia",
       "type": "JournalEntry",
-      "system": "walkure",
+      "system": "cdb-engine",
       "ownership": {
         "PLAYER": "OBSERVER",
         "ASSISTANT": "OWNER"
@@ -297,7 +298,7 @@
       "label": "Sturm und Drang — Plantillas",
       "path": "packs/sud-plantillas",
       "type": "Item",
-      "system": "walkure",
+      "system": "cdb-engine",
       "ownership": {
         "PLAYER": "OBSERVER",
         "ASSISTANT": "OWNER"
@@ -308,7 +309,7 @@
       "label": "Sturm und Drang — Armamento",
       "path": "packs/sud-armas",
       "type": "Item",
-      "system": "walkure",
+      "system": "cdb-engine",
       "ownership": {
         "PLAYER": "OBSERVER",
         "ASSISTANT": "OWNER"
@@ -319,7 +320,7 @@
       "label": "Sturm und Drang — Tropas",
       "path": "packs/sud-bestiario",
       "type": "Actor",
-      "system": "walkure",
+      "system": "cdb-engine",
       "ownership": {
         "PLAYER": "OBSERVER",
         "ASSISTANT": "OWNER"
@@ -330,7 +331,84 @@
       "label": "Sturm und Drang — Vehículos",
       "path": "packs/sud-vehiculos",
       "type": "Actor",
-      "system": "walkure",
+      "system": "cdb-engine",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "cdb-habilidades",
+      "label": "CdB — Habilidades",
+      "path": "packs/cdb-habilidades",
+      "type": "Item",
+      "system": "cdb-engine",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "cdb-talentos",
+      "label": "CdB — Talentos",
+      "path": "packs/cdb-talentos",
+      "type": "Item",
+      "system": "cdb-engine",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "cdb-dones",
+      "label": "CdB — Dones",
+      "path": "packs/cdb-dones",
+      "type": "Item",
+      "system": "cdb-engine",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "cdb-limitaciones",
+      "label": "CdB — Limitaciones",
+      "path": "packs/cdb-limitaciones",
+      "type": "Item",
+      "system": "cdb-engine",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "cdb-aspectos",
+      "label": "CdB — Aspectos",
+      "path": "packs/cdb-aspectos",
+      "type": "Item",
+      "system": "cdb-engine",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "cdb-plantillas",
+      "label": "CdB — Plantillas raciales y profesionales",
+      "path": "packs/cdb-plantillas",
+      "type": "Item",
+      "system": "cdb-engine",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "cdb-bestiario",
+      "label": "CdB — Bestiario del DJ",
+      "path": "packs/cdb-bestiario",
+      "type": "Actor",
+      "system": "cdb-engine",
       "ownership": {
         "PLAYER": "OBSERVER",
         "ASSISTANT": "OWNER"
@@ -339,13 +417,25 @@
   ],
   "packFolders": [
     {
+      "name": "CdB Engine",
+      "sorting": "m",
+      "color": "#2f3e46",
+      "packs": [
+        "cdb-habilidades",
+        "cdb-talentos",
+        "cdb-dones",
+        "cdb-limitaciones",
+        "cdb-aspectos",
+        "cdb-plantillas",
+        "cdb-bestiario"
+      ]
+    },
+    {
       "name": "Walküre",
       "sorting": "m",
       "color": "#5b1a14",
       "packs": [
-        "reglas",
-        "tablas",
-        "macros"
+        "wk-reglas"
       ],
       "folders": [
         {
@@ -353,13 +443,13 @@
           "sorting": "m",
           "color": "#4a4a3a",
           "packs": [
-            "habilidades",
-            "talentos",
-            "dones",
-            "limitaciones",
-            "aspectos",
-            "plantillas",
-            "implantes"
+            "wk-habilidades",
+            "wk-talentos",
+            "wk-dones",
+            "wk-limitaciones",
+            "wk-aspectos",
+            "wk-plantillas",
+            "wk-implantes"
           ]
         },
         {
@@ -367,10 +457,9 @@
           "sorting": "m",
           "color": "#4d5a3a",
           "packs": [
-            "armas",
-            "protecciones",
-            "equipo",
-            "maniobras"
+            "wk-armas",
+            "wk-protecciones",
+            "wk-equipo"
           ]
         },
         {
@@ -378,22 +467,32 @@
           "sorting": "m",
           "color": "#3a3f4a",
           "packs": [
-            "bestiario",
-            "vehiculos"
+            "wk-bestiario",
+            "wk-vehiculos"
+          ]
+        },
+        {
+          "name": "Sturm und Drang",
+          "sorting": "m",
+          "color": "#3d3a2a",
+          "packs": [
+            "sud-guia",
+            "sud-plantillas",
+            "sud-armas",
+            "sud-bestiario",
+            "sud-vehiculos"
           ]
         }
       ]
     },
     {
-      "name": "Sturm und Drang",
+      "name": "Común",
       "sorting": "m",
-      "color": "#3d3a2a",
+      "color": "#444",
       "packs": [
-        "sud-guia",
-        "sud-plantillas",
-        "sud-armas",
-        "sud-bestiario",
-        "sud-vehiculos"
+        "maniobras",
+        "tablas",
+        "macros"
       ]
     }
   ],
@@ -404,10 +503,10 @@
   "primaryTokenAttribute": "pv",
   "secondaryTokenAttribute": "pf",
   "initiative": "1d6 + @ini",
-  "background": "systems/walkure/assets/ui/fondo.webp",
+  "background": "systems/cdb-engine/assets/ui/fondo.webp",
   "url": "https://github.com/elfonochasis/foundryvtt_walkure",
   "manifest": "https://github.com/elfonochasis/foundryvtt_walkure/releases/latest/download/system.json",
-  "download": "https://github.com/elfonochasis/foundryvtt_walkure/releases/latest/download/walkure.zip",
+  "download": "https://github.com/elfonochasis/foundryvtt_walkure/releases/latest/download/cdb-engine.zip",
   "license": "LICENSE.txt",
   "readme": "README.md",
   "flags": {},

@@ -1,0 +1,71 @@
+{
+ "_id": "80LBle0KBd4iAk1d",
+ "_key": "!actors!80LBle0KBd4iAk1d",
+ "name": "Lanzadera espacial Silbervogel",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-space-shuttle.svg",
+ "system": {
+  "tipo": "astronave",
+  "subtipo": "",
+  "nt": 7,
+  "nacionalidad": "Japón, Tercer Reich",
+  "autonomia": "19.200 / 7 días",
+  "carga": "1.000",
+  "coste": "1.688.500",
+  "blindaje": 4,
+  "maniobrabilidad": 3,
+  "sensores": 2,
+  "tieneSensores": true,
+  "vel": 1200,
+  "velMax": 4800,
+  "mov": 0,
+  "tripulantes": "4",
+  "pasajeros": "31",
+  "escala": 10,
+  "modDano": 10,
+  "rd": 10,
+  "multAlcance": "x2",
+  "modDificultad": -5,
+  "sistemas": "Piloto, Copiloto Comunicaciones y Sensores",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Telecomunicación Tecnológica (200 km o Red de Telecomunicaciones).Soporte Vital.</p>",
+  "descripcion": "<p>Ficha técnica del manual básico de Walküre, pág. 395.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "ytSdpzBLOViAAWGW",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Lanzadera espacial Silbervogel",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 3,
+  "height": 3,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-space-shuttle.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "_id": "LK6AQyUgJdvGBYUT",
+ "_key": "!items!LK6AQyUgJdvGBYUT",
+ "name": "Nublar los Sentidos",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Biomod, Implante, Mágico, Psiónico, Racial, Religioso, Superheroico y Tecnológico.</p><p>Requiere Habilidad: Nublar los Sentidos (Origen).</p><p>El personaje tiene alguna clase de Biomod, implante o aparato que le permite cegar a sus oponentes, o quizás utiliza alguna clase de poder que le permite hacer que la visión de sus enemigos se empañe.</p><p>Para usar este Don personaje debe ver al objetivo y estar a 10 metros como máximo de él. Tras esto debe realizar una Acción Mental y superar una Tirada de la Habilidad Nublar los Sentidos (Origen) contra dificultad 9. Si supera la tirada el objetivo sufrirá un -2 a las tiradas de Atención y en aquellas tiradas en las que los sentidos sean relevantes (como en combate) durante 1 turno + el Grado de Éxito de la Tirada en turnos.</p><p>Si el origen es Biomod, implante, Racial o Tecnológico es un fenómeno físico (un flas de luz, por lo general) que permite hacer una Tirada de Agilidad para intentar evitar el efecto. Con el resto de orígenes el efecto será más mental o mágico, por lo que el objetivo puede hacer una Tirada de Voluntad para intentar evitar el efecto del Don, pero deberá realizar una Acción Mental (y tener AC disponibles para hacerla).</p><p>Si se combina con la Limitación Causa Fatiga se considerará uso del Don a efectos de obtener Fatiga cada intento de nublar los sentidos de otro personaje, tenga efecto el intento o no.</p><p>Modificaciones: En la mayoría de casos se deberán definir antes de comprar el Don, pero algunos orígenes pueden admitir modificaciones posteriores de este, a voluntad del DJ.</p><p>Minutos en lugar de turnos: La duración</p><p>del Don es de 1 minuto+ el Grado de Éxito</p><p>de la Tirada en minutos. +5 PD.</p><p>Alcance Extendido: Es necesario adquirir</p><p>cada aumento por separado, en el orden</p><p>que se presentan. El personaje podrá usar</p><p>el Don en personajes que se encuentren en</p><p>la distancia en metros indicada.</p><p>Alcance 20 m.: +1 PD.</p><p>Alcance 30 m.: +1 PD.</p><p>Alcance 40 m.: +1 PD.</p><p>Cuesta 9 Puntos de Desarrollo, más el coste de las Modificaciones elegidas.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 191",
+  "origen": "biomod",
+  "origenes": "biomod, implante, mágico, psiónico, racial, religioso, superheroico, tecnológico",
+  "coste": 9,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 9,
+  "requiereHabilidad": "Nublar los Sentidos (Origen)",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

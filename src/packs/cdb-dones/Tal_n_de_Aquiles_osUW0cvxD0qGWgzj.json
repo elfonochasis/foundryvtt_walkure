@@ -1,0 +1,47 @@
+{
+ "_id": "osUW0cvxD0qGWgzj",
+ "_key": "!items!osUW0cvxD0qGWgzj",
+ "name": "Talón de Aquiles",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Racial y Superheroico.</p><p>El personaje no puede morir, salvo que el Daño provenga de una fuente concreta, o se le ataque en un lugar concreto. Dicha fuente o lugar debe ser definido cuando se adquiere el Don. La fuente puede ser fuego, luz solar, una estaca clavada en el corazón, plata, cortar la cabeza, daño recibido entre los ojos, etc.</p><p>Todo el daño que provenga de una fuente que no sea la definida, o de un ataque al lugar indicado no le causará daño. Sin embargo, el daño recibido de la fuente indicada se multiplicará por 4. Además, la Resistencia al Daño que no provenga de armaduras se ignorará, al igual que cualquier clase de protección que provenga de Dones, salvo que sean de origen Tecnológico. Asimismo, ni la curación natural, ni el Don Regeneración no cura el daño sufrido la fuente definida, solo la curación con Ciencia (Medicina) puede curar el daño sufrido.</p><p>Si la fuente es algo que normalmente no causa daño, como la luz del sol o estar en contacto con un objeto de plata, se sufrirá Daño 4 por turno mientras se den las condiciones.</p><p>Modificaciones: En la mayoría de casos se deberán definir antes de comprar el Don, pero algunos orígenes pueden admitir modificaciones posteriores de este, a voluntad del DJ.</p><p>Daño Reducido: El Daño que se recibe</p><p>de la fuente elegida se multiplica por 2</p><p>en lugar de por 4. Además, si la fuente es</p><p>algo que no causa daño se recibe Daño 2</p><p>por turno. +5 PD.</p><p>Curación Natural: El personaje puede</p><p>curar de manera natural el daño sufrido.</p><p>+5 PD.</p><p>Cuesta 22 Puntos de Desarrollo, más el coste de las Modificaciones elegidas.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 201",
+  "origen": "racial",
+  "origenes": "racial, superheroico",
+  "coste": 22,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -4,7 +4,7 @@
  "name": "Tirada de estrés (token seleccionado)",
  "type": "script",
  "command": "const a = canvas.tokens.controlled[0]?.actor ?? game.user.character;\nif (!a) ui.notifications.warn('Selecciona un token');\nelse a.tirarEstres();",
- "img": "systems/walkure/assets/icons/aspecto.svg",
+ "img": "systems/cdb-engine/assets/icons/aspecto.svg",
  "scope": "global",
  "folder": null,
  "sort": 0,

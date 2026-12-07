@@ -1,0 +1,111 @@
+{
+ "_id": "r0q6FYXJQqCnBXNp",
+ "_key": "!items!r0q6FYXJQqCnBXNp",
+ "name": "Paladín",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Coste: 75 PD</p><p>Las órdenes religiosas en muchas ambientaciones de fantasía tienen su brazo armado en los paladines. Guerreros sagrados que luchan en nombre de su dios, y a los que estos muchas veces les proporciona poderes.</p><p>Habilidades: Agilidad 2, Armas a 1 Mano 1, Armas a 2 Manos 2, Atención 2, Averiguar intenciones 1, Conocimiento (Teología) 0, Esquivar 1, Etiqueta 1, intimidar 1, Montar 0, Pelea 2, Vigor 2, Voluntad 2.</p><p>Dones: El personaje dispone de 14 PD para adquirir Dones de origen Religioso, aunque deberá consultar al DJ antes de nada para conocer el funcionamiento exacto de los Dones de origen Religioso.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 62",
+  "epoca": "nt1_4",
+  "coste": 75,
+  "habilidades": [
+   {
+    "nombre": "Agilidad",
+    "clave": "agilidad",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Armas a 1 Mano",
+    "clave": "armas1M",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Armas a 2 Manos",
+    "clave": "armas2M",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Atención",
+    "clave": "atencion",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Averiguar intenciones",
+    "clave": "averiguarIntenciones",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Conocimiento (Teología)",
+    "clave": "conocimiento",
+    "especialidad": "Teología",
+    "nivel": 0
+   },
+   {
+    "nombre": "Esquivar",
+    "clave": "esquivar",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Etiqueta",
+    "clave": "etiqueta",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "intimidar",
+    "clave": "intimidar",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Montar",
+    "clave": "montar",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Pelea",
+    "clave": "pelea",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Vigor",
+    "clave": "vigor",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Voluntad",
+    "clave": "voluntad",
+    "especialidad": "",
+    "nivel": 2
+   }
+  ],
+  "talentos": "",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "1eCmOL992wTcYBiB",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "_id": "vrSBIkbrow8VJmct",
+ "_key": "!items!vrSBIkbrow8VJmct",
+ "name": "Maldición",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Mágico, Religioso y Superheroico.</p><p>Requiere Habilidad: Maldición (Origen).</p><p>El personaje puede maldecir a otra persona durante un tiempo, logrando con ello que todo lo que intente hacer fracase de una manera u otra.</p><p>Para usar este Don personaje debe ver al objetivo y estar a 10 metros como máximo de él. Tras esto debe realizar una Acción Mental y superar una Tirada de la Habilidad Maldición (Origen) contra dificultad 13 cada vez que quiera maldecir a alguien. Si supera la tirada el personaje sufrirá un -2 a todo lo que haga. Los efectos del Don duran 1 hora + el Grado de Éxito de la Tirada en horas. un personaje solo podrá tener 1 maldición activa a la vez, por lo que deberá esperar a que esta finalice para poder volver a usar el Don.</p><p>Si se combina con la Limitación Causa Fatiga se considerará uso del Don a efectos de obtener Fatiga cada intento de lanzar una Maldición a otro personaje, tenga efecto el intento o no.</p><p>Modificaciones: En la mayoría de casos se deberán definir antes de comprar el Don, pero algunos orígenes pueden admitir modificaciones posteriores de este, a voluntad del DJ.</p><p>Días en lugar de horas: La duración la</p><p>Maldición es de 1 día + el Grado de Éxito</p><p>de la Tirada en días. +15 PD</p><p>Múltiples Maldiciones: El personaje</p><p>puede tener activa una maldición adicional</p><p>cada vez que adquiera esta Modificación,</p><p>hasta un máximo de 5 Maldiciones. +7 PD.</p><p>Alcance Extendido: Es necesario adqui-</p><p>rir cada aumento por separado, en el orden</p><p>que se presentan. El personaje podrá usar</p><p>el Don en personajes que se encuentren</p><p>en la distancia en metros indicada.</p><p>Alcance 20 m.: +1 PD.</p><p>Alcance 30 m.: +1 PD.</p><p>Alcance 40 m.: +1 PD.</p><p>Cuesta 15 Puntos de Desarrollo, más el coste de las Modificaciones elegidas.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 186",
+  "origen": "magico",
+  "origenes": "mágico, religioso, superheroico",
+  "coste": 15,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Maldición (Origen)",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,60 @@
+{
+ "_id": "qe9q6FDD3E7NJa6T",
+ "_key": "!items!qe9q6FDD3E7NJa6T",
+ "name": "M13 Flash, 25mm",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
+ "system": {
+  "descripcion": "",
+  "referencia": "Manual básico de Walküre, pág. 261-321",
+  "categoria": "pesada",
+  "habilidad": "",
+  "dano": "Según munición",
+  "alcance": "5/200/500",
+  "cdf": "1S",
+  "cargador": "3",
+  "municion": {
+   "value": 3,
+   "max": 3
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 0.6,
+  "nacionalidad": "Reino Unido, EE.UU.",
+  "nt": "7",
+  "coste": "500",
+  "notas": "El FO y el Área dependen de las granadas que utilicen.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "SOkoqTVLIwX66J9p",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

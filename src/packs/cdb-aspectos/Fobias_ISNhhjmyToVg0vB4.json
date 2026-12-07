@@ -1,0 +1,28 @@
+{
+ "_id": "ISNhhjmyToVg0vB4",
+ "_key": "!items!ISNhhjmyToVg0vB4",
+ "name": "Fobias",
+ "type": "aspecto",
+ "img": "systems/cdb-engine/assets/icons/aspecto.svg",
+ "system": {
+  "descripcion": "<p>El personaje no puede evitar actuar sin control cuando aquello a lo que se tiene miedo esté presente. Se puede tener fobia a muchas cosas, entre ellas a serpientes, oscuridad, alturas, gatos, caídas, grupos de gente, arañas, espacios abiertos o cerrados, etc. Puede ser que un personaje simplemente tenga una Fobia a algo, pero suele ser mejor formularlo como Intenta Superar su Claustrofobia, o La Oscuridad no es Peligrosa. De todas formas, las Fobias, por su propia naturaleza, tienden a ser más útiles para invocaciones que para Aplicaciones.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 81",
+  "aplicacion": "",
+  "invocacion": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

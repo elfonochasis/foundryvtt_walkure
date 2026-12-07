@@ -1,0 +1,71 @@
+{
+ "_id": "IGNUDXsxqU2da0aZ",
+ "_key": "!actors!IGNUDXsxqU2da0aZ",
+ "name": "Lanzadera espacial Buran",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-space-shuttle.svg",
+ "system": {
+  "tipo": "astronave",
+  "subtipo": "",
+  "nt": 7,
+  "nacionalidad": "China, Unión Soviética",
+  "autonomia": "14000",
+  "carga": "1.000",
+  "coste": "1.473.500",
+  "blindaje": 4,
+  "maniobrabilidad": 3,
+  "sensores": 2,
+  "tieneSensores": true,
+  "vel": 700,
+  "velMax": 3500,
+  "mov": 0,
+  "tripulantes": "3",
+  "pasajeros": "26",
+  "escala": 10,
+  "modDano": 10,
+  "rd": 10,
+  "multAlcance": "x2",
+  "modDificultad": -5,
+  "sistemas": "Piloto, Comunicaciones y Sensores",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Telecomunicación Tecnológica (200 km o Red de Telecomunicaciones).Soporte Vital.</p>",
+  "descripcion": "<p>Ficha técnica del manual básico de Walküre, pág. 395.</p>"
+ },
+ "items": [],
+ "effects": [],
+ "folder": "ytSdpzBLOViAAWGW",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Lanzadera espacial Buran",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 3,
+  "height": 3,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-space-shuttle.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

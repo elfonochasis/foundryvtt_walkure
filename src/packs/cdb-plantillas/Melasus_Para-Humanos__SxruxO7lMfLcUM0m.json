@@ -1,0 +1,32 @@
+{
+ "_id": "SxruxO7lMfLcUM0m",
+ "_key": "!items!SxruxO7lMfLcUM0m",
+ "name": "Melasus (Para-Humanos)",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Coste: 38 PD</p><p>Los melasus son una variante humana que vive en un planeta con una orografía especialmente llana. Si han sido modificados para ese planeta o simplemente han evolucionado de la manera que lo han hecho por si mismos es algo que no se sabe. Los melasus son altos, delgados y desgarbados, y a la mayoría de humanos les resultan muy nerviosos y expresivos (en comparación con ellos).</p><p>Esto es así porque su metabolismo funciona mucho más rápido que el de los humanos, y de hecho Mela i (su planeta natal) parece ir a cámara rápida. Pueden existir psiónicos entre los melasus, aunque son raros.</p><p>Origen: Mela i.</p><p>Aspectos: Son comunes entre los melasus aspectos que representen su bravura temeraria, su deber, que son impulsivos, hablan demasiado, son irascibles y son patriotas fanáticos.</p><p>Habilidades Entrenadas: Los melasus se marcarán como Habilidades Entrenadas:</p><p>Agilidad.</p><p>Atención.</p><p>Esquivar.</p><p>intimidar.</p><p>Pelea.</p><p>Vigor.</p><p>Voluntad.</p><p>Escoge una de entre: Armas Cortas, Armas</p><p>Largas, Computadora, Comunicaciones o</p><p>Sensores.</p><p>Escoge un Conocimiento o Ciencia</p><p>cualesquiera.</p><p>Escoge una de entre: Conducir Vehículo</p><p>(Ligeros) o Pilotar (Aeronave o Astronave).</p><p>Talento Racial: infatigable (9 PD).</p><p>Dones Raciales: Súper-Rapidez (11 PD), Regeneración (11 PD), Súper-Velocidad (10 PD).</p><p>Limitación Racial: Consumo incrementado (-3 PD).</p><p>Lenguajes: Emar.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 50",
+  "epoca": "",
+  "coste": 38,
+  "habilidades": [],
+  "talentos": "",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "sZbjjHCn7tQFD462",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

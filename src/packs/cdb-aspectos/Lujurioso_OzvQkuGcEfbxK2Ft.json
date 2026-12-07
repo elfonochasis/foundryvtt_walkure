@@ -1,0 +1,28 @@
+{
+ "_id": "OzvQkuGcEfbxK2Ft",
+ "_key": "!items!OzvQkuGcEfbxK2Ft",
+ "name": "Lujurioso",
+ "type": "aspecto",
+ "img": "systems/cdb-engine/assets/icons/aspecto.svg",
+ "system": {
+  "descripcion": "<p>Al personaje le gusta mucho el sexo. Puede que No Puede Negarle Nada a una Mujer, o que esté realmente Obsesionado con el Sexo, o puede que simplemente Quiera Follarse Todo lo que se Mueva, sin importarle sexo, tamaño, color, etc. Este es otro de esos Aspectos que antes de coger deberías preguntar al resto de jugadores, no sea que puedas herir las sensibilidades de alguien.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 82",
+  "aplicacion": "",
+  "invocacion": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

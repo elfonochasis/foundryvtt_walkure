@@ -1,0 +1,35 @@
+{
+ "_id": "xy2ZbEwELanLgzck",
+ "_key": "!items!xy2ZbEwELanLgzck",
+ "name": "Atención",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Esta habilidad representa la capacidad de percepción general del personaje. Sirve para encontrar a alguien oculto, para revelar una puerta secreta o un cajón con doble fondo, para ver y oír lo que no se quiere que sea visto y escuchado, etc.</p><p>Por lo general se realiza la tirada contra la habilidad de Sigilo del oponente o contra una Dificultad impuesta por el Dj, que se puede basar en lo siguiente:</p><p>Dificultad 3: Cuando sabes dónde está lo</p><p>que buscas.</p><p>Dificultad 7: Cuando sabes su locali-</p><p>zación aproximada.</p><p>Dificultad 11: Cuando sigues infor-</p><p>mación vieja o buscas algo muy bien</p><p>escondido.</p><p>Dificultad 13: Para encontrar algo muy</p><p>bien oculto.</p><p>Dificultad 17 o más: Muy difícil (ver lo</p><p>invisible).</p><p>Ciertas condiciones pueden modificar la</p><p>Dificultad:</p><p>Ambiente muy silencioso o sin gente:</p><p>disminuye la dificultad en un nivel.</p><p>Ambiente medianamente ruidoso o lleno</p><p>(en una calle con tráfico, en una tormenta):</p><p>aumenta la dificultad en un nivel.</p><p>Ambiente muy ruidoso o lleno de gente</p><p>(campo de batalla, concierto de Metal):</p><p>aumenta la dificultad en dos niveles.</p><p>un uso especial de Atención es hacer un</p><p>Reconocimiento: sirve para dar un vistazo a una localización, detectando si hay algo fuera de lugar. No indica qué es, simplemente indica que hay algo que no cuadra. Su uso principal es en combate. Se trata de una Acción Opuesta de dificultad impuesta por el DJ o contra la Habilidad de Sigilo del oponente.</p><p>La diferencia entre realizar una búsqueda normal y un Reconocimiento es que la búsqueda cuesta 3 AC y el Reconocimiento solo 1 AC, pero proporciona también mucha menos información, ya que solo indica si hay algo fuera de lugar, un peligro inminente, etc.</p><p>Si en algún lugar del libro se habla de tiradas de Atención (Reconocimiento) como si de una Habilidad se tratase se refieren a ese uso específico de Atención. Se pueden realizar ambos usos de Atención en un mismo asalto (pero la información recibida será distinta), siendo lo habitual primero realizar un Reconocimiento, y si es necesario fijarse en condiciones en lo que se ha visto con este.</p><p>Atención también puede utilizarse para Seguir Rastros. La dificultad dependerá de muchas variables, como terreno, clima, etc.</p><p>Dificultad 3: Rastro fácil de seguir</p><p>(huellas recientes en la arena, sigues a</p><p>alguien con pintura en las suelas).</p><p>Dificultad 7: Rastro normal (alguien con</p><p>botas metálicas, un grupo numeroso por</p><p>un bosque).</p><p>Dificultad 11: Rastro difícil de seguir</p><p>(dos o tres personas por un bosque, rastro</p><p>en un terreno duro en el que no hay</p><p>muchas huellas).</p><p>Dificultad 13: Rastro muy difícil de</p><p>seguir (una sola persona por el bosque,</p><p>entra y sale de un río, hace muchos días</p><p>de que se dejó el rastro).</p><p>Dificultad 17 o más: Rastro imposible</p><p>de seguir (ha llovido o nevado desde que</p><p>se dejó el rastro, hace años que se dejó).</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 92",
+  "clave": "atencion",
+  "especialidad": "",
+  "categoria": "percepcion",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": false,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

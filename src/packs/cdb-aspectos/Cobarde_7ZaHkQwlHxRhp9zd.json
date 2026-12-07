@@ -1,0 +1,28 @@
+{
+ "_id": "7ZaHkQwlHxRhp9zd",
+ "_key": "!items!7ZaHkQwlHxRhp9zd",
+ "name": "Cobarde",
+ "type": "aspecto",
+ "img": "systems/cdb-engine/assets/icons/aspecto.svg",
+ "system": {
+  "descripcion": "<p>El personaje cuida mucho de sí mismo y evita las situaciones de combate en las que no tenga una clara ventaja. Quizás Solo le Importa su Supervivencia, o simplemente Le Tiene Miedo a las Armas. Puede que Sus Enemigos Solo Ven Su Espalda, o simple y llanamente, Es un Cobarde.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 79",
+  "aplicacion": "",
+  "invocacion": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

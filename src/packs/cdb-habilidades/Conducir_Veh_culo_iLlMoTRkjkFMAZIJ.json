@@ -1,0 +1,35 @@
+{
+ "_id": "iLlMoTRkjkFMAZIJ",
+ "_key": "!items!iLlMoTRkjkFMAZIJ",
+ "name": "Conducir Vehículo",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Conocimiento para conducir vehículos de tierra. Tiene varias especialidades y es obligatorio elegir una de ellas al comprar niveles en la Habilidad. Las especialidades son Andadores, Ligeros y Pesados. Conducir Vehículo (Andador) sirve para manejar andadores, exoesqueletos, mechas, etc. y está Disponible de NT 7 a 10. Conducir Vehículo (Ligeros) proporciona el conocimiento necesario para conducir desde carros y bicicletas hasta coches, jeeps, motos, etc. y está Disponible de NT 1 a 10. Conducir Vehículo (Pesados) proporciona el conocimiento necesario para conducir todo tipo autobuses, camiones, tanques, etc. y está Disponible de NT 6 a 10.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 95",
+  "clave": "conducir",
+  "especialidad": "",
+  "categoria": "vehiculos",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": true,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

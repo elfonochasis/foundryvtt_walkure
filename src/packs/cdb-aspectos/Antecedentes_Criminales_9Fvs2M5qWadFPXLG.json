@@ -1,0 +1,28 @@
+{
+ "_id": "9Fvs2M5qWadFPXLG",
+ "_key": "!items!9Fvs2M5qWadFPXLG",
+ "name": "Antecedentes Criminales",
+ "type": "aspecto",
+ "img": "systems/cdb-engine/assets/icons/aspecto.svg",
+ "system": {
+  "descripcion": "<p>En algún momento del pasado el personaje cometió un crimen. Puede que cumpliese condena, y Ha Pasado por la Cárcel o se libró de ella ha sido Acusado de Asesinato. Quizás Le Buscan por Terrorismo los Nazis, o directamente está Huyendo de los Nazis. Quizás es un Conocido Espía Imperial o es el Famoso Ladrón de la Rosa Negra.</p><p>Aplicación: Las Aplicaciones de este Aspecto por lo general estarán relacionadas con Habilidades como Delito, Sigilo o Etiqueta (Bajos Fondos), aunque también podrá ser Aplicada para conocer a alguien en el submundo criminal, antiguos espías, o situaciones similares, dependiendo de cómo esté formulado el Aspecto.</p><p>Invocación: Las invocaciones de Aspectos relacionados con el crimen son muy variadas, tanto para el DJ como para el jugador, aunque hay que tener cuidado con ellas para que no sean excesivamente peligrosas de manera muy continua, sino para que se intercalen situaciones más peligrosas con menos, para mayor diversión de todos.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 78",
+  "aplicacion": "",
+  "invocacion": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

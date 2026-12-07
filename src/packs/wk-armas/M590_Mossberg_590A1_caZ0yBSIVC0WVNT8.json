@@ -1,0 +1,60 @@
+{
+ "_id": "caZ0yBSIVC0WVNT8",
+ "_key": "!items!caZ0yBSIVC0WVNT8",
+ "name": "M590 Mossberg 590A1",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/fusil.svg",
+ "system": {
+  "descripcion": "",
+  "referencia": "Manual básico de Walküre, pág. 261-321",
+  "categoria": "larga",
+  "habilidad": "",
+  "dano": "3",
+  "alcance": "3/40/80",
+  "cdf": "4S",
+  "cargador": "9",
+  "municion": {
+   "value": 9,
+   "max": 9
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 2.2,
+  "nacionalidad": "EE.UU.",
+  "nt": "6",
+  "coste": "450",
+  "notas": "Si el daño realizado (tras restar el RD al Daño) es 3 o superior el daño aumenta en 2.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "n7ZdMYoyFpvmDHsc",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

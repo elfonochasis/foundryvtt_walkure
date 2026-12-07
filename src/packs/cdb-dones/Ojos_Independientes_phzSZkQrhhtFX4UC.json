@@ -1,0 +1,47 @@
+{
+ "_id": "phzSZkQrhhtFX4UC",
+ "_key": "!items!phzSZkQrhhtFX4UC",
+ "name": "Ojos Independientes",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Biomod, Implante, Racial y Superheroico.</p><p>El personaje (o su raza) puede enfocar a un objetivo distinto con cada ojo. Esto proporciona la capacidad de Apuntar a dos blancos simultáneamente (o más si se tienen más ojos) y obtener los beneficios de Apuntar contra los dos blancos. Apuntar sigue costando 2 AC, independientemente de la cantidad de enemigos a los que se apunte. Al disparar se pierden los beneficios de Apuntar contra ese blanco, y los beneficios del otro blanco se mantienen hasta que acabe ese turno. Aquellos que puedan disparar más de una vez por turno podrán aprovechar más este Don, ya que podrán realizar varios disparos con los bonos de Apuntar.</p><p>Si se combina con la Limitación Causa Fatiga cada vez que el personaje realice una Maniobra de Apuntar a dos blancos a la vez se considerará un uso, por lo que perderá 1 Punto de Fatiga, independientemente de que llegue a disparar o no.</p><p>Cuesta 7 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 193",
+  "origen": "biomod",
+  "origenes": "biomod, implante, racial, superheroico",
+  "coste": 7,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 7,
+  "requiereHabilidad": "",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "_id": "J2yloPIz83lymQ2U",
+ "_key": "!items!J2yloPIz83lymQ2U",
+ "name": "Disfraz",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Caracterizarse para parecer otra persona; suele oponerse a la Atención de quien observa.</p>",
+  "referencia": "Manual básico de Walküre, pág. 161",
+  "clave": "disfraz",
+  "especialidad": "",
+  "categoria": "social",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": false,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "HWzbADKozJFtl2fh",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

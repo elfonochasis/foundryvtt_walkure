@@ -1,0 +1,35 @@
+{
+ "_id": "GBAdUJtl1K0HnN6z",
+ "_key": "!items!GBAdUJtl1K0HnN6z",
+ "name": "Delito",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>La habilidad de llevar a cabo actos delictivos, como robar un bolso, planificar un robo, atar correctamente a una persona para que no escape, falsificar un documento, etc. Para desmantelar cerraduras electrónicas o mecánicas se utilizan las Habilidades de Electrónica y Mecánica. Esta habilidad proporciona también conocimiento de métodos delictivos, por lo que es habitual entre los miembros de las fuerzas del orden.</p><p>La dificultad de esta habilidad es muy variable, pues depende de muchos factores que no se pueden resumir con una lista. El DJ debe decidir la dificultad teniendo en cuenta factores como lo opresivas que son las leyes en el lugar en se encuentra el Cazador, lo difícil que es lo que quiere hacer, lo vigilado que está, etc.</p><p>También sirve para ocultar cosas en el cuerpo. En tal caso la dificultad viene dada por el tamaño de lo que se desea ocultar, por ejemplo, una pistola, un libro tienen una dificultad 9, un disco de datos, un reproductor MP3, o un teléfono móvil tienen una dificultad 7. Aunque el DJ puede plantear perfectamente esto como una Acción opuesta contra la Atención del que busca el objeto. otro uso es encontrar contactos de índole criminal, comprar bienes o servicios ilegales, o encontrar a alguien para que haga algo ilegal. Si la tirada de delito es superior o igual al número de dificultad, el personaje encuentra lo que busca... pero acabarlo de conseguir realmente todavía requerirá negociar (o alguna otra manera de ganarse la cooperación).</p><p>Cuando un personaje quiere hacer un contacto determina un número de dificultad en función de lo comunes que sean los bienes o las habilidades que quiere el personaje:</p><p>Dificultad 5: Muy comunes (un abogado).</p><p>Dificultad 7: Comunes (un ladronzuelo,</p><p>drogas).</p><p>Dificultad 11: Moderados (un buen car-</p><p>terista, drogas raras).</p><p>Dificultad 13: Difíciles (un experto sa-</p><p>queador de cajas fuertes, armas pesadas).</p><p>Dificultad 17: Muy difíciles (un conoci-</p><p>do ladrón de joyas, naves espaciales sin</p><p>registrar).</p><p>Modifica el número de dificultad según lo siguiente:</p><p>Encontrar el submundo es fácil: sin ajustes.</p><p>Encontrarlo en un lugar bajo ley marcial:</p><p>aumenta la dificultad en 2 niveles.</p><p>Si el personaje ya ha estado en el área ante-</p><p>riormente y ya tiene contactos: sin ajustes. Nunca ha estado en el lugar, no habla la lengua, no conoce a nadie: aumenta la dificultad en 2 niveles. Si el submundo local tiene aluna razón para confiar en el personaje: sin ajustes. Si el submundo local tiene una razón particular para desconfiar del personaje, como por ejemplo si se conoce al personaje como informador de la policía: aumenta la dificultad en 2 niveles.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 96",
+  "clave": "delito",
+  "especialidad": "",
+  "categoria": "social",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": false,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

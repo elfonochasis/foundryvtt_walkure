@@ -1,0 +1,32 @@
+{
+ "_id": "xvf2MTBq1WRqMUyX",
+ "_key": "!items!xvf2MTBq1WRqMUyX",
+ "name": "Hombres-Dragón",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Coste: 66 PD</p><p>Esta plantilla representa a los hombres-dragón, criaturas que por lo general descienden de huevos de dragón corruptos con oscuras magias, o provienen de la unión entre un dragón en forma humanoide con otro humanoide, y cuyo hijo invariablemente sale con estos rasgos. o quizás proviene de un antiguo pueblo que adoraba a un dios-dragón, y fueron cambiados por este a su imagen y semejanza.</p><p>Habilidades Entrenadas: Los hombres-dragón se marcarán como Habilidades Entrenadas:</p><p>Agilidad.</p><p>Atención.</p><p>Esquivar.</p><p>Etiqueta.</p><p>intimidar.</p><p>Pelea.</p><p>Sigilo.</p><p>Supervivencia.</p><p>Vigor.</p><p>Voluntad.</p><p>Talentos Raciales: Rapidez (9 PD) y Tolerancia al Dolor (9 PD).</p><p>Dones Raciales: Cola (11 PD), Garras (10 PD), Súper-Resistencia (10 PD), Visión Nocturna (5 PD) y Volar 1 (12 PD)</p><p>Opcional: Pueden adquirir el Don Ataque Energético con la Modificación de Cono 1 y una Modificación de Efecto Secundario pagando los correspondientes Puntos de Desarrollo (que dependerán de las Modificaciones), y obteniendo sus beneficios.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 40",
+  "epoca": "",
+  "coste": 66,
+  "habilidades": [],
+  "talentos": "Rapidez (9 PD) y Tolerancia al Dolor (9 PD).",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "xoPrFCfsCoT9aKgF",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

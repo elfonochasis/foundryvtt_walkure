@@ -3,7 +3,7 @@
  "_key": "!actors!c4Ma3jEJruD3hY9N",
  "name": "Universal Carrier",
  "type": "vehiculo",
- "img": "systems/walkure/assets/retratos/vehiculo-city-car.svg",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-city-car.svg",
  "system": {
   "tipo": "ligero",
   "subtipo": "",
@@ -40,7 +40,7 @@
    "_key": "!actors.items!c4Ma3jEJruD3hY9N.dufvGMk5klM77IvX",
    "name": "Ametralladora Vickers .50",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/ametralladora.svg",
+   "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 167",
@@ -100,7 +100,7 @@
    "_key": "!actors.items!c4Ma3jEJruD3hY9N.7S8lHpqc4UiUknDW",
    "name": "Ametralladora Bren",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/ametralladora.svg",
+   "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 167",
@@ -178,7 +178,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "systems/walkure/assets/retratos/vehiculo-city-car.svg"
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-city-car.svg"
   },
   "disposition": 0,
   "displayBars": 20,

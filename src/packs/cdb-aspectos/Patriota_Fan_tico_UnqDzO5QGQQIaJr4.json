@@ -1,0 +1,28 @@
+{
+ "_id": "UnqDzO5QGQQIaJr4",
+ "_key": "!items!UnqDzO5QGQQIaJr4",
+ "name": "Patriota Fanático",
+ "type": "aspecto",
+ "img": "systems/cdb-engine/assets/icons/aspecto.svg",
+ "system": {
+  "descripcion": "<p>El personaje ama a su país, religión o raza para bien o para mal. Esto no es simplemente que sea un amante de lo escogido, se trata de algo irracional, capaz de ignorar incluso actos con los que no se estaría normalmente de acuerdo si no se hicieran en nombre de lo que se es fanático. Desde alguien Leal a Su País, pasando por un Pantera Negra, por un Jihaidista o cualquier otra clase de Fanático Religioso, por un Independentista Vasco, etc. Las posibilidades son tantas como naciones, razas o religiones hay.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 82",
+  "aplicacion": "",
+  "invocacion": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

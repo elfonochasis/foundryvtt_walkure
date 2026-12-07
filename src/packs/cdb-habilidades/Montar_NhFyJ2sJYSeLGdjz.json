@@ -1,0 +1,35 @@
+{
+ "_id": "NhFyJ2sJYSeLGdjz",
+ "_key": "!items!NhFyJ2sJYSeLGdjz",
+ "name": "Montar",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Disponible: NT 1 a 5 será una habilidad relativamente común, pero a partir de NT 6 deja de usarse, salvo por algunas personas de cierto nivel económico, o por los propios ganaderos.</p><p>Capacidad de montar un tipo de criatura concreta (normalmente caballos). Aunque no se tenga esta habilidad se puede montar a caballo, solo hay que sacar un 7 o superior para conseguir que el animal se mueva, eso sí, no necesariamente a grandes velocidades.</p><p>La dificultad depende de la velocidad a la que quieras que vaya el animal (ciertas maniobras pueden aumentarla a discreción del DJ):</p><p>Dificultad 7: Montar 1/2 del MoV de la</p><p>criatura.</p><p>Dificultad 9: Montar al 100% del MoV</p><p>de la criatura.</p><p>Dificultad 11: Montar 3/2 del MoV de</p><p>la criatura.</p><p>Dificultad 13: Montar al doble del MoV</p><p>de la criatura.</p><p>Dificultad 19: Montar al triple del MoV</p><p>de la criatura, aunque solo carreras cortas.</p><p>Por maniobra (como saltar un objeto, o</p><p>moverse de lado): +1 a la dificultad.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 99",
+  "clave": "montar",
+  "especialidad": "",
+  "categoria": "fisica",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": false,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

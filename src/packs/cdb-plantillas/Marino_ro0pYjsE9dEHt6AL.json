@@ -1,0 +1,105 @@
+{
+ "_id": "ro0pYjsE9dEHt6AL",
+ "_key": "!items!ro0pYjsE9dEHt6AL",
+ "name": "Marino",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Coste: 62 PD</p><p>Esta Plantilla sirve para representar las habilidades que tendría un marinero, y en gran medida las que tendrían un pirata.</p><p>Habilidades: Agilidad 2, Armas de Pólvora 1, Atención 2, Escalar 1, Esquivar 1, Nadar 2, oficio (Marinero) 2, Pelea 2, Pilotar (Barco) 2, Supervivencia 2, Vigor 2, Voluntad 1.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 65",
+  "epoca": "nt5",
+  "coste": 62,
+  "habilidades": [
+   {
+    "nombre": "Agilidad",
+    "clave": "agilidad",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Armas de Pólvora",
+    "clave": "armasPolvora",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Atención",
+    "clave": "atencion",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Escalar",
+    "clave": "escalar",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Esquivar",
+    "clave": "esquivar",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Nadar",
+    "clave": "nadar",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "oficio (Marinero)",
+    "clave": "oficio",
+    "especialidad": "Marinero",
+    "nivel": 2
+   },
+   {
+    "nombre": "Pelea",
+    "clave": "pelea",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Pilotar (Barco)",
+    "clave": "pilotar",
+    "especialidad": "Barco",
+    "nivel": 2
+   },
+   {
+    "nombre": "Supervivencia",
+    "clave": "supervivencia",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Vigor",
+    "clave": "vigor",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Voluntad",
+    "clave": "voluntad",
+    "especialidad": "",
+    "nivel": 1
+   }
+  ],
+  "talentos": "",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "16LA12gDqlcXtQ69",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "_id": "WOBtOhX6lZUJtMII",
+ "_key": "!items!WOBtOhX6lZUJtMII",
+ "name": "Zona de Silencio",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Mágico, Psiónico, Religioso y Superheroico.</p><p>Requiere Habilidad: Zona de Silencio (Origen).</p><p>El personaje (o raza) que posee este Don genera una pequeña zona en la que no se produce ninguna onda sonora, o esta puede ser transmitida. Esta Zona hace además que los Dones Radar y Sonar no funcionen.</p><p>Para activar este Don personaje debe realizar una Acción Mental y superar una Tirada de la Habilidad Zona de Silencio (Origen) contra dificultad 9. Si se supera la tirada se crea la Zona de Silencio donde las ondas sonoras no se transmitirán. La zona está centrada en el personaje y se mueve con él., y es de 0.5 metros de radio (1 m de diámetro), o el cuerpo del personaje si este es más grande.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 210",
+  "origen": "magico",
+  "origenes": "mágico, psiónico, religioso, superheroico",
+  "coste": 0,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Zona de Silencio (Origen)",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

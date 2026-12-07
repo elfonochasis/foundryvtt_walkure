@@ -1,0 +1,32 @@
+{
+ "_id": "H0pHJQwc5cRojOrh",
+ "_key": "!items!H0pHJQwc5cRojOrh",
+ "name": "Vaethurog (Alienígenas)",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Coste: 60 PD</p><p>Los vaethurog provienen de una raza de carnívoros cazadores marsupiales que han desarrollado inteligencia. Son peludos, con una piel bastante resistente, se curan con rapidez de sus heridas y tienen unas poderosas garras con las que pueden matar fácilmente a un humano sin protección.</p><p>Cómo raza eminentemente guerrera que son, gran parte de su historia está llena de guerras que han promovido durante siglos el avance científico de la especie. Y hace 1.000 años apareció un vaerhurog llamado Rugüe que, gobernándose por un código de honor y conducta militar llamado Rugüetho creado por el mismo, consiguió hacerse con el control de la mitad de Zothoz (el planeta natal de los vaethurog). Desde entonces, y bajo sucesivos descendientes el imperio Vaethurog (cómo lo llamó pretenciosamente Rugüe) se expandió por todo el planeta, conquistando a todos sus vecinos, y empezó a expandirse por el espacio.</p><p>El Rogüetho dice:</p><p>Debes luchar y morir por el honor de tu</p><p>Emperador.</p><p>Cuida de tus compañeros, nunca los</p><p>abandones.</p><p>Sigue las órdenes de tu superior.</p><p>No tengas piedad en el campo de batalla,</p><p>pero se siempre magnánimo en la victoria.</p><p>Trata a los enemigos honorables con</p><p>respeto, mata sin dudarlo a aquellos que</p><p>no sean honorables, incluso después de</p><p>haberse rendido.</p><p>un oficial debe ser duro, pero justo, liderar</p><p>desde el frente y cuidar de sus soldados.</p><p>Los soldados tienen el deber de matar a</p><p>aquel oficial que no lidere desde el frente</p><p>Pueden existir psiónicos entre los vaethurog, aunque son muy raros.</p><p>Origen: Zothoz.</p><p>Aspectos: Todos los vaethurog tienen un Aspecto que indique cuál es su relación con el Rogüetho.</p><p>Habilidades Entrenadas: Los vaethurog se marcarán como Habilidades Entrenadas:</p><p>Agilidad.</p><p>Atención.</p><p>Escalar.</p><p>Esquivar.</p><p>Pelea.</p><p>Sigilo.</p><p>Supervivencia.</p><p>Vigor.</p><p>Voluntad.</p><p>Escoge una de entre: Armas Cortas,</p><p>Armas Cuerpo a Cuerpo, Armas Largas,</p><p>Armas Montadas o Armas Pesadas.</p><p>Talento Racial: infatigable (9 PD), Rapidez (9 PD).</p><p>Dones Raciales: Garras (10 PD), Regeneración (Modificaciones Regenerar Miembros 1 y Regeneración Rápida 1) (19 PD), Resistencia al Daño Físico (8 PD), Visión Nocturna (5 PD).</p><p>Lenguaje: Thoev.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 56",
+  "epoca": "",
+  "coste": 60,
+  "habilidades": [],
+  "talentos": "",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "sZbjjHCn7tQFD462",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

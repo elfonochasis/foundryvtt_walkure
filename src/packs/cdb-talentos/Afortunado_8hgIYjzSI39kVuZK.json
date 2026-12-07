@@ -1,0 +1,41 @@
+{
+ "_id": "8hgIYjzSI39kVuZK",
+ "_key": "!items!8hgIYjzSI39kVuZK",
+ "name": "Afortunado",
+ "type": "talento",
+ "img": "systems/cdb-engine/assets/icons/talento.svg",
+ "system": {
+  "descripcion": "<p>El personaje tiene mucha suerte, pudiendo repetir algunas tiradas durante la partida.</p><h4>Afortunado</h4><p>un nivel de Afortunado permite repetir una tirada cada 4 horas, y quedarse el mejor resultado.</p><p>Cuesta 8 Puntos de Desarrollo.</p><h4>Extremadamente Afortunado</h4><p>Requisito: Afortunado.</p><p>un segundo nivel de Afortunado permite repetir una tirada cada 2 horas de partida.</p><p>Cuesta 8 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 106",
+  "coste": 8,
+  "nivel": 1,
+  "nivelMax": 2,
+  "efecto": "Requisitos: Afortunado. Costes por nivel: 8, 8 PD.",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

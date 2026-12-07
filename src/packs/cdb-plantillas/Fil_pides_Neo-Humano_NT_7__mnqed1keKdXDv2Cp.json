@@ -1,0 +1,32 @@
+{
+ "_id": "mnqed1keKdXDv2Cp",
+ "_key": "!items!mnqed1keKdXDv2Cp",
+ "name": "Filípides (Neo-Humano, NT 7)",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Coste: 33 PD</p><p>Los filípides han sido creados para ser veloces y ágiles (Filípides, según cuenta la leyenda, fue el soldado ateniense que en el año 490 a. C. recorrió corriendo la distancia que separa la llanura de Maratón de la ciudad de Atenas para anunciar que el ejército ateniense había vencido). Como los espartanos pueden haber sido creados para ser soldados y que no tengan siquiera estatus de ciudadanos.</p><p>Aspectos: Son comunes entre los Filípides aspectos que representen su bravura temeraria y que son impulsivos. Si han sido creados por encargo de una nación tendrán algún Aspecto que refleje un cierto grado de condicionamiento ante esa nación, si no tiene también la Limitación Reprogramable.</p><p>Talento Racial: infatigable (9 PD) y Rapidez (9 PD) y Veloz (7 PD).</p><p>Dones Raciales: Regeneración (11 PD).</p><p>Limitaciones Raciales: Consumo incrementado (-3 PD). Pueden tener también Reprogramable (-11 PD), lo que reduciría su coste a 22 PD.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 49",
+  "epoca": "",
+  "coste": 33,
+  "habilidades": [],
+  "talentos": "",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "sZbjjHCn7tQFD462",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

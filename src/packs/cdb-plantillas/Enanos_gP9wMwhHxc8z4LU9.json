@@ -1,0 +1,32 @@
+{
+ "_id": "gP9wMwhHxc8z4LU9",
+ "_key": "!items!gP9wMwhHxc8z4LU9",
+ "name": "Enanos",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Coste: 14 PD</p><p>Esta plantilla representa a los clásicos enanos de fantasía, duros y resistentes como ellos solos. Son recelosos de todas las demás especies, y no suelen soportar a los altos elfos, pero son los orcos y los goblins aquellos a los que consideran sus enemigos jurados. Y si un enano te considera su enemigo, ten con seguridad que sus hijos, sus nietos y sus bisnietos también lo harán.</p><p>Habilidades Entrenadas: Los enanos se marcarán como Habilidades Entrenadas:</p><p>Agilidad.</p><p>Atención.</p><p>Esquivar.</p><p>Navegación.</p><p>Supervivencia.</p><p>Vigor.</p><p>Voluntad.</p><p>Escoge una de entre: Armas a 1 Mano o</p><p>Armas a 2 Manos.</p><p>Escoge una de entre: Ciencia (Alquimia),</p><p>Ciencia (ingeniería), oficio (Herrero) u</p><p>oficio (Minero).</p><p>Escoge una de entre: Etiqueta o Pelea.</p><p>Dones Raciales: Resistencia a la Magia (8 PD), Resistencia al Daño Físico (8 PD) y Visión Nocturna (5 PD).</p><p>Opcional: Puede adquirir el Don Longevo (18 PD) pagando los correspondientes Puntos de Desarrollo aparte, y obteniendo sus beneficios.</p><p>Limitación Racial: Lento (-7 PD).</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 39",
+  "epoca": "",
+  "coste": 14,
+  "habilidades": [],
+  "talentos": "",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "xoPrFCfsCoT9aKgF",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

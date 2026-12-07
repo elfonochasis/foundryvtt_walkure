@@ -1,0 +1,35 @@
+{
+ "_id": "lKmRoaVxKIY66wAY",
+ "_key": "!items!lKmRoaVxKIY66wAY",
+ "name": "Escalar",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Capacidad de escalar, ya sean formaciones naturales como acantilados y árboles, o construcciones hechas por el hombre. Al Escalar desplazar el MoV cuesta 3 AC en lugar de 1.</p><p>La dificultad depende de lo que se escale:</p><p>Dificultad 5: Subir por una escalera de</p><p>cuerda o un árbol con asideros.</p><p>Dificultad 7: Escalar por un árbol sin</p><p>casi asideros o por rocas.</p><p>Dificultad 9: Trepar por un árbol sin</p><p>ningún lugar del que agarrarse, por unas</p><p>enredaderas o por unas rocas escarpadas.</p><p>Dificultad 13: Escalar por una pared con</p><p>balcones.</p><p>Dificultad 17: Escalar por una pared con</p><p>pocos asideros.</p><p>Dificultad 19 o más: Escalar una pared</p><p>completamente lisa y vertical.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 97",
+  "clave": "escalar",
+  "especialidad": "",
+  "categoria": "fisica",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": false,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

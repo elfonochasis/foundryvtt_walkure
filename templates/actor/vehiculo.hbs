@@ -3,11 +3,11 @@
   <div class="wk-sello wk-sello-esquina">MATERIAL</div>
   <header class="wk-membrete">
     <div class="wk-membrete-izq">
-      <span class="wk-mini-lbl">Parque móvil · Ficha técnica</span>
+      <span class="wk-mini-lbl">{{textos.archivoVeh}}</span>
       <span class="wk-linea">Tipo <select name="system.tipo">{{wkOptions tipos system.tipo}}</select></span>
     </div>
     <div class="wk-titulo">
-      <h1>WALKÜRE</h1>
+      <h1>{{textos.titulo}}</h1>
       <span class="wk-subtitulo">Hoja de vehículo, nave o mech</span>
     </div>
     <div class="wk-membrete-der">
@@ -20,7 +20,7 @@
     <figure class="wk-foto">
       <span class="wk-clip"></span>
       <img src="{{actor.img}}" alt="{{actor.name}}" {{#if editable}}data-action="editImage" data-edit="img"{{/if}}>
-      <figcaption>Fotografía</figcaption>
+      <figcaption>{{textos.foto}}</figcaption>
     </figure>
     <div class="wk-datos">
       <div class="wk-campo wk-campo-nombre"><label>Designación</label><input type="text" name="name" value="{{actor.name}}"></div>
@@ -71,7 +71,7 @@
       </div>
       <div class="wk-col">
         <h3 class="wk-h3">Integridad <span class="wk-h3-nota">{{system.pi.value}}/{{system.pi.max}} PI</span></h3>
-        {{> "systems/walkure/templates/partials/pista.hbs" track=system.pistaIntegridad nombre="integridad" clase="integridad" final="ver reglas"}}
+        {{> "systems/cdb-engine/templates/partials/pista.hbs" track=system.pistaIntegridad nombre="integridad" clase="integridad" final="ver reglas"}}
         <div class="wk-campos-pila">
         <div class="wk-campo"><label>Sistemas / puestos</label><input type="text" name="system.sistemas" value="{{system.sistemas}}"></div>
         <div class="wk-campo"><label>Habilidades propias (drones, robots)</label><input type="text" name="system.habilidadesPropias" value="{{system.habilidadesPropias}}"></div>

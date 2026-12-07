@@ -1,0 +1,32 @@
+{
+ "_id": "cvGP64QDhji3vl4M",
+ "_key": "!items!cvGP64QDhji3vl4M",
+ "name": "Iatei (Alienígenas)",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Coste: 27 PD</p><p>Los iatei son una especie humanoide evolucionada a partir de unos felinos extremadamente similares a los felinos terrestres; aunque su biología y genética es muy diferente. o sea, son muy parecidos por fuera, pero muy distintos por dentro. Su apariencia es, como ya hemos comentado, de felinos bípedos, pero sus manos tienen garras retráctiles que salen de los dedos y se ocultan dentro de los huesos de la mano. Los iatei tienen una cultura centrada en la caza, con cientos de rituales al respecto, y dan considerable énfasis a la capacidad marcial. Entre los iatei hay psiónicos, pero no son muy comunes.</p><p>Origen: Atei.</p><p>Aspectos: Distraído como un gato es un Aspecto común.</p><p>Habilidades Entrenadas: Los iatei se marcarán como Habilidades Entrenadas:</p><p>Agilidad.</p><p>Atención.</p><p>Escalar.</p><p>Esquivar.</p><p>Pelea.</p><p>Supervivencia.</p><p>Vigor.</p><p>Voluntad.</p><p>Escoge una de entre: un Conocimiento</p><p>o Ciencia cualesquiera, Computadora,</p><p>Comunicaciones, Etiqueta o Sensores.</p><p>Escoge una de entre: Conducir Vehículo</p><p>(Ligeros) o Pilotar (Aeronave o Astronave).</p><p>Talentos Raciales: Caes como un Gato (4 PD), Equilibrio Perfecto (4 PD) y Sentidos Agudos (oído) (5 PD).</p><p>Dones Raciales: Estómago de acero (3 PD), Garras (10 PD) y Súper-Rapidez (11 PD).</p><p>Limitaciones Raciales: Duermes el Doble (-3 PD), Sentido Deficiente (Mal de la Vista) (-7 PD).</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 50",
+  "epoca": "",
+  "coste": 27,
+  "habilidades": [],
+  "talentos": "Caes como un Gato (4 PD), Equilibrio Perfecto (4 PD) y Sentidos Agudos (oído) (5 PD).",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "sZbjjHCn7tQFD462",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

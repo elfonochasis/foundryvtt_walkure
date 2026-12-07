@@ -3,7 +3,7 @@
  "_key": "!actors!Fh7Y6NL5G7JY87bS",
  "name": "SdKfz 221 Leichter Panzerspähwagen",
  "type": "vehiculo",
- "img": "systems/walkure/assets/retratos/vehiculo-apc.svg",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-apc.svg",
  "system": {
   "tipo": "ligero",
   "subtipo": "",
@@ -40,7 +40,7 @@
    "_key": "!actors.items!Fh7Y6NL5G7JY87bS.lYIDV3oCtnfFQkdY",
    "name": "Panzerbüche 39 7,92 x 94 mm Patronen",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/ametralladora.svg",
+   "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 195",
@@ -100,7 +100,7 @@
    "_key": "!actors.items!Fh7Y6NL5G7JY87bS.Fk25K5tyQq07XL55",
    "name": "MG 13, 7,92 x 57 mm",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/ametralladora.svg",
+   "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 195",
@@ -178,7 +178,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "systems/walkure/assets/retratos/vehiculo-apc.svg"
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-apc.svg"
   },
   "disposition": 0,
   "displayBars": 20,

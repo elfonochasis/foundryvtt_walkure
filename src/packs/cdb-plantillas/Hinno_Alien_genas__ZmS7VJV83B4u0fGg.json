@@ -1,0 +1,32 @@
+{
+ "_id": "ZmS7VJV83B4u0fGg",
+ "_key": "!items!ZmS7VJV83B4u0fGg",
+ "name": "Hinno (Alienígenas)",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Coste: 13 PD</p><p>Los hinno, humanoides nativos del planeta Hinnus, han evolucionado de un animal muy similar a un caballo, aunque con la protección y el cuerno de un rinoceronte. Y aunque son humanoides conservan el cuerno frontal, así como el caparazón de duro hueso que cubre todo su cuerpo. Los hinno son herbívoros, y como todas las razas provenientes de herbívoros conocidas profesan un elevado grado de pacifismo, lo que no quiere decir que no puedan defenderse si es necesario. Los hinno no tienen psiónicos.</p><p>Origen: Hinnus.</p><p>Aspectos: Pacifista es un Aspecto común entre los Hinno, como también lo son Cobarde y Tímido.</p><p>Habilidades Entrenadas: Los hinno se marcarán como Habilidades Entrenadas:</p><p>Agilidad.</p><p>Atención.</p><p>Esquivar.</p><p>Etiqueta.</p><p>Persuadir.</p><p>Vigor.</p><p>Voluntad.</p><p>Escoge una de entre: Computadora,</p><p>Comunicaciones o Sensores.</p><p>Escoge un Conocimiento o Ciencia</p><p>cualesquiera.</p><p>Escoge una de entre: Conducir Vehículo</p><p>(Ligeros) o Pilotar (Aeronave o Astronave).</p><p>Dones Raciales: Cuernos (12 PD), Resistencia al Daño Físico (8 PD).</p><p>Limitación Racial: Lento (-7 PD).</p><p>Lenguajes: Adhinio.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 49",
+  "epoca": "",
+  "coste": 13,
+  "habilidades": [],
+  "talentos": "",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "sZbjjHCn7tQFD462",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

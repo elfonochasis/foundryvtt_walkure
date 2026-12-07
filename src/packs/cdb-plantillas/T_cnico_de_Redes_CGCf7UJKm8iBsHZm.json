@@ -1,0 +1,93 @@
+{
+ "_id": "CGCf7UJKm8iBsHZm",
+ "_key": "!items!CGCf7UJKm8iBsHZm",
+ "name": "Técnico de Redes",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Coste: 63 PD</p><p>un especialista en la creación y mantenimiento de redes informáticas, aparte de tener conocimientos generales de tecnología.</p><p>Habilidades: Agilidad 1, Atención 1, Averiguar intenciones 0, Ciencia (informática) 3, Ciencia (ingeniería) 0, Computadora a 3, Comunicaciones a 2, Electrónica 0, Mecánica 0, Sensores 0, Vigor 1, Voluntad 1.</p><p>Talentos: Elige uno entre Doctorado en informática (4 PD) o Hacker (4 PD).</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 73",
+  "epoca": "nt7_10",
+  "coste": 63,
+  "habilidades": [
+   {
+    "nombre": "Agilidad",
+    "clave": "agilidad",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Atención",
+    "clave": "atencion",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Averiguar intenciones",
+    "clave": "averiguarIntenciones",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Ciencia (informática)",
+    "clave": "ciencia",
+    "especialidad": "informática",
+    "nivel": 3
+   },
+   {
+    "nombre": "Ciencia (ingeniería)",
+    "clave": "ciencia",
+    "especialidad": "ingeniería",
+    "nivel": 0
+   },
+   {
+    "nombre": "Electrónica",
+    "clave": "electronica",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Mecánica",
+    "clave": "mecanica",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Sensores",
+    "clave": "sensores",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Vigor",
+    "clave": "vigor",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Voluntad",
+    "clave": "voluntad",
+    "especialidad": "",
+    "nivel": 1
+   }
+  ],
+  "talentos": "Elige uno entre Doctorado en informática (4 PD) o Hacker (4 PD).",
+  "aspectos": "",
+  "requisitos": "Computadora a 3; Comunicaciones a 2"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "QsUkuTBGOTAbrsoC",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

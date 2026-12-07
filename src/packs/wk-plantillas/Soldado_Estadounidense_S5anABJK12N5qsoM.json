@@ -1,0 +1,123 @@
+{
+ "_id": "S5anABJK12N5qsoM",
+ "_key": "!items!S5anABJK12N5qsoM",
+ "name": "Soldado Estadounidense",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Esta plantilla representa a un soldado básico estadounidense.</p><p><b>Habilidades:</b> Agilidad 2, Armas Cortas 0, Armas Largas 2, Armas Montadas 0, Armas Pesadas 0, Atención 2, Comunicaciones 0, Conducir Vehículos (Pesados) 0, Demoliciones 0, Esquivar 1, Pelea 2, Sigilo 1, Supervivencia 1, Vigor 2, Voluntad 2</p><p>Arrastra la plantilla a la ficha para aplicar sus habilidades: quedan entrenadas sin coste adicional, porque el coste de la plantilla ya lo incluye (pág. 120).</p>",
+  "referencia": "Manual básico de Walküre, pág. 129-140",
+  "epoca": "2075",
+  "coste": 69,
+  "habilidades": [
+   {
+    "nombre": "Agilidad",
+    "clave": "agilidad",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Armas Cortas",
+    "clave": "armasCortas",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Armas Largas",
+    "clave": "armasLargas",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Armas Montadas",
+    "clave": "armasMontadas",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Armas Pesadas",
+    "clave": "armasPesadas",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Atención",
+    "clave": "atencion",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Comunicaciones",
+    "clave": "comunicaciones",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Conducir Vehículos (Pesados)",
+    "clave": "conducir",
+    "especialidad": "Pesados",
+    "nivel": 0
+   },
+   {
+    "nombre": "Demoliciones",
+    "clave": "demoliciones",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Esquivar",
+    "clave": "esquivar",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Pelea",
+    "clave": "pelea",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Sigilo",
+    "clave": "sigilo",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Supervivencia",
+    "clave": "supervivencia",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Vigor",
+    "clave": "vigor",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Voluntad",
+    "clave": "voluntad",
+    "especialidad": "",
+    "nivel": 2
+   }
+  ],
+  "talentos": "",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "yrDj7JjXkkh9ttFO",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

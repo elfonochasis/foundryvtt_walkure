@@ -3,7 +3,7 @@
  "_key": "!actors!XkMt0tVC0M7eSWWg",
  "name": "Dnepr M-72",
  "type": "vehiculo",
- "img": "systems/walkure/assets/retratos/vehiculo-full-motorcycle-helmet.svg",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-full-motorcycle-helmet.svg",
  "system": {
   "tipo": "ligero",
   "subtipo": "",
@@ -57,7 +57,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "systems/walkure/assets/retratos/vehiculo-full-motorcycle-helmet.svg"
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-full-motorcycle-helmet.svg"
   },
   "disposition": 0,
   "displayBars": 20,

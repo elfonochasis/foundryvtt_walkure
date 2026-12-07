@@ -1,0 +1,47 @@
+{
+ "_id": "jAWwflBQgnRzvkyA",
+ "_key": "!items!jAWwflBQgnRzvkyA",
+ "name": "Cambiaformas",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Mágico, Racial, Religioso, Superheroico y Tecnológico.</p><p>El personaje tiene más de una forma física. Sea porque su raza puede cambiar de forma, porque es capaz de lanzar hechizos que lo permite, porque su dios lo ha bendecido con esa capacidad, o porque se trata de un vehículo convertible. Esa forma alternativa puede tener Rasgos completamente distintos, incluso llegando a ser como un miembro de otra raza. El coste de este Don varía dependiendo de aquello en lo que se pueda convertir.</p><p>El DJ (junto al jugador que vaya a utilizar el Don, si se da el caso) debe crear la Plantilla de aquello en lo que se puede transformar, llamada Plantilla de Cambiaformas. Esta Plantilla de Cambiaformas tendrá que incluir los cambios que se producen a nivel de Talentos, Dones y Limitaciones con respecto al personaje, no lo que costaría darle a un humano base esos Rasgos. una vez se tienen la Plantilla de Cambiaformas de aquello en lo que se transforma se suma el coste en Puntos de Desarrollo de la misma y se divide entre dos (redondeando hacia abajo los resultados decimales menores a 0,5 o, y hacia arriba los resultados iguales o superiores a 0,5), al número resultante se le suma 12 y ese es el coste en Puntos de Desarrollo del Don Cambiaformas para esa forma concreta. Si el Coste de la Plantilla es negativo se considerará 0 (el coste mínimo de Cambiaformas son 12 PD.</p><p>Coste del Don = (Coste de la Plantilla de</p><p>Cambiaformas /2)+12</p><p>Se puede tener más de una forma alternativa, pero en tal caso al calcular el coste de las plantillas no se suma 12 más que una vez.</p><p>Coste del Don = (Coste de la Plantilla</p><p>de Cambiaformas A/2)+ (Coste de la Plantilla de Cambiaformas B/2)+ (Coste de la Plantilla de Cambiaformas C/2)+12</p><p>Por ejemplo: queremos que una raza que sea capaz de transformarse en un monstruo de cuatro brazos, garras, dura piel, y muy fuerte. La Plantilla en la que queremos que se transforme es: Brazos Extra (10 PD), Garras (10 PD), Resistencia al Daño 2 (+4 RD) (20 PD). El valor total es de 40 PD, por lo que Cambiaformas valdría (40/2)+12=32 PD.</p><p>Cambiar de forma requiere una Acción Mental (3AC), pero si el Don tiene Origen Mágico o Religioso y se usa en combate, el DJ puede solicitar que el personaje que quiera usar el Don gaste 3 AC y realice una tirada de Conocimiento (Saber Arcano) o Conocimiento (Teología) (según corresponda) contra dificultad 7 para representar que el personaje ha usado un hechizo u oración para cambiar de forma.</p><p>Si se modifica la Plantilla de Cambiaformas durante el transcurso de la partida se deberá recalcular su coste. Los cambios en la Plantilla principal no tienen efecto en la Plantilla de Cambiaformas.</p><p>Si se combina con la Limitación Causa Fatiga cada 5 minutos que se pase transformado causan 1 Punto de Fatiga al personaje usando el Don, aparte del Punto de Fatiga que pierde por activarlo. Los Dones que proporciona tendrán, el mismo origen que Cambiaformas, por lo que también pueden Causar Fatiga.</p><p>Coste Variable (leer texto), mínimo 12 PD.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 163",
+  "origen": "magico",
+  "origenes": "mágico, racial, religioso, superheroico, tecnológico",
+  "coste": 0,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

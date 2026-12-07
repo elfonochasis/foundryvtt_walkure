@@ -1,0 +1,35 @@
+{
+ "_id": "x5vLl4zq4FESqBvt",
+ "_key": "!items!x5vLl4zq4FESqBvt",
+ "name": "Engañar",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Capacidad de ocultar información, farolear, ser deshonesto, impostor, desleal, condescendiente o tratar de aprovecharse de la situación de algún modo. Si Persuadir implicar convencer a alguien para lograr que tome cierto curso de acción, Engañar implica mentir para lograr que otra persona actué de cierta forma. Se trata de una Acción opuesta contra la Habilidad de Averiguar Intenciones del oponente.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 97",
+  "clave": "enganar",
+  "especialidad": "",
+  "categoria": "social",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": false,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

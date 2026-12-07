@@ -1,0 +1,111 @@
+{
+ "_id": "JC6vLDxTo9aWjK2X",
+ "_key": "!items!JC6vLDxTo9aWjK2X",
+ "name": "Cazador",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Coste: 55 PD</p><p>Esta Plantilla representa a aquellas personas que viven de lo que cazan, sea porque se alimentan de ello, o sea porque lo venden, o lo más común, una mezcla de los dos.</p><p>Habilidades: Agilidad 2, Arcos 2, Armas a 1 Mano 1, Armas Arrojadizas 0, Atención 2, Averiguar intenciones 0, Esquivar 1, Montar 0, oficio (Curtidor) 1, Pelea 1, Sigilo 2, Supervivencia 1, Vigor 2.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 59",
+  "epoca": "nt1_4",
+  "coste": 55,
+  "habilidades": [
+   {
+    "nombre": "Agilidad",
+    "clave": "agilidad",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Arcos",
+    "clave": "arcos",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Armas a 1 Mano",
+    "clave": "armas1M",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Armas Arrojadizas",
+    "clave": "armasArrojadizas",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Atención",
+    "clave": "atencion",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Averiguar intenciones",
+    "clave": "averiguarIntenciones",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Esquivar",
+    "clave": "esquivar",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Montar",
+    "clave": "montar",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "oficio (Curtidor)",
+    "clave": "oficio",
+    "especialidad": "Curtidor",
+    "nivel": 1
+   },
+   {
+    "nombre": "Pelea",
+    "clave": "pelea",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Sigilo",
+    "clave": "sigilo",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Supervivencia",
+    "clave": "supervivencia",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Vigor",
+    "clave": "vigor",
+    "especialidad": "",
+    "nivel": 2
+   }
+  ],
+  "talentos": "",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "1eCmOL992wTcYBiB",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

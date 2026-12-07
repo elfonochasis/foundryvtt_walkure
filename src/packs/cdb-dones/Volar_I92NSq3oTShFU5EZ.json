@@ -1,0 +1,47 @@
+{
+ "_id": "I92NSq3oTShFU5EZ",
+ "_key": "!items!I92NSq3oTShFU5EZ",
+ "name": "Volar",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Biomod (Volar 1-2), Implante (Volar 1-2), Mágico (Volar 1-2-3), Psiónico (Volar 1-2-3-lumínico), Racial (Volar 1-2-3-lumínico), Religioso (Volar 1-2), Superheroico y Tecnológico.</p><p>Requiere Habilidad: Volar (Origen), o Pilotar (Aeronave o Astronave) en caso de un Don con origen Tecnológico.</p><p>El personaje (o su raza) puede volar. Si es una capacidad tecnológica es posible que necesite combustible. Este Don tiene distintas versiones. Se puede adquirir cualquiera de las versiones sin que sea necesario adquirir las otras, y se adquieren por separado.</p><p>Si el Don tiene Origen Mágico, Psiónico o Religioso y se quiere usar en combate el DJ puede solicitar que el personaje que pretenda usar el Don gaste 3 AC y realice una tirada de Conocimiento (Saber Arcano), Voluntad o Conocimiento (Teología) (según corresponda) contra dificultad 7 para representar que el personaje ha usado un hechizo, poder u oración para poder volar.</p><p>Volar 1: Capacidad de volar hasta MoVx2</p><p>en planetas con una gravedad de entre las</p><p>siguientes: Entre 0G y 0.5G, entre 0.5G y</p><p>1.5G, entre 1.5G y 2G, y entre 2G y 2.5G.</p><p>Cuesta 12 Puntos de Desarrollo.</p><p>Volar 2: Capacidad de volar hasta MoVx5</p><p>en planetas con una gravedad de entre las</p><p>siguientes: Entre 0G y 0.5G, entre 0.5G y</p><p>1.5G, entre 1.5G y 2G, y entre 2G y 2.5G.</p><p>Cuesta 20 Puntos de Desarrollo.</p><p>Volar 3: Capacidad de volar hasta</p><p>MoVx10 tanto en planetas como en el</p><p>espacio. Cuesta 30 Puntos de Desarrollo.</p><p>Volar 4: Capacidad de volar a MoVx100.</p><p>Cuesta 40 Puntos de Desarrollo.</p><p>Volar 5: Capacidad de volar a MoVx1000.</p><p>Cuesta 50 Puntos de Desarrollo.</p><p>Volar (Lumínico): Capacidad de</p><p>Volar por el espacio a velocidades una</p><p>velocidad de 2 parsecs al día. Cuesta 45</p><p>Puntos de Desarrollo.</p><p>Coste depende de la versión que se adquiera.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 209",
+  "origen": "biomod",
+  "origenes": "biomod, implante, mágico, psiónico, racial, religioso, superheroico, tecnológico",
+  "coste": 12,
+  "nivel": 1,
+  "nivelMax": 6,
+  "humanidad": 12,
+  "requiereHabilidad": "Volar (Origen), o Pilotar (Aeronave o Astronave) en caso de un Don con origen Tecnológico",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

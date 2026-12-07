@@ -1,0 +1,41 @@
+{
+ "_id": "dj4b2Vhky19UjFz2",
+ "_key": "!items!dj4b2Vhky19UjFz2",
+ "name": "Gun Fu",
+ "type": "talento",
+ "img": "systems/cdb-engine/assets/icons/talento.svg",
+ "system": {
+  "descripcion": "<p>Requisito: Tener la Habilidad Armas Cortas o Armas de Pólvora a +3 o más.</p><p>El personaje es un maestro en el uso de armas de fuego. Se ha entrenado tanto en desenfundarlas y recargarlas que desenfundar un arma de fuego le cuesta solo 1 AC, en lugar de 2, y recargarla le cuesta 3 AC en lugar de 5 con Armas Cortas, o -2 AC al coste de recargar en Armas de Pólvora. Si se tiene también el Talento Ambidiestro recargar dos Armas Cortas o de Pólvora a la vez cuesta solo 5 AC. Además puede elegir un arma específica, como una Pistola 9mm, y con ese arma se está tan entrenado que desenfundarla no le cuesta Acciones de Combate.</p><p>Y como efecto meramente cosmético el personaje es capaz de montar y desmontar su arma con los ojos cerrados.</p><p>Cuesta 6 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 114",
+  "coste": 6,
+  "nivel": 1,
+  "nivelMax": 1,
+  "efecto": "Requisitos: Tener la Habilidad Armas Cortas o Armas de Pólvora a +3 o más. ",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

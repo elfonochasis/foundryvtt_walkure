@@ -1,0 +1,47 @@
+{
+ "_id": "OPf6urI6FHfdw81L",
+ "_key": "!items!OPf6urI6FHfdw81L",
+ "name": "Cronómetro Perfecto",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Biomod, Implante, Racial, Superheroico y Tecnológico.</p><p>El personaje (o raza) que posee este Don conoce la hora con un margen de error de dos segundos respecto a la hora real.</p><p>Si este Don se combina con la Limitación Causa Fatiga (por tener origen Biomod), se considera un uso cada vez que se quiera saber la hora usando el Don.</p><p>Cuesta 3 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 170",
+  "origen": "biomod",
+  "origenes": "biomod, implante, racial, superheroico, tecnológico",
+  "coste": 3,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 3,
+  "requiereHabilidad": "",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "_id": "LdNWDAvuoBm2hoin",
+ "_key": "!items!LdNWDAvuoBm2hoin",
+ "name": "Aqa'shte (Para-Humanos)",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Coste: 11 PD</p><p>Los aqa’sthe son una raza subacuática que viven en un planeta (llamado Aqau) completamente cubierto por las aguas. Son maestros manipuladores del coral, y sus conocimientos de genética (tienen NT 9 en Genética) no tienen parangón. Los aqa’sthe son para-humanos de piel escamosa y grandes ojos negros sin pupilas que no puede respirar fuera del agua. Sus manos no son palmeadas, aunque en lugar de pies tienen una especie de aletas (pero que son lo suficientemente resistentes cómo para soportar peso, tanto cómo unos pies).</p><p>Origen: Aqau.</p><p>Habilidades Entrenadas: Los aqa’shte se marcarán como Habilidades Entrenadas:</p><p>Agilidad.</p><p>Atención.</p><p>Esquivar.</p><p>Nadar.</p><p>Pelea.</p><p>Supervivencia.</p><p>Vigor.</p><p>Voluntad.</p><p>Escoge una de entre: Armas Cortas, Armas</p><p>Largas, Computadora, Comunicaciones,</p><p>Etiqueta o Sensores.</p><p>Escoge un Conocimiento o Ciencia</p><p>cualesquiera.</p><p>Dones Raciales: Anfibio (4 PD), Branquias (Solo Branquias Raciales, 0 PD), Membrana ocular (3 PD), Sonar (13 PD).</p><p>Limitación Racial: Metabolismo Debilitado (sufren los efectos al salir del agua, -9 PD).</p><p>Lenguaje: Aquaa.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 45",
+  "epoca": "",
+  "coste": 11,
+  "habilidades": [],
+  "talentos": "",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "sZbjjHCn7tQFD462",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "_id": "HV2EloBtzuPeUnw8",
+ "_key": "!items!HV2EloBtzuPeUnw8",
+ "name": "Pelea",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Capacidad de pelear sin armas, realizando tanto ataques como paradas. El uso de esta Habilidad es considerablemente más efectivo con el Talento Artista Marcial. También sirve para improvisar armas y para ataques con armas naturales (como garras).</p><p>Consulta el Capítulo 9: Combate, Heridas y Curación para ver el uso de esta Habilidad.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 100",
+  "clave": "pelea",
+  "especialidad": "",
+  "categoria": "combate",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": false,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "_id": "es3vXzr7QEGlvjIB",
+ "_key": "!items!es3vXzr7QEGlvjIB",
+ "name": "Crear (Elemento)",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Mágico, Psiónico, Racial, Religioso, Superheroico.</p><p>Requiere Habilidad: Crear Elemento (Origen).</p><p>El personaje con este Don sea por medio de magia, de psiónica o por una capacidad racial innata, tiene la capacidad de crear un elemento de la nada. Al adquirir el Don se debe escoger el elemento que se Crea: tradicionalmente será Agua, Aire, Fuego o Tierra (e incluso quizás Madera), pero con orígenes Mágico y Religioso son comunes también Luz y oscuridad entre otros, y si tiene origen Superheroico el DJ puede permitir otros elementos más extraños.</p><p>El personaje puede crear un volumen de hasta 1 metro cúbico del elemento escogido. El elemento creado aparecerá en el lugar y volumen que el personaje indique (dentro de sus limitaciones), teniendo en cuenta que no puede hacer aparecer el elemento donde haya otro objeto, salvo que este pueda ser desplazado y en cuanto aparezca el elemento se comportará según sus propiedades físicas (el fuego podrá prender cosas, la tierra se caerá si no se apoya en ningún lado, el agua se filtrará, etc.). Este Don nunca puede usarse para causar daño, pues para eso se usaría el Don de Ataque correspondiente al tipo de efecto que se quiera causar.</p><p>Para usar el Don el personaje debe superar una tirada de Crear Elemento (Origen) contra dificultad 9. una vez aparece el elemento es permanente, no desaparece (salvo que se haga algo con él, o se den las circunstancias para que desaparezca de manera normal, como aire que es respirado. Aunque el DJ puede decidir que ciertos elementos más exóticos como Luz, oscuridad, Radiación, Electricidad o similares desaparecen en cuanto se deje de mantener el poder.</p><p>Si se combina con la Limitación Causa Fatiga cada 5 minutos de uso del Don causa 1 Punto de Fatiga al personaje usando el Don, aparte del Punto de Fatiga que recibe por intentar activarlo (tenga efecto o no la activación).</p><p>Modificaciones: En la mayoría de casos se deberán definir antes de comprar el Don, pero algunos orígenes pueden admitir modificaciones posteriores de este, a voluntad del DJ.</p><p>Volumen Extendido: Es necesario</p><p>adquirir cada aumento por separado, en</p><p>el orden que se presentan.</p><p>Volumen 3 m 3: El personaje controla</p><p>el Elemento escogido en un Volumen</p><p>de hasta 3 m 3. +1 PD.</p><p>Volumen 6 m 3: El personaje controla</p><p>el Elemento escogido en un Volumen</p><p>de hasta 6 m 3. +1 PD.</p><p>Volumen 9 m 3: El personaje controla</p><p>el Elemento escogido en un Volumen</p><p>de hasta 9 m 3. +1 PD</p><p>Volumen 12 m 3: El personaje controla</p><p>el Elemento escogido en un Volumen</p><p>de hasta 12 m 3. +2 PD.</p><p>Volumen 15 m 3: El personaje controla</p><p>el Elemento escogido en un Volumen</p><p>de hasta 15 m 3. +3 PD.</p><p>Volumen 20 m 3: El personaje controla</p><p>el Elemento escogido en un Volumen</p><p>de hasta 20 m 3. +5 PD.</p><p>Cuesta 9 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 169",
+  "origen": "magico",
+  "origenes": "mágico, psiónico, racial, religioso, superheroico",
+  "coste": 9,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Crear Elemento (Origen)",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

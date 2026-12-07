@@ -1,0 +1,47 @@
+{
+ "_id": "cL9PPt0hexACqfIR",
+ "_key": "!items!cL9PPt0hexACqfIR",
+ "name": "Intangible",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Mágico, Psiónico, Racial, Religioso y Superheroico.</p><p>El cuerpo del personaje, las ropas y el equipo que lleve se vuelven intangibles, lo que le permite atravesar cualquier material o barrera (que no haya sido creada por un Don con el mismo origen), pero le impide interactuar físicamente con el mundo material.</p><p>Volverse intangible requiere una Acción Mental que no requiere tirada alguna, y para cuando esta acaba, el cuerpo del personaje ya es etéreo. El personaje no puede interactuar con el mundo sólido, pudiendo moverse con una velocidad igual a su MoV en cualquier dirección, y no puede interactuar (ni sufrir ataques) de nada, salvo de otras criaturas intangibles y de aquellas barreras y objetos que hayan sido creados por un Don con el mismo origen (salvo si este es Racial, pero en tal caso el DJ podría determinar algún origen que pueda hacerle daño). Asimismo el personaje podrá sufrir daño por Dones con el mismo origen que su Don intangible (a discreción del DJ). El efecto del Don dura 5 turnos. Puede ser mantenido activo, pero proporciona un Punto de Fatiga por cada 5 turnos que se mantenga activo.</p><p>Si se combina con la Limitación Causa Fatiga cada 5 turnos adicionales de uso del Don causan 2 Puntos de Fatiga al personaje usando el Don, aparte del Punto de Fatiga que pierde por activarlo.</p><p>Modificación: Solo disponible para los orígenes Racial y Superheroico.</p><p>Siempre Intangible: El efecto del Don es</p><p>permanente. No es necesario mantenerlo</p><p>activo, pero siempre puede recibir daño</p><p>de Dones de origen Mágico, Psiónico,</p><p>Religioso o Superheroico. +10 PD.</p><p>Cuesta 19 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 182",
+  "origen": "magico",
+  "origenes": "mágico, psiónico, racial, religioso, superheroico",
+  "coste": 19,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

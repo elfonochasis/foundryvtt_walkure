@@ -1,0 +1,35 @@
+{
+ "_id": "tygGgVKEpPki0Bll",
+ "_key": "!items!tygGgVKEpPki0Bll",
+ "name": "Supervivencia",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Encontrar agua, comida y refugio, rastrear y resistir en entornos hostiles.</p>",
+  "referencia": "Manual básico de Walküre, pág. 165",
+  "clave": "supervivencia",
+  "especialidad": "",
+  "categoria": "fisica",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": false,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "HWzbADKozJFtl2fh",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

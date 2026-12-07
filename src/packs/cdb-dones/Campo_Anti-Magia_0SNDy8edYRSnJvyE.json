@@ -1,0 +1,47 @@
+{
+ "_id": "0SNDy8edYRSnJvyE",
+ "_key": "!items!0SNDy8edYRSnJvyE",
+ "name": "Campo Anti-Magia",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Mágico, Racial, Religioso y Superheroico.</p><p>Requiere Habilidad: Campo Anti-magia (Origen).</p><p>El personaje (o raza) que posee este Don genera una pequeña zona en la que los poderes mágicos no funcionan.</p><p>Para activar este Don personaje debe realizar una Acción Mental y superar una Tirada de la Habilidad Campo Anti-magia (Origen) contra dificultad 9. Si se supera la tirada se crea un campo en la que los Dones con origen Mágico no funcionan. El campo está centrado en el personaje y se mueve con él. El Campo Anti-magia es de 0.5 metros de radio (1m de diámetro), o el cuerpo del personaje si este es más grande. El campo durará 5 minutos, pero puede ser mantenido activo, proporcionando 1 Punto de Fatiga por cada 5 minutos.</p><p>Si alguien quiere utilizar un poder de origen Mágico en la zona afectada por el Don tiene que realizar una Acción opuesta con la Habilidad del Don (o con Voluntad si este no requiere ninguna Habilidad) contra el resultado de la tirada de Campo Anti-magia (Origen). Si la supera puede entonces utilizar su poder mágico (y realizando otra tirada esta vez para comprobar el efecto del mismo, si es necesario).</p><p>Si se combina con la Limitación Causa Fatiga cada 5 minutos de uso del Don causan 2 Puntos de Fatiga al personaje usando el Don, aparte del Punto de Fatiga que recibe por intentar activarlo (tenga efecto o no la activación).</p><p>Modificaciones: En la mayoría de casos se deberán definir antes de comprar el Don, pero algunos orígenes pueden admitir modificaciones posteriores de este, a voluntad del DJ.</p><p>Proteger a otros: El personaje puede hacer</p><p>que su campo de fuerza proteja a otra perso-</p><p>na en lugar de a él, o esté centrado en otra</p><p>persona en caso de que se adquiera esta Mo-</p><p>dificación con la Modificación de Campo</p><p>de Anti-magia Extendido (aunque seguirá</p><p>siendo el personaje quien pague los costes</p><p>de Fatiga del Don, si hay alguno). +2 PD.</p><p>Campo Anti-magia Extendido: Es ne-</p><p>cesario adquirir cada aumento por sepa-</p><p>rado, en el orden que se presentan. Sal-</p><p>vo que se adquiera Proteger a otros está</p><p>centrado en el lanzador.</p><p>Radio 1 m.: El campo tiene un diáme-</p><p>tro de 2 metros. +1 PD.</p><p>Radio 2 m.: El campo tiene un diáme-</p><p>tro de 4 metros. +1 PD</p><p>Radio 3 m.: El campo tiene un diáme-</p><p>tro de 6 metros. +2 PD.</p><p>Radio 4 m.: El campo tiene un diáme-</p><p>tro de 8 metros. +3 PD</p><p>Radio 5 m.: El campo tiene un diáme-</p><p>tro de 10 metros. +3 PD. Cuesta 9 Puntos de Desarrollo por nivel.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 164",
+  "origen": "magico",
+  "origenes": "mágico, racial, religioso, superheroico",
+  "coste": 9,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Campo Anti-magia (Origen)",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

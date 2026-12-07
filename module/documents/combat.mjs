@@ -13,7 +13,7 @@ export class WalkureCombat extends Combat {
     const updates = [];
     for (const id of ids) {
       const c = this.combatants.get(id);
-      if (c?.initiative !== null && c?.initiative !== undefined) updates.push({ _id: id, "flags.walkure.iniBase": c.initiative });
+      if (c?.initiative !== null && c?.initiative !== undefined) updates.push({ _id: id, "flags.cdb-engine.iniBase": c.initiative });
     }
     if (updates.length) await this.updateEmbeddedDocuments("Combatant", updates);
     return res;
@@ -34,7 +34,7 @@ export class WalkureCombat extends Combat {
   async reiniciarTurno() {
     const updates = [];
     for (const c of this.combatants) {
-      const base = c.getFlag("walkure", "iniBase");
+      const base = c.getFlag("cdb-engine", "iniBase");
       if (base !== undefined && base !== null) updates.push({ _id: c.id, initiative: base });
       if (c.actor) await c.actor.nuevoTurno?.();
     }
@@ -47,7 +47,7 @@ export function registrarHooksCombate() {
   Hooks.on("updateCombat", async (combat, changes) => {
     if (!esGMPrincipal()) return;
     if (!("round" in changes) || changes.round < 2) return;
-    if (game.settings.get("walkure", "reiniciarTurno")) await combat.reiniciarTurno?.();
+    if (game.settings.get("cdb-engine", "reiniciarTurno")) await combat.reiniciarTurno?.();
   });
   Hooks.on("combatStart", async combat => {
     if (!esGMPrincipal()) return;

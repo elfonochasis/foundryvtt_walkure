@@ -1,0 +1,28 @@
+{
+ "_id": "MAalIo0yPW47UNmH",
+ "_key": "!items!MAalIo0yPW47UNmH",
+ "name": "Curioso",
+ "type": "aspecto",
+ "img": "systems/cdb-engine/assets/icons/aspecto.svg",
+ "system": {
+  "descripcion": "<p>Inquisitivo hasta el punto de meterse en líos.</p><p><b>Ejemplos de formulación:</b> Demasiado Entrometido · ¿Qué Pasa si Aprieto este Botón?.</p><p>Aplicar un aspecto cuesta 1 Destino (+3 a la tirada, o 2 Destino para repetirla). Invocarlo da 1 Destino a cambio de una complicación negociada con el DJ.</p>",
+  "referencia": "Manual básico de Walküre, pág. 151-157",
+  "aplicacion": "Al investigar o descubrir secretos.",
+  "invocacion": "Cuando no puede resistirse a fisgar."
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

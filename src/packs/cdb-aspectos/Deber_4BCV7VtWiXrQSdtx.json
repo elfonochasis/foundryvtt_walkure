@@ -1,0 +1,28 @@
+{
+ "_id": "4BCV7VtWiXrQSdtx",
+ "_key": "!items!4BCV7VtWiXrQSdtx",
+ "name": "Deber",
+ "type": "aspecto",
+ "img": "systems/cdb-engine/assets/icons/aspecto.svg",
+ "system": {
+  "descripcion": "<p>El personaje perteneces a una organización (como el ejército, la policía, una megacorporación, etc.) que puede reclamar sus servicios en cualquier momento. Es posible que todos los jugadores tengan una variante de Deber hacia una misma organización, si las partidas están orientadas a trabajar dentro de una organización. Si se da ese caso recomendamos que cada personaje tenga una formulación ligeramente distinta del Aspecto, para marcar mejor las diferencias entre los personajes y como entienden a la organización.</p><p>Este Talento se puede encontrar en muchas formas. Desde los más genéricos como Esclavizado Por El Trabajo y Una Vez de Servicio Siempre de Servicio, a opciones más concretas como Incorruptible Policía de Washington, o incluso versiones completamente opuestas como Espía Infiltrado en las SS o Cree que su Jefe de Policía es Comunista.</p><p>Aplicación: Los Deberes tienden a ser más útiles para invocaciones que para Aplicaciones, salvo que estén formulados con mucho cuidado para poder beneficiarse de ellos.</p><p>Invocación: Sin embargo los Deberes serán probablemente una de las fuentes de puntos de Destino más comunes, sobre todo si todos los jugadores forman parte de la misma organización.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 79",
+  "aplicacion": "",
+  "invocacion": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

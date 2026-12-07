@@ -1,0 +1,81 @@
+{
+ "_id": "E9ksV7YpyjQRugyo",
+ "_key": "!items!E9ksV7YpyjQRugyo",
+ "name": "Artista",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Coste: 43 PD</p><p>Actor, Escultor, Pintor, Músico o de todo un poco puede representarse con esta Plantilla. Dependiendo de qué clase de Artista quieras ser quizás querrás eliminar alguna de las Habilidades (como Disfraz si no eres ni actor ni músico).</p><p>Habilidades: Agilidad 2, Atención 1, Averiguar intenciones 1, Conocimiento (Arte) 2, Disfraz 1, Engañar 1, Etiqueta 1, oficio (Actor, Escultor, Pintor, Músico o el que corresponda) 2.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 64",
+  "epoca": "nt5",
+  "coste": 43,
+  "habilidades": [
+   {
+    "nombre": "Agilidad",
+    "clave": "agilidad",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Atención",
+    "clave": "atencion",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Averiguar intenciones",
+    "clave": "averiguarIntenciones",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Conocimiento (Arte)",
+    "clave": "conocimiento",
+    "especialidad": "Arte",
+    "nivel": 2
+   },
+   {
+    "nombre": "Disfraz",
+    "clave": "disfraz",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Engañar",
+    "clave": "enganar",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Etiqueta",
+    "clave": "etiqueta",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "oficio (Actor, Escultor, Pintor, Músico o el que corresponda)",
+    "clave": "oficio",
+    "especialidad": "Actor, Escultor, Pintor, Músico o el que corresponda",
+    "nivel": 2
+   }
+  ],
+  "talentos": "",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "16LA12gDqlcXtQ69",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

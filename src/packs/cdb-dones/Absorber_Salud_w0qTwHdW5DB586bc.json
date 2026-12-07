@@ -1,0 +1,47 @@
+{
+ "_id": "w0qTwHdW5DB586bc",
+ "_key": "!items!w0qTwHdW5DB586bc",
+ "name": "Absorber Salud",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Biomod, Mágico, Psiónico, Racial, Religioso y Superheroico.</p><p>Requiere Habilidad: Absorber Salud (Origen).</p><p>El personaje con este Don puede absorber la salud de otra persona con solo tocarla, provocando una pérdida de Puntos de Vida y curándose la cantidad de Puntos de Vida absorbida. Cada uso se considera una maniobra de ataque cuerpo a cuerpo de 2 AC (aunque en lugar de Pelea el personaje con el Don utiliza la habilidad Absorber Salud (Origen) contra el Esquivar de su objetivo). Si el personaje tiene éxito en la Tirada podrá quitarle a su objetivo tantos Puntos de Vida como el Grado de Éxito de la Tirada +2 ignorando RD de Armadura o Resistencia Daño Físico, y curándose tantos Puntos de Vida como haya quitado a su objetivo.</p><p>Si se combina con la Limitación Causa Fatiga se considerará uso del Don a efectos de obtener Fatiga cada intento de absorber la salud de otro personaje, tenga efecto o no el ataque.</p><p>Cuesta 10 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 152",
+  "origen": "biomod",
+  "origenes": "biomod, mágico, psiónico, racial, religioso, superheroico",
+  "coste": 10,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 10,
+  "requiereHabilidad": "Absorber Salud (Origen)",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

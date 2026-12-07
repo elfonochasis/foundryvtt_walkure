@@ -1,0 +1,41 @@
+{
+ "_id": "tZoSQ7x8Nc0wVqbj",
+ "_key": "!items!tZoSQ7x8Nc0wVqbj",
+ "name": "Torturador",
+ "type": "talento",
+ "img": "systems/cdb-engine/assets/icons/talento.svg",
+ "system": {
+  "descripcion": "<p>Requisitos: Estar Entrenado en Liderazgo y Persuadir.</p><p>El personaje es especialmente hábil usando el dolor para extraer información. Cada nivel de Torturador que se tenga (hasta un máximo de 3) proporciona un +1 todas las tiradas de Intimidar cuando se use la violencia para obtener información de alguien. El Torturador, siempre que tenga tiempo y “tranquilidad” para interrogar, infringirá un Daño igual al Grado de Éxito de la tirada que hará (por lo general contra la Voluntad del objetivo).</p><p>Cuesta 5 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 124",
+  "coste": 5,
+  "nivel": 1,
+  "nivelMax": 1,
+  "efecto": "Requisitos: Estar Entrenado en Liderazgo y Persuadir. ",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

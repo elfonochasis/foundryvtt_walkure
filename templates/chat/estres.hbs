@@ -1,13 +1,13 @@
 <div class="walkure-card estres">
   <header class="wk-card-head">
     <img src="{{actor.img}}" alt="">
-    <div><span class="wk-card-tipo">Informe psiquiátrico</span><h3>Tirada de estrés</h3><span class="wk-card-sub">Voluntad {{wkSigned nivel}}{{#if situ}} {{wkSigned situ}}{{/if}} · situación {{puntos}} puntos</span></div>
+    <div><span class="wk-card-tipo">Informe psiquiátrico</span><h3>Tirada de {{#if tipoLabel}}{{tipoLabel}}{{else}}estrés{{/if}}</h3><span class="wk-card-sub">Voluntad {{wkSigned nivel}}{{#if situ}} {{wkSigned situ}}{{/if}} · situación {{puntos}} puntos</span></div>
   </header>
   <div class="wk-card-dados">{{#each dados as |d|}}<span class="wk-dado d{{d}}">{{d}}</span>{{/each}}</div>
   <div class="wk-card-total"><span class="wk-total">{{roll}}</span><span class="wk-vs">vs. {{dificultad}}</span></div>
-  <div class="wk-sello wk-sello-res {{res.clase}}">{{#if ganado}}+{{ganado}} ESTRÉS{{else}}SERENIDAD{{/if}}</div>
+  <div class="wk-sello wk-sello-res {{res.clase}}">{{#if ganado}}+{{ganado}} {{wkUpper tipoLabel}}{{else}}SERENIDAD{{/if}}</div>
   {{#if ganado}}
   <p class="wk-card-nota"><b>{{columna}}:</b> {{efecto}}</p>
-  <p class="wk-card-nota">Estrés total {{estres}} · Humanidad {{humanidad}}</p>
+  <p class="wk-card-nota">Total de {{tipoLabel}}: {{estres}} · Humanidad {{humanidad}}</p>
   {{else}}<p class="wk-card-nota">El personaje mantiene la compostura.</p>{{/if}}
 </div>

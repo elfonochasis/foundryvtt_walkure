@@ -1,0 +1,32 @@
+{
+ "_id": "rrBM7DfqKncYVU48",
+ "_key": "!items!rrBM7DfqKncYVU48",
+ "name": "Espartanos (Neo-Humano, NT 8)",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Coste: 49 PD</p><p>Diseñados como los soldados perfectos, con la idea de crear una nueva raza que obedeciese órdenes sin rechistar y fuese especialmente resistente en el campo de batalla. Es posible que no tengan estatus de ciudadanos, sino que sean propiedad del gobierno.</p><p>Aspectos: Si han sido creados por encargo de una nación tendrán algún Aspecto que refleje un cierto grado de condicionamiento ante esa nación, si no tiene también la Limitación Reprogramable.</p><p>Talento Racial: infatigable (9 PD), Rapidez (9 PD).</p><p>Dones Raciales: Regeneración (Modificaciones Regenerar Miembros 1 y Regeneración Rápida 1) (19 PD), Súper-Resistencia (10 PD), Visión Nocturna (5 PD).</p><p>Limitaciones Raciales: Consumo incrementado (-3 PD). Pueden tener también Reprogramable (-11 PD), lo que reduciría su coste a 38 PD.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 48",
+  "epoca": "",
+  "coste": 49,
+  "habilidades": [],
+  "talentos": "",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "sZbjjHCn7tQFD462",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

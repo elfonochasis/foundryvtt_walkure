@@ -1,0 +1,60 @@
+{
+ "_id": "825uL96xEnhVkvF1",
+ "_key": "!items!825uL96xEnhVkvF1",
+ "name": "SIG MP9, 9mm Parabellum",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/arma.svg",
+ "system": {
+  "descripcion": "",
+  "referencia": "Manual básico de Walküre, pág. 261-321",
+  "categoria": "corta",
+  "habilidad": "",
+  "dano": "3",
+  "alcance": "3/100/400",
+  "cdf": "10A, 3R",
+  "cargador": "10 / 20 / 30",
+  "municion": {
+   "value": 10,
+   "max": 10
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 1.3,
+  "nacionalidad": "Reino Unido",
+  "nt": "6",
+  "coste": "90",
+  "notas": "El Estorbo depende del Cargador que se lleve.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "H3cs16w95oxnuh3B",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

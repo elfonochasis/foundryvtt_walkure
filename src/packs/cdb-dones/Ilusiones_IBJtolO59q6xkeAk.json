@@ -1,0 +1,47 @@
+{
+ "_id": "IBJtolO59q6xkeAk",
+ "_key": "!items!IBJtolO59q6xkeAk",
+ "name": "Ilusiones",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Mágico, Psiónico, Racial, Religioso, Superheroico y Tecnológico.</p><p>Requiere Habilidad: Ilusiones (Origen).</p><p>El personaje que tiene este Don puede crear ilusiones, sea porque es un hechicero, porque tiene poderes mentales que le permiten hacer que los demás vean cosas que no están ahí, porque su dios le ha dado poder para confundir a los infieles o porque utiliza tecnología de creación de hologramas.</p><p>El personaje puede crear y controlar ilusiones en un volumen de hasta 3 metros cúbicos. Las ilusiones son exclusivamente visuales, y son intangibles, por lo que si alguien las toca, las atravesará. Para usar el Don el personaje debe superar una tirada de Ilusiones (Origen) contra dificultad 9 (o más, dependiendo de que quiera hacer con la ilusión) y el uso del don durará 5 turnos. Cada cambio en la ilusión requerirá una tirada adicional de ilusiones (origen). Puede ser mantenido activo, proporcionando 1 Punto de Fatiga adicional por cada 5 turnos.</p><p>Si se combina con la Limitación Causa Fatiga cada 5 turnos de uso del Don causan 2 Puntos de Fatiga al personaje usando el Don, aparte del Punto de Fatiga que recibe por intentar activarlo (tenga efecto o no).</p><p>Modificaciones: En la mayoría de casos se deberán definir antes de comprar el Don, pero algunos orígenes pueden admitir modificaciones posteriores de este, a voluntad del DJ.</p><p>Ilusiones Auditivas: Las ilusiones</p><p>que crea el personaje también pueden</p><p>incluir ilusiones auditivas, pero nada</p><p>más elevado que una conversación entre</p><p>dos personas de volumen medio, o una</p><p>melodía simple. +5 PD.</p><p>Volumen Extendido: Es necesario</p><p>adquirir cada aumento por separado, en</p><p>el orden que se presentan.</p><p>Volumen 6 m 3: El personaje puede</p><p>crear ilusiones con un Volumen de</p><p>hasta 6 m 3. +1 PD.</p><p>Volumen 9 m 3: El personaje puede</p><p>crear ilusiones con un Volumen de</p><p>hasta 9 m 3. +1 PD.</p><p>Volumen 12 m 3: El personaje puede</p><p>crear ilusiones con un Volumen de</p><p>hasta 12 m 3. +2 PD.</p><p>Volumen 15 m 3: El personaje puede</p><p>crear ilusiones con un Volumen de</p><p>hasta 15 m 3. +3 PD.</p><p>Volumen 20 m 3: El personaje puede</p><p>crear ilusiones con un Volumen de</p><p>hasta 20 m 3. +5 PD.</p><p>Cuesta 15 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 181",
+  "origen": "magico",
+  "origenes": "mágico, psiónico, racial, religioso, superheroico, tecnológico",
+  "coste": 15,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Ilusiones (Origen)",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

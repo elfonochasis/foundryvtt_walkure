@@ -1,0 +1,35 @@
+{
+ "_id": "VquzBL5VVG4mpbdr",
+ "_key": "!items!VquzBL5VVG4mpbdr",
+ "name": "Intimidar",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Esta habilidad refleja la habilidad de forzar a alguien para que cumpla tu voluntad y la capacidad de extraer información de un sujeto que se resiste a darla (por medio de la intimidación y el uso de la fuerza bruta. Lo que Persuadir intenta conseguir con argumentos y Engañar con mentiras, intimidar logra con fuerza y miedo. Aunque claro, los efectos a la larga de los tres son bien distintos. Por ejemplo, en el caso del “poli bueno, poli malo” el “bueno” utilizaría Persuadir/Engañar y el “malo” Intimidar. Se trata de una Acción opuesta contra la Voluntad del oponente.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 98",
+  "clave": "intimidar",
+  "especialidad": "",
+  "categoria": "social",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": false,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

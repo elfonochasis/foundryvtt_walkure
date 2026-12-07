@@ -1,0 +1,35 @@
+{
+ "_id": "1sNf6oxsTLD9BwIS",
+ "_key": "!items!1sNf6oxsTLD9BwIS",
+ "name": "Oficio",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Disponible: NT 1 a 6, pues a partir de NT 7 muchos de estos oficios desaparecen (algunos incluso mucho antes), pero algunos puede que permanezcan de manera ocasional, así que se pueden adquirir, siempre que el personaje justifique el oficio.</p><p>Se trata de un grupo de Habilidades que representan los distintos oficios que se pueden encontrar en sociedades antiguas, y proporcionan una fuente de ingresos al que domine alguna Habilidad de oficio. Las Especializaciones de Oficio son muchos y muy variados. A continuación incluimos una lista que sirva como referencia: Armero, Cocinero, Escribano, Ganadero, Granjero, Herrero, Minero, Molinero, Panadero, etc. El uso de estas Habilidades es muy variado, teniendo tanto aspectos teóricos como prácticos. Nótese que el DJ puede crear más especialidades de oficio para adecuarlo a su ambientación, creando conocimientos mucho más específicos si lo necesita, o directamente de campos propios y únicos de la ambientación.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 100",
+  "clave": "oficio",
+  "especialidad": "",
+  "categoria": "tecnica",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": true,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "_id": "4IFqgboxbvbLMDWB",
+ "_key": "!actors!4IFqgboxbvbLMDWB",
+ "name": "Sword Talon",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-race-car.svg",
+ "system": {
+  "tipo": "ligero",
+  "subtipo": "ULV",
+  "nt": 7,
+  "nacionalidad": "Reino Unido, EE.UU.",
+  "autonomia": "240",
+  "carga": "10",
+  "coste": "63.500",
+  "blindaje": 2,
+  "maniobrabilidad": 2,
+  "sensores": 0,
+  "tieneSensores": false,
+  "vel": 15,
+  "velMax": 60,
+  "mov": 0,
+  "tripulantes": "0 (Remoto)",
+  "pasajeros": "0",
+  "escala": 1,
+  "modDano": 1,
+  "rd": 1,
+  "multAlcance": "x1",
+  "modDificultad": 0,
+  "sistemas": "",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Se trata de un vehículo con la Limitación Dron (se controla de manera remota, y las Habilidades Conducir [Vehículo Ligero] y Armas Pesadas del usuario no pueden superar los niveles marcados por el vehículo): Habilidades Conducir [Vehículo Ligero] 2 y Armas Pesadas 2.</p>",
+  "descripcion": "<p>Ficha técnica del manual básico de Walküre, pág. 373.</p>"
+ },
+ "items": [
+  {
+   "_id": "bT74RuJdedWLfii4",
+   "_key": "!actors.items!4IFqgboxbvbLMDWB.bT74RuJdedWLfii4",
+   "name": "L4A6 Bren, 7,62 x 51 mm",
+   "type": "arma",
+   "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "Manual básico de Walküre, pág. 373",
+    "categoria": "pesada",
+    "habilidad": "",
+    "dano": "5",
+    "alcance": "5/550/1.100",
+    "cdf": "15A, 3R",
+    "cargador": "",
+    "municion": {
+     "value": 0,
+     "max": 0
+    },
+    "energia": "",
+    "area": 0,
+    "vigorMin": 0,
+    "penalizadorAC": 0,
+    "costeAC": 0,
+    "estorbo": 0,
+    "nacionalidad": "",
+    "nt": "7",
+    "coste": "",
+    "notas": "",
+    "danoFatiga": false,
+    "dosManos": false,
+    "montada": true,
+    "equipada": true,
+    "mods": {
+     "ac": 0,
+     "ini": 0,
+     "mov": 0,
+     "rd": 0,
+     "rdFatiga": 0,
+     "dano": 0,
+     "danoPelea": 0,
+     "escala": 0
+    }
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  }
+ ],
+ "effects": [],
+ "folder": "Z7lcteIb0mP7yaGO",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Sword Talon",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-race-car.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

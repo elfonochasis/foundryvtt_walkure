@@ -4,7 +4,7 @@
  */
 export const WALKURE = {};
 
-WALKURE.id = "walkure";
+WALKURE.id = "cdb-engine";
 
 /* -------------------------------------------- */
 /*  Niveles de poder (pág. 118-119)             */
@@ -46,6 +46,7 @@ WALKURE.epocas = {
 /* -------------------------------------------- */
 // clave -> { label, cat, nt (si lleva /NT), esp (si requiere especialidad) }
 WALKURE.habilidades = {
+  poder:                { label: "Poder", cat: "poderes", esp: [] },
   agilidad:             { label: "Agilidad", cat: "fisica" },
   arcos:                { label: "Arcos", cat: "combate" },
   armasCortas:          { label: "Armas Cortas", cat: "combate", nt: true },
@@ -97,7 +98,8 @@ WALKURE.categoriasHabilidad = {
   social: "Sociales",
   tecnica: "Técnicas",
   vehiculos: "Vehículos",
-  conocimiento: "Conocimientos"
+  conocimiento: "Conocimientos",
+  poderes: "Poderes"
 };
 
 /** Habilidades que se crean en toda ficha nueva (las de especialidad se añaden aparte). */
@@ -292,7 +294,26 @@ WALKURE.origenesDon = {
   biomod: "Biomod",
   implante: "Implante",
   tecnologico: "Tecnológico",
-  superheroico: "Superheroico"
+  superheroico: "Superheroico",
+  magico: "Mágico",
+  psionico: "Psiónico",
+  religioso: "Religioso",
+  racial: "Racial"
+};
+
+/** Orígenes cuyos dones son «poderes» (magia, fe, psiónica, superpoderes). */
+WALKURE.origenesPoder = ["magico", "psionico", "religioso", "superheroico"];
+
+/** Consumo al usar un don (Causa Fatiga / Gasta Maná, CdB Engine pág. 146-147). */
+WALKURE.consumosDon = { ninguno: "Sin coste", fatiga: "Causa fatiga", mana: "Gasta maná" };
+
+/** Zonas de maná: horas por punto recuperado (lanzador / contenedores), CdB Engine tabla 6.9. */
+WALKURE.zonasMana = {
+  muyBajo: { label: "Maná muy bajo", lanzador: 16, contenedor: 8 },
+  bajo: { label: "Maná bajo", lanzador: 8, contenedor: 4 },
+  normal: { label: "Maná normal", lanzador: 4, contenedor: 2 },
+  alto: { label: "Maná alto", lanzador: 2, contenedor: 1 },
+  muyAlto: { label: "Maná muy alto", lanzador: 1, contenedor: 0.5 }
 };
 
 /* -------------------------------------------- */

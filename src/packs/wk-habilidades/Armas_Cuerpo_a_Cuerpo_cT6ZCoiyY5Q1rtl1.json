@@ -1,0 +1,35 @@
+{
+ "_id": "cT6ZCoiyY5Q1rtl1",
+ "_key": "!items!cT6ZCoiyY5Q1rtl1",
+ "name": "Armas Cuerpo a Cuerpo",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Cuchillos, espadas, hachas, porras y demás armas de mano. Se usa para atacar y para parar.</p>",
+  "referencia": "Manual básico de Walküre, pág. 159",
+  "clave": "armasCaC",
+  "especialidad": "",
+  "categoria": "combate",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": true,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "HWzbADKozJFtl2fh",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

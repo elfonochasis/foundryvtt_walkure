@@ -1,0 +1,40 @@
+{
+ "_id": "L1C5YpIiQeIyTVHK",
+ "_key": "!items!L1C5YpIiQeIyTVHK",
+ "name": "Gasta Maná",
+ "type": "limitacion",
+ "img": "systems/cdb-engine/assets/icons/limitacion.svg",
+ "system": {
+  "descripcion": "<p>Esta Limitación solo se puede coger de tal manera que afecte a Dones, y solo con los de origen Mágico, Psiónico, Religioso y Superheroico que puedan tener la Limitación Causa Fatiga. La Limitación Gasta Maná sustituye efectivamente a la Limitación Causa Fatiga a efectos prácticos. Aquellos que tengan Gasta Maná en lugar de usar su propia Fatiga usan una energía mágica que está en el ambiente y en ellos mismos, llamada Maná, y además existen una serie de objetos mágicos que son capaces de almacenar dicha energía.</p><p>Cuando se asocia esta Limitación a un Don de origen Mágico, Psiónico, Religioso o Superheroico que pueda asociarse con la Limitación Causa Fatiga en lugar de gastar la Fatiga de dicho personaje el Don pasará a gastar Mana. El Personaje tendrá que adquirir Maná propio con PD, y además podrá usar el Maná que haya en ciertos objetos para usar sus Dones. Las reglas de Gastar Maná se explica en profundidad en el Capítulo 6: Dones.</p><p>Proporciona 3 Puntos de Desarrollo + 1 PD por Don Asociado.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 217",
+  "pd": 3,
+  "nivel": 1,
+  "nivelMax": 1,
+  "efecto": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

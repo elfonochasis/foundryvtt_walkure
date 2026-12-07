@@ -1,0 +1,47 @@
+{
+ "_id": "E2x4yiHHB2DydRW5",
+ "_key": "!items!E2x4yiHHB2DydRW5",
+ "name": "Cortacircuitos",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Biomod, Implante, Psiónico, Racial, Superheroico y Tecnológico.</p><p>Requiere Habilidad: Cortacircuitos (Origen).</p><p>El personaje es capaz de sobrecargar toda clase de aparatos tecnológicos que usen electricidad como fuente de energía, que tengan chips, etc. Dicha sobrecarga es capaz de dañarlos, y el personaje puede hacerla porque tiene un implante o un Biomod que se lo permiten, o porque tiene un aparato o poder que causa tal efecto.</p><p>Al adquirir el Don por 12 PD se obtiene un ataque que solo afecta a aparatos, robots y similares de Daño 4 con un Alcance de 1 /2 /10. Puede lanzar todos los ataques que quiera por turno (3 AC), siempre que tenga suficientes AC, pero por cada ataque adicional sufre un -1 a todas las acciones que realice ese turno. Los ataques se hacen con la Habilidad Cortacircuitos (Origen), y se tratan como cualquier otro ataque a distancia.</p><p>Si se combina con la Limitación Causa Fatiga se considerará uso del Don a efectos de obtener Fatiga cada intento de atacar usando el Don Ataque Físico, tenga efecto o no el ataque.</p><p>Modificaciones: En la mayoría de casos se deberán definir antes de comprar el Don, pero algunos orígenes pueden admitir modificaciones posteriores de este, a voluntad del DJ.</p><p>+1 Daño. Cada +1 Daño cuesta 1 Punto</p><p>de Desarrollo, pudiendo adquirir hasta 8</p><p>niveles, con un máximo de Daño 10. La</p><p>cantidad de +1 al Daño que se pueden</p><p>adquirir nunca podrá ser superior a la</p><p>Voluntad del personaje o al NT -2 en caso</p><p>de tener origen Tecnológico.</p><p>Aumentos de Alcance: Cortacircuitos</p><p>solo tiene una modificación de Alcance.</p><p>Alcance 1 /15 / 25: +1 PD.</p><p>Causa Fatiga: Si el origen del Don no</p><p>obliga a adquirir la Limitación Causa</p><p>Fatiga, se puede asociar al Don de manera</p><p>independiente, reduciendo su coste.</p><p>Cuesta 13 Puntos de Desarrollo más el coste de las Modificaciones elegidas.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 169",
+  "origen": "biomod",
+  "origenes": "biomod, implante, psiónico, racial, superheroico, tecnológico",
+  "coste": 13,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 13,
+  "requiereHabilidad": "Cortacircuitos (Origen)",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

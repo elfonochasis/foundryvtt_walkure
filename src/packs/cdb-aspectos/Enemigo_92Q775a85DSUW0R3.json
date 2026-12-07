@@ -1,0 +1,28 @@
+{
+ "_id": "92Q775a85DSUW0R3",
+ "_key": "!items!92Q775a85DSUW0R3",
+ "name": "Enemigo",
+ "type": "aspecto",
+ "img": "systems/cdb-engine/assets/icons/aspecto.svg",
+ "system": {
+  "descripcion": "<p>Alguien quiere matar al personaje, o cuanto menos causarle graves problemas. Puede que Le Odia su Capitán, y siempre le toquen los trabajos más peligrosos, o peor, que El Jefe de Policía se la Tiene Jurada. Los Enemigos suelen ser Personajes No Jugadores creados por el DJ para la ocasión, aunque es perfectamente posible coger a un personaje ya existente en la partida o en la ambientación, siempre que tenga sentido.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 80",
+  "aplicacion": "",
+  "invocacion": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

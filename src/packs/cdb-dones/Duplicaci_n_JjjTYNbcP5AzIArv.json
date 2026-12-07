@@ -1,0 +1,47 @@
+{
+ "_id": "JjjTYNbcP5AzIArv",
+ "_key": "!items!JjjTYNbcP5AzIArv",
+ "name": "Duplicación",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Mágico, Psiónico, Religioso y Superheroico.</p><p>El personaje con este Don puede hacer una copia de sí mismo que tiene sus mismas Habilidades, Talentos y Dones (excepto del Don Duplicación). El Don cuesta 1/3 parte del Coste Total en PD del personaje. Por ejemplo, un personaje de 100 PD debería destinar 33 PD al Don Duplicación.</p><p>Activar la Duplicación requiere una Acción Mental, y para cuando esta acaba, el cuerpo del personaje se ha dividido en dos cuerpos idénticos. Mientras el Don tenga Efecto el personaje tendrá a efectos prácticos dos copias de sí mismo con las que poder realizar acciones distintas como si fuesen dos personajes separados. El efecto del Don dura 5 turnos. Puede ser mantenido activo, pero proporciona un Punto de Fatiga por cada 5 turnos que se mantenga activo.</p><p>Si se combina con la Limitación Causa Fatiga cada 5 turnos adicionales de uso del Don causan 2 Puntos de Fatiga al personaje usando el Don, aparte del Punto de Fatiga que pierde por activarlo.</p><p>Cuesta 1/3 parte del Coste Total en PD del personaje.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 176",
+  "origen": "magico",
+  "origenes": "mágico, psiónico, religioso, superheroico",
+  "coste": 0,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

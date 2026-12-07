@@ -1,0 +1,252 @@
+{
+ "_id": "YZ6QTCAhg2QaC5gY",
+ "_key": "!actors!YZ6QTCAhg2QaC5gY",
+ "name": "Aufklärungs-Abt Mechgrenadier",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-walking-scout.svg",
+ "system": {
+  "tipo": "andador",
+  "subtipo": "",
+  "nt": 8,
+  "nacionalidad": "Japón, Tercer Reich",
+  "autonomia": "900",
+  "carga": "120",
+  "coste": "926.500",
+  "blindaje": 4,
+  "maniobrabilidad": 2,
+  "sensores": 2,
+  "tieneSensores": true,
+  "vel": 0,
+  "velMax": 0,
+  "mov": 6,
+  "tripulantes": "1",
+  "pasajeros": "0",
+  "escala": 4,
+  "modDano": 4,
+  "rd": 6,
+  "multAlcance": "x1",
+  "modDificultad": -2,
+  "sistemas": "Todos",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Escudos 1 (17). Geolocalizador (solo funciona en un planeta). Radar 2km. Soporte Vital.Telecomunicación Tecnológica (200 km o Red de Telecomunicaciones).</p>",
+  "descripcion": "<p>Ficha técnica del manual básico de Walküre, pág. 384.</p>"
+ },
+ "items": [
+  {
+   "_id": "hyZbx3QP1YeN6b37",
+   "_key": "!actors.items!YZ6QTCAhg2QaC5gY.hyZbx3QP1YeN6b37",
+   "name": "Cañón Láser",
+   "type": "arma",
+   "img": "systems/cdb-engine/assets/icons/arma.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "Manual básico de Walküre, pág. 384",
+    "categoria": "montada",
+    "habilidad": "",
+    "dano": "14",
+    "alcance": "100/10km/30km",
+    "cdf": "10A",
+    "cargador": "",
+    "municion": {
+     "value": 0,
+     "max": 0
+    },
+    "energia": "",
+    "area": 0,
+    "vigorMin": 0,
+    "penalizadorAC": 0,
+    "costeAC": 0,
+    "estorbo": 0,
+    "nacionalidad": "",
+    "nt": "8",
+    "coste": "",
+    "notas": "",
+    "danoFatiga": false,
+    "dosManos": false,
+    "montada": true,
+    "equipada": true,
+    "mods": {
+     "ac": 0,
+     "ini": 0,
+     "mov": 0,
+     "rd": 0,
+     "rdFatiga": 0,
+     "dano": 0,
+     "danoPelea": 0,
+     "escala": 0
+    }
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "AfhFB89SYpanwLh7",
+   "_key": "!actors.items!YZ6QTCAhg2QaC5gY.AfhFB89SYpanwLh7",
+   "name": "Misil Antitanque Guiado (ATGM) (x4)",
+   "type": "arma",
+   "img": "systems/cdb-engine/assets/icons/arma.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "Manual básico de Walküre, pág. 384",
+    "categoria": "montada",
+    "habilidad": "",
+    "dano": "12",
+    "alcance": "10/1km/5km",
+    "cdf": "1S",
+    "cargador": "",
+    "municion": {
+     "value": 0,
+     "max": 0
+    },
+    "energia": "",
+    "area": 3,
+    "vigorMin": 0,
+    "penalizadorAC": 0,
+    "costeAC": 0,
+    "estorbo": 0,
+    "nacionalidad": "",
+    "nt": "8",
+    "coste": "",
+    "notas": "",
+    "danoFatiga": false,
+    "dosManos": false,
+    "montada": true,
+    "equipada": true,
+    "mods": {
+     "ac": 0,
+     "ini": 0,
+     "mov": 0,
+     "rd": 0,
+     "rdFatiga": 0,
+     "dano": 0,
+     "danoPelea": 0,
+     "escala": 0
+    }
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "MH8uAiEwTxW3ybMZ",
+   "_key": "!actors.items!YZ6QTCAhg2QaC5gY.MH8uAiEwTxW3ybMZ",
+   "name": "Misil Tierra Aire (GTAM) (x2)",
+   "type": "arma",
+   "img": "systems/cdb-engine/assets/icons/arma.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "Manual básico de Walküre, pág. 384",
+    "categoria": "montada",
+    "habilidad": "",
+    "dano": "13",
+    "alcance": "10/4km/12km",
+    "cdf": "1S",
+    "cargador": "",
+    "municion": {
+     "value": 0,
+     "max": 0
+    },
+    "energia": "",
+    "area": 1,
+    "vigorMin": 0,
+    "penalizadorAC": 0,
+    "costeAC": 0,
+    "estorbo": 0,
+    "nacionalidad": "",
+    "nt": "8",
+    "coste": "",
+    "notas": "",
+    "danoFatiga": false,
+    "dosManos": false,
+    "montada": true,
+    "equipada": true,
+    "mods": {
+     "ac": 0,
+     "ini": 0,
+     "mov": 0,
+     "rd": 0,
+     "rdFatiga": 0,
+     "dano": 0,
+     "danoPelea": 0,
+     "escala": 0
+    }
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  }
+ ],
+ "effects": [],
+ "folder": "UM8fTerETT0jIEOZ",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Aufklärungs-Abt Mechgrenadier",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-walking-scout.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

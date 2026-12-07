@@ -1,0 +1,28 @@
+{
+ "_id": "CfH1jgeaO3MahRW8",
+ "_key": "!items!CfH1jgeaO3MahRW8",
+ "name": "Amnesia",
+ "type": "aspecto",
+ "img": "systems/cdb-engine/assets/icons/aspecto.svg",
+ "system": {
+  "descripcion": "<p>Hay una parte del pasado del personaje que no recuerda: puede que sean un par de años, su juventud, o incluso puede que no recuerdes absolutamente nada de su pasado. Puede que sea una amnesia muy fuerte, como que No Recuerda Nada de su Pasado. o es algo mucho más localizado, puede que No Recuerda a sus Padres o que Ha Olvidado su Infancia. Quizás es algo provocado y Le Han Borrado Recuerdos, pero no todos, solo algunos y de manera selectiva. o alguien no le han borrado, sino que le han extraídos su memoria, y Quiere Encontrar sus Recuerdos Robados o Quiere Recuperar los Recuerdos de su Infancia.</p><p>Aplicación: Es difícil encontrar situaciones en la que no disponer de un conocimiento que se tenía antes sea beneficioso. Pero según como se formule el Aspecto puede ser Aplicado cuando el personaje esté intentando activamente recuperar los recuerdos que ha perdido.</p><p>Invocación: Este es un Aspecto que puede ser difícil invocar para que falle una tirada, pero por otro lado es más fácil invocarlo para crear situaciones problemáticas, por ejemplo, se puede obtener 1 punto de Destino cuando algo que se desconoce del pasado afecte negativamente al presente del personaje o sus personas queridas, cuando sucede algo que hace perder la memoria de nuevo al personaje, etc.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 78",
+  "aplicacion": "",
+  "invocacion": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

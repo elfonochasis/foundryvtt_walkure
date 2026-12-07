@@ -1,0 +1,41 @@
+{
+ "_id": "s4CwP6dC58FeCKrx",
+ "_key": "!items!s4CwP6dC58FeCKrx",
+ "name": "Rico y Poderoso",
+ "type": "talento",
+ "img": "systems/cdb-engine/assets/icons/talento.svg",
+ "system": {
+  "descripcion": "<p>Más dinero inicial y, una vez por partida, un favor caro o difícil de un amigo influyente.</p>",
+  "referencia": "Manual básico de Walküre, pág. 141-143",
+  "coste": 10,
+  "nivel": 1,
+  "nivelMax": 1,
+  "efecto": "Más dinero inicial y, una vez por partida, un favor caro o difícil de un amigo influyente.",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "_id": "FyDGuB5PuXuegzWd",
+ "_key": "!items!FyDGuB5PuXuegzWd",
+ "name": "Navegación",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Habilidad para guiarse utilizando las estrellas, sistemas de guiado informático, etc. indispensable para el viaje espacial, pero también para navegar por el mar o para orientarse por tierra. Puede utilizarse para utilizar todos los tipos de sistemas navegación que existen para navegar por un planeta y para navegar por el espacio.</p><p>Tiempo necesario: un minuto cuando tu posición es conocida y estás siguiendo una ruta habitualmente transitada, para la cual las coordenadas espaciales ya han sido calculadas (se puede reducir a una ronda de combate en emergencias). unas pocas horas cuando tu posición es conocida, pero tu destino desconocido y debes calcular las coordenadas. un día cuando debes determinar tu posición y después calcular tu destino. una tirada elevada puede reducir el tiempo necesario.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 100",
+  "clave": "navegacion",
+  "especialidad": "",
+  "categoria": "tecnica",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": true,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

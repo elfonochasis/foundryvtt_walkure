@@ -1,0 +1,35 @@
+{
+ "_id": "No6G1A8p3L18zU2I",
+ "_key": "!items!No6G1A8p3L18zU2I",
+ "name": "Computadora",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Disponible: NT 6 a 10.</p><p>Conocimiento y habilidad en el manejo de ordenadores y computadores. Cubre únicamente el manejo de ordenadores y de sistemas informáticos (como los de una nave), aunque no su programación ni su reparación, para esa clase de conocimiento se usa Ciencia (Informática). implica el conocimiento de los procedimientos de seguridad de los computadores, como atacarlos y evadirlos.</p><p>Cuando un personaje intente vencer la seguridad de un computador y conseguir acceso a información o programas restringidos, determina un número de dificultad:</p><p>Dificultad 3: información pública (el</p><p>plano de una ciudad).</p><p>Dificultad 5: De muy fácil acceso</p><p>(registros de necrológicas de un diario).</p><p>Dificultad 9: información privada (los</p><p>registros personales de un ciudadano</p><p>corriente).</p><p>Dificultad 13: información secreta</p><p>(registros de una corporación o de un</p><p>gobierno pequeño).</p><p>Dificultad 17 o más: información</p><p>altamente secreta (los secretos más</p><p>ocultos, registros militares de las grandes</p><p>potencias, códigos nucleares, etc.).</p><p>Si la tirada del jugador es superior o igual al nivel de dificultad, consigue la información que quiere. Si no, no la consigue. Si su tirada es la mitad o menos que el nivel de dificultad, se detecta la intrusión: se notifica que alguien está intentando acceder ilegalmente. Si no, no se da ni aviso ni alarma.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 95",
+  "clave": "computadora",
+  "especialidad": "",
+  "categoria": "tecnica",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": true,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

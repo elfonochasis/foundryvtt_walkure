@@ -1,0 +1,41 @@
+{
+ "_id": "pB4HnLfy1IoazDOI",
+ "_key": "!items!pB4HnLfy1IoazDOI",
+ "name": "Sentidos Agudos",
+ "type": "talento",
+ "img": "systems/cdb-engine/assets/icons/talento.svg",
+ "system": {
+  "descripcion": "<p>Sea por el motivo que sea los sentidos del personaje son más agudos. Al adquirir el Talento se escoge un sentido, y cada nivel (hasta un máximo de 2 niveles por sentido) proporciona un +1 a las tiradas de Atención en las que ese sentido influya, pudiendo adquirirse separadamente para más de un sentido. A continuación mostramos los niveles de los sentidos más comunes Vista, oído y olfato. Tacto y Gusto son muy poco comunes, pero mecánicamente serían idénticos al resto de sentidos</p><h4>Sentidos Agudos (Vista)</h4><p>Requisitos: Estar Entrenado en Atención.</p><p>El personaje tiene un sentido de la vista más desarrollado que el resto de personas, obteniendo un bono de +1 a las tiradas de Atención en las que la vista sea determinante.</p><p>Cuesta 5 Puntos de Desarrollo.</p><h4>Sentidos Extremadamente Agudos (Vista)</h4><p>Requisitos: Sentidos Agudos (Vista). Tener la Habilidad Atención a +3 o más.</p><p>El personaje ha aprendido a sacar un gran provecho de sus agudos sentidos, obteniendo un bono de +1 adicional a las tiradas de Atención, bajo las mismas condiciones.</p><p>Cuesta 5 Puntos de Desarrollo.</p><h4>Sentidos Agudos (Oído)</h4><p>Requisitos: Estar Entrenado en Atención.</p><p>El personaje tiene un sentido del oído más desarrollado que el resto de personas, obteniendo un bono de +1 a las tiradas de Atención en las que el oído sea determinante.</p><p>Cuesta 5 Puntos de Desarrollo.</p><h4>Sentidos Extremadamente Agudos (Oído)</h4><p>Requisitos: Sentidos Agudos (oído). Tener la Habilidad Atención a +3 o más.</p><p>El personaje ha aprendido a sacar un gran provecho de sus agudos sentidos, obteniendo un bono de +1 adicional a las tiradas de Atención, bajo las mismas condiciones.</p><p>Cuesta 5 Puntos de Desarrollo.</p><h4>Sentidos Agudos (Olfato)</h4><p>Requisitos: Estar Entrenado en Atención.</p><p>El personaje tiene un sentido del olfato más desarrollado que el resto de personas, obteniendo un bono de +1 a las tiradas de Atención en las que el olfato sea determinante.</p><p>Cuesta 5 Puntos de Desarrollo.</p><h4>Sentidos Extremadamente Agudos (Olfato)</h4><p>Requisitos: Sentidos Agudos (olfato). Tener la Habilidad Atención a +3 o más.</p><p>El personaje ha aprendido a sacar un gran provecho de sus agudos sentidos, obteniendo un bono de +1 adicional a las tiradas de Atención, bajo las mismas condiciones.</p><p>Cuesta 5 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 121",
+  "coste": 5,
+  "nivel": 1,
+  "nivelMax": 6,
+  "efecto": "Requisitos: Estar Entrenado en Atención. Costes por nivel: 5, 5, 5, 5, 5, 5 PD.",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

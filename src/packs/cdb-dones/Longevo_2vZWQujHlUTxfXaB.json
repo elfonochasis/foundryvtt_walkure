@@ -1,0 +1,47 @@
+{
+ "_id": "2vZWQujHlUTxfXaB",
+ "_key": "!items!2vZWQujHlUTxfXaB",
+ "name": "Longevo",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Mágico, Racial, Religioso, Superheroico y Tecnológico.</p><p>El personaje (o raza) tiene una esperanza de vida mucho más larga que la de un humano normal en la ambientación en la que se juega, sea porque pertenece a otra raza, porque ha consumido drogas anagáticas, porque su dios lo ha bendito, porque ha desarrollado un medio mágico para alargar su vida, o porque ha recibido extensos tratamientos bioregenerativos.</p><p>Lo habitual al adquirir este Don (si no es por origen Racial y se quiere ser joven, ver más abajo) es representar a un personaje se ha vivido mucho y aprendido más, lo que se representa escogiendo 10 Habilidades Entrenadas (esto es, con la Habilidad a 0) aparte de las 10 Habilidades Entrenadas iniciales.</p><p>Longevo no se puede combinar con la Limitación Causa Fatiga, por lo que si alguien lo adquiere por medio de un origen Mágico o Religioso deberá tener el permiso del DJ, y no tendrá en cuenta Longevo al contar los Dones a los que Causa Fatiga afecta.</p><p>Modificación: Es posible ser Longevo por origen Racial, pero no haber vivido suficiente aún como para obtener beneficios por ello, lo que no cuesta PD.</p><p>Cuesta 18 / 0 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 185",
+  "origen": "magico",
+  "origenes": "mágico, racial, religioso, superheroico, tecnológico",
+  "coste": 18,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

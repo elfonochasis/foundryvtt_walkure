@@ -1,0 +1,47 @@
+{
+ "_id": "XsooPebI9N4Q8zAq",
+ "_key": "!items!XsooPebI9N4Q8zAq",
+ "name": "Telequinesis",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Mágico, Psiónico, Religioso, Superheroico y Tecnológico.</p><p>Requiere Habilidad: Telequinesis (Origen).</p><p>El personaje puede mover objetos sin tocarlos, solo con la fuerza de su mente, y puede manipularlos como si los tuviese en sus manos.</p><p>Para usar el Don el personaje debe superar una tirada de Telequinesis (Origen) contra una dificultad que dependerá del peso que se quiera mover. El objeto o persona que se quiera mover no puede estar a más de 10 metros del personaje, y se desplazará a una velocidad de 10 metros / turno (1 m/s, 3.6 km/h).</p><p>Hasta 1 kilo o menos (hasta Estorbo 0,5</p><p>o menos): 7.</p><p>Hasta 10 kilos (hasta Estorbo 4): 9.</p><p>Hasta 50 kilos (hasta Estorbo 20): 11.</p><p>Hasta 100 kilos (hasta Estorbo 40): 13.</p><p>Hasta 500 kilos (hasta Estorbo 200): 15.</p><p>Hasta 1 tonelada: 17.</p><p>Hasta 10 toneladas: 19.</p><p>Más de 10 toneladas: 21</p><p>El uso del don durará 5 turnos como máximo, aunque si se suelta el objeto y se coge otro se considerará otra activación de la Telequinesis. Puede ser mantenido activo, pero proporciona un Punto de Fatiga adicional por cada 5 turnos.</p><p>usado como ataque tiene Daño 1, + el Grado de Éxito de la Tirada, +2 si se le arroja contra una superficie dura como una pared.</p><p>Si se combina con la Limitación Causa Fatiga cada 5 turnos de uso del Don causan 2 Puntos de Fatiga al personaje usando el Don, aparte del Punto de Fatiga que recibe por intentar activarlo (tenga efecto o no la activación).</p><p>Cuesta 12 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 204",
+  "origen": "magico",
+  "origenes": "mágico, psiónico, religioso, superheroico, tecnológico",
+  "coste": 12,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Telequinesis (Origen)",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

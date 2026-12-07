@@ -1,0 +1,28 @@
+{
+ "_id": "6tVGPvL5KrWb0gV2",
+ "_key": "!items!6tVGPvL5KrWb0gV2",
+ "name": "Rudo y sin Tacto",
+ "type": "aspecto",
+ "img": "systems/cdb-engine/assets/icons/aspecto.svg",
+ "system": {
+  "descripcion": "<p>El personaje no tienes habilidades sociales respecto al trato con la gente. Puede que Dice Siempre lo que Piensa, sin reflexionar en cómo puede afectar a los demás, o quizás simplemente es más Primitivo. Y siempre puede que simplemente No Sepa Relacionarse con los Demás o que le guste Andar Provocando Peleas (aunque estos últimos personajes tienden a ser poco jugables, si no se usa el Aspecto con mesura). o quizás es al revés, y simplemente es una persona Fácil de Provocar.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 83",
+  "aplicacion": "",
+  "invocacion": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

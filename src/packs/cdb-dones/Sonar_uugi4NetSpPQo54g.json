@@ -1,0 +1,47 @@
+{
+ "_id": "uugi4NetSpPQo54g",
+ "_key": "!items!uugi4NetSpPQo54g",
+ "name": "Sonar",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Biomod, Implante, Mágico, Psiónico, Racial, Religioso, Superheroico y Tecnológico.</p><p>Requiere Habilidad: Sonar (Origen). Si el Don tiene Origen Implante o Tecnológico usará la Habilidad Sensores en su lugar.</p><p>El personaje tiene la capacidad de emitir ultrasonidos y analizar la señal de retorno, como un sonar. Este Don puede ser un sonar, un sentido de una raza alienígena, una modificación genética, etc.</p><p>El sonar puede detectar fácilmente a seres y objetos de Escala -2 o mayor. Activar el radar o desactivarlo necesita una Acción Mental (3AC). La Habilidad Sonar (Origen) se utiliza como si fuese Atención para comunicar lo que se percibe por medio del Don.</p><p>El Sonar que se emite tiene un alcance de hasta 2 km bajo el agua y 20 metros sobre ella. El Sonar se puede utilizar extendido hasta 200 metros (bajo el agua) sin acumular Fatiga (salvo que se tenga la Limitación Causa Fatiga, ver más abajo), pero cada vez que se utilice para percibir a una distancia mayor a los 200 metros se acumula 1 Punto de Fatiga por cada múltiplo de 200 metros, con un máximo de 2 km (10 Puntos de Fatiga) (emitir ondas que alcancen más de 200 metros requiere un esfuerzo).</p><p>Si se combina con la Limitación Causa Fatiga cada uso del Sonar hasta 200 metros (o 20 en superficie) cuesta 1 Punto de Fatiga. Los usos de más de 200 metros (solo bajo el agua) proporcionan fatiga según el funcionamiento normal del Don. El Don puede ser mantenido, pero cada 5 minutos de uso del Don causan tantos Puntos de Fatiga como haya sufrido para activarlo (según la distancia).</p><p>Modificaciones: En la mayoría de casos se deberán definir antes de comprar el Don, pero algunos orígenes pueden admitir modificaciones posteriores de este, a voluntad del DJ.</p><p>Alcance Extendido: Es necesario adquirir</p><p>cada aumento por separado, en el orden</p><p>que se presentan. Los Alcances muestran</p><p>dos números, el alcance sin acumular</p><p>fatiga y el alcance acumulando fatiga.</p><p>Alcance 300 m./3 km.: +1 PD.</p><p>Alcance 400 m./4 km.: +1 PD.</p><p>Alcance 500 m./5 km.: +1 PD.</p><p>Alcance 600 m./6 km.: +1 PD.</p><p>Alcance 700 m./7 km.: +1 PD.</p><p>Alcance 800 m./8 km.: +1 PD.</p><p>Alcance 900 m./9 km.: +1 PD.</p><p>Alcance 1 km./10 km.: +1 PD.</p><p>Alcance 10 km./50 km.: +5 PD.</p><p>Alcance 50 km./200 km.: +5 PD.</p><p>Visión por Radar: una raza que solo</p><p>pueda “ver” por medio de un sonar no</p><p>paga ningún PD por tener este Don, pero</p><p>no adquiere la Limitación Sentido Defi-</p><p>ciente (Ceguera), pero no podrá aplicar la</p><p>Modificación Alcance Extendido.</p><p>Cuesta 13 Puntos de Desarrollo, más el coste de las Modificaciones elegidas.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 199",
+  "origen": "biomod",
+  "origenes": "biomod, implante, mágico, psiónico, racial, religioso, superheroico, tecnológico",
+  "coste": 13,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 13,
+  "requiereHabilidad": "Sonar (Origen)",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

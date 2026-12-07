@@ -38,7 +38,7 @@ function retrato([principal, insignia]) {
 `;
 }
 
-const escribir = (nombre, def) => { fs.writeFileSync(path.join(out, nombre + ".svg"), retrato(def)); return `systems/walkure/assets/retratos/${nombre}.svg`; };
+const escribir = (nombre, def) => { fs.writeFileSync(path.join(out, nombre + ".svg"), retrato(def)); return `systems/cdb-engine/assets/retratos/${nombre}.svg`; };
 
 for (const [k, def] of Object.entries(GENERICOS)) escribir(k, def);
 
@@ -60,7 +60,7 @@ function actualizar(pack, fn) {
   console.log(pack + ":", n, "retratos");
 }
 
-actualizar("bestiario", d => {
+actualizar("wk-bestiario", d => {
   const def = BESTIARIO[d.name];
   if (!def) { console.warn("Sin retrato:", d.name); return null; }
   return escribir("pnj-" + slug(d.name), def);
@@ -74,9 +74,9 @@ const vehiculos = new Set();
 const retratoVehiculo = d => {
   const id = iconoVehiculo(d.system.tipo, d.system.nt, d.name, d.system);
   if (!vehiculos.has(id)) { escribir("vehiculo-" + id, [id]); vehiculos.add(id); }
-  return `systems/walkure/assets/retratos/vehiculo-${id}.svg`;
+  return `systems/cdb-engine/assets/retratos/vehiculo-${id}.svg`;
 };
-actualizar("vehiculos", retratoVehiculo);
+actualizar("wk-vehiculos", retratoVehiculo);
 actualizar("sud-vehiculos", retratoVehiculo);
 
 // Créditos (CC BY 3.0 exige atribución)

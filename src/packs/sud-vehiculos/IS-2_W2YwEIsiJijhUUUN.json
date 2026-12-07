@@ -3,7 +3,7 @@
  "_key": "!actors!W2YwEIsiJijhUUUN",
  "name": "IS-2",
  "type": "vehiculo",
- "img": "systems/walkure/assets/retratos/vehiculo-battle-tank.svg",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-battle-tank.svg",
  "system": {
   "tipo": "pesado",
   "subtipo": "",
@@ -40,7 +40,7 @@
    "_key": "!actors.items!W2YwEIsiJijhUUUN.KdiyEh99XNYWI1iP",
    "name": "Cañón D-25T, 100mm",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/arma.svg",
+   "img": "systems/cdb-engine/assets/icons/arma.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 207",
@@ -100,7 +100,7 @@
    "_key": "!actors.items!W2YwEIsiJijhUUUN.iXA7dQYHY3O4By2h",
    "name": "6P41 Pecheneg (x3)",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/ametralladora.svg",
+   "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 207",
@@ -160,7 +160,7 @@
    "_key": "!actors.items!W2YwEIsiJijhUUUN.LxESHZoQEo8HAGC8",
    "name": "Kord 12.7 6P50",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/ametralladora.svg",
+   "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 207",
@@ -238,7 +238,7 @@
   "width": 2,
   "height": 2,
   "texture": {
-   "src": "systems/walkure/assets/retratos/vehiculo-battle-tank.svg"
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-battle-tank.svg"
   },
   "disposition": 0,
   "displayBars": 20,

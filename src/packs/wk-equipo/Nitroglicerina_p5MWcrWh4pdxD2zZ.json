@@ -1,0 +1,42 @@
+{
+ "_id": "p5MWcrWh4pdxD2zZ",
+ "_key": "!items!p5MWcrWh4pdxD2zZ",
+ "name": "Nitroglicerina",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/explosivo.svg",
+ "system": {
+  "descripcion": "<p>Estorbo 0,5 por cada +1 de daño. Dificultad mínima de uso 11; dificultad de fabricación 9. Coste 15 cr por +1 de daño.</p>",
+  "referencia": "Manual básico de Walküre, pág. 318",
+  "categoria": "explosivo",
+  "cantidad": 0,
+  "estorbo": 0.5,
+  "nt": "6",
+  "coste": "15 cr / +1 daño",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "EGZkirdwnoaStTa7",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

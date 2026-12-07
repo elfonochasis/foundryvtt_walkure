@@ -1,0 +1,35 @@
+{
+ "_id": "OBfMa5WV9yMYOIvj",
+ "_key": "!items!OBfMa5WV9yMYOIvj",
+ "name": "Agilidad",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>La habilidad para realizar maniobras precisas y complejas con el cuerpo como rodar, dar volteretas, saltar, caer en pie, mantener el equilibrio al cruzar un tronco sobre un río, etc.</p><p>Todo ejercicio físico que implique precisión, velocidad, equilibrio, agilidad, etc. se realiza con esta Habilidad, a diferencia de las actividades que requieran aguante, fuerza física, etc., que se realizarán con la Habilidad de Vigor.</p><h4>Según NT</h4><p>NT 5 NT 6 NT 7 a 10</p><p>X X X</p><p>X X X</p><p>X X X</p><p>X</p><p>X</p><p>X X</p><p>X X</p><p>X</p><p>X X</p><p>X X</p><p>X X X</p><p>X X X</p><p>X X X</p><p>X</p><p>X X X</p><p>X X X</p><p>X X</p><p>X X</p><p>Habilidades NT 1 a 4</p><p>Ciencia (Geología)</p><p>Ciencia (informática)</p><p>Ciencia (ingeniería) X</p><p>Ciencia (Matemáticas) X</p><p>Ciencia (Medicina) X</p><p>Ciencia (Química)</p><p>Ciencia (Robótica)</p><p>Ciencia (Xenología)</p><p>Computadora</p><p>Comunicaciones X Conducir Vehículo (Andadores)</p><p>Conducir Vehículo (Ligeros) X</p><p>Conducir Vehículo (Pesados)</p><p>Conocimiento (Antropología)</p><p>Conocimiento (Arte) X</p><p>Conocimiento (Geografía) X</p><p>Conocimiento (Historia) X</p><p>Conocimiento (Leyes) X</p><p>Conocimiento (Lingüística) X</p><p>Conocimiento (Psicología) Conocimiento (Saber Arcano) X</p><p>Conocimiento (Sociología)</p><p>Conocimiento (Teología) X</p><p>Delito X</p><p>Demoliciones</p><p>Disfraz X</p><p>Electrónica</p><p>Engañar X</p><p>Escalar X</p><p>Esquivar X</p><p>Etiqueta X</p><p>instrucción X</p><p>intimidar X</p><p>Lenguajes X</p><p>Liderazgo X</p><p>Mecánica X</p><p>Montar X</p><p>Nadar X</p><p>Navegación X</p><p>observador</p><p>oficio (Especialidad) X</p><p>Pelea X</p><p>Persuadir X</p><p>Pilotar (Aeronave)</p><p>Pilotar (Astronave)</p><p>Pilotar (Barcos) X</p><p>Pilotar (Submarinos)</p><p>Primeros Auxilios X</p><p>Sensores</p><p>Sigilo X</p><p>Supervivencia X</p><p>Vigor X</p><p>Voluntad X NT 5 NT 6 NT 7 a 10</p><p>X X X</p><p>X X</p><p>X X X</p><p>X X X</p><p>X X X</p><p>X X X</p><p>X X</p><p>X</p><p>X X</p><p>X X X</p><p>X</p><p>X X X</p><p>X X</p><p>X X</p><p>X X X</p><p>X X X</p><p>X X X</p><p>X X X</p><p>X X X</p><p>X X</p><p>X X</p><p>X X X</p><p>X X X</p><p>X X</p><p>X X X</p><p>X X</p><p>X X X</p><p>X X X</p><p>X X X</p><p>X X X</p><p>X X X</p><p>X X X</p><p>X X X</p><p>X X X</p><p>X X X</p><p>X X X</p><p>X X X</p><p>X X X</p><p>X X</p><p>X X</p><p>X X X</p><p>X X X</p><p>X X</p><p>X</p><p>X X X</p><p>X X</p><p>X X X</p><p>X X</p><p>X X X</p><p>X X X</p><p>X X X</p><p>X X X</p><p>La dificultad dependerá de la superficie y de la situación, por ejemplo:</p><p>Dificultad 5: Cruzar por un puente colgante</p><p>en buen estado, bajar a saltos unas escaleras.</p><p>Dificultad 7: Cruzar lento por un puente</p><p>colgante sin barandilla, o por un madero,</p><p>caer de pie en una caída de 5 metros (otra</p><p>cosa es el daño), dar una voltereta.</p><p>Dificultad 9: Cruzar corriendo por un puen-</p><p>te colgante sin barandilla, equilibrarse usan-</p><p>do dos cuerdas paralelas a distinta altura,</p><p>permanecer en el exterior de un vehículo en</p><p>marcha, dar una voltereta mientras se corre.</p><p>Dificultad 13: Andar por la cuerda floja</p><p>o por el exterior de un vehículo a gran</p><p>velocidad, luchar en el exterior de un</p><p>vehículo sin perder el equilibrio.</p><p>Dificultad 19 o 21: Correr por la cuerda</p><p>floja, andar por el exterior de un avión.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 88",
+  "clave": "agilidad",
+  "especialidad": "",
+  "categoria": "fisica",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": false,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

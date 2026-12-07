@@ -1,0 +1,47 @@
+{
+ "_id": "Z6jLozfXB4Of4Jvg",
+ "_key": "!items!Z6jLozfXB4Of4Jvg",
+ "name": "Invocar",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Mágico, Religioso y Superheroico.</p><p>El personaje tiene la capacidad de invocar una criatura (como constructos, animales, muertos vivientes etc.) que le obedece plenamente. La criatura invocada se encuentra bajo su control mientras el Don sea usado y desaparece cuanto el uso del Don finaliza. La criatura que se invoca debe ser creada cuando se adquiere el Don.</p><p>Para invocar criaturas el personaje debe realizar una Acción Mental, tras la que la criatura invocada aparecerá a no más de 3 metros del personaje. El Don dura 5 turnos, tras los que la criatura desaparece salvo que el Don se mantenga activo, proporcionando 1 Punto de Fatiga adicional por cada turno que se mantenga activo. Si el Don tiene Origen Mágico o Religioso y se pretende usar en un combate, el DJ puede solicitar que al principio del combate el personaje aparte de realizar la Acción Mental deba superar una tirada de Conocimiento (Saber Arcano) o Conocimiento (Teología) (según corresponda) contra dificultad 7 para representar que el personaje ha usado un hechizo para invocar la criatura.</p><p>invocar tiene un Coste Variable que se define al adquirir el Don. El personaje tendrá el triple de PD que invierta en el Don (con un máximo de 1/3 parte de su Coste Total en PD) para crear la criatura que invoca (con la aprobación del DJ). Si la criatura tiene una contrapartida en el mundo de juego para la que el DJ haya creado una Plantilla (por ejemplo, muertos vivientes) la criatura invocada deberá crearse a partir de dicha Plantilla.</p><p>Si se combina con la Limitación Causa Fatiga cada turno de uso del Don causa 2 Puntos de Fatiga al personaje usando el Don, aparte al activar el Don se perderán 5 Puntos de Fatiga.</p><p>Coste Variable.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 183",
+  "origen": "magico",
+  "origenes": "mágico, religioso, superheroico",
+  "coste": 0,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

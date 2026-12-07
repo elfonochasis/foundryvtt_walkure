@@ -1,0 +1,35 @@
+{
+ "_id": "WTB8solrH0Q5HAU8",
+ "_key": "!items!WTB8solrH0Q5HAU8",
+ "name": "Nadar",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Capacidad de desplazarse por el agua sin peligro de ahogarse. Normalmente te mueves por el agua a mitad de tu MoV, pero una tirada de Nadar puede cambiar eso.</p><p>La dificultad depende de la velocidad a la que quieras nadar, o según se alcance cierta dificultad, se mueve a una velocidad, según la situación requiera:</p><p>Dificultad 7: Nadar a 2/3 partes de tu MoV.</p><p>Dificultad 9: Nadar al 100% de tu MoV.</p><p>Dificultad 11: Nadar 3/2 de tu MoV.</p><p>Dificultad 13: Nadar a MoVx2.</p><p>Dificultad 17: Nadar a MoVx3.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 99",
+  "clave": "nadar",
+  "especialidad": "",
+  "categoria": "fisica",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": false,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

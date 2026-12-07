@@ -1,0 +1,40 @@
+{
+ "_id": "dFljEspGzyhGmQmU",
+ "_key": "!items!dFljEspGzyhGmQmU",
+ "name": "Civilización Atrasada",
+ "type": "limitacion",
+ "img": "systems/cdb-engine/assets/icons/limitacion.svg",
+ "system": {
+  "descripcion": "<p>El personaje tiene un Nivel Tecnológico inferior al de la ambientación o sociedad en la que la partida sucede. Esto puede ser porque proviene de otra sociedad con menor NT, porque viene del pasado, o por otros motivos. Esto le permite manejar los aparatos de ese NT sin problemas, ya que es su Nivel Tecnológico natal, pero le proporcionará negativos cuando maneje equipo del NT de la campaña. Por lo general empezará la partida con equipo de su NT natal.</p><p>Proporciona 7 Puntos de Desarrollo por cada Nivel Tecnológico de diferencia.</p><h4>Tabla 7.1: Lista de</h4><p>PD que</p><p>Limitaciones</p><p>proporciona</p><p>Adicción Grave Variable</p><p>Brazos Cortos 8</p><p>6+1 por Don</p><p>Causa Fatiga</p><p>Asociado</p><p>Ceguera Nocturna 5</p><p>Ciclo Vital Corto 1 / Nivel</p><p>Civilización Atrasada 7 / NT</p><p>Consumo incrementado 3</p><p>Cuerpo Sin Mente 5</p><p>Curación Lenta 5</p><p>6+1 por Don</p><p>Dependencia</p><p>Asociado</p><p>Duermes el Doble 3 / Nivel</p><p>Duración Limitada 8</p><p>Escala (Negativa) 7 / Nivel</p><p>3+1 por Don</p><p>Gasta Maná</p><p>Asociado</p><p>Horizontal 2 o 4</p><p>inmóvil 10</p><p>intolerancia al Dolor 9</p><p>Lento 7 / Nivel</p><p>Mal de la Espalda 4</p><p>Mal des Espacio 6</p><p>Manos Torpes 5 o 10</p><p>Metabolismo Debilitado 9</p><p>Mudez 10</p><p>No Respira oxígeno 7</p><p>Nocturno 9</p><p>Parásito 6</p><p>Pobre 7</p><p>3+1 por Don</p><p>Poder inestable</p><p>Asociado</p><p>Producido en Serie 16</p><p>Reprogramable 11</p><p>Reptador 5</p><p>Sentido Deficiente (olfato) 6</p><p>Sentido Deficiente (Tacto) 9</p><p>Sentido Deficiente (Sordera) 7</p><p>Sentido Deficiente (Mal de la</p><p>7</p><p>Vista)</p><p>Sentido Deficiente (Ceguera) 9</p><p>Sin Brazos 13</p><p>Sin Curación Natural 10</p><p>Sin Piernas 13</p><p>Sin un brazo (o pierna) 6</p><p>Soporte Vital 8 Susceptible a las Enfermedades 6 / Nivel</p><p>Susceptible al Veneno 6 / Nivel</p><p>Vulnerable de 5 a 10</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 215",
+  "pd": 7,
+  "nivel": 1,
+  "nivelMax": 1,
+  "efecto": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

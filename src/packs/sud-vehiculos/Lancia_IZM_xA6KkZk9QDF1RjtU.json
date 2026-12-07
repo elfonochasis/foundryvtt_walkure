@@ -3,7 +3,7 @@
  "_key": "!actors!xA6KkZk9QDF1RjtU",
  "name": "Lancia IZM",
  "type": "vehiculo",
- "img": "systems/walkure/assets/retratos/vehiculo-truck.svg",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-truck.svg",
  "system": {
   "tipo": "ligero",
   "subtipo": "",
@@ -40,7 +40,7 @@
    "_key": "!actors.items!xA6KkZk9QDF1RjtU.El7twQuq4qcjGpIQ",
    "name": "SIA 1918",
    "type": "arma",
-   "img": "systems/walkure/assets/icons/ametralladora.svg",
+   "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
    "system": {
     "descripcion": "",
     "referencia": "Sturm und Drang, pág. 151",
@@ -118,7 +118,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "systems/walkure/assets/retratos/vehiculo-truck.svg"
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-truck.svg"
   },
   "disposition": 0,
   "displayBars": 20,

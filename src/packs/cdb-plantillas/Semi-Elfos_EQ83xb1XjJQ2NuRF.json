@@ -1,0 +1,32 @@
+{
+ "_id": "EQ83xb1XjJQ2NuRF",
+ "_key": "!items!EQ83xb1XjJQ2NuRF",
+ "name": "Semi-Elfos",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Coste: 8 PD</p><p>Esta plantilla representa a los semi-elfos, fruto de una relación entre elfos y humanos, y muchas veces repudiado por ambas razas.</p><p>Habilidades Entrenadas: Los semi-elfos se marcarán como Habilidades Entrenadas:</p><p>Agilidad.</p><p>Atención.</p><p>Escalar.</p><p>Esquivar.</p><p>Etiqueta.</p><p>Pelea.</p><p>Supervivencia.</p><p>Vigor.</p><p>Voluntad.</p><p>Escoge una de entre: Arcos, Armas</p><p>Arrojadizas o Armas a 1 Mano.</p><p>Dones Raciales: No Duerme (3 PD), Visión Nocturna (5 PD).</p><p>Opcional: Puede adquirir el Don Longevo (18 PD) pagando los correspondientes Puntos de Desarrollo aparte, y obteniendo sus beneficios.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 42",
+  "epoca": "",
+  "coste": 8,
+  "habilidades": [],
+  "talentos": "",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "xoPrFCfsCoT9aKgF",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

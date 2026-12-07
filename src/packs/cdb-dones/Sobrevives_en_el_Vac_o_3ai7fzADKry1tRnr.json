@@ -1,0 +1,47 @@
+{
+ "_id": "3ai7fzADKry1tRnr",
+ "_key": "!items!3ai7fzADKry1tRnr",
+ "name": "Sobrevives en el Vacío",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Biomod, Implante, Racial, Superheroico y Tecnológico.</p><p>El personaje es capaz de sobrevivir en el vacío sin llevar ningún traje, estar en el vacío no le afecta y no necesita respirar. Tal vez por modificaciones tecnológicas (en cuyo caso puede necesitar una fuente de energía), porque ha sido diseñado para poder hacerlo o porque pertenece a una raza capaz de sobrevivir en el espacio.</p><p>incluye los Dones No Respira y Resistencia al Frío 2. Protege de la radiación espacial ambiental (Daño 1 de Radiación a la semana), pero no más, para tener más protección contra Radiación adquiere el Don Resistencia a la Radiación.</p><p>Si se combina con la Limitación Causa Fatiga cada 5 minutos de uso del Don causan 1 Punto de Fatiga al personaje usando el Don, aparte del Punto de Fatiga que pierde por activarlo.</p><p>Cuesta 19 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 199",
+  "origen": "biomod",
+  "origenes": "biomod, implante, racial, superheroico, tecnológico",
+  "coste": 19,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 19,
+  "requiereHabilidad": "",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "_id": "TVaH5BeX3PcN2Zlk",
+ "_key": "!items!TVaH5BeX3PcN2Zlk",
+ "name": "Código de Honor",
+ "type": "aspecto",
+ "img": "systems/cdb-engine/assets/icons/aspecto.svg",
+ "system": {
+  "descripcion": "<p>Las acciones del personaje están limitadas por su propio código personal de comportamiento. Si este proviene de una organización a la que pertenece (y en caso de romperlo puede ser expulsado o amonestado de alguna manera) se formula de manera similar a los siguientes ejemplos:</p><p>Código de Honor (Soldado): Debes</p><p>luchar y morir por el honor de tu unidad.</p><p>Cuida de tus compañeros, nunca los</p><p>abandones. Cuida de tu equipo. Sigue las</p><p>órdenes. obedece las “reglas de la guerra”.</p><p>Lleva el uniforme con orgullo. Trata a</p><p>los enemigos honorables con respeto. un</p><p>oficial debe ser duro, pero justo, liderar</p><p>desde el frente y cuidar de sus hombres.</p><p>Código de Honor (Mafia): Siempre</p><p>responde a un insulto, sin importar el</p><p>peligro. Los enemigos de tus compañeros</p><p>(de familia, clan o banda) son tus</p><p>enemigos. Nunca ataques a un compañero,</p><p>salvo en un combate justo, y si lo haces de</p><p>manera injusta que no te vea venir.</p><p>Código de Honor (Profesional):</p><p>Adhiérete a la ética de tu profesión.</p><p>Realiza tu trabajo lo mejor que puedas.</p><p>Colabora con tu gremio o sindicato. Ayuda</p><p>a tus compañeros de profesión (sobre todo</p><p>común entre mercantes espaciales cuando</p><p>se encuentran en el espacio).</p><p>Sin embargo, si el Código de Honor proviene de un sentido interno de lo que está bien y está mal se puede formular como Sigue su Propio Código de Honor (que tanto DJ como jugador deberían tener claro), o quizás es alguien que Siempre Lucha Contra las Injusticias, es Insobornable, Incorruptible, un Generoso Compulsivo, o simplemente Se Rige por la Moral Cristiana. Sea como fuese las personas con esta clase de Aspectos siempre suelen regirse por unas normas, y salirse de ellas suele pasarles factura de una forma u otra.</p><p>Invocación: Los códigos de honor suelen poder emplearse tanto para fallar tiradas directas (por ejemplo, alguien que no se deja sobornar) como para crear situaciones.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 79",
+  "aplicacion": "",
+  "invocacion": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

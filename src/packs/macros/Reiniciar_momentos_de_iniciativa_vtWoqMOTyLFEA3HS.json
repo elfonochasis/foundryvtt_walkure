@@ -4,7 +4,7 @@
  "name": "Reiniciar momentos de iniciativa",
  "type": "script",
  "command": "if (!game.combat) ui.notifications.warn('No hay combate activo');\nelse await game.combat.reiniciarTurno();",
- "img": "systems/walkure/assets/icons/maniobra.svg",
+ "img": "systems/cdb-engine/assets/icons/maniobra.svg",
  "scope": "global",
  "folder": null,
  "sort": 0,

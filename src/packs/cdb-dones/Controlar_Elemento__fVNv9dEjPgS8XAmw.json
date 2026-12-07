@@ -1,0 +1,47 @@
+{
+ "_id": "fVNv9dEjPgS8XAmw",
+ "_key": "!items!fVNv9dEjPgS8XAmw",
+ "name": "Controlar (Elemento)",
+ "type": "don",
+ "img": "systems/cdb-engine/assets/icons/don.svg",
+ "system": {
+  "descripcion": "<p>Origen: Mágico, Psiónico, Racial, Religioso, Superheroico.</p><p>Requiere Habilidad: Controlar Elemento (Origen).</p><p>El personaje con este Don sea por medio de magia, de psiónica o por una capacidad racial innata, tiene la capacidad de controlar un Elemento y manipularlo a su voluntad. Al adquirir el Don se debe escoger el Elemento que se</p><p>Controla: tradicionalmente será Agua, Aire, Fuego o Tierra (e incluso quizás Madera), aunque si tiene origen Superheroico el DJ puede permitir otros Elementos más extraños.</p><p>El personaje puede controlar a voluntad el elemento escogido, si este ya se encuentra presente, en un volumen de hasta 3 metros cúbicos. Puede cambiarlo de forma, hacer que desaparezca, hacer que aumente (siempre manteniendo el máximo de volumen que puede controlar), e incluso hacer que adopte formas que desafíe las leyes físicas (pero en cuanto deje de usar el Don dichas leyes volverán a hacer efecto).</p><p>Para usar el Don el personaje debe superar una tirada de Controlar Elemento (Origen) contra dificultad 9 y el uso del don durará 5 minutos. Puede ser mantenido activo, proporcionando 1 Punto de Fatiga adicional por cada 5 minutos.</p><p>Si se combina con la Limitación Causa Fatiga cada 5 minutos de uso del Don causan 2 Puntos de Fatiga al personaje usando el Don, aparte del Punto de Fatiga que recibe por intentar activarlo (tenga efecto o no la activación).</p><p>Modificaciones: En la mayoría de casos se deberán definir antes de comprar el Don, pero algunos orígenes pueden admitir modificaciones posteriores de este, a voluntad del DJ.</p><p>Volumen Extendido: Es necesario</p><p>adquirir cada aumento por separado, en</p><p>el orden que se presentan.</p><p>Volumen 6 m 3: El personaje controla</p><p>el Elemento escogido en un Volumen</p><p>de hasta 6 m 3. +1 PD.</p><p>Volumen 9 m 3: El personaje controla</p><p>el Elemento escogido en un Volumen</p><p>de hasta 9 m 3. +1 PD.</p><p>Volumen 12 m 3: El personaje controla</p><p>el Elemento escogido en un Volumen</p><p>de hasta 12 m 3. +2 PD.</p><p>Volumen 15 m 3: El personaje controla</p><p>el Elemento escogido en un Volumen</p><p>de hasta 15 m 3. +3 PD</p><p>Volumen 20 m 3: El personaje controla</p><p>el Elemento escogido en un Volumen</p><p>de hasta 20 m 3. +5 PD. Cuesta 14 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 168",
+  "origen": "magico",
+  "origenes": "mágico, psiónico, racial, religioso, superheroico",
+  "coste": 14,
+  "nivel": 1,
+  "nivelMax": 1,
+  "humanidad": 0,
+  "requiereHabilidad": "Controlar Elemento (Origen)",
+  "modificaciones": "",
+  "efecto": "",
+  "activo": true,
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

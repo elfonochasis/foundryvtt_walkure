@@ -1,0 +1,46 @@
+{
+ "_id": "mXV4KbDKLpbys2dJ",
+ "_key": "!items!mXV4KbDKLpbys2dJ",
+ "name": "Armadura de Nanofibras Táctica",
+ "type": "armadura",
+ "img": "systems/cdb-engine/assets/icons/armadura.svg",
+ "system": {
+  "descripcion": "<p>todo el cuerpo menos la cabeza.</p>",
+  "referencia": "Manual básico de Walküre, pág. 261-266",
+  "rd": 6,
+  "rdLaser": 0,
+  "ac": 0,
+  "estorbo": 3.0,
+  "autonomia": "",
+  "cobertura": "cuerpo",
+  "nt": "8",
+  "coste": "3.500 C",
+  "notas": "todo el cuerpo menos la cabeza.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "Ef4cf09IdPbqAFRz",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

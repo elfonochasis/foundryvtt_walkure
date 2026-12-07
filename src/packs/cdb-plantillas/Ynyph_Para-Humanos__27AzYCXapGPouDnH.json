@@ -1,0 +1,32 @@
+{
+ "_id": "27AzYCXapGPouDnH",
+ "_key": "!items!27AzYCXapGPouDnH",
+ "name": "Ynyph (Para-Humanos)",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Coste: 5 PD</p><p>Los ynyph son una raza de humanos especialmente atractivos, pero de baja estatura. Y son considerados superficiales por muchas otras especies. La verdad es que los ynyph son buenos artesanos y están dotados de una considerable sensibilidad artística. Los ynyph son nativos del planeta Ylys, y los psiónicos son considerablemente comunes entre ellos.</p><p>Origen: Ylys.</p><p>Aspectos: Todos los ynyph suelen ser idealistas, orgullosos o vanidosos, y tendrán algún Aspecto que represente alguno de estos rasgos de su personalidad.</p><p>Habilidades Entrenadas: Los ynyph se marcarán como Habilidades Entrenadas:</p><p>Agilidad.</p><p>Atención.</p><p>Esquivar.</p><p>Pelea.</p><p>Vigor.</p><p>Voluntad.</p><p>Escoge una de entre: Armas Cortas,</p><p>Armas Largas, Comunicaciones o</p><p>Sensores.</p><p>Escoge una de entre: un Conocimiento o</p><p>Ciencia cualesquiera o Computadora.</p><p>Escoge una de entre: Conducir Vehículo</p><p>(Ligeros) o Pilotar (Aeronave o Astronave).</p><p>Escoge una de entre: Engañar, Etiqueta o</p><p>Persuadir.</p><p>Talentos Raciales: Atractivo (6 PD) y Memoria Eidética (6 PD).</p><p>Opcional: Puede adquirir el Don Longevo (18 PD) pagando los correspondientes Puntos de Desarrollo aparte, y obteniendo sus beneficios.</p><p>Limitación Racial: Escala -1 (-7 PD).</p><p>Lenguajes: Yneil’lathar.</p><p>pLANtILLAS profESIoNALES</p><p>DE Nt</p><p>A continuación incluimos una lista de Plantillas Profesionales de NT 1 a 4. Algunas de ellas son propias de mundos de fantasía, mientras que otras son más realistas, así que te recomendamos que le preguntes a tu DJ si hay alguna Plantilla prohibida en la ambientación (o si hay una parte de la misma que no la deberías tener en cuenta.</p><p>Estas Plantillas están diseñadas para personajes Humanos, y asumen que las Habilidades Entrenadas de los personajes son las correspondientes a un Humano de NT 1 a 4:</p><p>Agilidad.</p><p>Atención.</p><p>Escalar.</p><p>Esquivar.</p><p>Pelea.</p><p>Supervivencia.</p><p>Vigor.</p><p>Voluntad.</p><p>Escoge una de entre: Arcos, Armas</p><p>Arrojadizas, Armas a 1 Mano, Armas a 2</p><p>Manos o Ballestas.</p><p>Escoge una de entre: Etiqueta, Montar o</p><p>Nadar.</p><p>Si en alguna Plantilla aparecen alguna de estas Habilidades y dicha plantilla requiere que se haya adquirido como Entrenada al realizar esta selección lo indicamos poniendo en cursiva dicha Habilidad. Los costes de Habilidades que aparezcan en la Plantilla pero no se encuentren entre las Habilidades Entrenadas iniciales incluyen el coste de Entrenar dichas Habilidades.</p><p>Para usar las Plantillas Profesionales con personajes de otras razas distintas a la Humana deberás usar las Habilidades de la Plantilla Profesional como una guía de las Habilidades que debe tener un personaje: Como las Habilidades iniciales son distintas entre Humanos y otras razas, y estas Plantillas Profesionales están hechas para Humanos te recomendamos que no hagas uso de los Costes en PD que proporcionamos,</p><p>1 A 4 pues los costes finales serán distintos para cada raza, dependiendo de las Habilidades Entrenadas iniciales que tengan.</p><p>Los Talentos, Dones y Limitaciones provenientes de las Plantillas Profesionales SI cuentan cara a los límites en Talentos, Dones y Limitaciones que marca el Nivel de Poder.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 57",
+  "epoca": "",
+  "coste": 5,
+  "habilidades": [],
+  "talentos": "Atractivo (6 PD) y Memoria Eidética (6 PD).",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "sZbjjHCn7tQFD462",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

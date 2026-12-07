@@ -1,0 +1,57 @@
+{
+ "_id": "qywRhB8PegMAIrUQ",
+ "_key": "!items!qywRhB8PegMAIrUQ",
+ "name": "Activista Político",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Coste: 27 PD</p><p>El personaje es un activista político en contra del sistema (y por lo general a favor de algún otro sistema político). No llegan a ser espías, pero eso no los convierte en personas menos peligrosas para el establishment. El personaje debería tener otra plantilla para representar lo que hace para vivir, ya que esta Plantilla representa únicamente las habilidades propias de un Activista Político.</p><p>Aspectos: Sería recomendable que el personaje tuviese algún Aspecto que muestre su ideología política o sus creencias.</p><p>Habilidades: Delito 2, Esquivar 1, Etiqueta 1, Persuadir 2.</p><p>Talentos: Contactos (5 PD).</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 69",
+  "epoca": "nt7_10",
+  "coste": 27,
+  "habilidades": [
+   {
+    "nombre": "Delito",
+    "clave": "delito",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Esquivar",
+    "clave": "esquivar",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Etiqueta",
+    "clave": "etiqueta",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Persuadir",
+    "clave": "persuadir",
+    "especialidad": "",
+    "nivel": 2
+   }
+  ],
+  "talentos": "Contactos (5 PD).",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "QsUkuTBGOTAbrsoC",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -3,7 +3,7 @@
  "_key": "!actors!uk7lNbjAm3yr89C3",
  "name": "GAZ-MM",
  "type": "vehiculo",
- "img": "systems/walkure/assets/retratos/vehiculo-truck.svg",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-truck.svg",
  "system": {
   "tipo": "ligero",
   "subtipo": "",
@@ -57,7 +57,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "systems/walkure/assets/retratos/vehiculo-truck.svg"
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-truck.svg"
   },
   "disposition": 0,
   "displayBars": 20,

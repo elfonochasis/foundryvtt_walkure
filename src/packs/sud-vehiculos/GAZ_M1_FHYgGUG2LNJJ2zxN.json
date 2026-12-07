@@ -3,7 +3,7 @@
  "_key": "!actors!FHYgGUG2LNJJ2zxN",
  "name": "GAZ M1",
  "type": "vehiculo",
- "img": "systems/walkure/assets/retratos/vehiculo-city-car.svg",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-city-car.svg",
  "system": {
   "tipo": "ligero",
   "subtipo": "",
@@ -57,7 +57,7 @@
   "width": 1,
   "height": 1,
   "texture": {
-   "src": "systems/walkure/assets/retratos/vehiculo-city-car.svg"
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-city-car.svg"
   },
   "disposition": 0,
   "displayBars": 20,

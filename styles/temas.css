@@ -1,0 +1,156 @@
+/* ==========================================================================
+   Temas por ambientación
+   - Peacemaker: cartel de «Se busca» y papel de periódico del siglo XIX.
+   - CdB Engine: cuaderno de aventurero en pergamino, válido para cualquier NT.
+   Walküre usa los valores por defecto de walkure.css.
+   ========================================================================== */
+
+@font-face { font-family: "PM Cartel"; src: url("../fonts/temas/rye-latin-400-normal.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "PM Cartel"; src: url("../fonts/temas/rye-latin-ext-400-normal.woff2") format("woff2"); unicode-range: U+0100-02AF; font-display: swap; }
+@font-face { font-family: "PM Imprenta"; src: url("../fonts/temas/im-fell-english-latin-400-normal.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "PM Imprenta"; src: url("../fonts/temas/im-fell-english-latin-400-italic.woff2") format("woff2"); font-style: italic; font-display: swap; }
+@font-face { font-family: "PM Versalitas"; src: url("../fonts/temas/im-fell-english-sc-latin-400-normal.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "CdB Titular"; src: url("../fonts/temas/cinzel-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "CdB Titular"; src: url("../fonts/temas/cinzel-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "CdB Titular"; src: url("../fonts/temas/cinzel-latin-ext-700-normal.woff2") format("woff2"); font-weight: 700; unicode-range: U+0100-02AF; font-display: swap; }
+@font-face { font-family: "CdB Texto"; src: url("../fonts/temas/alegreya-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "CdB Texto"; src: url("../fonts/temas/alegreya-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "CdB Texto"; src: url("../fonts/temas/alegreya-latin-400-italic.woff2") format("woff2"); font-style: italic; font-display: swap; }
+@font-face { font-family: "CdB Texto"; src: url("../fonts/temas/alegreya-latin-ext-400-normal.woff2") format("woff2"); unicode-range: U+0100-02AF; font-display: swap; }
+@font-face { font-family: "CdB Versalitas"; src: url("../fonts/temas/alegreya-sc-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "CdB Versalitas"; src: url("../fonts/temas/alegreya-sc-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+
+/* ------------------------------------------------------------------ */
+/*  PEACEMAKER                                                         */
+/* ------------------------------------------------------------------ */
+body.wk-amb-peacemaker {
+  --wk-papel: #ecdcb4;
+  --wk-papel-2: #dfc896;
+  --wk-papel-3: #cfb37a;
+  --wk-manila: #b98b55;
+  --wk-manila-osc: #7a5530;
+  --wk-tinta: #2b1d12;
+  --wk-tinta-2: #4a3322;
+  --wk-tinta-3: #7a5d42;
+  --wk-azul: #3a2615;
+  --wk-rojo: #8a1c12;
+  --wk-rojo-2: #b02a1b;
+  --wk-linea: rgba(43, 29, 18, 0.4);
+  --wk-linea-suave: rgba(43, 29, 18, 0.16);
+  --wk-f-maquina: "PM Versalitas", "IM Fell English SC", Georgia, serif;
+  --wk-f-plantilla: "PM Cartel", "Rye", "Rockwell", serif;
+  --wk-f-courier: "PM Imprenta", "IM Fell English", Georgia, serif;
+}
+body.wk-amb-peacemaker .application.walkure { background: #2a1d12; border-color: #140d07; }
+body.wk-amb-peacemaker .application.walkure .window-header {
+  background: linear-gradient(180deg, #5a3a22 0%, #3a2414 100%);
+  color: #f0dfb6;
+  border-bottom: 2px solid #140d07;
+}
+body.wk-amb-peacemaker .walkure .wk-papel {
+  font-size: 14px;
+  background:
+    url("../assets/ui/grano.svg"),
+    radial-gradient(ellipse at 50% 40%, rgba(255, 244, 214, 0.55) 0%, rgba(255, 244, 214, 0) 60%),
+    radial-gradient(ellipse at 0% 0%, rgba(110, 66, 24, 0.35) 0%, rgba(110, 66, 24, 0) 28%),
+    radial-gradient(ellipse at 100% 0%, rgba(110, 66, 24, 0.30) 0%, rgba(110, 66, 24, 0) 26%),
+    radial-gradient(ellipse at 100% 100%, rgba(90, 50, 16, 0.42) 0%, rgba(90, 50, 16, 0) 34%),
+    radial-gradient(ellipse at 0% 100%, rgba(90, 50, 16, 0.36) 0%, rgba(90, 50, 16, 0) 30%),
+    linear-gradient(180deg, var(--wk-papel) 0%, var(--wk-papel-2) 100%);
+  box-shadow: inset 0 0 0 6px rgba(43, 29, 18, 0.08), inset 0 0 60px rgba(70, 40, 10, 0.35);
+}
+/* Clavos del cartel en lugar de agujeros de archivador */
+body.wk-amb-peacemaker .walkure .wk-papel::before {
+  left: 0; top: 0; width: 100%; height: 100%;
+  background:
+    radial-gradient(circle at 14px 14px, #3b2a1a 0 3.5px, rgba(0,0,0,0.35) 4.5px, transparent 6px),
+    radial-gradient(circle at calc(100% - 14px) 14px, #3b2a1a 0 3.5px, rgba(0,0,0,0.35) 4.5px, transparent 6px);
+  opacity: 0.9;
+}
+body.wk-amb-peacemaker .walkure .wk-mancha { display: none; }
+body.wk-amb-peacemaker .walkure .wk-membrete { border-bottom: 4px double var(--wk-tinta); }
+body.wk-amb-peacemaker .walkure .wk-titulo h1 { letter-spacing: 0.06em; font-weight: 400; white-space: nowrap; font-size: 28px; }
+body.wk-amb-peacemaker .walkure .wk-titulo h1::before, body.wk-amb-peacemaker .walkure .wk-titulo h1::after { font-size: 0.7em; vertical-align: middle; }
+body.wk-amb-peacemaker .walkure .wk-titulo h1::before { content: "★ "; color: var(--wk-rojo); }
+body.wk-amb-peacemaker .walkure .wk-titulo h1::after { content: " ★"; color: var(--wk-rojo); }
+body.wk-amb-peacemaker .walkure .wk-foto { background: #f3e6c4; border-color: #8a6a44; transform: rotate(-1.5deg); }
+body.wk-amb-peacemaker .walkure .wk-foto img { filter: sepia(0.85) contrast(1.1) brightness(0.95); }
+body.wk-amb-peacemaker .walkure .wk-tab-btn {
+  font-weight: 400;
+  background: linear-gradient(180deg, #9b6b3e 0%, #7f5530 100%);
+  color: #f3e2bd; border-color: #5a3a20;
+}
+body.wk-amb-peacemaker .walkure .wk-tab-btn.active { background: linear-gradient(180deg, #d9b47c 0%, var(--wk-manila) 100%); color: var(--wk-tinta); }
+body.wk-amb-peacemaker .walkure .wk-h3 { font-weight: 400; border-bottom: 3px double var(--wk-tinta); letter-spacing: 0.06em; }
+body.wk-amb-peacemaker .walkure .wk-sello,
+body.wk-amb-peacemaker .walkure-card .wk-sello { font-weight: 400; border-style: solid; border-width: 2px; border-radius: 4px; }
+body.wk-amb-peacemaker .walkure input,
+body.wk-amb-peacemaker .walkure select,
+body.wk-amb-peacemaker .walkure textarea { color: #3a2615; }
+body.wk-amb-peacemaker .walkure-card { font-family: "PM Imprenta", Georgia, serif; }
+body.wk-amb-peacemaker .walkure-card h3, body.wk-amb-peacemaker .walkure-card .wk-card-tipo { font-family: "PM Cartel", serif; font-weight: 400; }
+
+/* ------------------------------------------------------------------ */
+/*  CDB ENGINE                                                         */
+/* ------------------------------------------------------------------ */
+body.wk-amb-cdb {
+  --wk-papel: #f1e8d2;
+  --wk-papel-2: #e5d6b2;
+  --wk-papel-3: #d4c093;
+  --wk-manila: #8c7a5b;
+  --wk-manila-osc: #5c4d36;
+  --wk-tinta: #22201c;
+  --wk-tinta-2: #3d3830;
+  --wk-tinta-3: #6c6252;
+  --wk-azul: #1f3b52;
+  --wk-rojo: #7b2232;
+  --wk-rojo-2: #a03448;
+  --wk-oliva: #3e5641;
+  --wk-linea: rgba(34, 32, 28, 0.36);
+  --wk-linea-suave: rgba(34, 32, 28, 0.14);
+  --wk-f-maquina: "CdB Versalitas", "Alegreya SC", Georgia, serif;
+  --wk-f-plantilla: "CdB Titular", "Cinzel", "Trajan Pro", serif;
+  --wk-f-courier: "CdB Texto", "Alegreya", Georgia, serif;
+}
+body.wk-amb-cdb .application.walkure { background: #1f2329; border-color: #0d0f12; }
+body.wk-amb-cdb .application.walkure .window-header {
+  background: linear-gradient(180deg, #2f3a44 0%, #1f262e 100%);
+  color: #e8dcc0; border-bottom: 2px solid #b08d4a;
+}
+body.wk-amb-cdb .walkure .wk-papel {
+  font-size: 14px;
+  background:
+    url("../assets/ui/fibras.svg"),
+    radial-gradient(ellipse at 50% 30%, rgba(255, 250, 236, 0.8) 0%, rgba(255, 250, 236, 0) 60%),
+    radial-gradient(ellipse at 0% 100%, rgba(120, 95, 50, 0.22) 0%, rgba(120, 95, 50, 0) 40%),
+    radial-gradient(ellipse at 100% 0%, rgba(120, 95, 50, 0.18) 0%, rgba(120, 95, 50, 0) 40%),
+    linear-gradient(180deg, var(--wk-papel) 0%, var(--wk-papel-2) 100%);
+  border: 1px solid #b08d4a;
+  box-shadow: inset 0 0 0 3px rgba(176, 141, 74, 0.35), inset 0 0 0 5px rgba(241, 232, 210, 1), inset 0 0 0 6px rgba(176, 141, 74, 0.55);
+}
+/* Esquineras doradas en lugar de agujeros de archivador */
+body.wk-amb-cdb .walkure .wk-papel::before {
+  left: 0; top: 0; width: 100%; height: 100%;
+  background:
+    linear-gradient(135deg, #b08d4a 0 14px, transparent 14px) top left / 30px 30px no-repeat,
+    linear-gradient(225deg, #b08d4a 0 14px, transparent 14px) top right / 30px 30px no-repeat,
+    linear-gradient(45deg, #b08d4a 0 14px, transparent 14px) bottom left / 30px 30px no-repeat,
+    linear-gradient(315deg, #b08d4a 0 14px, transparent 14px) bottom right / 30px 30px no-repeat;
+  opacity: 0.7;
+}
+body.wk-amb-cdb .walkure .wk-mancha { display: none; }
+body.wk-amb-cdb .walkure .wk-membrete { border-bottom: 1px solid #b08d4a; box-shadow: 0 3px 0 -1px rgba(176, 141, 74, 0.5); }
+body.wk-amb-cdb .walkure .wk-titulo h1 { letter-spacing: 0.12em; }
+body.wk-amb-cdb .walkure .wk-foto { background: #fbf6ea; border: 2px solid #b08d4a; border-radius: 50% 50% 6px 6px; }
+body.wk-amb-cdb .walkure .wk-foto img { filter: none; border-radius: 50% 50% 4px 4px; }
+body.wk-amb-cdb .walkure .wk-tab-btn {
+  background: linear-gradient(180deg, #3a4651 0%, #2a333c 100%);
+  color: #e8dcc0; border-color: #1a2026; border-radius: 6px 6px 0 0;
+}
+body.wk-amb-cdb .walkure .wk-tab-btn.active { background: linear-gradient(180deg, #f6eedb 0%, var(--wk-papel) 100%); color: var(--wk-tinta); border-color: #b08d4a; }
+body.wk-amb-cdb .walkure .wk-tabs { border-bottom-color: #b08d4a; }
+body.wk-amb-cdb .walkure .wk-h3 { border-bottom: 1px solid #b08d4a; color: var(--wk-azul); }
+body.wk-amb-cdb .walkure .wk-sello,
+body.wk-amb-cdb .walkure-card .wk-sello { border-style: solid; border-width: 2px; border-radius: 50px; mix-blend-mode: normal; }
+body.wk-amb-cdb .walkure-card { font-family: "CdB Texto", Georgia, serif; }
+body.wk-amb-cdb .walkure-card h3 { font-family: "CdB Titular", serif; }

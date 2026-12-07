@@ -41,11 +41,15 @@
       <div class="wk-campo"><label>Nivel máximo</label><input type="number" name="system.nivelMax" value="{{system.nivelMax}}" min="1"></div>
       <div class="wk-campo"><label>Pérdida de humanidad</label><input type="number" name="system.humanidad" value="{{system.humanidad}}"></div>
       <div class="wk-campo wk-check"><label>Activo</label><input type="checkbox" name="system.activo" {{checked system.activo}}></div>
-      <div class="wk-campo"><label>Requiere habilidad</label><input type="text" name="system.requiereHabilidad" value="{{system.requiereHabilidad}}"></div>
+      <div class="wk-campo"><label>Requiere habilidad</label><input type="text" name="system.requiereHabilidad" value="{{system.requiereHabilidad}}" data-tooltip="Si no está vacío, el don se usa con su propia habilidad «Don (Origen)»"></div>
+      <div class="wk-campo"><label>Dificultad habitual</label><input type="number" name="system.dificultad" value="{{system.dificultad}}" min="0"></div>
+      <div class="wk-campo"><label>Coste de uso</label><span class="wk-par"><select name="system.consumo.tipo">{{wkOptions config.consumosDon system.consumo.tipo}}</select> <input type="number" name="system.consumo.cantidad" value="{{system.consumo.cantidad}}" min="0"></span></div>
+      <div class="wk-campo wk-check"><label>Poder inestable</label><input type="checkbox" name="system.inestable" {{checked system.inestable}}></div>
+      <div class="wk-campo wk-check"><label>Preparado (vanciana)</label><input type="checkbox" name="system.preparado" {{checked system.preparado}}></div>
       <div class="wk-campo"><label>Regla especial</label><select name="system.especial">{{wkOptions especiales system.especial}}</select></div>
       <div class="wk-campo wk-ancho"><label>Efecto</label><input type="text" name="system.efecto" value="{{system.efecto}}"></div>
       <div class="wk-campo wk-ancho"><label>Modificaciones</label><input type="text" name="system.modificaciones" value="{{system.modificaciones}}"></div>
-      <p class="wk-pie wk-ancho">Biomod: requiere la limitación Causa fatiga (6 PD + 1 por don). Implante: requiere Dependencia (mantenimiento). Ambos restan humanidad igual a su coste en PD. Tecnológico: no cuesta PD, sino 500 cr por PD (pág. 182-185).</p>
+      <p class="wk-pie wk-ancho">Mágico: Voluntad 3+ y la limitación Causa Fatiga (o Gasta Maná). Máximo de dones de poder: el doble de la Voluntad. Biomod: Causa fatiga. Implante: Dependencia. Ambos restan humanidad igual a su coste en PD. Tecnológico: se paga con dinero (CdB Engine, cap. 6).</p>
     {{/if}}
 
     {{#if is.limitacion}}
@@ -91,6 +95,8 @@
       <div class="wk-campo"><label>Alcance (mín/efect./máx)</label><input type="text" name="system.alcance" value="{{system.alcance}}" placeholder="1/200/800 · 2/x1/x2"></div>
       <div class="wk-campo"><label>Cadencia de fuego</label><input type="text" name="system.cdf" value="{{system.cdf}}" placeholder="3S, DT · 10A, 3R"></div>
       <div class="wk-campo"><label>Cargador</label><input type="text" name="system.cargador" value="{{system.cargador}}"></div>
+      <div class="wk-campo"><label>Fiabilidad</label><input type="number" name="system.fiabilidad" value="{{system.fiabilidad}}" data-tooltip="Si los dados sacan este valor o menos, el arma sufre un fallo mecánico (Peacemaker)"></div>
+      <div class="wk-campo"><label>AC recargar</label><input type="text" name="system.acRecarga" value="{{system.acRecarga}}"></div>
       <div class="wk-campo"><label>Munición</label><span class="wk-par"><input type="number" name="system.municion.value" value="{{system.municion.value}}"> / <input type="number" name="system.municion.max" value="{{system.municion.max}}"></span></div>
       <div class="wk-campo"><label>Energía</label><input type="text" name="system.energia" value="{{system.energia}}"></div>
       <div class="wk-campo"><label>Área (m)</label><input type="number" name="system.area" value="{{system.area}}"></div>
@@ -150,7 +156,7 @@
       <div class="wk-campo wk-ancho"><label>Referencia</label><input type="text" name="system.referencia" value="{{system.referencia}}" placeholder="Manual básico, pág. …"></div>
     </div>
 
-    {{#if tieneMods}}{{> "systems/walkure/templates/partials/mods.hbs" system=system porNivel=(wkOr is.talento is.don is.limitacion)}}{{/if}}
+    {{#if tieneMods}}{{> "systems/cdb-engine/templates/partials/mods.hbs" system=system porNivel=(wkOr is.talento is.don is.limitacion)}}{{/if}}
 
     <h3 class="wk-h3">Descripción {{#if item.actor}}<a class="wk-add" data-action="chat" data-tooltip="Mostrar en el chat"><i class="fa-solid fa-comment"></i></a>{{/if}}</h3>
     <div class="wk-editor">{{formInput fields.descripcion name="system.descripcion" value=system._source.descripcion enriched=descripcionHTML toggled=true}}</div>

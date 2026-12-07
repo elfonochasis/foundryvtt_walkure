@@ -1,0 +1,99 @@
+{
+ "_id": "8EP9bCrRdQweVcbt",
+ "_key": "!items!8EP9bCrRdQweVcbt",
+ "name": "Diplomático",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>El personaje puede ser desde un simple diplomático que trabaja en un puesto menor en una embajada extranjera, hasta un diplomático de alto nivel representando a su gobierno en alguna institución internacional.</p><p><b>Habilidades:</b> Agilidad 1, Atención 1, Averiguar Intenciones 2, Conocimiento (Leyes) 2, Engañar 2, Etiqueta 2, Intimidar 0, Liderazgo 1, Persuadir 2, Vigor 1, Voluntad 2</p><p>Arrastra la plantilla a la ficha para aplicar sus habilidades: quedan entrenadas sin coste adicional, porque el coste de la plantilla ya lo incluye (pág. 120).</p>",
+  "referencia": "Manual básico de Walküre, pág. 121-125",
+  "epoca": "2gm",
+  "coste": 65,
+  "habilidades": [
+   {
+    "nombre": "Agilidad",
+    "clave": "agilidad",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Atención",
+    "clave": "atencion",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Averiguar Intenciones",
+    "clave": "averiguarIntenciones",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Conocimiento (Leyes)",
+    "clave": "conocimiento",
+    "especialidad": "Leyes",
+    "nivel": 2
+   },
+   {
+    "nombre": "Engañar",
+    "clave": "enganar",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Etiqueta",
+    "clave": "etiqueta",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Intimidar",
+    "clave": "intimidar",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Liderazgo",
+    "clave": "liderazgo",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Persuadir",
+    "clave": "persuadir",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Vigor",
+    "clave": "vigor",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Voluntad",
+    "clave": "voluntad",
+    "especialidad": "",
+    "nivel": 2
+   }
+  ],
+  "talentos": "",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "AHMrBoZDfwUzzkFa",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

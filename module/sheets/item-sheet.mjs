@@ -21,7 +21,7 @@ export class WalkureItemSheet extends HandlebarsApplicationMixin(ItemSheetV2) {
   };
 
   static PARTS = {
-    sheet: { template: "systems/walkure/templates/item/item.hbs", scrollable: [".wk-item-body"] }
+    sheet: { template: "systems/cdb-engine/templates/item/item.hbs", scrollable: [".wk-item-body"] }
   };
 
   async _prepareContext(options) {

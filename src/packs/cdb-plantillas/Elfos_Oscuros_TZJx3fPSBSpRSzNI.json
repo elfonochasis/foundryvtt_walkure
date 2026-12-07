@@ -1,0 +1,32 @@
+{
+ "_id": "TZJx3fPSBSpRSzNI",
+ "_key": "!items!TZJx3fPSBSpRSzNI",
+ "name": "Elfos Oscuros",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Coste: 16 PD</p><p>Esta plantilla representa a los elfos oscuros, que son elfos que han abandonado el servicio a sus dioses y adoran a algún dios malvado. Puede que este dios les haya cambiado físicamente, o que hayan mutado ellos mismos con el paso de los siglos. o puede que simplemente estos elfos sean fruto de alguna clase de experimento que con el tiempo ha acabado convirtiéndose en una raza por derecho propio.</p><p>Habilidades Entrenadas: Los elfos oscuros se marcarán como Habilidades Entrenadas:</p><p>Agilidad.</p><p>Atención.</p><p>Esquivar.</p><p>Pelea.</p><p>Sigilo.</p><p>Vigor.</p><p>Voluntad.</p><p>Escoge una de entre: Arcos o Armas a 1</p><p>Mano.</p><p>Escoge una de entre: Conocimiento (Al-</p><p>quimia), Conocimiento (Saber Arcano) o</p><p>Conocimiento (Teología).</p><p>Escoge una de entre: Engañar, Etiqueta,</p><p>o Persuadir.</p><p>Dones Raciales: Camaleón (8 PD), No Duerme (3 PD) y Visión Nocturna (5 PD).</p><p>Opcional: Pueden adquirir los Dones Raciales Longevo (18 PD), Resistencia al Daño Físico (8 PD), Resistencia a la Magia (8 PD) y/o Resistencia al Veneno (8 PD) pagando los correspondientes Puntos de Desarrollo aparte, y obteniendo sus beneficios.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 39",
+  "epoca": "",
+  "coste": 16,
+  "habilidades": [],
+  "talentos": "",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "xoPrFCfsCoT9aKgF",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

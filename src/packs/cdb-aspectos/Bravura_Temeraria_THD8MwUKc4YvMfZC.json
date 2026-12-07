@@ -1,0 +1,28 @@
+{
+ "_id": "THD8MwUKc4YvMfZC",
+ "_key": "!items!THD8MwUKc4YvMfZC",
+ "name": "Bravura Temeraria",
+ "type": "aspecto",
+ "img": "systems/cdb-engine/assets/icons/aspecto.svg",
+ "system": {
+  "descripcion": "<p>El personaje no tiene en cuenta su seguridad en situaciones peligrosas, y sus acciones suelen poner en peligro a los que le acompañan. Puede que simplemente tenga una clara Ansia de Gloria, o que Busque la Muerte. Puede que piense que Sin Riesgo no Hay Recompensa. o poder ser algo mucho más cómico, y tratarse de un tipo que Ha Visto Demasiadas Películas.</p><p>Aplicación: Este Aspecto puede ser Aplicado en situaciones que puedan dar gloria al personaje, o cuando este intente hacer algo claramente inspirado en la acción cinematográfica (y no necesariamente en la física real).</p><p>Invocación: Este Aspecto suele ser invocado principalmente cuando el personaje toma peligros claramente innecesarios o heroicos (dependiendo de cómo esté formulado el Aspecto), y sobrevive.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 78",
+  "aplicacion": "",
+  "invocacion": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

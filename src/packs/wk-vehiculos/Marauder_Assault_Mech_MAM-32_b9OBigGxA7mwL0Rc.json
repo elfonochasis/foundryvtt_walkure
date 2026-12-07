@@ -1,0 +1,192 @@
+{
+ "_id": "b9OBigGxA7mwL0Rc",
+ "_key": "!actors!b9OBigGxA7mwL0Rc",
+ "name": "Marauder Assault Mech MAM-32",
+ "type": "vehiculo",
+ "img": "systems/cdb-engine/assets/retratos/vehiculo-battle-mech.svg",
+ "system": {
+  "tipo": "andador",
+  "subtipo": "",
+  "nt": 8,
+  "nacionalidad": "Reino Unido, EE.UU.",
+  "autonomia": "1.280",
+  "carga": "30",
+  "coste": "325.000",
+  "blindaje": 2,
+  "maniobrabilidad": 4,
+  "sensores": 3,
+  "tieneSensores": true,
+  "vel": 0,
+  "velMax": 0,
+  "mov": 8,
+  "tripulantes": "1",
+  "pasajeros": "0",
+  "escala": 3,
+  "modDano": 3,
+  "rd": 5,
+  "multAlcance": "x1",
+  "modDificultad": -1,
+  "sistemas": "Todos",
+  "integridad": {
+   "marcadas": 0
+  },
+  "habilidadesPropias": "",
+  "notas": "<p>Escudos 1 (16). Geolocalizador (solo funciona en un planeta). Radar 2km. Soporte Vital.Telecomunicación Tecnológica (200 km o Red de Telecomunicaciones).</p>",
+  "descripcion": "<p>Ficha técnica del manual básico de Walküre, pág. 387.</p>"
+ },
+ "items": [
+  {
+   "_id": "Pl81XU0fPo2rkGJP",
+   "_key": "!actors.items!b9OBigGxA7mwL0Rc.Pl81XU0fPo2rkGJP",
+   "name": "S&W MG-18 (1000 disparos)",
+   "type": "arma",
+   "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "Manual básico de Walküre, pág. 387",
+    "categoria": "pesada",
+    "habilidad": "",
+    "dano": "6",
+    "alcance": "5/1.000/2.500",
+    "cdf": "20A, 3R",
+    "cargador": "",
+    "municion": {
+     "value": 0,
+     "max": 0
+    },
+    "energia": "",
+    "area": 0,
+    "vigorMin": 0,
+    "penalizadorAC": 0,
+    "costeAC": 0,
+    "estorbo": 0,
+    "nacionalidad": "",
+    "nt": "8",
+    "coste": "",
+    "notas": "",
+    "danoFatiga": false,
+    "dosManos": false,
+    "montada": true,
+    "equipada": true,
+    "mods": {
+     "ac": 0,
+     "ini": 0,
+     "mov": 0,
+     "rd": 0,
+     "rdFatiga": 0,
+     "dano": 0,
+     "danoPelea": 0,
+     "escala": 0
+    }
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "GJVhq5o9a0di7KnI",
+   "_key": "!actors.items!b9OBigGxA7mwL0Rc.GJVhq5o9a0di7KnI",
+   "name": "Cañón Láser",
+   "type": "arma",
+   "img": "systems/cdb-engine/assets/icons/arma.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "Manual básico de Walküre, pág. 387",
+    "categoria": "montada",
+    "habilidad": "",
+    "dano": "13",
+    "alcance": "100/10km/30km",
+    "cdf": "10A",
+    "cargador": "",
+    "municion": {
+     "value": 0,
+     "max": 0
+    },
+    "energia": "",
+    "area": 0,
+    "vigorMin": 0,
+    "penalizadorAC": 0,
+    "costeAC": 0,
+    "estorbo": 0,
+    "nacionalidad": "",
+    "nt": "8",
+    "coste": "",
+    "notas": "",
+    "danoFatiga": false,
+    "dosManos": false,
+    "montada": true,
+    "equipada": true,
+    "mods": {
+     "ac": 0,
+     "ini": 0,
+     "mov": 0,
+     "rd": 0,
+     "rdFatiga": 0,
+     "dano": 0,
+     "danoPelea": 0,
+     "escala": 0
+    }
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  }
+ ],
+ "effects": [],
+ "folder": "UM8fTerETT0jIEOZ",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Marauder Assault Mech MAM-32",
+  "displayName": 20,
+  "actorLink": false,
+  "width": 2,
+  "height": 2,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/vehiculo-battle-mech.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pi"
+  },
+  "bar2": {
+   "attribute": null
+  }
+ }
+}

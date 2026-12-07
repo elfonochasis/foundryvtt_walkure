@@ -1,0 +1,32 @@
+{
+ "_id": "nCqv8ATrZPSYXY8b",
+ "_key": "!items!nCqv8ATrZPSYXY8b",
+ "name": "Arachnoi (Alienígenas)",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Coste: 33 PD</p><p>Los arachnoi son sin duda una de las razas más alienígenas que se pueden encontrar. Los arachnoi parecen una mezcla extraña entre centauro y araña. Son criaturas de 8 miembros que se mueven en posición horizontal, aunque pueden colocar 4 de sus miembros en posición vertical, pareciendo una criatura de 4 patas y 4 brazos, de ahí que los humanoides que los han encontrado los comparen con centauros (o los equivalentes culturales que tengan).</p><p>Los arachnoi son más grandes que el humanoide medio, y su piel está cubierta por unas células capaces de cambiar su pigmentación. De hecho ese es su método de comunicación, siendo incapaz de hacer ningún ruido más que un extraño sonido que suena algo similar a Sweeech. Los arachnoi tienen 4 ojos (2 delante y 2 a los lados), aunque no son ojos multifacéticos, sino que son similares a los de otros humanoides.</p><p>Los arachnoi son capaces de crear en su cuerpo una sustancia que pueden lanzar hasta 10 metros, se trata de una tela de araña pegajosa que atrapa a sus víctimas.</p><p>Los arachnoi no tienen problemas en comer sentientes. De hecho una frase muy típica arachnoi es “Si tiene nombre, es comida” aunque la mayoría de ellos son conscientes de que al resto de razas no les gusta, por lo que aquellos que salen de su planeta no tardan en dejar atrás dichas costumbres. Aunque claro, siempre se puede volver a caer en los “viejos hábitos”, sobre todo en situaciones en las que nadie se va a enterar. De todas formas, las costumbres alimentarias de los arachnoi ya resultan bastante desagradables al resto de sentientes: Les gusta comerse a sus víctimas vivas, sean el animal que sea. Y a tal efecto lo envuelven con la sustancia que segregan para inmovilizarlo y guardarlo para cuando tengan hambre.</p><p>Los Arachnoi no tienen psiónicos.</p><p>Origen: Tstsogh.</p><p>Aspectos: Son muy comunes ente ellos los Aspectos Fobia al Fuego y Si tiene Nombre, es Comida.</p><p>Habilidades Entrenadas: Los arachnoi se marcarán como Habilidades Entrenadas:</p><p>Agilidad.</p><p>Atención.</p><p>Escalar.</p><p>Esquivar.</p><p>Pelea.</p><p>Sigilo.</p><p>Vigor.</p><p>Voluntad.</p><p>Escoge una de entre: Armas Cortas,</p><p>Armas Cuerpo a Cuerpo, Armas Largas,</p><p>Computadora, Comunicaciones o Sensores.</p><p>Escoge un Conocimiento o Ciencia</p><p>cualesquiera.</p><p>Dones Raciales: Enredar (9 PD), Brazos Extra (10 PD), Escala 1 (7 PD), Piernas Extra (10 PD), ojos Adicionales (Visión Periférica) (6 PD), Resistencia al Daño Físico (8 PD), Telecomunicación (Pigmentación) (0 PD).</p><p>Limitaciones Raciales: Horizontal (-2 PD), Manos Torpes (-5 PD), Mudez (-10 PD).</p><p>Lenguaje: Cambios de pigmentación en la piel.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 46",
+  "epoca": "",
+  "coste": 33,
+  "habilidades": [],
+  "talentos": "",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "sZbjjHCn7tQFD462",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

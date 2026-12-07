@@ -1,0 +1,41 @@
+{
+ "_id": "zUEnCcAEvhqsPqYK",
+ "_key": "!items!zUEnCcAEvhqsPqYK",
+ "name": "Maestro de Esgrima",
+ "type": "talento",
+ "img": "systems/cdb-engine/assets/icons/talento.svg",
+ "system": {
+  "descripcion": "<p>Requisito: Tener la Habilidad Armas a 1 Mano, Armas a 2 Manos o Armas Cuerpo a Cuerpo a +3 o más.</p><p>El personaje es un maestro de las artes marciales usando armas cuerpo a cuerpo, sea espadas, martillos, lanzas, etc. Este Talento es altamente cinematográfico y solo debería usarse en partidas muy heroicas. Si se utiliza para partidas de corte japonés debería llamarse Kenjutsu.</p><p>Este Talento permite realizar las Maniobras Ataque Doble, Bloqueo, Golpe en el Aire y Sentidos de Combate, que solo pueden ser realizadas por aquellos que tengan el Talento Maestro de Esgrima. Además el personaje deberá escoger un tipo de Arma Cuerpo a Cuerpo (espada larga, corta, martillo de guerra, etc.), con el que las maniobras de Atacar con Armas de 1 o 2 Manos le costarán 1 AC menos. Consulta el Capítulo 9: Combate, Heridas y Curación para ver el uso de las Maniobras indicadas.</p><p>Cuesta 8 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 116",
+  "coste": 8,
+  "nivel": 1,
+  "nivelMax": 1,
+  "efecto": "Requisitos: Tener la Habilidad Armas a 1 Mano, Armas a 2 Manos o Armas Cuerpo a Cuerpo a +3 o más. ",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

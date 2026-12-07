@@ -1,0 +1,40 @@
+{
+ "_id": "NNMVgfkJrbaDr6CA",
+ "_key": "!items!NNMVgfkJrbaDr6CA",
+ "name": "Adicción Grave",
+ "type": "limitacion",
+ "img": "systems/cdb-engine/assets/icons/limitacion.svg",
+ "system": {
+  "descripcion": "<p>El personaje tiene alguna adicción que es tanto física como psicológica. Se trata de adicciones a sustancias fuertes y peligrosas. Cuando el personaje lleve tiempo sin consumir la sustancia o el material al que es adicto debe pasar una tirada de Vigor para evitar sufrir daños físicos. Los Puntos de Desarrollo que proporciona la Adicción Grave dependerán de la frecuencia de consumo y de los efectos físicos que produzca dejar de consumir la sustancia. La dificultad de la tirada de Vigor para no sucumbir a la adicción es 11 y empeora en 1 por cada ciclo tiempo especificado como frecuencia de consumo al diseñar la adicción.</p><p>Los Puntos de Desarrollo que proporcionan dependen de la frecuencia de consumo y los efectos de dejar de consumir, calculados al crear la Adicción:</p><p>Frecuencia de Consumo: Es el tiempo</p><p>máximo que puede pasar entre consumo y</p><p>consumo. Si se consume antes de que pase</p><p>ese tiempo se empieza a contar de nuevo. Si</p><p>se consume con tanta frecuencia como para</p><p>entrar en un grado mayor de Frecuencia</p><p>de Consumo durante un mes se pasa</p><p>automáticamente a ese grado, el cuerpo se</p><p>ha acostumbrado. Los distintos grados de</p><p>Frecuencia de consumo son:</p><p>1 vez a la semana: Proporciona 2 Pun-</p><p>tos de Desarrollo.</p><p>1 vez al día: Proporciona 4 Puntos de</p><p>Desarrollo.</p><p>1 vez a la hora: Proporciona 6 Puntos de</p><p>Desarrollo.</p><p>Efectos Físicos de dejar de consumir:</p><p>Cuando el personaje lleve 1 ciclo completo</p><p>de Frecuencia de Consumo sin consumir la</p><p>sustancia a la que es adicto debe hacer una</p><p>Tirada de Vigor de dificultad 11 (+1 por</p><p>cada ciclo de Frecuencia de Consumo más</p><p>allá del primero sin ingerir la sustancia).</p><p>Los efectos que se relatan son los de</p><p>términos de juego, los narrativos (mareos,</p><p>vómitos, alucinaciones) deben ser creados</p><p>al diseñar la droga. Si no se pasa esta tirada</p><p>se sufren los efectos escogidos de entre los</p><p>que se presentan a continuación:</p><p>Por cada ciclo sin consumir se sufre</p><p>daño de Fatiga automático, empezan-</p><p>do por Fatigado. La cantidad de puntos</p><p>de Fatiga que se sufren es igual a la can-</p><p>tidad de ciclos de Frecuencia de Consu-</p><p>mo que se lleva sin tomar la sustancia.</p><p>Si se llega a estar Exhausto el personaje</p><p>cae inconsciente y pasa un par de días</p><p>durmiendo y sufriendo alucinaciones</p><p>los ratos que está despierto. Tras esos</p><p>días el personaje se despierta habiendo</p><p>recuperado el daño sufrido en Exhausto</p><p>e incapacitado (no el resto) y libre de la</p><p>Adicción. Deberá pagar el coste en PD</p><p>de la adicción con los primeros PD que</p><p>obtenga, ya que se ha librado de ella.</p><p>Proporciona 1 Punto de Desarrollo.</p><p>Por cada ciclo sin consumir se sufre</p><p>un -1 (acumulativo) a toda la activi-</p><p>dad. Cuando de esta forma se acumu-</p><p>le un total de -3 se sufren 1d6 de daño</p><p>normal automático. El siguiente ciclo</p><p>sin consumir se sufrirá de nuevo un -1</p><p>(acumulable con el -1 proveniente de la</p><p>Herida). Cuando se vuelva a acumular</p><p>un -3 (contando los modificadores del</p><p>daño que se tenga por la Adicción) se su-</p><p>fren 1d6 de daño normal automático. Si</p><p>se llega a estar Moribundo el personaje</p><p>muere en 6 horas si no se le administra la</p><p>sustancia a la que es adicto. Proporciona</p><p>3 Puntos de Desarrollo.</p><p>Por cada ciclo sin consumir se sufre</p><p>daño normal automático, empezando</p><p>con Rasguños. La cantidad de heridas</p><p>que se sufren es igual a la cantidad de</p><p>ciclos de Frecuencia de Consumo que</p><p>se lleva sin tomar la sustancia. Si se lle-</p><p>ga a estar Moribundo el personaje mue-</p><p>re en 15 minutos si no se le administra</p><p>la sustancia a la que es adicto. Propor-</p><p>ciona 5 Puntos de Desarrollo.</p><p>Para calcular los Puntos de Desarrollo que proporciona esta Limitación suma el coste de la Frecuencia de Consumo al de los Efectos Físicos.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 214",
+  "pd": 2,
+  "nivel": 1,
+  "nivelMax": 5,
+  "efecto": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

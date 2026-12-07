@@ -1,0 +1,40 @@
+{
+ "_id": "hvkJOO6RTYyyjNqd",
+ "_key": "!items!hvkJOO6RTYyyjNqd",
+ "name": "Vulnerable",
+ "type": "limitacion",
+ "img": "systems/cdb-engine/assets/icons/limitacion.svg",
+ "system": {
+  "descripcion": "<p>Existe alguna sustancia que afecta especialmente a aquellos que posean esta limitación. Esta sustancia debe ser escogida al comprarla y ser aprobada por el DJ. Por cada 5 minutos en los que se vea expuesto a la sustancia se recibe 1 Punto de Vida y un arma de esa sustancia ignora la Resistencia al Daño y Regeneración natural de la criatura Vulnerable. La cantidad de PD que proporcionará dependerá del tipo de sustancia que se trate, teniendo en cuenta lo común que es y si se puede usar como arma de alguna forma o no. A continuación incluimos una lista con una cantidad considerable de posibles vulnerabilidades y su coste, que el DJ es libre de modificar a su gusto para adecuarlos a su campaña.</p><p>Ser Vulnerable al Ácido, Agua, Calor,</p><p>Electricidad, Enfermedades, Frío, Fuego,</p><p>Hielo, Madera, Magia, Mental, Metal,</p><p>Piedra, Plasma, Poderes Psiónicos,</p><p>Poderes Religiosos, Radiación y Venenos</p><p>proporciona 10 PD.</p><p>Ser Vulnerable al Acero, Hierro, Bronce,</p><p>Cobre, Plata, a las ondas Electro-</p><p>magnéticas (NT 6 en adelante) o al efecto</p><p>de un Don concreto proporciona 8 PD.</p><p>Ser Vulnerable al fruto de cualquier planta</p><p>no venenosa (que se deberá embadurnar</p><p>en un arma para ser usado, o inyectarlo de</p><p>alguna forma), o a un Símbolo Sagrado de</p><p>una religión (a un símbolo consagrado,</p><p>no a cualquier cosa con forma de dicho</p><p>símbolo) proporciona 7 PD.</p><p>Ser vulnerable a las ondas Electro-</p><p>magnéticas (hasta NT 6), al Polen (muy</p><p>común pero difícil de usar como arma),</p><p>a un tipo de armas específicas (armas</p><p>hechas con cuerno) o armas comunes en</p><p>situaciones concretas (algo de madera en</p><p>el corazón) proporciona 5 PD.</p><p>Proporciona de 5 a 10 Puntos de Desarrollo, dependiendo de lo común que sea la sustancia a la que se es vulnerable, a discreción del DJ.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 223",
+  "pd": 10,
+  "nivel": 1,
+  "nivelMax": 4,
+  "efecto": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

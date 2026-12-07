@@ -1,0 +1,41 @@
+{
+ "_id": "8K1tWhd8cPdlXdr7",
+ "_key": "!items!8K1tWhd8cPdlXdr7",
+ "name": "Piloto de Pruebas",
+ "type": "talento",
+ "img": "systems/cdb-engine/assets/icons/talento.svg",
+ "system": {
+  "descripcion": "<p>El personaje ha recibido entrenamiento en pilotaje a altas velocidades, así como en el manejo de vehículos de pruebas y aviones experimentales, o quizás se trata de un don innato a los mandos de un avión en alguien que ama la velocidad.</p><p>Cada nivel de Piloto de Pruebas que se tenga (hasta un máximo de 3) proporciona un +1 todas las tiradas de Pilotar (Aeronaves) cuando se esté pilotando aviones experimentales y de alta velocidad (supersónicos).</p><h4>Piloto de Pruebas</h4><p>Requisitos: Estar Entrenado en Pilotar (Aeronaves).</p><p>El primer nivel de Piloto de Pruebas proporciona un +1 a las tiradas de Pilotar (Aeronaves) cuando se esté pilotando aviones experimentales y de alta velocidad (supersónicos).</p><p>Cuesta 4 Puntos de Desarrollo.</p><h4>Piloto de Pruebas Entrenado</h4><p>Requisitos: Piloto de Pruebas. Tener la Habilidad Pilotar (Aeronaves) a +3 o más.</p><p>El personaje ha aprendido a sacar un gran provecho de sus capacidades, obteniendo un bono de +1 adicional a las tiradas de Pilotar (Aeronaves) bajo las mismas condiciones</p><p>Cuesta 4 Puntos de Desarrollo.</p><h4>Piloto de Pruebas Experimentado</h4><p>Requisitos: Piloto de Pruebas Entrenado. Tener la Habilidad Pilotar (Aeronaves) a +6 o más.</p><p>El personaje tiene la habilidad necesaria para convertirse en uno de los mejores pilotos de avión del mundo, fruto de combinar su talento natural con un intenso entrenamiento, obteniendo un bono de +1 adicional a las tiradas de Pilotar (Aeronaves).</p><p>Cuesta 4 Puntos de Desarrollo.</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 118",
+  "coste": 4,
+  "nivel": 1,
+  "nivelMax": 3,
+  "efecto": "Requisitos: Estar Entrenado en Pilotar (Aeronaves). Costes por nivel: 4, 4, 4 PD.",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

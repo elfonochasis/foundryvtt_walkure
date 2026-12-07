@@ -1,0 +1,32 @@
+{
+ "_id": "Lvvw6HM8Id188gGs",
+ "_key": "!items!Lvvw6HM8Id188gGs",
+ "name": "Inventor / Científico",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Coste: 35 PD</p><p>Esta Plantilla sirve para representar los conocimientos técnicos que tendrá un personaje científico.</p><p>Habilidades: Escoge una Habilidad de Ciencia a 3, una Habilidad a 2 y dos Habilidades a 1 de esta lista: Ciencia (Biología), Ciencia (Física), Ciencia (Geología), Ciencia (ingeniería), Ciencia (Matemáticas), Ciencia (Medicina), Ciencia (Química), Comunicaciones y Mecánica.</p><p>Talento: El personaje obtiene el Talento Doctorado en la Habilidad que tenga a +3 (4 PD).</p><p class=\"wk-hint\">Texto de CdB Engine (Pablo J. Conill «Zonk-PJ»), licencia CC BY-SA 4.0.</p>",
+  "referencia": "CdB Engine, Manual del Jugador, pág. 64",
+  "epoca": "nt5",
+  "coste": 35,
+  "habilidades": [],
+  "talentos": "El personaje obtiene el Talento Doctorado en la Habilidad que tenga a +3 (4 PD).",
+  "aspectos": "",
+  "requisitos": "Escoge una Habilidad de Ciencia a 3"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "16LA12gDqlcXtQ69",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}
