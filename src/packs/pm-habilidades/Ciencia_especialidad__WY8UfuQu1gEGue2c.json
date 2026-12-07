@@ -1,0 +1,35 @@
+{
+ "_id": "WY8UfuQu1gEGue2c",
+ "_key": "!items!WY8UfuQu1gEGue2c",
+ "name": "Ciencia (especialidad)",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Esta habilidad es realmente un grupo de habilidades que representa todos los conocimientos «científicos». Las especialidades de Ciencia en Peacemaker son: Biología, Física, Geología, Ingeniería, Matemáticas, Medicina y Química. El uso de estas habilidades puede ser tanto teórico como práctico.</p><ul><li>Biología: Cubre conocimientos teóricos y prácticos de biología, ciencia que estudia las especies naturales y sus interacciones con el medio ambiente. Engloba, por un lado, la filosofía natural y, por otro, la medicina y veterinaria que se practica en la época.</li><li>Física: Ciencia que estudia las leyes fundamentales del universo, sus elementos constituyentes y sus interacciones.</li><li>Geología: Ciencia que estudia la composición de la tierra y su evolución a lo largo del tiempo. Engloba la filosofía natural, el oficio de minero y de herrero y también el conocimiento proveniente de la alquimia.</li></ul><p>Ingeniería: Aplicación de los conocimientos científicos a la invención y perfeccionamiento de la técnica en todos sus aspectos. Proporciona conocimientos técnicos sobre construcciones (desde fortalezas a sistemas de riego) y las tecnologías necesarias para implementar dichas construcciones (aunque serán necesarios distintos Oficios para hacer el trabajo en concreto). Proporciona también conocimiento y habilidad en el manejo y mantenimiento de aparatos mecánicos. También engloba la primitiva electrónica de la época, aunque, dependiendo de qué se quiera hacer, se podrá usar Ciencia (Física). Se puede utilizar como apoyo a otras habilidades de Ciencia, Oficio y Mecánica en tareas muy complicadas. Tambień se puede usar esta especialidad para detectar problemas y las habilidades de Oficio o Mecánica para solucionarlo.</p><p>Matemáticas: Ciencia que estudia las propiedades de entes abstractos como números, figuras geométricas o símbolos y sus relaciones. Apareció con la humanidad misma y ha evolucionado con ella.</p><p>Medicina: Sirve para diagnosticar y tratar enfermedades, así como para proporcionar tratamiento a largo plazo y para curar heridas con mayor eficiencia que Primeros Auxilios. También sirve para investigar curas de enfermedades y venenos, pero, dependiendo de la complejidad, el DJ puede pedir también tiradas adicionales de Biología o Química.</p><p>Química: Ciencia que estudia todo lo relacionado con moléculas, átomos, su estructura y sus interacciones.</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 86",
+  "clave": "ciencia",
+  "especialidad": "",
+  "categoria": "conocimiento",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": false,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

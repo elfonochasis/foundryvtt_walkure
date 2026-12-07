@@ -1,0 +1,890 @@
+{
+ "_id": "4P7cnUeAKKm4udmU",
+ "_key": "!actors!4P7cnUeAKKm4udmU",
+ "name": "Robert Clay Allison",
+ "type": "pnj",
+ "img": "systems/cdb-engine/assets/retratos/pm-robert-clay-allison.svg",
+ "system": {
+  "nivelPoder": "normal",
+  "epoca": "europeos",
+  "nacionalidad": "",
+  "rango": "",
+  "ocupacion": "Personaje histórico",
+  "edad": "",
+  "sexo": "",
+  "altura": "",
+  "peso": "",
+  "expediente": "",
+  "secundario": false,
+  "pd": {
+   "recibidos": 227,
+   "experiencia": 0
+  },
+  "destino": {
+   "value": 3
+  },
+  "humanidad": {
+   "comprada": 0,
+   "perdida": 0
+  },
+  "estres": 10,
+  "heridas": {
+   "marcadas": 0
+  },
+  "fatiga": {
+   "marcadas": 0
+  },
+  "combate": {
+   "acGastadas": 0,
+   "ataques": 0,
+   "defensas": 0,
+   "apuntado": 0
+  },
+  "mods": {
+   "ac": 0,
+   "ini": 1,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  },
+  "dinero": 0,
+  "biografia": "<p>Clay Allison era un chico inquieto, vehemente y de genio vivo, hijo de Jeremiah Scotland Allison, ministro presbiteriano, ganadero y agricultor. En 1861, comenzada la Guerra de Secesión, el joven Allison se alistó en el Ejército Confederado, sirviendo primero o en un regimiento de artillería y más tarde en el 9. de Tennessee, comandando por el famoso Nathan Bedford Forrest. Se rumoreó en su día que Allison acabó con la vida de un teniente unionista y que por ello abandonó Tennessee para asentarse en Texas.</p><p>Fue en territorio texano y de Nuevo México donde Allison ganaría notoriedad como pistolero. En el otoño de 1870, un hombre llamado Charles Kennedy se encontraba detenido en la cárcel local de Elizabethtown acusado de asesinar a varios extraños y a su propia hija. Una turba encabezada por Allison irrumpió en la cárcel, sacó a Kennedy de su celda y lo ahorcó. No contento con ello, Allison decapitó al cadáver y cabalgó transportando la cabeza ensangrentada los casi cincuenta kilómetros que separaban Elizabethtown de Cimarrón, donde la ensartó en un poste en la calle principal de la ciudad.</p><p>En los meses siguientes, Allison se vio envuelto en varias peleas, en una de las cuales trabaría amistad con Mason Bowman, un pistolero notorio por su capacidad para desenfundar, que enseñaría a Allison la técnica para empuñar y disparar antes que sus rivales.</p><p>El 7 de enero de 1874, Allison mató a un vaquero de mala reputación con el que Allison ya había tenido algún desencuentro. Ocurrió mientras cenaban juntos en un establecimiento conocido como Clifton House, en el condado de Colfax. Al preguntarle por qué había aceptado cenar con un hombre que intentaría matarlo, Allison respondió lacónicamente que no quería enviar a un hombre al infierno con el estómago vacío. Acciones como esta solo acrecentaron su fama como letal pistolero.</p><p>Poco después de un tiroteo fatal en Las Ánimas provocado por la negativa de Allison y su hermano de entregar sus armas al alguacil, Allison se trasladó a Misuri y después a Kansas, donde se estableció como corredor de ganado. Durante este tiempo viajaría frecuentemente a Dodge City, y se dice que incluso se enfrentó sin consecuencias al propio Wyatt Earp.</p><p>A principios de los ochenta, Allison sentó la cabeza y se convirtió en padre de familia tras casarse con Medora McCulloch. Se estableció en el cruce del río Washita y Gageby Creek, en el condado de Wheeler (Texas), aunque poco más tarde se trasladaría a un pequeño rancho cerca del río Pecos, donde vivió plácidamente hasta su muerte, cuando un carro lo atropelló y le rompió el cuello.</p><p><b>Talentos:</b> Amartillado Rápido, Desenfundado Rápido, Duelista, Pistolero, Puntería Zen, Recarga Rápida (proyectiles de cartucho del calibre .45 Colt) y Reflejos Rápidos.</p><p><b>Equipo:</b> Colt SAA «Peacemaker»: Daño +4, Alcance 2/75/110, CdF 4AS, Fiabilidad 3, AC Recargar Proyectil 4, Munición 6 (proyectiles de cartucho del calibre .45 Colt), Estorbo 1,1. Tenía la guarda chapada en marfil y sus iniciales grabadas en ambos lados del cañón.</p><p class=\"wk-hint\">Ficha de Peacemaker, pág. 235: INI 6, AC 9, MOV 3, RD 0, BD 1, heridas 6/9/11/13/14, fatiga 7/11/14/16/17.</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "notas": "<p><b>Talentos:</b> Amartillado Rápido, Desenfundado Rápido, Duelista, Pistolero, Puntería Zen, Recarga Rápida (proyectiles de cartucho del calibre .45 Colt) y Reflejos Rápidos</p><p><b>Equipo:</b> Colt SAA «Peacemaker»: Daño +4, Alcance 2/75/110, CdF 4AS, Fiabilidad 3, AC Recargar Proyectil 4, Munición 6 (proyectiles de cartucho del calibre .45 Colt), Estorbo 1,1. Tenía la guarda chapada en marfil y sus iniciales grabadas en ambos lados del cañón.</p>"
+ },
+ "items": [
+  {
+   "_id": "81uEYrZjAlswhpls",
+   "_key": "!actors.items!4P7cnUeAKKm4udmU.81uEYrZjAlswhpls",
+   "name": "Agilidad",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "agilidad",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 4,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "hYhzzTZdigtZalNL",
+   "_key": "!actors.items!4P7cnUeAKKm4udmU.hYhzzTZdigtZalNL",
+   "name": "Armas Cortas",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "armasCortas",
+    "especialidad": "",
+    "categoria": "combate",
+    "entrenada": true,
+    "nivel": 4,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "Nk3supdWOFUNCOSS",
+   "_key": "!actors.items!4P7cnUeAKKm4udmU.Nk3supdWOFUNCOSS",
+   "name": "Armas Largas",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "armasLargas",
+    "especialidad": "",
+    "categoria": "combate",
+    "entrenada": true,
+    "nivel": 1,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "aAjB3StUqTp9yXmN",
+   "_key": "!actors.items!4P7cnUeAKKm4udmU.aAjB3StUqTp9yXmN",
+   "name": "Atencion",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "atencion",
+    "especialidad": "",
+    "categoria": "percepcion",
+    "entrenada": true,
+    "nivel": 3,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "liFMv7fZduENSs86",
+   "_key": "!actors.items!4P7cnUeAKKm4udmU.liFMv7fZduENSs86",
+   "name": "Averiguar Intenciones",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "averiguarIntenciones",
+    "especialidad": "",
+    "categoria": "social",
+    "entrenada": true,
+    "nivel": 3,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "8cfRjlCH7A0vmsRw",
+   "_key": "!actors.items!4P7cnUeAKKm4udmU.8cfRjlCH7A0vmsRw",
+   "name": "Delito",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "delito",
+    "especialidad": "",
+    "categoria": "social",
+    "entrenada": true,
+    "nivel": 2,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "2bMzPzkpLmElDd1k",
+   "_key": "!actors.items!4P7cnUeAKKm4udmU.2bMzPzkpLmElDd1k",
+   "name": "Escalar",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "escalar",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 2,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "txeZRp1qZvadq6B7",
+   "_key": "!actors.items!4P7cnUeAKKm4udmU.txeZRp1qZvadq6B7",
+   "name": "Esquivar",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "esquivar",
+    "especialidad": "",
+    "categoria": "combate",
+    "entrenada": true,
+    "nivel": 3,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "a5bOKmfZhSGeY8Es",
+   "_key": "!actors.items!4P7cnUeAKKm4udmU.a5bOKmfZhSGeY8Es",
+   "name": "Etiqueta",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "etiqueta",
+    "especialidad": "",
+    "categoria": "social",
+    "entrenada": true,
+    "nivel": 1,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "kfAxH2WBZa43Cd34",
+   "_key": "!actors.items!4P7cnUeAKKm4udmU.kfAxH2WBZa43Cd34",
+   "name": "Intimidar",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "intimidar",
+    "especialidad": "",
+    "categoria": "social",
+    "entrenada": true,
+    "nivel": 2,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "ei8fUxd0frzdf4hz",
+   "_key": "!actors.items!4P7cnUeAKKm4udmU.ei8fUxd0frzdf4hz",
+   "name": "Montar",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "montar",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 2,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "ttzhfH20gTPQUOyX",
+   "_key": "!actors.items!4P7cnUeAKKm4udmU.ttzhfH20gTPQUOyX",
+   "name": "Nadar",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "nadar",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 1,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "DgRV9l3xugR0XqP8",
+   "_key": "!actors.items!4P7cnUeAKKm4udmU.DgRV9l3xugR0XqP8",
+   "name": "Navegacion",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "navegacion",
+    "especialidad": "",
+    "categoria": "tecnica",
+    "entrenada": true,
+    "nivel": 1,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "JR1rfAPH3GaXGOMn",
+   "_key": "!actors.items!4P7cnUeAKKm4udmU.JR1rfAPH3GaXGOMn",
+   "name": "Oficio (Ganadero)",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "oficio",
+    "especialidad": "Ganadero",
+    "categoria": "tecnica",
+    "entrenada": true,
+    "nivel": 1,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "QlXeZX8lcJVEfq2p",
+   "_key": "!actors.items!4P7cnUeAKKm4udmU.QlXeZX8lcJVEfq2p",
+   "name": "Oficio (Soldado)",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "oficio",
+    "especialidad": "Soldado",
+    "categoria": "tecnica",
+    "entrenada": true,
+    "nivel": 2,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "cmd0JHIrD92bfgJb",
+   "_key": "!actors.items!4P7cnUeAKKm4udmU.cmd0JHIrD92bfgJb",
+   "name": "Pelea",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "pelea",
+    "especialidad": "",
+    "categoria": "combate",
+    "entrenada": true,
+    "nivel": 3,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "aA1ds0D0hm69ht8r",
+   "_key": "!actors.items!4P7cnUeAKKm4udmU.aA1ds0D0hm69ht8r",
+   "name": "Persuadir",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "persuadir",
+    "especialidad": "",
+    "categoria": "social",
+    "entrenada": true,
+    "nivel": 1,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "PkzbS8vRRBHQUCoY",
+   "_key": "!actors.items!4P7cnUeAKKm4udmU.PkzbS8vRRBHQUCoY",
+   "name": "Primeros Auxilios",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "primerosAuxilios",
+    "especialidad": "",
+    "categoria": "tecnica",
+    "entrenada": true,
+    "nivel": 1,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "IC2FspZqi5KfCbYO",
+   "_key": "!actors.items!4P7cnUeAKKm4udmU.IC2FspZqi5KfCbYO",
+   "name": "Sigilo",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "sigilo",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 2,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "zczkMEGUi4U78Iw2",
+   "_key": "!actors.items!4P7cnUeAKKm4udmU.zczkMEGUi4U78Iw2",
+   "name": "Supervivencia",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "supervivencia",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 2,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "zYipW6ZEIKYPdR8h",
+   "_key": "!actors.items!4P7cnUeAKKm4udmU.zYipW6ZEIKYPdR8h",
+   "name": "Vigor",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "vigor",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 3,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "nlRfXOMn0bVDGYpl",
+   "_key": "!actors.items!4P7cnUeAKKm4udmU.nlRfXOMn0bVDGYpl",
+   "name": "Voluntad",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "voluntad",
+    "especialidad": "",
+    "categoria": "mental",
+    "entrenada": true,
+    "nivel": 2,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "yyrhF6CmuceRqKs4",
+   "_key": "!actors.items!4P7cnUeAKKm4udmU.yyrhF6CmuceRqKs4",
+   "name": "Actué en defensa propia, señoría",
+   "type": "aspecto",
+   "img": "systems/cdb-engine/assets/icons/aspecto.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "aplicacion": "",
+    "invocacion": ""
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  }
+ ],
+ "effects": [],
+ "folder": "xcY7WICpuPwqMcbh",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "Robert Clay Allison",
+  "displayName": 20,
+  "actorLink": true,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/pm-robert-clay-allison.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pv"
+  },
+  "bar2": {
+   "attribute": "pf"
+  }
+ }
+}

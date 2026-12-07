@@ -1,0 +1,41 @@
+{
+ "_id": "A8zfhKgAbtNMxHcS",
+ "_key": "!items!A8zfhKgAbtNMxHcS",
+ "name": "Detective Privado",
+ "type": "talento",
+ "img": "systems/cdb-engine/assets/icons/talento.svg",
+ "system": {
+  "descripcion": "<p>Requisito: habilidad Atención a +3 o más</p><p>El personaje sumará +1 a cualquier tirada de Atención que haga para recoger pruebas o fijarse en cosas inusuales que estén relacionadas con la investigación principal que el personaje esté realizando. Coste: 5 PD</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 96",
+  "coste": 5,
+  "nivel": 1,
+  "nivelMax": 1,
+  "efecto": "Requisito: habilidad Atención a +3 o más El personaje sumará +1 a cualquier tirada de Atención que haga para recoger pruebas o fijarse en cosas inusuales que estén relacionadas con la investigación principal que el personaje esté realizando.. ",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

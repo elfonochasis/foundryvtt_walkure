@@ -125,6 +125,21 @@ Con el texto del *Manual del Jugador* y el *Manual del Director de Juego* (CC BY
 | Plantillas | Plantillas raciales de fantasía y ciencia ficción y plantillas profesionales de NT 1 a 10 |
 | Bestiario del DJ | 161 animales, criaturas y PNJ humanoides |
 
+### Compendios de Peacemaker
+
+Con el texto de *Peacemaker* (CC BY-SA 4.0). Se muestran al elegir la ambientación **Peacemaker** (o con «Mostrar todos los compendios»):
+
+| Compendio | Contenido |
+|---|---|
+| Reglas y guía | Introducción, cronología del Oeste, creación de personajes, resolución de acciones, combate, experiencia, PNJ, consejos para dirigir y la aventura *Duelo en O. K. Corral* |
+| Habilidades | Las 38 habilidades de la época |
+| Talentos | 57 talentos, incluidos Pistolero, Duelista, Amartillado Rápido y Rango (con las escalas del ejército, los marshals y los sheriffs) |
+| Limitaciones | 28 limitaciones |
+| Plantillas | 36 plantillas de africanos y afroamericanos, europeos y latinoamericanos, nativos americanos y orientales |
+| Armamento | Arcos, arrojadizas, armas blancas, revólveres, rifles, escopetas y armas pesadas con su Fiabilidad, más la munición |
+| Otro equipo | Bienes comunes, comunicaciones, herramientas, medicina, ropa, seguridad y viaje |
+| Personajes históricos y animales | 37 figuras del Oeste (Wild Bill Hickok, Doc Holliday, Calamity Jane, Gerónimo…) con aspectos, talentos y equipo, y 24 animales (caballos de nueve razas, búfalo, oso, serpientes…) |
+
 ## Suplemento *Sturm und Drang*
 
 El sistema incluye los datos de juego del suplemento dedicado a la Segunda Guerra Mundial de la ucronía (1933-1944), en la carpeta de compendios **Sturm und Drang**:

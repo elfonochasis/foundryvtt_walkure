@@ -1,0 +1,41 @@
+{
+ "_id": "SNTc6lQN89BFB6F5",
+ "_key": "!items!SNTc6lQN89BFB6F5",
+ "name": "Esquiva Intuitiva",
+ "type": "talento",
+ "img": "systems/cdb-engine/assets/icons/talento.svg",
+ "system": {
+  "descripcion": "<ul><li>Requisito: habilidad Esquivar entrenada</li></ul><p>El personaje puede esquivar o ponerse a cubierto aun cuando no le queden AC. Pero eso sí, tiene que pagar el coste en AC de las esquivas que haga en el turno siguiente.</p><ul><li>Coste: 6 PD</li></ul><p>maño m) Ejemplos</p><p>1,29 Perro. Niño.</p><p>0-1,59 Humano joven, perro grande.</p><p>0-1,89 Gorila, guepardo, humano medio, lobo, poni</p><ul><li>enano.</li></ul><p>0-2,29 Cocodrilo, humano alto, león, jaguar, poni.</p><p>0-3,00 Burro, caballo, persona con gigantismo, oso. e Escala</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 96",
+  "coste": 6,
+  "nivel": 1,
+  "nivelMax": 1,
+  "efecto": "Requisito: habilidad Esquivar entrenada El personaje puede esquivar o ponerse a cubierto aun cuando no le queden AC. Pero eso sí, tiene que pagar el coste en AC de las esquivas que haga en el turno siguiente.. ",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

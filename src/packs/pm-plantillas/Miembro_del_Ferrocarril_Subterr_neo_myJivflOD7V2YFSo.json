@@ -1,0 +1,123 @@
+{
+ "_id": "myJivflOD7V2YFSo",
+ "_key": "!items!myJivflOD7V2YFSo",
+ "name": "Miembro del Ferrocarril Subterráneo",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Hombres libres que colaboran con el ferrocaril subterráneo o esclavos que han escapado y han decidido dedicar su vida a que otros puedan hacerlo también. El ferrocarril subterráneo era la red clandestina que ayudaba a esclavos negros a escapar y los llevaba a lugares donde se les considerase hombres libres. Como en ambos casos se desempeña algún otro oficio aparte de colaborar con la red clandestina, incluimos la habilidad Oficio pero sin seleccionar ninguno, para que se ajuste el personaje según se quiera tener una profesión u otra.</p><p><b>Habilidades:</b> Agilidad +2, Pelea +2, Atención +2, Sigilo +1, Averiguar Intenciones +1, Supervivencia +1, Engañar +2, Delito +1, Vigor +2, Escalar 0, Voluntad +2, Esquivar +1, Etiqueta 0, Navegación 0, Oficio (escoge uno) +2</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 62",
+  "epoca": "africanos",
+  "coste": 75,
+  "habilidades": [
+   {
+    "nombre": "Agilidad",
+    "clave": "agilidad",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Pelea",
+    "clave": "pelea",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Atención",
+    "clave": "atencion",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Sigilo",
+    "clave": "sigilo",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Averiguar Intenciones",
+    "clave": "averiguarIntenciones",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Supervivencia",
+    "clave": "supervivencia",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Engañar",
+    "clave": "enganar",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Delito",
+    "clave": "delito",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Vigor",
+    "clave": "vigor",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Escalar",
+    "clave": "escalar",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Voluntad",
+    "clave": "voluntad",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Esquivar",
+    "clave": "esquivar",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Etiqueta",
+    "clave": "etiqueta",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Navegación",
+    "clave": "navegacion",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Oficio (escoge uno)",
+    "clave": "oficio",
+    "especialidad": "escoge uno",
+    "nivel": 2
+   }
+  ],
+  "talentos": "",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "nu3TkIQJWbAIVzwe",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "_id": "lo3b562HugoY8wyq",
+ "_key": "!items!lo3b562HugoY8wyq",
+ "name": "Sacerdote",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Un religioso, sea miembro de una orden monacal o un cura de pueblo. La especialidad del Oficio suele ser sacerdote, pero en el caso de miembros de una orden monacal puede ser otra, como curtidor, campesino, ganadero o similares.</p><p><b>Habilidades:</b> Etiqueta +2, Armas Arrojadizas 0, Agilidad +2, Oficio (Sacerdote) +2, Atención +2, Pelea 0, Supervivencia 0, Averiguar Intenciones +1, Persuadir +2, Conocimiento (Teología) +3, Engañar 0, Vigor +2, Escalar 0, Voluntad +2, Esquivar 0</p><p><b>Talentos:</b> Teólogo (escoge una especialidad) (4 PD).</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 71",
+  "epoca": "europeos",
+  "coste": 75,
+  "habilidades": [
+   {
+    "nombre": "Etiqueta",
+    "clave": "etiqueta",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Armas Arrojadizas",
+    "clave": "armasArrojadizas",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Agilidad",
+    "clave": "agilidad",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Oficio (Sacerdote)",
+    "clave": "oficio",
+    "especialidad": "Sacerdote",
+    "nivel": 2
+   },
+   {
+    "nombre": "Atención",
+    "clave": "atencion",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Pelea",
+    "clave": "pelea",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Supervivencia",
+    "clave": "supervivencia",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Averiguar Intenciones",
+    "clave": "averiguarIntenciones",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Persuadir",
+    "clave": "persuadir",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Conocimiento (Teología)",
+    "clave": "conocimiento",
+    "especialidad": "Teología",
+    "nivel": 3
+   },
+   {
+    "nombre": "Engañar",
+    "clave": "enganar",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Vigor",
+    "clave": "vigor",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Escalar",
+    "clave": "escalar",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Voluntad",
+    "clave": "voluntad",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Esquivar",
+    "clave": "esquivar",
+    "especialidad": "",
+    "nivel": 0
+   }
+  ],
+  "talentos": "Teólogo (escoge una especialidad) (4 PD).",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "8NVjtqz4XZBGHzsX",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

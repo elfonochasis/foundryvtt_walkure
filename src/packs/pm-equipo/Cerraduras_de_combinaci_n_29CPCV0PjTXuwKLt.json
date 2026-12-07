@@ -1,0 +1,42 @@
+{
+ "_id": "29CPCV0PjTXuwKLt",
+ "_key": "!items!29CPCV0PjTXuwKLt",
+ "name": "Cerraduras de combinación",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Estas cerraduras están formadas por discos capaces de girar en dos direcciones, con números en su exterior que deben girarse un número predeterminado de pasos en una dirección u otra, y que al girarse de manera correcta se abren. Forzar la cerradura requiere una acción no opuesta de Mecánica a dificultad 9 (cerraduras de calidad baja), 11 (calidad media) y 13 (gran calidad). No requiere el uso de ganzúas, por lo que no aumenta en 2 RD: 6 la dificultad si no se tienen. Dureza: 15 Estorbo: 3. Las llaves, 0,1</p><p>Coste: 10 $ las cerraduras de calidad baja, 15 $ las de calidad media y 20 $ las de gran calidad</p><p>la calidad, que se refleja también en los costes. Forzar la cerradura requiere una acción no opuesta de Mecánica a una dificultad según la calidad, que se refleja también en los costes. No requiere uso de ganzúas.</p><p>Rd: 6. Dureza: 15.</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 217",
+  "categoria": "seguridad",
+  "cantidad": 1,
+  "estorbo": 5.0,
+  "nt": "5",
+  "coste": "10/15/20 $",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "S7wz2uD0oXX7JPs9",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

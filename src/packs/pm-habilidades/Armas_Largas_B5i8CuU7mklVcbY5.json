@@ -1,0 +1,35 @@
+{
+ "_id": "B5i8CuU7mklVcbY5",
+ "_key": "!items!B5i8CuU7mklVcbY5",
+ "name": "Armas Largas",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Conocimiento del manejo y mantenimiento de todas las armas de fuego ligeras que requieran dos manos para su uso y que no entren dentro de Armas Pesadas, incluyendo</p><ul><li>Nota de diseño</li></ul><p>Según las reglas de CdB Engine, Peacemaker es una ambientación de Nivel Tecnológico (NT) 5, pero la lista de habilidades que se da para el NT 5 en CdB Engine no es la misma que la que usamos en este juego. Esto es así porque Peacemaker presenta una época muy concreta en comparación con, por ejemplo, Walküre: el último siglo que abarca el NT 5, y por cuestiones culturales y narrativas hemos hecho algunos ajustes.</p><p>Por ejemplo, en NT 5 se utilizaría la habilidad Armas de Pólvora, pero en Peacemaker usamos Armas Cortas y Armas Largas por la proliferación de armas (y de pequeños fabricantes) del Salvaje Oeste. Otra habilidad que hemos incluido en la lista, pese a que su uso no se suele generalizar (ni tiene un cuerpo de conocimiento científico) hasta el NT 6 es Demoliciones. Normalmente los usos de explosivos en el NT 5 se harían con Ciencia (Química), pero creemos que es más apropiado para la ambientación que se haga con Demoliciones.</p><p>Como nota adicional, Peacemaker ignora las reglas de NT, por eso no se han incluido ninguno de los talentos asociados a este ni las habilidades hacen referencia al NT. también las ballestas. Consulta el capítulo 9 (página 132) para ver el uso de esta habilidad.</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 85",
+  "clave": "armasLargas",
+  "especialidad": "",
+  "categoria": "combate",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": false,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

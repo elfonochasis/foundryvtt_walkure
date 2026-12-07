@@ -1,0 +1,62 @@
+{
+ "_id": "mY7boVD3Xvgz73DD",
+ "_key": "!items!mY7boVD3Xvgz73DD",
+ "name": "Parker Brothers Shotgun",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/fusil.svg",
+ "system": {
+  "descripcion": "<p>Fabricación: 1880-1900. Si el daño realizado (tras restar la RD) es o más, el daño aumenta en 2. Utiliza munición escopeta de calibre 12 o de calibre 10.</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 195",
+  "categoria": "larga",
+  "habilidad": "",
+  "dano": "3",
+  "alcance": "3/30/60",
+  "cdf": "2 AS",
+  "cargador": "2",
+  "fiabilidad": 4,
+  "acRecarga": "4",
+  "municion": {
+   "value": 2,
+   "max": 2
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 2.1,
+  "nacionalidad": "",
+  "nt": "5",
+  "coste": "115 $",
+  "notas": "Fabricación: 1880-1900. Si el daño realizado (tras restar la RD) es o más, el daño aumenta en 2. Utiliza munición escopeta de calibre 12 o de calibre 10.",
+  "danoFatiga": false,
+  "dosManos": true,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "u46YXKlanxq8Jpi0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

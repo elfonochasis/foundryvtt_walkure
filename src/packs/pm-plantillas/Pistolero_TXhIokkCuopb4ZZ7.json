@@ -1,0 +1,129 @@
+{
+ "_id": "TXhIokkCuopb4ZZ7",
+ "_key": "!items!TXhIokkCuopb4ZZ7",
+ "name": "Pistolero",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>El clásico pistolero que se contrata para matar a alguien o para protegerse de otros pistoleros. Puede ser un cazarrecompensas, un héroe de sombrero blanco que protege a poblaciones pobres de malvados terratenientes y de ataques indios o un asesino sin escrúpulos que acompaña a una banda de forajidos solo por diversión.</p><p><b>Habilidades:</b> Etiqueta 0, Armas Cortas +3, Agilidad +3, Montar +1, Intimidar +2, Atención +2, Averiguar Intenciones +1, Pelea +1, Delito +1, Sigilo +1, Engañar +1, Supervivencia +1, Escalar 0, Vigor +3, Esquivar +2, Voluntad +2</p><p><b>Talentos:</b> Amartillado Rápido (3 PD) y Pistolero (8 PD)</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 70",
+  "epoca": "europeos",
+  "coste": 100,
+  "habilidades": [
+   {
+    "nombre": "Etiqueta",
+    "clave": "etiqueta",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Armas Cortas",
+    "clave": "armasCortas",
+    "especialidad": "",
+    "nivel": 3
+   },
+   {
+    "nombre": "Agilidad",
+    "clave": "agilidad",
+    "especialidad": "",
+    "nivel": 3
+   },
+   {
+    "nombre": "Montar",
+    "clave": "montar",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Intimidar",
+    "clave": "intimidar",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Atención",
+    "clave": "atencion",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Averiguar Intenciones",
+    "clave": "averiguarIntenciones",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Pelea",
+    "clave": "pelea",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Delito",
+    "clave": "delito",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Sigilo",
+    "clave": "sigilo",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Engañar",
+    "clave": "enganar",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Supervivencia",
+    "clave": "supervivencia",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Escalar",
+    "clave": "escalar",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Vigor",
+    "clave": "vigor",
+    "especialidad": "",
+    "nivel": 3
+   },
+   {
+    "nombre": "Esquivar",
+    "clave": "esquivar",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Voluntad",
+    "clave": "voluntad",
+    "especialidad": "",
+    "nivel": 2
+   }
+  ],
+  "talentos": "Amartillado Rápido (3 PD) y Pistolero (8 PD)",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "8NVjtqz4XZBGHzsX",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

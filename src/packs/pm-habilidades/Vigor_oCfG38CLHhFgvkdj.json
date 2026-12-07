@@ -1,0 +1,35 @@
+{
+ "_id": "oCfG38CLHhFgvkdj",
+ "_key": "!items!oCfG38CLHhFgvkdj",
+ "name": "Vigor",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Esta habilidad se utiliza para todas las actividades físicas que impliquen potencia muscular y resistencia, como cargar peso, correr durante mucho rato o saltar repetidamente. No solo implica mayor resistencia y aguante, sino también el conocimiento necesario para no realizar tanto esfuerzo al llevar a cabo una actividad física.</p><p>En el caso concreto de correr, si superas una tirada de Vigor, ese turno tu MOV se puede ver multiplicado. Esto no afecta al coste en AC de moverse, pero proporciona un –1 a la acción ese turno y 1 PF. Esta tirada se hace antes de moverse para saber cuál será el MOV total del personaje ese turno.</p><p>La dificultad de una tirada de Vigor depende de lo que se quiera hacer:</p><ul><li>Dificultad 5: ponerse una mochila de 25 kg, subir una escalera saltando varios escalones a la vez.</li><li>Dificultad 9: llevar a una persona durante 10 minutos, multiplicar el MOV por 1,5.</li><li>Dificultad 11: cargar con 25 kg durante 8 horas, multiplicar el MOV por 1,75.</li><li>Dificultad 13: cargar con 100 kg durante varias horas, multiplicar el MOV por 2.</li></ul><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 91",
+  "clave": "vigor",
+  "especialidad": "",
+  "categoria": "fisica",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": false,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

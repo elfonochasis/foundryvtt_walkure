@@ -1,0 +1,41 @@
+{
+ "_id": "XhuKvh8WDEoBbbQl",
+ "_key": "!items!XhuKvh8WDEoBbbQl",
+ "name": "Mecánico Innato",
+ "type": "talento",
+ "img": "systems/cdb-engine/assets/icons/talento.svg",
+ "system": {
+  "descripcion": "<p>El personaje tiene una virtud innata para tratar con toda clase de mecanismos y artilugios, por lo que sumará +1 por nivel a cualquier tirada de Mecánica que haga para reparar un objeto que tenga componentes mecánicos, hasta un máximo de +2.</p><h4>Mecánico Innato</h4><p>Requisito: habilidad Mecánica entrenada</p><p>El personaje tiene un +1 a las tiradas de Mecánica que haga para reparar un objeto. Coste: 4 PD</p><h4>Mecánico Experimentado</h4><p>Requisito: talento Mecánico Innato. Habilidad Mecánica a +3 o más</p><p>El personaje tiene un +1 adicional a las tiradas de Mecánica bajo las mismas condiciones. Coste: 4 PD</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 98",
+  "coste": 4,
+  "nivel": 1,
+  "nivelMax": 2,
+  "efecto": "Requisito: habilidad Mecánica entrenada El personaje tiene un +1 a las tiradas de Mecánica que haga para reparar un objeto.. Costes: 4, 4 PD.",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

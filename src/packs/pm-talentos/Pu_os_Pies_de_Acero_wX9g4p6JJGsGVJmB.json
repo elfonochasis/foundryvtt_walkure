@@ -1,0 +1,41 @@
+{
+ "_id": "wX9g4p6JJGsGVJmB",
+ "_key": "!items!wX9g4p6JJGsGVJmB",
+ "name": "Puños/Pies de Acero",
+ "type": "talento",
+ "img": "systems/cdb-engine/assets/icons/talento.svg",
+ "system": {
+  "descripcion": "<p>Las distintas opciones de este talento permiten al personaje pegar puñetazos o patadas haciendo más daño del normal. Puños de Acero aumenta en 1 la BD por nivel del personaje al pegar puñetazos cada vez que se adquiere. Pies de Acero aumenta en 1 la BD por nivel al pegar patadas. Si se quieren tener los dos, se deben adquirir por separado. Ambos talentos tienen un máximo de dos niveles.</p><h4>Puños de Hierro</h4><p>Requisito: habilidad Pelea entrenada</p><p>El personaje tiene un +1 a la BD al atacar con las manos, como en la maniobra puñetazo. Coste: 7 PD</p><h4>Puños de Acero</h4><p>Requisito: talento Puños de Hierro. Habilidad Pelea a +3 o más</p><p>El personaje tiene un +1 adicional a la BD bajo las mismas condiciones. Coste: 7 PD</p><h4>Pies de Hierro</h4><p>Requisito: habilidad Pelea entrenada</p><p>El personaje tiene un +1 a la BD al atacar con sus pies, como en la maniobra patada. Coste: 7 PD</p><h4>Pies de Acero</h4><p>Requisito: talento Pies de Hierro. Habilidad Pelea a +3 o más</p><p>El personaje tiene un +1 adicional a la BD bajo las mismas condiciones. Coste: 7 PD</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 99",
+  "coste": 7,
+  "nivel": 1,
+  "nivelMax": 4,
+  "efecto": "Requisito: habilidad Pelea entrenada El personaje tiene un +1 a la BD al atacar con las manos, como en la maniobra puñetazo.. Costes: 7, 7, 7, 7 PD.",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

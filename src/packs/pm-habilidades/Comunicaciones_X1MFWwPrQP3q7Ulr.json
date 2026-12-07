@@ -1,0 +1,35 @@
+{
+ "_id": "X1MFWwPrQP3q7Ulr",
+ "_key": "!items!X1MFWwPrQP3q7Ulr",
+ "name": "Comunicaciones",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Conocimiento y habilidad en el manejo de aparatos de comunicaciones, sean del rango y tipo que sean. La dificultad depende del tipo de comunicación que se utilice y de su estado, que además marcará su alcance máximo. Ciertas condiciones climatológicas pueden aumentar la dificultad de la tarea.</p><p>Los sistemas de comunicaciones más usuales son señales de humo, banderas de colores, señales de tambor o toques de cuerno. El telégrafo aparece en 1840, y en 1866 los Estados Unidos estaban conectados con Europa, por lo que a partir de esas fechas esta habilidad cobra más importancia.</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 87",
+  "clave": "comunicaciones",
+  "especialidad": "",
+  "categoria": "tecnica",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": false,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

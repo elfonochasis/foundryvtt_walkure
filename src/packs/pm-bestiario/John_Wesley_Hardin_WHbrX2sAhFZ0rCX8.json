@@ -1,0 +1,673 @@
+{
+ "_id": "WHbrX2sAhFZ0rCX8",
+ "_key": "!actors!WHbrX2sAhFZ0rCX8",
+ "name": "John Wesley Hardin",
+ "type": "pnj",
+ "img": "systems/cdb-engine/assets/retratos/pm-john-wesley-hardin.svg",
+ "system": {
+  "nivelPoder": "normal",
+  "epoca": "europeos",
+  "nacionalidad": "",
+  "rango": "",
+  "ocupacion": "Personaje histórico",
+  "edad": "",
+  "sexo": "",
+  "altura": "",
+  "peso": "",
+  "expediente": "",
+  "secundario": false,
+  "pd": {
+   "recibidos": 218,
+   "experiencia": 0
+  },
+  "destino": {
+   "value": 3
+  },
+  "humanidad": {
+   "comprada": 0,
+   "perdida": 0
+  },
+  "estres": 25,
+  "heridas": {
+   "marcadas": 0
+  },
+  "fatiga": {
+   "marcadas": 0
+  },
+  "combate": {
+   "acGastadas": 0,
+   "ataques": 0,
+   "defensas": 0,
+   "apuntado": 0
+  },
+  "mods": {
+   "ac": 3,
+   "ini": 2,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  },
+  "dinero": 0,
+  "biografia": "<p>John Hardin mató a su primer hombre a la tierna edad de quince años, un exesclavo con el que había discutido. Asustado por las posibles represalias, escapó junto a Frank Polk, otro notorio fuera whisky de la ley. Durante el tiempo que anduvo por el condado, nuestro hombre mató a un hombre por una botella de tras una apuesta, a un par de soldados y a un muchacho negro en el condado de León (Texas). La lista de sus asesinatos seguió creciendo: en 1870, mató a Benjamin Bradley por amenazarlo mientras saloon. jugaban una partida de cartas. En Horn Hill, mató a un hombre en un tiroteo después de una discusión en un</p><ul><li>Menos de una semana después, en las cercanías</li></ul><p>de Kosse, Hardin le voló la cabeza al proxeneta de una prostituta a la que estaba acompañando cuando le exigió el dinero que le correspondía.</p><p>En 1871, Hardin fue arrestado por el asesinato del</p><ul><li>de Waco. Cuando iba a ser trasladado de la prisión,</li></ul><p>consiguió escapar y fue a refugiarse con sus primos, los Clements, en Gonzales, al sur de Texas, donde comenzó a trabajar como vaquero, pero durante esta época no cesaron las riñas (y muertes) provocadas por Hardin.</p><p>En Abilene, Hardin conocería al propio Wild Bill Hickok y no tardaría en crear problemas a la ciudad y al propio Hickok. Una noche, tras beber toda la tarde, Hardin marchó a dormir a su habitación del hotel American junto a su compadre Couger, que se alojaba en la habitación contigua. En mitad de la noche, aún borracho, los ronquidos de Couger despertaron a Hardin, que no dudó en disparar a través de la fina pared de madera que separaba ambas estancias con la intención de despertar a Couger y acabar con los ronquidos, con tan mala suerte que una de las balas alcanzó a Couger en la cabeza y lo mató en el acto. Hardin supo de inmediato que tendría problemas con Hickok, así que huyó a toda prisa de Abilene, todavía achispado.</p><p>En 1873, Hardin asesinó en duelo al ayundante del de Brown, Charles Webb. Tras su huida, a punto de ser rangers linchado por una multitud furiosa, Hardin marchó a esconderse en la frontera entre Alabama y Florida. Fueron los de Texas quienes finalmente lo capturaron mientras viajaba en tren rumbo a Pensacola (Florida). Hardin fue juzgado por el asesinato de Webb en 1878 y sentenciado a veinticinco años de prisión, de los que solo cumplió diecisiete.</p><p>Tenía cuarenta años cuando regresó a Texas. Un representante de la ley de El Paso, John Selman Jr., detuvo a una prostituta que acompañaba a Hardin esa noche. Hardin se enfrentó a Selman y le golpeó violentamente la cabeza con su revólver. En represalia, el padre del chico, el alguacil John Selman, antiguo forajido, se le acercó por detrás mientras Hardin jugaba a los dados y le disparó en la cabeza, matándolo al instante. Cuando Hardin yacía en el suelo, Selman disparó tres veces más sobre él.</p><p>Hardin había cosido las fundas de sus pistolas a su chaleco, de tal manera que las culatas de los dos revólveres quedaran cruzadas sobre su pecho, lo que le permitía asir ambas con la rapidez de una centella.</p><p><b>Talentos:</b> Ambidiestro, Amartillado Rápido, Desenfundado Rápido, Duelista, Pistolero, Puntería Zen, Rapidez, Recarga Rápida (proyectiles de cartucho del calibre .38 Colt), Reflejos Extremadamente Rápidos y Sin Miedo.</p><p><b>Equipo:</b> Colt 1877 «Lightning»: Daño +3, Alcance 2/40/80, CdF 3DA, Fiabilidad 3, AC Recargar Proyectil 4, Munición 6 Henry Model «Thunder»: (proyectiles de cartucho del calibre .38 Colt), Estorbo 1. Daño +4, Alcance 4/70/100, CdF 2AS, Fiabilidad 3, AC Recargar Proyectil 4, Munición 5 (proyectiles de cartucho del calibre .44), Estorbo 1,2.</p><p class=\"wk-hint\">Ficha de Peacemaker, pág. 251: INI 6, AC 11, MOV 3, RD 0, BD 1, heridas 6/9/11/13/14, fatiga 7/11/14/16/17.</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "notas": "<p><b>Talentos:</b> Ambidiestro, Amartillado Rápido, Desenfundado Rápido, Duelista, Pistolero, Puntería Zen, Rapidez, Recarga Rápida (proyectiles de cartucho del calibre .38 Colt), Reflejos Extremadamente Rápidos y Sin Miedo</p><p><b>Equipo:</b> Colt 1877 «Lightning»: Daño +3, Alcance 2/40/80, CdF 3DA, Fiabilidad 3, AC Recargar Proyectil 4, Munición 6 Henry Model «Thunder»: (proyectiles de cartucho del calibre .38 Colt), Estorbo 1. Daño +4, Alcance 4/70/100, CdF 2AS, Fiabilidad 3, AC Recargar Proyectil 4, Munición 5 (proyectiles de cartucho del calibre .44), Estorbo 1,2.</p>"
+ },
+ "items": [
+  {
+   "_id": "aUog9QDuVutaUayS",
+   "_key": "!actors.items!WHbrX2sAhFZ0rCX8.aUog9QDuVutaUayS",
+   "name": "Agilidad",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "agilidad",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 3,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "bLO3EZsSZogybU2H",
+   "_key": "!actors.items!WHbrX2sAhFZ0rCX8.bLO3EZsSZogybU2H",
+   "name": "Armas Cortas",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "armasCortas",
+    "especialidad": "",
+    "categoria": "combate",
+    "entrenada": true,
+    "nivel": 4,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "tQWjuM0kh1DKG3Gw",
+   "_key": "!actors.items!WHbrX2sAhFZ0rCX8.tQWjuM0kh1DKG3Gw",
+   "name": "Atencion",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "atencion",
+    "especialidad": "",
+    "categoria": "percepcion",
+    "entrenada": true,
+    "nivel": 3,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "duM1lLlQILgOE9qq",
+   "_key": "!actors.items!WHbrX2sAhFZ0rCX8.duM1lLlQILgOE9qq",
+   "name": "Averiguar Intenciones",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "averiguarIntenciones",
+    "especialidad": "",
+    "categoria": "social",
+    "entrenada": true,
+    "nivel": 4,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "UlXUGAQUr5Bk0R5l",
+   "_key": "!actors.items!WHbrX2sAhFZ0rCX8.UlXUGAQUr5Bk0R5l",
+   "name": "Delito",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "delito",
+    "especialidad": "",
+    "categoria": "social",
+    "entrenada": true,
+    "nivel": 2,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "xIa5OGt5T3TtbURc",
+   "_key": "!actors.items!WHbrX2sAhFZ0rCX8.xIa5OGt5T3TtbURc",
+   "name": "Escalar",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "escalar",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 0,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "e2rm9eNQ6AhhMQxb",
+   "_key": "!actors.items!WHbrX2sAhFZ0rCX8.e2rm9eNQ6AhhMQxb",
+   "name": "Esquivar",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "esquivar",
+    "especialidad": "",
+    "categoria": "combate",
+    "entrenada": true,
+    "nivel": 3,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "ySVBYfQazxHodtIe",
+   "_key": "!actors.items!WHbrX2sAhFZ0rCX8.ySVBYfQazxHodtIe",
+   "name": "Intimidar",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "intimidar",
+    "especialidad": "",
+    "categoria": "social",
+    "entrenada": true,
+    "nivel": 3,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "E4Gmp4HpEVemx7A5",
+   "_key": "!actors.items!WHbrX2sAhFZ0rCX8.E4Gmp4HpEVemx7A5",
+   "name": "Montar",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "montar",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 2,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "yin9kv9y17kMWVns",
+   "_key": "!actors.items!WHbrX2sAhFZ0rCX8.yin9kv9y17kMWVns",
+   "name": "Oficio (Ganadero)",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "oficio",
+    "especialidad": "Ganadero",
+    "categoria": "tecnica",
+    "entrenada": true,
+    "nivel": 2,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "OnPBg8Zi6n3w0e79",
+   "_key": "!actors.items!WHbrX2sAhFZ0rCX8.OnPBg8Zi6n3w0e79",
+   "name": "Pelea",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "pelea",
+    "especialidad": "",
+    "categoria": "combate",
+    "entrenada": true,
+    "nivel": 1,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "n9hgub20CRQD8xLd",
+   "_key": "!actors.items!WHbrX2sAhFZ0rCX8.n9hgub20CRQD8xLd",
+   "name": "Sigilo",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "sigilo",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 2,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "ORZMIy1zG45VUsAc",
+   "_key": "!actors.items!WHbrX2sAhFZ0rCX8.ORZMIy1zG45VUsAc",
+   "name": "Supervivencia",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "supervivencia",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 2,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "4ol19gWQGUCcB0Vh",
+   "_key": "!actors.items!WHbrX2sAhFZ0rCX8.4ol19gWQGUCcB0Vh",
+   "name": "Vigor",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "vigor",
+    "especialidad": "",
+    "categoria": "fisica",
+    "entrenada": true,
+    "nivel": 3,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "GxFwLC8TxVjRmfhZ",
+   "_key": "!actors.items!WHbrX2sAhFZ0rCX8.GxFwLC8TxVjRmfhZ",
+   "name": "Voluntad",
+   "type": "habilidad",
+   "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "clave": "voluntad",
+    "especialidad": "",
+    "categoria": "mental",
+    "entrenada": true,
+    "nivel": 2,
+    "entrenadaGratis": true,
+    "nivelGratis": 0,
+    "usaNT": false,
+    "nt": 0
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "YnxdNmmhyV8Fe5Hm",
+   "_key": "!actors.items!WHbrX2sAhFZ0rCX8.YnxdNmmhyV8Fe5Hm",
+   "name": "Una bala en la cara demuestra puntería, pero en las cervicales demuestra puntería y buen juicio",
+   "type": "aspecto",
+   "img": "systems/cdb-engine/assets/icons/aspecto.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "aplicacion": "",
+    "invocacion": ""
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  },
+  {
+   "_id": "d8bVVNxsdQIvlV8t",
+   "_key": "!actors.items!WHbrX2sAhFZ0rCX8.d8bVVNxsdQIvlV8t",
+   "name": "Nunca mato a nadie que no merezca morir",
+   "type": "aspecto",
+   "img": "systems/cdb-engine/assets/icons/aspecto.svg",
+   "system": {
+    "descripcion": "",
+    "referencia": "",
+    "aplicacion": "",
+    "invocacion": ""
+   },
+   "effects": [],
+   "flags": {},
+   "folder": null,
+   "sort": 0,
+   "ownership": {
+    "default": 0
+   },
+   "_stats": {
+    "coreVersion": "13.351",
+    "systemId": "walkure",
+    "systemVersion": "1.0.0",
+    "createdTime": 1764800000000,
+    "modifiedTime": 1764800000000,
+    "lastModifiedBy": null
+   }
+  }
+ ],
+ "effects": [],
+ "folder": "xcY7WICpuPwqMcbh",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "flags": {},
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ },
+ "prototypeToken": {
+  "name": "John Wesley Hardin",
+  "displayName": 20,
+  "actorLink": true,
+  "width": 1,
+  "height": 1,
+  "texture": {
+   "src": "systems/cdb-engine/assets/retratos/pm-john-wesley-hardin.svg"
+  },
+  "disposition": 0,
+  "displayBars": 20,
+  "bar1": {
+   "attribute": "pv"
+  },
+  "bar2": {
+   "attribute": "pf"
+  }
+ }
+}

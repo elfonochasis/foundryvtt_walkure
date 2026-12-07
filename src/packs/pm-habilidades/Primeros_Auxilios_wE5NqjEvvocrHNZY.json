@@ -1,0 +1,35 @@
+{
+ "_id": "wE5NqjEvvocrHNZY",
+ "_key": "!items!wE5NqjEvvocrHNZY",
+ "name": "Primeros Auxilios",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>La capacidad y el conocimiento para administrar tratamiento médico de emergencia. Solo se puede aplicar Primeros Auxilios a una persona durante la hora siguiente a que haya recibido daño, una sola vez por combate. Si el daño no se cura por completo, se necesitará entonces una tirada de Ciencia (Biología para animales, Medicina para personas). Además, solo se puede usar para tratar rasguños y heridas. Curar heridas graves, a incapacitados y moribundos requiere el uso de Ciencia (Biología o Medicina).</p><p>Un resultado mínimo de 9 en una tirada de Primeros Auxilios cura 1 PV, más otro PV por cada grado de éxito de la tirada. Las condiciones de trabajo también afectan a la tirada:</p><ul><li>Actuar en una instalación preparada, como una ambulancia o un hospital: –2 a la dificultad.</li><li>Utilizar un botiquín estándar: sin ajustes.</li><li>Trabajar sin botiquín, en circunstancias difíciles (en medio de una tormenta, por ejemplo): +2 a la dificultad.</li></ul><p>Esta habilidad requiere el uso de un botiquín básico. Para ver cómo funcionan estas distintas tecnologías, ver el capítulo 9 (página 144).</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 91",
+  "clave": "primerosAuxilios",
+  "especialidad": "",
+  "categoria": "tecnica",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": false,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

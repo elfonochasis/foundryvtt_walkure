@@ -1,0 +1,41 @@
+{
+ "_id": "9BlnMbSijMzsGEFC",
+ "_key": "!items!9BlnMbSijMzsGEFC",
+ "name": "Guerrero Indio",
+ "type": "talento",
+ "img": "systems/cdb-engine/assets/icons/talento.svg",
+ "system": {
+  "descripcion": "<p>Requisito: habilidad Armas a Una Mano a +3 o más y Armas Arrojadizas entrenada, o habilidad Armas Arrojadizas a +3 o más y Armas a Una Mano entrenada</p><p>El personaje es un maestro en la lucha con armas cuerpo a cuerpo que habitualmente usan los nativos americanos: cuchillos, hachas, lanzas, etcétera.</p><p>Este talento permite realizar las maniobras bloqueo, golpe en el aire y sentidos de combate. El personaje deberá escoger un grupo de armas arrojadizas entre cuchillos y hachas o jabalinas y lanzas, con el que las maniobras de atacar con armas de una mano le costarán 1 AC menos. Además, en la tabla de armas arrojadizas (página 159) usa la columna de alcance extendido en lugar de la de alcance estándar, como si tuviese el talento Alcance Extendido. Consulta el capítulo 9 (página 130) para ver el uso de las maniobras. Coste: 10 PD</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 97",
+  "coste": 10,
+  "nivel": 1,
+  "nivelMax": 1,
+  "efecto": "Requisito: habilidad Armas a Una Mano a +3 o más y Armas Arrojadizas entrenada, o habilidad Armas Arrojadizas a +3 o más y Armas a Una Mano entrenada El personaje es un maestro en la lucha con armas cuerpo a cuerpo que habitualmente usan los nativos americanos: cuchillos, hachas, lanzas, etcétera. Este talento permite realizar las maniobras bloqueo, golpe en el aire y sentidos de combate. El personaje deberá escoger un grupo de armas arrojadizas entre cuchillos y hachas o jabalinas y lanzas, con el que las maniobras de atacar con armas de una mano le costarán 1 AC menos. Además, en la tabla de armas arrojadizas (página 159) usa la columna de alcance extendido en lugar de la de alcance estándar, como si tuviese el talento Alcance Extendido. Consulta el capítulo 9 (página 130) para ver el uso de las maniobras.. ",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

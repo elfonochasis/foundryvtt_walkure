@@ -1,0 +1,35 @@
+{
+ "_id": "t6A12GlIe5rShHVB",
+ "_key": "!items!t6A12GlIe5rShHVB",
+ "name": "Etiqueta",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Conocimiento de las convenciones, costumbres, usos y actitudes sociales. Una tirada de Etiqueta permite interactuar adecuadamente con otras personas para adquirir información o en general tratar con personas sin resultar ofensivo. Si se trata de una relación social en la que no se está intentando persuadir, engañar o intimidar pero es necesaria una tirada, probablemente esta se realizará con Etiqueta.</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 89",
+  "clave": "etiqueta",
+  "especialidad": "",
+  "categoria": "social",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": false,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

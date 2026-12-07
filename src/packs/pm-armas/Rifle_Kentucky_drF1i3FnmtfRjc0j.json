@@ -1,0 +1,62 @@
+{
+ "_id": "drF1i3FnmtfRjc0j",
+ "_key": "!items!drF1i3FnmtfRjc0j",
+ "name": "Rifle Kentucky",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/fusil.svg",
+ "system": {
+  "descripcion": "<p>Fabricación: 1700-1900. Utiliza munición de bola del calibre .44.</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 192",
+  "categoria": "larga",
+  "habilidad": "",
+  "dano": "3",
+  "alcance": "5/180/360",
+  "cdf": "1 AS",
+  "cargador": "1",
+  "fiabilidad": 5,
+  "acRecarga": "24",
+  "municion": {
+   "value": 1,
+   "max": 1
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 2.4,
+  "nacionalidad": "",
+  "nt": "5",
+  "coste": "47 $",
+  "notas": "Fabricación: 1700-1900. Utiliza munición de bola del calibre .44.",
+  "danoFatiga": false,
+  "dosManos": true,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "u46YXKlanxq8Jpi0",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

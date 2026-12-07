@@ -1,0 +1,41 @@
+{
+ "_id": "kzcYgVhGSodlI5VT",
+ "_key": "!items!kzcYgVhGSodlI5VT",
+ "name": "Sentidos Agudos",
+ "type": "talento",
+ "img": "systems/cdb-engine/assets/icons/talento.svg",
+ "system": {
+  "descripcion": "<p>Sea por el motivo que sea, los sentidos del personaje son más agudos que los de otras personas. Al adquirir este talento, se escoge un sentido, y cada nivel (hasta un máximo de dos niveles por sentido) proporciona un +1 a las tiradas de Atención en las que ese sentido influya. Se puede escoger este talento varias veces para incluir distintos sentidos.</p><p>A continuación mostramos los dos niveles de los sentidos más comunes: Vista, Oído y Olfato. Tacto y Gusto serían mecánicamente idénticos al resto de sentidos.</p><h4>Sentidos Agudos (Vista)</h4><p>Requisito: habilidad Atención entrenada</p><p>El personaje tiene un sentido de la vista más desarrollado que el resto de personas. Obtiene un +1 a las tiradas de Atención en las que la vista sea determinante. Coste: 5 PD</p><h4>Sentidos Extremadamente Agudos (Vista)</h4><p>Requisito: talento Sentidos Agudos (Vista). Habilidad Atención a +3 o más</p><p>El personaje ha aprendido a sacar un gran provecho de sus agudos sentidos. Obtiene un +1 adicional a las tiradas de Atención bajo las mismas condiciones. Coste: 5 PD</p><h4>Sentidos Agudos (Oído)</h4><p>Requisito: habilidad Atención entrenada</p><p>El personaje tiene un sentido del oído más desarrollado que el resto de personas. Obtiene un +1 a las tiradas de Atención en las que el oído sea determinante. Coste: 5 PD</p><h4>Sentidos Extremadamente Agudos (Oído)</h4><p>Requisito: talento Sentidos Agudos (Oído). Habilidad Atención a +3 o más</p><p>El personaje ha aprendido a sacar un gran provecho de sus agudos sentidos. Obtiene un +1 adicional a las tiradas de Atención bajo las mismas condiciones. Coste: 5 PD</p><h4>Sentidos Agudos (Olfato)</h4><p>Requisito: habilidad Atención entrenada El personaje tiene un sentido del olfato más desarrollado que el resto de personas. Obtiene un +1 a las tiradas de Atención en las que el olfato sea determinante. Coste: 5 PD</p><h4>Sentidos Extremadamente Agudos (Olfato)</h4><p>Requisito: talento Sentidos Agudos (Olfato). Habilidad Atención a +3 o más</p><p>El personaje ha aprendido a sacar un gran provecho de sus agudos sentidos. Obtiene un +1 adicional a las tiradas de Atención bajo las mismas condiciones. Coste: 5 PD</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 101",
+  "coste": 5,
+  "nivel": 1,
+  "nivelMax": 6,
+  "efecto": "Requisito: habilidad Atención entrenada El personaje tiene un sentido de la vista más desarrollado que el resto de personas. Obtiene un +1 a las tiradas de Atención en las que la vista sea determinante.. Costes: 5, 5, 5, 5, 5, 5 PD.",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

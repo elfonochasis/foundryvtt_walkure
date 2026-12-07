@@ -1,0 +1,46 @@
+{
+ "_id": "uv0CZPgjAYrK7OvE",
+ "_key": "!items!uv0CZPgjAYrK7OvE",
+ "name": "Chaleco de seda",
+ "type": "armadura",
+ "img": "systems/cdb-engine/assets/icons/armadura.svg",
+ "system": {
+  "descripcion": "<p>Proporciona un +1 a las tiradas de reacción. Solo cubre el torso. Se puede combinar con unas Ropas normales, pero entonces en el torso solo se aplica el chaleco a efectos de RD y al recibir daño el chaleco perderá el bono a las tiradas de reacción.</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 216",
+  "rd": 1,
+  "rdLaser": 0,
+  "ac": 0,
+  "estorbo": 0.2,
+  "autonomia": "",
+  "cobertura": "torso",
+  "nt": "5",
+  "coste": "5 $",
+  "notas": "Proporciona un +1 a las tiradas de reacción. Solo cubre el torso. Se puede combinar con unas Ropas normales, pero entonces en el torso solo se aplica el chaleco a efectos de RD y al recibir daño el chaleco perderá el bono a las tiradas de reacción.",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "RWVrB65t304NUXMX",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

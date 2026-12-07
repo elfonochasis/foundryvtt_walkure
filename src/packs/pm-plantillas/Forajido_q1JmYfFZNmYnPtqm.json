@@ -1,0 +1,129 @@
+{
+ "_id": "q1JmYfFZNmYnPtqm",
+ "_key": "!items!q1JmYfFZNmYnPtqm",
+ "name": "Forajido",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Personajes al margen de la ley que se dedican al robo, especialmente por asalto, al pillaje y, más raramente, al contrabando y al secuestro. Para representar a ladrones de ganado está la plantilla de Cuatrero.</p><p><b>Habilidades:</b> Agilidad +2, Esquivar +1, Armas Cortas +3, Montar +3, Armas a Una Mano +1, Intimidar +1, Atención +2, Pelea +1, Supervivencia +1, Averiguar Intenciones +1, Sigilo +2, Delito +1, Engañar +1, Vigor +2, Escalar +1, Voluntad +2</p><p><b>Talentos:</b> Escoge talentos por un valor total de 10 PD entre: Amarti- llado Rápido (3 PD), Desenfundado Rápido (3 PD), Duelista (6 PD), Jine- te Experto (5 PD), Puños/Pies de Acero (7 PD), Puntería a Caballo (6 PD), Puntería Zen (4 PD), Recarga Rápida (4 PD), Resistencia al Daño (7 PD), Sentidos Agudos (5 PD) y Sin Miedo (5 PD)</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 66",
+  "epoca": "europeos",
+  "coste": 100,
+  "habilidades": [
+   {
+    "nombre": "Agilidad",
+    "clave": "agilidad",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Esquivar",
+    "clave": "esquivar",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Armas Cortas",
+    "clave": "armasCortas",
+    "especialidad": "",
+    "nivel": 3
+   },
+   {
+    "nombre": "Montar",
+    "clave": "montar",
+    "especialidad": "",
+    "nivel": 3
+   },
+   {
+    "nombre": "Armas a Una Mano",
+    "clave": "armas1M",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Intimidar",
+    "clave": "intimidar",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Atención",
+    "clave": "atencion",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Pelea",
+    "clave": "pelea",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Supervivencia",
+    "clave": "supervivencia",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Averiguar Intenciones",
+    "clave": "averiguarIntenciones",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Sigilo",
+    "clave": "sigilo",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Delito",
+    "clave": "delito",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Engañar",
+    "clave": "enganar",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Vigor",
+    "clave": "vigor",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Escalar",
+    "clave": "escalar",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Voluntad",
+    "clave": "voluntad",
+    "especialidad": "",
+    "nivel": 2
+   }
+  ],
+  "talentos": "Escoge talentos por un valor total de 10 PD entre: Amarti- llado Rápido (3 PD), Desenfundado Rápido (3 PD), Duelista (6 PD), Jine- te Experto (5 PD), Puños/Pies de Acero (7 PD), Puntería a Caballo (6 PD), Puntería Zen (4 PD), Recarga Rápida (4 PD), Resistencia al Daño (7 PD), Sentidos Agudos (5 PD) y Sin Miedo (5 PD)",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "8NVjtqz4XZBGHzsX",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

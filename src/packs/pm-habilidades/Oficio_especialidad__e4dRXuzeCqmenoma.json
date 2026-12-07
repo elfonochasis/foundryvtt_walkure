@@ -1,0 +1,35 @@
+{
+ "_id": "e4dRXuzeCqmenoma",
+ "_key": "!items!e4dRXuzeCqmenoma",
+ "name": "Oficio (especialidad)",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Se trata de un grupo de habilidades que representan distintos oficios y proporcionan una fuente de ingresos.</p><p>Las especialidades de Oficio son muy variadas. A continuación incluimos una lista como referencia: abogado, camarero, cocinero, escribano, ganadero, granjero, herrero, juez, minero, molinero, panadero, soldado, etcétera. Su uso, como en otras habilidades con especialización, puede ser tanto teórico como práctico.</p><p>A discreción del DJ, con esta habilidad se puede hacer algo que cubra otra (salvo en el caso de habilidades de armas o combate), pero a un nivel de dificultad superior.</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 90",
+  "clave": "oficio",
+  "especialidad": "",
+  "categoria": "tecnica",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": false,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

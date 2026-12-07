@@ -1,0 +1,40 @@
+{
+ "_id": "prrBD4AgPeNok7wM",
+ "_key": "!items!prrBD4AgPeNok7wM",
+ "name": "Metabolismo Debilitado",
+ "type": "limitacion",
+ "img": "systems/cdb-engine/assets/icons/limitacion.svg",
+ "system": {
+  "descripcion": "<p>Esta limitación representa a aquellas personas que no soportan los cambios en el clima o la alimentación, y también sirve para representar enfermedades autoinmunes (aunque estos males eran desconocidos en la época y la persona que los sufría simplemente era «de constitución débil»). Cuando se produzca un cambio brusco de temperatura, clima o en la dieta del personaje, debe hacer una tirada de Vigor (dificultad 13) para no sufrir un –1 a la acción hasta que lo que ha producido el cambio finalice (o en el caso de comida, hasta que sea digerida). Asimismo, el DJ puede pedir tiradas cuando se viaje o cuando se realicen esfuerzos prolongados. Proporciona 9 PD.</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 107",
+  "pd": 9,
+  "nivel": 1,
+  "nivelMax": 1,
+  "efecto": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,41 @@
+{
+ "_id": "Cubk6jxYZbySjESl",
+ "_key": "!items!Cubk6jxYZbySjESl",
+ "name": "Rico y Poderoso",
+ "type": "talento",
+ "img": "systems/cdb-engine/assets/icons/talento.svg",
+ "system": {
+  "descripcion": "<p>El personaje es asquerosamente rico y eso le proporciona contactos en las altas esferas de la sociedad. Este talento tiene dos efectos:</p><p>Por un lado, al calcular el dinero inicial (ver página 158), el personaje usará la fórmula (2d6 + nivel de habilidad) × 200 en lugar de calcularlo como el resto de personajes ([2d6 × nivel de habilidad] + 10).</p><p>Por otro lado, una vez por partida puede pedirle un favor (caro o difícil, pero nunca peligroso o inviable políticamente) a uno de sus amigos en las altas esferas. A efectos prácticos, sus contactos tienen acceso a personal con la habilidad necesaria a +3. Coste: 10 PD</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 100",
+  "coste": 10,
+  "nivel": 1,
+  "nivelMax": 1,
+  "efecto": "",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

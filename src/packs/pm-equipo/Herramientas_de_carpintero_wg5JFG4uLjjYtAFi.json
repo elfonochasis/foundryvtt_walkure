@@ -1,0 +1,42 @@
+{
+ "_id": "wg5JFG4uLjjYtAFi",
+ "_key": "!items!wg5JFG4uLjjYtAFi",
+ "name": "Herramientas de carpintero",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Compuestas por una azuela, un arco de perforación, varios cinceles, una escuadra, un martillo, una hacha pequeña, un nivel, una vara de medir y una sierra. Estas herramientas son necesarias para usar las habilidades Oficio (Carpintero) y Mecánica (si se trabaja con madera) sin tener un –2. Un taller de carpintero completo contendrá como mínimo cinco veces este material, gran cantidad de maderas diferentes y varias sustancias como breas y</p><ul><li>Tabla de herramientas</li><li>Coste Equipo Estorbo ($)</li><li>Estas herramientas Herramientas 0,8 1,5 dientes al arma, de armero herramientas, pero</li><li>Herramientas Estas herramientas 9 15 de carpintero pintero) y Mecánica</li><li>Herramientas Estas herramientas 10 20 de herrero sin tener un –2.</li><li>Herramientas Estas herramientas 6 10 de mecánico tener un –2.</li><li>Herramientas Estas herramientas 20 10 de minero niería) y Oficio (Minero)</li><li>Herramientas Estas herramientas 1,2 5 de sastre sin tener un –2.</li></ul><p>similares (que no se pueden transportar con facilidad por lo raro y específico de su uso). Pueden llegar a proporcio- Estorbo: 9 nar un +2 a las tiradas, a discreción del DJ. Coste: 15 $</p><p>Estas herramientas son necesarias para usar las habilidades Oficio (Carpintero) y Mecánica (si se trabaja con madera) sin tener un –2.</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 211",
+  "categoria": "herramientas",
+  "cantidad": 1,
+  "estorbo": 9.0,
+  "nt": "5",
+  "coste": "15 $",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "cr7nGRAyVpUMkOpT",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

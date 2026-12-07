@@ -1,0 +1,40 @@
+{
+ "_id": "8ymX9hoKNfY8nlct",
+ "_key": "!items!8ymX9hoKNfY8nlct",
+ "name": "Manos Torpes",
+ "type": "limitacion",
+ "img": "systems/cdb-engine/assets/icons/limitacion.svg",
+ "system": {
+  "descripcion": "<p>El personaje no es capaz de agarrar cosas correctamente, puede que porque tenga una malformación o una herida que no se haya curado bien. Esta limitación da un –1 a todas las tiradas en las que el uso de las manos sea importante. Esto incluye todas las tiradas de combate con armas de fuego. Proporciona 10 PD.</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 107",
+  "pd": 10,
+  "nivel": 1,
+  "nivelMax": 1,
+  "efecto": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

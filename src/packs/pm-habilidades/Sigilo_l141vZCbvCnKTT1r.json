@@ -1,0 +1,35 @@
+{
+ "_id": "l141vZCbvCnKTT1r",
+ "_key": "!items!l141vZCbvCnKTT1r",
+ "name": "Sigilo",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>La habilidad que se usa para moverse sin hacer ruido ni ser visto, para seguir a otros sin ser descubierto y para esconderse. Se realiza la tirada contra la habilidad de Atención del oponente (una tirada de Atención [reconocimiento] solo indicará que hay algo extraño en la zona).</p><p>Los personajes con el talento Escala (Positiva) restan su modificador a la habilidad. Los personajes con la limitación Escala (Negativa) lo suman.</p><p>Si nadie está buscando activamente al personaje en sigilo o no está especialmente atento a si lo siguen, puedes utilizar estas dificultades como ejemplo:</p><ul><li>Dificultad 5: pasar desapercibido en una multitud de miles de personas, evitar ser oído en un puerto, esconderse en una zona boscosa de alguien que te busca en globo aerostático.</li><li>Dificultad 7: pasar desapercibido en una calle transitada, esconderse tras una roca grande.</li><li>Dificultad 11: pasar desapercibido en una calle casi vacía, evitar ser oído al aire libre, esconderse en un soportal, esconderse tras una mesa.</li><li>Dificultad 13: pasar desapercibido en una calle vacía de día, evitar ser oído en un túnel sin otras fuentes de ruido.</li></ul><p>Dificultad 17: seguir a alguien en una zona sin ruido, de día y sin lugares en los que ocultarse; esconderse tras el único árbol de toda la zona.</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 91",
+  "clave": "sigilo",
+  "especialidad": "",
+  "categoria": "fisica",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": false,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

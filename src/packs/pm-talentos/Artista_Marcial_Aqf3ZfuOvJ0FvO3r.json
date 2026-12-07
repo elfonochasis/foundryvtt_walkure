@@ -1,0 +1,41 @@
+{
+ "_id": "Aqf3ZfuOvJ0FvO3r",
+ "_key": "!items!Aqf3ZfuOvJ0FvO3r",
+ "name": "Artista Marcial",
+ "type": "talento",
+ "img": "systems/cdb-engine/assets/icons/talento.svg",
+ "system": {
+  "descripcion": "<p>Requisito: habilidad Pelea a +3 o más</p><p>El personaje es un maestro de las artes marciales. Puede que se haya especializado en artes marciales orientales, en boxeo y artes más «occidentales» o en combate con armas cuerpo a cuerpo.</p><p>Este talento permite realizar las maniobras proyectar, usar la fuerza de otro, bloqueo y golpe en el aire, que solo pueden realizar aquellos que tengan el talento Artista Marcial. Además, las maniobras agarrón, asfixiar, desarmar, escapar y presa cuestan 1 AC menos. Consulta el capítulo 9 (página 130) para ver el uso de las maniobras. Coste: 8 PD</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 94",
+  "coste": 8,
+  "nivel": 1,
+  "nivelMax": 1,
+  "efecto": "Requisito: habilidad Pelea a +3 o más El personaje es un maestro de las artes marciales. Puede que se haya especializado en artes marciales orientales, en boxeo y artes más «occidentales» o en combate con armas cuerpo a cuerpo. Este talento permite realizar las maniobras proyectar, usar la fuerza de otro, bloqueo y golpe en el aire, que solo pueden realizar aquellos que tengan el talento Artista Marcial. Además, las maniobras agarrón, asfixiar, desarmar, escapar y presa cuestan 1 AC menos. Consulta el capítulo 9 (página 130) para ver el uso de las maniobras.. ",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

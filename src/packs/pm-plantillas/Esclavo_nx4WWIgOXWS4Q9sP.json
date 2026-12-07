@@ -1,0 +1,111 @@
+{
+ "_id": "nx4WWIgOXWS4Q9sP",
+ "_key": "!items!nx4WWIgOXWS4Q9sP",
+ "name": "Esclavo",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Esclavos, sean nacidos en el continente americano ya como esclavos o traídos desde África. El personaje conocerá el oficio que desempeñe para su dueño o el oficio del que vivía antes de ser esclavizado.</p><p><b>Habilidades:</b> Oficio (escoge uno) +2, Agilidad +2, Delito +1, Atención +2, Averiguar Intenciones +2, Pelea +1, Escalar 0, Engañar +2, Persuadir +1, Sigilo +2, Esquivar +1, Supervivencia +1, Etiqueta +2</p><p><b>Limitaciones:</b> y Esclavo (–10 PD)</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 60",
+  "epoca": "africanos",
+  "coste": 75,
+  "habilidades": [
+   {
+    "nombre": "Oficio (escoge uno)",
+    "clave": "oficio",
+    "especialidad": "escoge uno",
+    "nivel": 2
+   },
+   {
+    "nombre": "Agilidad",
+    "clave": "agilidad",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Delito",
+    "clave": "delito",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Atención",
+    "clave": "atencion",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Averiguar Intenciones",
+    "clave": "averiguarIntenciones",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Pelea",
+    "clave": "pelea",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Escalar",
+    "clave": "escalar",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Engañar",
+    "clave": "enganar",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Persuadir",
+    "clave": "persuadir",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Sigilo",
+    "clave": "sigilo",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Esquivar",
+    "clave": "esquivar",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Supervivencia",
+    "clave": "supervivencia",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Etiqueta",
+    "clave": "etiqueta",
+    "especialidad": "",
+    "nivel": 2
+   }
+  ],
+  "talentos": "",
+  "aspectos": "",
+  "requisitos": "y Esclavo (–10 PD)"
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "nu3TkIQJWbAIVzwe",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

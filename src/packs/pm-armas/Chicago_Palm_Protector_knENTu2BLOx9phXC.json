@@ -1,0 +1,62 @@
+{
+ "_id": "knENTu2BLOx9phXC",
+ "_key": "!items!knENTu2BLOx9phXC",
+ "name": "Chicago Palm Protector",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/arma.svg",
+ "system": {
+  "descripcion": "<p>Proporciona un +3 al intentar esconderlo. Disparar esta arma cuesta 4 AC, 3 si se tiene el lento Psitolero. Utiliza munición de cartucho del calibre .32 Extra Short.</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 185",
+  "categoria": "corta",
+  "habilidad": "",
+  "dano": "2",
+  "alcance": "2/16/32",
+  "cdf": "2DA",
+  "cargador": "7",
+  "fiabilidad": 3,
+  "acRecarga": "20",
+  "municion": {
+   "value": 7,
+   "max": 7
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 0.3,
+  "nacionalidad": "",
+  "nt": "5",
+  "coste": "15 $",
+  "notas": "Proporciona un +3 al intentar esconderlo. Disparar esta arma cuesta 4 AC, 3 si se tiene el lento Psitolero. Utiliza munición de cartucho del calibre .32 Extra Short.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "uX13zLBpUwUXEbMw",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

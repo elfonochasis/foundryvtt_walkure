@@ -1,0 +1,135 @@
+{
+ "_id": "K8NftyV1eKdK20u6",
+ "_key": "!items!K8NftyV1eKdK20u6",
+ "name": "Asesino",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Este asesino no representa el clásico pistolero que se contrata para matar a alguien en el Salvaje Oeste (figura representada por la plantilla de Pistolero), sino que es un asesino profesional, capaz de usar tanto armas cuerpo a cuerpo y a distancia como sustancias químicas (venenos y demás).</p><p><b>Habilidades:</b> Etiqueta +1, Agilidad +2, Esquivar +1, Armas Cortas +2, Montar +1, Armas a Una Mano +2, Armas Largas +1, Pelea +2, Atención +2, Sigilo +2, Averiguar Intenciones +1, Supervivencia +2, Ciencia (Química) +1, Vigor +2, Delito +2, Voluntad +2, Escalar +1</p><p><b>Talentos:</b> Contactos (5 PD)</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 64",
+  "epoca": "europeos",
+  "coste": 100,
+  "habilidades": [
+   {
+    "nombre": "Etiqueta",
+    "clave": "etiqueta",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Agilidad",
+    "clave": "agilidad",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Esquivar",
+    "clave": "esquivar",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Armas Cortas",
+    "clave": "armasCortas",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Montar",
+    "clave": "montar",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Armas a Una Mano",
+    "clave": "armas1M",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Armas Largas",
+    "clave": "armasLargas",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Pelea",
+    "clave": "pelea",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Atención",
+    "clave": "atencion",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Sigilo",
+    "clave": "sigilo",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Averiguar Intenciones",
+    "clave": "averiguarIntenciones",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Supervivencia",
+    "clave": "supervivencia",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Ciencia (Química)",
+    "clave": "ciencia",
+    "especialidad": "Química",
+    "nivel": 1
+   },
+   {
+    "nombre": "Vigor",
+    "clave": "vigor",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Delito",
+    "clave": "delito",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Voluntad",
+    "clave": "voluntad",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Escalar",
+    "clave": "escalar",
+    "especialidad": "",
+    "nivel": 1
+   }
+  ],
+  "talentos": "Contactos (5 PD)",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "8NVjtqz4XZBGHzsX",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

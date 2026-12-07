@@ -1,0 +1,62 @@
+{
+ "_id": "mWC9O9E7tsAWj4v4",
+ "_key": "!items!mWC9O9E7tsAWj4v4",
+ "name": "Merwin Hulbert Pocket y Pocket Army",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/arma.svg",
+ "system": {
+  "descripcion": "<p>Fabricación: 1880-1883. Proporciona un +1 al intentar esconderlo. Utiliza munición de cartucho del calibre .44 M&amp;H, .44-40 Winchester o .44.</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 181",
+  "categoria": "corta",
+  "habilidad": "",
+  "dano": "3",
+  "alcance": "5/45/60",
+  "cdf": "3DA",
+  "cargador": "6",
+  "fiabilidad": 4,
+  "acRecarga": "3",
+  "municion": {
+   "value": 6,
+   "max": 6
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 0.6,
+  "nacionalidad": "",
+  "nt": "5",
+  "coste": "23 $",
+  "notas": "Fabricación: 1880-1883. Proporciona un +1 al intentar esconderlo. Utiliza munición de cartucho del calibre .44 M&H, .44-40 Winchester o .44.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "uX13zLBpUwUXEbMw",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

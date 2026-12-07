@@ -1,0 +1,40 @@
+{
+ "_id": "ZPJIpxxB4VZexQrS",
+ "_key": "!items!ZPJIpxxB4VZexQrS",
+ "name": "Adicción Grave",
+ "type": "limitacion",
+ "img": "systems/cdb-engine/assets/icons/limitacion.svg",
+ "system": {
+  "descripcion": "<p>El personaje tiene alguna adicción, tanto física como psicológica, a una sustancia fuerte y peligrosa. Cuando lleve tiempo sin consumirla, debe superar una tirada de Vigor de dificultad 11 (+1 por cada ciclo de frecuencia de consumo) para evitar sufrir daño.</p><p>En la tabla de adicciones graves (página 109) encontrarás un listado de las drogas comunes de la época, así como las reglas para gestionar volverse adicto en partida (en el Manual del jugador de CdB Engine puedes encontrar las reglas para crear más, si las necesitas). En la tabla hay las siguientes columnas:</p><ul><li><b>Dosis hasta adicción:</b> Este valor indica, en múltiplos de Vigor, el número de dosis que se pueden consumir antes de tener que hacer una tirada para evitar volverse adicto. Una vez se supera dicho valor, tiene que hacerse una tirada por cada dosis adicional. En paréntesis indicamos el periodo que es necesario pasar sin consumir para limpiar una dosis del cuerpo. Si se pasa ese tiempo sin consumir, el contador de dosis consumidas disminuirá en uno.</li><li><b>Dificultad de volverse adicto:</b> La dificultad que hay que superar en una tirada de Vigor una vez se ha consumido una cantidad superior a la indicada en la columna «Dosis hasta adicción » .</li><li><b>Frecuencia de consumo:</b> Cuando un personaje es adicto, debe tomar la sutancia una vez durante cada ciclo de frecuencia de consumo. Si se consume antes de que pase ese tiempo, se empieza a contar de nuevo.</li></ul><p><b>Efecto de la abstinencia:</b> Cuando el personaje lleve un ciclo completo de frecuencia de consumo sin consumir la sustancia a la que es adicto, debe hacer una tirada de Vigor de dificultad 11 (+1 por cada ciclo adicional sin ingerir la sustancia) para evitar sufrir los efectos de la abstinencia. Esta columna también indica el tiempo tras el que se deja de sufrir la abstinencia. Si tras ese tiempo un exadicto vuelve a consumir la sustancia que le proporcionó la adicción, se considerará que ha llegado automáticamente al valor de dosis hasta adicción y la siguiente dosis le hará tirar de nuevo para volverse adicto.</p><p><b>PD que proprociona:</b> Esta columna indica los PD que porporciona esa adicción si se adquiere al crear el personaje o si se adquiere en juego (lo que, en lugar de darle más PD para gastar, recomendamos que reduzca el valor total de PD del personaje en el número indicado).</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 105",
+  "pd": 0,
+  "nivel": 1,
+  "nivelMax": 1,
+  "efecto": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

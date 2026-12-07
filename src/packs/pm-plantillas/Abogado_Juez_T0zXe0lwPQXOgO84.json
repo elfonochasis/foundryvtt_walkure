@@ -1,0 +1,123 @@
+{
+ "_id": "T0zXe0lwPQXOgO84",
+ "_key": "!items!T0zXe0lwPQXOgO84",
+ "name": "Abogado/Juez",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Un abogado, un juez o, en definitiva, alguien versado en asuntos de la judicatura (como un procurador, un notario o figura similar). Muchos de estos jueces y abogados, por lo menos en las zonas del Oeste menos pobladas, se movían de una población a otra administrando justicia, aunque, en cuanto las poblaciones crecían un poco, no tardaban en tener sus propios jueces y abogados, como sucedió en Tombstone (Arizona).</p><p><b>Habilidades:</b> Armas Cortas 0, Etiqueta +1, Agilidad +2, Esquivar 0, Oficio (Abogado o Juez) +2, Atención +2, Averiguar Intenciones +2, Pelea 0, Conocimiento (Leyes) +3, Persuadir +2, Delito +1, Vigor +1, Engañar +1, Voluntad +2, Escalar 0</p><p><b>Talentos:</b> Doctorado en Leyes (4 PD)</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 63",
+  "epoca": "europeos",
+  "coste": 75,
+  "habilidades": [
+   {
+    "nombre": "Armas Cortas",
+    "clave": "armasCortas",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Etiqueta",
+    "clave": "etiqueta",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Agilidad",
+    "clave": "agilidad",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Esquivar",
+    "clave": "esquivar",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Oficio (Abogado o Juez)",
+    "clave": "oficio",
+    "especialidad": "Abogado o Juez",
+    "nivel": 2
+   },
+   {
+    "nombre": "Atención",
+    "clave": "atencion",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Averiguar Intenciones",
+    "clave": "averiguarIntenciones",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Pelea",
+    "clave": "pelea",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Conocimiento (Leyes)",
+    "clave": "conocimiento",
+    "especialidad": "Leyes",
+    "nivel": 3
+   },
+   {
+    "nombre": "Persuadir",
+    "clave": "persuadir",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Delito",
+    "clave": "delito",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Vigor",
+    "clave": "vigor",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Engañar",
+    "clave": "enganar",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Voluntad",
+    "clave": "voluntad",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Escalar",
+    "clave": "escalar",
+    "especialidad": "",
+    "nivel": 0
+   }
+  ],
+  "talentos": "Doctorado en Leyes (4 PD)",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "8NVjtqz4XZBGHzsX",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

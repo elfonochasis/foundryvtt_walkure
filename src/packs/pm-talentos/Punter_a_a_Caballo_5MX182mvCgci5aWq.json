@@ -1,0 +1,41 @@
+{
+ "_id": "5MX182mvCgci5aWq",
+ "_key": "!items!5MX182mvCgci5aWq",
+ "name": "Puntería a Caballo",
+ "type": "talento",
+ "img": "systems/cdb-engine/assets/icons/talento.svg",
+ "system": {
+  "descripcion": "<p>Requisito: habilidad Montar entrenada y una de las siguientes habilidades a +3 o más: Arco, Armas Arrojadizas, Armas Cortas o Armas Largas</p><p>El personaje se ha entrenado en usar armas a distancia montando a caballo, y gracias a dicho entrenamiento (o quizá a un talento natural) es capaz de ignorar la penalización de –2 al usar armas a distancia estando sobre una montura. Además, si se combina con el talento Puntería Zen, los movimientos de la montura no hacen perder la bonificación por puntería como normalmente sucedería. Coste: 6 PD</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 99",
+  "coste": 6,
+  "nivel": 1,
+  "nivelMax": 1,
+  "efecto": "Requisito: habilidad Montar entrenada y una de las siguientes habilidades a +3 o más: Arco, Armas Arrojadizas, Armas Cortas o Armas Largas El personaje se ha entrenado en usar armas a distancia montando a caballo, y gracias a dicho entrenamiento (o quizá a un talento natural) es capaz de ignorar la penalización de –2 al usar armas a distancia estando sobre una montura. Además, si se combina con el talento Puntería Zen, los movimientos de la montura no hacen perder la bonificación por puntería como normalmente sucedería.. ",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

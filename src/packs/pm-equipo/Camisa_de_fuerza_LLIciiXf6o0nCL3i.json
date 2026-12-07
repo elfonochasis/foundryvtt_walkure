@@ -1,0 +1,42 @@
+{
+ "_id": "LLIciiXf6o0nCL3i",
+ "_key": "!items!LLIciiXf6o0nCL3i",
+ "name": "Camisa de fuerza",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Se empezó a usar en el 1700 en Inglaterra y no tardó en expandirse como método de retener a gente mentalmente inestable y a los criminales más violentos. Las camisas de fuerza atan los brazos en la espalda, cerrando dichas ataduras por delante. Reduce las AC de aquel que la lleve puesta a la mitad y requiere una tirada de Agilidad o de Pelea de dificultad 13 e invertir 4 AC (3 si RD: 2 se es Artista Marcial). Dureza: 6</p><p>Estorbo: 3 (1,5 si se lleva puesta)</p><p>Coste: 1,5 $</p><p>Forzar la cerradura requiere una acción no opuesta de Mecánica a una dificultad según</p><p>Rd: 2. Dureza: 6.</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 215",
+  "categoria": "seguridad",
+  "cantidad": 1,
+  "estorbo": 3.0,
+  "nt": "5",
+  "coste": "1,5 $",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "S7wz2uD0oXX7JPs9",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

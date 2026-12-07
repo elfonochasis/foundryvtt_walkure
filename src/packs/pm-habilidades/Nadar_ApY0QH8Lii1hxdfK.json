@@ -1,0 +1,35 @@
+{
+ "_id": "ApY0QH8Lii1hxdfK",
+ "_key": "!items!ApY0QH8Lii1hxdfK",
+ "name": "Nadar",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Capacidad de desplazarse por el agua sin peligro de ahogarse. Normalmente un personaje que tenga la habilidad entrenada se mueve por el agua a la mitad de su MOV, pero una tirada de Nadar puede cambiar eso.</p><p>La dificultad depende de la velocidad a la que quieras nadar, o, dependiendo de la dificultad que se supere, se mueve a una velocidad, según la situación requiera:</p><ul><li>Dificultad 7: nadar a 2/3 partes del MOV.</li><li>Dificultad 9: nadar el MOV.</li><li>Dificultad 11: nadar a 1,5 veces el MOV.</li><li>Dificultad 13: nadar al doble del MOV.</li><li>Dificultad 17: nadar al triple del MOV.</li></ul><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 90",
+  "clave": "nadar",
+  "especialidad": "",
+  "categoria": "fisica",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": false,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

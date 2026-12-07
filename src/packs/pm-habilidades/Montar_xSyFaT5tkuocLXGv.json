@@ -1,0 +1,35 @@
+{
+ "_id": "xSyFaT5tkuocLXGv",
+ "_key": "!items!xSyFaT5tkuocLXGv",
+ "name": "Montar",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Capacidad de montar a caballos, en mulas, burros, etcétera. Si no se tiene esta habilidad, para montar a caballo hay que sacar un 7 o superior (con el –4 por no tener la habilidad entrenada) para que el animal se mueva, y aun así no se lograrán grandes velocidades.</p><p>La dificultad de una tirada de Montar depende de la velocidad a la que quieras que vaya el animal (ciertas maniobras pueden aumentarla, a discreción del DJ):</p><ul><li>Dificultad 7: el animal se moverá a la mitad de su MOV.</li><li>Dificultad 9: el animal se moverá su MOV.</li><li>Dificultad 11: el animal se moverá a 1,5 veces su MOV, aunque obtendrá 1 PF por cada turno que se mueva a esta velocidad.</li><li>Dificultad 13: el animal se moverá al doble de su MOV, aunque obtendrá 1 PF por cada turno que se mueva a esta velocidad.</li><li>Dificultad 19: el animal se moverá al triple de su MOV, aunque obtendrá 1 PF por cada turno que se mueva a esta velocidad.</li><li>Por maniobra (como saltar un objeto o moverse de lado): +1 a la dificultad.</li></ul><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 90",
+  "clave": "montar",
+  "especialidad": "",
+  "categoria": "fisica",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": false,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

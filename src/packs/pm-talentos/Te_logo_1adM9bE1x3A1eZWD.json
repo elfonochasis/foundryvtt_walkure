@@ -1,0 +1,41 @@
+{
+ "_id": "1adM9bE1x3A1eZWD",
+ "_key": "!items!1adM9bE1x3A1eZWD",
+ "name": "Teólogo",
+ "type": "talento",
+ "img": "systems/cdb-engine/assets/icons/talento.svg",
+ "system": {
+  "descripcion": "<p>Requisito: habilidad Conocimiento (Teología) a +3 o más</p><p>Al adquirir este talento, el personaje debe escoger una religión existente (budista, católica, musulmana, judía, ortodoxa, protestante, mormona, cuáquera, etcétera) o extinta en la que se ha especializado, gracias a lo que sumará un +1 a cualquier tirada de Conocimiento (Teología) que haga acerca la religión en la que se ha especializado. Es posible adquirir este talento hasta dos veces, especializándose en distintas religiones. Coste: 4 PD</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 102",
+  "coste": 4,
+  "nivel": 1,
+  "nivelMax": 1,
+  "efecto": "Requisito: habilidad Conocimiento (Teología) a +3 o más Al adquirir este talento, el personaje debe escoger una religión existente (budista, católica, musulmana, judía, ortodoxa, protestante, mormona, cuáquera, etcétera) o extinta en la que se ha especializado, gracias a lo que sumará un +1 a cualquier tirada de Conocimiento (Teología) que haga acerca la religión en la que se ha especializado. Es posible adquirir este talento hasta dos veces, especializándose en distintas religiones.. ",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

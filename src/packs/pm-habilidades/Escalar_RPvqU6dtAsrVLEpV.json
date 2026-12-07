@@ -1,0 +1,35 @@
+{
+ "_id": "RPvqU6dtAsrVLEpV",
+ "_key": "!items!RPvqU6dtAsrVLEpV",
+ "name": "Escalar",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Capacidad de escalar, ya sean formaciones naturales, acantilados, árboles o construcciones hechas por el hombre. Al Escalar, desplazarse el MOV cuesta 3 AC en lugar de 1.</p><p>La dificultad depende de lo que se escale:</p><ul><li>Dificultad 5: una escalera de cuerda o un árbol con asideros.</li><li>Dificultad 7: un árbol sin casi asideros.</li><li>Dificultad 9: un árbol sin ningún lugar del que agarrarse, unas enredaderas o unas rocas.</li><li>Dificultad 13: una pared con balcones o una pared muy escarpada con asideros.</li><li>Dificultad 17: una pared con pocos asideros.</li><li>Dificultad 19 o más: una pared completamente lisa y vertical.</li></ul><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 89",
+  "clave": "escalar",
+  "especialidad": "",
+  "categoria": "fisica",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": false,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "_id": "U76XAGVmswKbcD0o",
+ "_key": "!items!U76XAGVmswKbcD0o",
+ "name": "20-pounder Parrott",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/ametralladora.svg",
+ "system": {
+  "descripcion": "<p>De Ánima Rayada y Avancarga. Utiliza proyectiles del calibre 9,5 (en cm).</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 203",
+  "categoria": "pesada",
+  "habilidad": "",
+  "dano": "10",
+  "alcance": "30/1900/2900",
+  "cdf": "-",
+  "cargador": "1",
+  "fiabilidad": 5,
+  "acRecarga": "20",
+  "municion": {
+   "value": 1,
+   "max": 1
+  },
+  "energia": "",
+  "area": 1,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 319.0,
+  "nacionalidad": "",
+  "nt": "5",
+  "coste": "2.120 $",
+  "notas": "De Ánima Rayada y Avancarga. Utiliza proyectiles del calibre 9,5 (en cm).",
+  "danoFatiga": false,
+  "dosManos": true,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "v3wywHM7F6sCtE3U",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

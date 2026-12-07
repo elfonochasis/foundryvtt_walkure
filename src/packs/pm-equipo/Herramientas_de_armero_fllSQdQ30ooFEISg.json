@@ -1,0 +1,42 @@
+{
+ "_id": "fllSQdQ30ooFEISg",
+ "_key": "!items!fllSQdQ30ooFEISg",
+ "name": "Herramientas de armero",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Se trata de las herramientas necesarias para reparar un arma de fuego específica y prepararla para su transporte. Debido a sus diferencias técnicas, cada arma requiere herramientas distintas y por eso hay que adquirir un set como este para cada arma (salvo que se trate de un taller). Estas herramientas son necesarias para usar las habilidades correspondientes al arma, Oficio (Armero) y Mecánica, sin tener un –2 por no usar herramientas, pero solo para limpiarlas o arreglar un desperfecto grave; no son ne- Estorbo: 0,8 cesarias para reparar los efectos de un fallo de Fiabilidad. Coste: 1,5 $</p><p>Estas herramientas son necesarias para usar las habilidades correspondientes al arma, Oficio (Armero) y Mecánica, sin tener un –2 por no usar herramientas, pero no para reparar los efectos de un fallo de Fiabilidad.</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 211",
+  "categoria": "herramientas",
+  "cantidad": 1,
+  "estorbo": 0.8,
+  "nt": "5",
+  "coste": "1,5 $",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "cr7nGRAyVpUMkOpT",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

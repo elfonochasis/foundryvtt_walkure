@@ -1,0 +1,41 @@
+{
+ "_id": "rMfg4Rg5TkymHxFn",
+ "_key": "!items!rMfg4Rg5TkymHxFn",
+ "name": "Escala (positiva)",
+ "type": "talento",
+ "img": "systems/cdb-engine/assets/icons/talento.svg",
+ "system": {
+  "descripcion": "<p>El personaje tiene una masa mayor de la normal, lo que va acompañado de un aumento en la fuerza. Cada +1 de Escala proporciona +1 a la BD cuerpo a cuerpo y +1 a la RD, pero el nivel de dificultad para impactarle (ya sea cuerpo a cuerpo o a distancia) y su habilidad de Sigilo se reduce en 1 por cada dos niveles de Escala.</p><p>Al ser más grande, hace más daño y los ataques de los demás le afectan menos, pero el tamaño hace que sea más fácil verlo e impactarle. Un hombre puede tener entre Escala –2 y +2, pero esos son casos muy extremos y la gran mayoría tienen Escala –1, 0 o +1.</p><p>Asimismo, la Escala afecta a la habilidad Sigilo: los personajes con el talento Escala (Positiva) restan su modificador a impactarle por escala cuando intenten esconderse. Coste: 7 PD por +1 a la Escala. Ver limitación Escala (Negativa) para reducir la escala</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 96",
+  "coste": 7,
+  "nivel": 1,
+  "nivelMax": 1,
+  "efecto": "",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

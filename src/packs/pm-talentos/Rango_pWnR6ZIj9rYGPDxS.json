@@ -1,0 +1,41 @@
+{
+ "_id": "pWnR6ZIj9rYGPDxS",
+ "_key": "!items!pWnR6ZIj9rYGPDxS",
+ "name": "Rango",
+ "type": "talento",
+ "img": "systems/cdb-engine/assets/icons/talento.svg",
+ "system": {
+  "descripcion": "<p>El personaje dirige un cuerpo organizado de soldados, es un marshal o un sheriff. Por cada nivel del talento, el rango aumenta en uno.</p><p>Durante el avance de la partida, el DJ puede subir de rango a un personaje sin que a este le cueste nada o haciéndole pasar por algún tipo de tarea para conseguirlo. No recomendamos que ningún jugador comience con rango 3 o más.</p><p>A continuación proporcionamos tres listas de rangos, una del Ejército Confederado y el Ejército de la Unión, una de los U. S. Marshals y la tercera de los sheriffs, que simplemente tienen autoridad a nivel de condado:</p><ul><li>Rangos del Ejército Confederado y el Ejército de</li><li><b>la Unión:</b> Soldado raso (rango 1, 3 PD), cabo (rango 2, 3 PD), sargento (rango 3, 3 PD), teniente (rango 4, 5 PD), capitán (rango 5, 5 PD), mayor (rango 6, 5 PD), teniente coronel (rango 7, 7 PD), coronel (rango 8, 7 PD) y general (rango 9, 7 PD).</li><li><b>Rangos de los U. S. Marshals:</b> Ayudante de alguacil (rango 1, 3 PD), ayudante de alguacil especial (rango 2, 3 PD), ayudante de alguacil supervisor (rango 3, 3 PD), alguacil (rango 4, 5 PD), alguacil jefe (rango 5, 5 PD), alguacil jefe de división (rango 6, 5 PD), ayudante del director (rango 7, 7 PD) y director del Cuerpo de Alguaciles de los Estados Unidos (Rango 8, 7 PD). 99 <b>Rangos de los sheriffs:</b> Ayudante del sheriff (rango 1, 3 PD), policía del sheriff (rango 2, 3 PD), oficial del sheriff (rango 3, 3 PD) y sheriff (rango 4, 5 PD),</li></ul><p>Coste: Depende de la rama del servicio y del nivel del rango (cada nivel se adquiere por separado)</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 99",
+  "coste": 3,
+  "nivel": 1,
+  "nivelMax": 9,
+  "efecto": "Coste por nivel: 3 PD (rangos 1-3), 5 PD (4-6), 7 PD (7-9). Costes: 3, 3, 3, 5, 5, 5, 7, 7, 7 PD.",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

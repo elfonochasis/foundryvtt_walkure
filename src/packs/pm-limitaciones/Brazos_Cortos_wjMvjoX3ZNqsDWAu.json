@@ -1,0 +1,40 @@
+{
+ "_id": "wjMvjoX3ZNqsDWAu",
+ "_key": "!items!wjMvjoX3ZNqsDWAu",
+ "name": "Brazos Cortos",
+ "type": "limitacion",
+ "img": "systems/cdb-engine/assets/icons/limitacion.svg",
+ "system": {
+  "descripcion": "<p>El personaje ha nacido con una malformación genética que hace que sus brazos midan menos de lo que corresponde a su tamaño. No puede utilizar armas cuerpo a cuerpo que sean más grandes que una daga o cuchillo ni armas de fuego más grandes que una pistola, salvo que sean creadas a medida, en cuyo caso el daño será la mitad del correspondiente (redondeando hacia abajo los resultados decimales menores a 0,5 y hacia arriba los resultados iguales o superiores a 0,5). Proporciona 8 PD.</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 106",
+  "pd": 8,
+  "nivel": 1,
+  "nivelMax": 1,
+  "efecto": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

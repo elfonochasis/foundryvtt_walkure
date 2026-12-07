@@ -1,0 +1,42 @@
+{
+ "_id": "JxMFmfRh6NUv14az",
+ "_key": "!items!JxMFmfRh6NUv14az",
+ "name": "Linterna volante",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/radio.svg",
+ "system": {
+  "descripcion": "<p>Las linternas volantes, también conocidas como linternas chinas, entre otros nombres, son linternas aéreas de origen oriental hechas de papel de arroz y de bambú. La linterna se llena de aire caliente producido por el fuego en su interior, lo que provoca que se eleve. Es necesario acordar de antemano el código a usar (por lo general, a base del movimiento de la linterna). La tirada de Comunicaciones sirve para comprobar lo bien que se codifica y descodifica el mensaje. Solo se encuentran en lugares Alcance: La distancia a la que se verán las señales dependonde hay comunidades orientales. derá del tamaño de la linterna y de la altitud a la que se suba, pero por comodidad diremos que 6 km de noche y 3 de día</p><p>Estorbo: 0,8</p><p>Coste: 1 $</p><p>Solo se encuentran en lugares donde hay comunidades orientales.</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 209",
+  "categoria": "comunicaciones",
+  "cantidad": 1,
+  "estorbo": 0.8,
+  "nt": "5",
+  "coste": "1 $",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "urY7n5oNxXgtW5dE",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

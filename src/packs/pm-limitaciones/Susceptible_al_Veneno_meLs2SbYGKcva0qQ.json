@@ -1,0 +1,40 @@
+{
+ "_id": "meLs2SbYGKcva0qQ",
+ "_key": "!items!meLs2SbYGKcva0qQ",
+ "name": "Susceptible al Veneno",
+ "type": "limitacion",
+ "img": "systems/cdb-engine/assets/icons/limitacion.svg",
+ "system": {
+  "descripcion": "<p>El personaje tiene un metabolismo que asimila sustancias tóxicas con dificultad. Cuando se haga una tirada para evitar o librarse de los efectos de un veneno o droga, recibe un –2. Proporciona 6 PD. Sustancia Dosis</p><ul><li>hasta adicción Dificultad para evitar la adicción Frecuencia de consumo</li></ul><p>Analgésicos Vigor × 10</p><ul><li>(semana) 7 1 vez al día</li></ul><p>Cocaína (1859) Vigor × 5</p><ul><li>(semana) 9 1 vez al día</li></ul><p>Heroína (1874) Vigor</p><ul><li>(semana) 11 1 vez al día</li></ul><p>Láudano Vigor × 2</p><ul><li>(semana) 11 1 vez al día</li></ul><p>Morfina (1803) Vigor × 2</p><ul><li>(semana) 9 1 vez cada</li><li>6 horas</li></ul><p>Opio Vigor × 2</p><ul><li>(semana) 9 1 vez cada</li><li>2 días</li></ul><p>Paregórico Vigor × 2</p><ul><li>(semana) 7 1 vez al día Lista de adic Efecto de la abstinencia PD que proporciona</li></ul><p>–2 a la actividad provocados por dolor muscular generalizado.</p><p>Escalofríos durante 2 días, tras lo que se deja de sufrir la abstinencia. 3</p><p>–1 acumulativo a la actividad por cada día sin consumir. Cuando se llega a –3 se sufre 1d6 de daño, y a partir del cuarto día se deja se sufrir la abstinencia.</p><p>Las siguientes (20 – Vigor) semanas se tendrá un –1 a todas las tiradas para resistir los efectos de drogas y venenos y un –2 para resistir enfermedades.</p><ul><li>7</li></ul><p>–1 acumulativo a la actividad por cada día sin consumir. Cuando se llega a –3 se permanece en esa situación durante (10 – Vigor) días, tras lo que irá perdiendo un –1 semanal. Cuando llegue a 0 se deja de sufrir la abstinencia.</p><p>El personaje tendrá un –1 a todas las tiradas de Voluntad que haga para intentar no volver a consumir la sustancia durante el resto de su vida.</p><ul><li>10</li></ul><p>–1 acumulativo a la actividad por cada día sin consumir. Cuando se llega a –3 se permanece en esa situación durante (10 – Vigor) días, tras lo que irá perdiendo un –1 semanal. Cuando llegue a 0 se deja de sufrir la abstinencia. 8</p><p>–1 acumulativo a la actividad por cada 6 horas sin consumir. Cuando se llega a –3 se permanece en esa situación durante (5 – Vigor) días, tras lo que irá perdiendo un –1 diario. Cuando llegue a 0 se deja de sufrir la abstinencia. 7</p><p>–1 acumulativo a la actividad por cada 2 días sin consumir. Cuando se llega a –3 se permanece en esa situación durante (10 – Vigor) días, tras lo que irá perdiendo un –1 cada 3 días. Cuando llegue a 0 se deja de sufrir la abstinencia. 7</p><p>–1 acumulativo a la actividad por cada día sin consumir. Cuando se llega a –3 se permanece en esa situación durante 3 días, tras lo que se deja de sufrir la abstinencia. 4 ciones graves</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 108",
+  "pd": 6,
+  "nivel": 1,
+  "nivelMax": 1,
+  "efecto": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

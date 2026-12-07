@@ -1,0 +1,42 @@
+{
+ "_id": "GCw4Vb0j2xvmB8CN",
+ "_key": "!items!GCw4Vb0j2xvmB8CN",
+ "name": "Telégrafo (1840)",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/radio.svg",
+ "system": {
+  "descripcion": "<p>Los primeros telégrafos, como el creado por Francisco Salvá Campillo, usaban baterías de muy mala calidad, pero abrieron el camino para que a partir de 1840 aparecieran las primeras redes de telegrafía. En julio de 1866 se unió vía cable de telégrafo Europa con los Estados Unidos. Los mensajes telegráficos van en código, por lo que es necesario acordar de antemano el código a usar. La tirada de Comunicaciones sirve para comprobar lo bien que se codifica y descodifica el mensaje. Normalmente el Alcance: Depende de la energía que se use para comunicódigo usado es el código morse. car el mensaje a través del cable telegráfico</p><p>Estorbo: 5</p><ul><li>Tabla de métodos y equipo</li></ul><p>Método/equipo Alcance Estorbo Imágenes</p><p>Banderas</p><ul><li>80 m 0,6</li></ul><p>de señales</p><p>Cámara 1 imagen</p><ul><li>- 10</li></ul><p>fotográfica por</p><p>Campanas</p><ul><li>2 km -</li></ul><p>de iglesia</p><ul><li>6 km (noche)/</li></ul><p>Linterna volante 0,8</p><ul><li>3 km (día)</li><li>5 km (noche)/</li></ul><p>Señales de fuego -</p><ul><li>2,5 km (día)</li><li>50 km</li></ul><p>Señales de humo -</p><ul><li>(día despejado)</li><li>Quien tenga</li></ul><p>Teléfono (1876) -</p><ul><li>teléfono</li></ul><p>Telégrafo (1840) 100 km 5</p><p>Trompetas 250 m 1 Coste: la instalación de una unidad de telegrafía, 25 $ y 20 $ por kilómetro de cable. Los mensajes, entre 1 céntimo la palabra y 1 céntimo cinco palabras (depende del dueño de la línea)</p><p>Alcance: 100 km.</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 210",
+  "categoria": "comunicaciones",
+  "cantidad": 1,
+  "estorbo": 5.0,
+  "nt": "5",
+  "coste": "25 $",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "urY7n5oNxXgtW5dE",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

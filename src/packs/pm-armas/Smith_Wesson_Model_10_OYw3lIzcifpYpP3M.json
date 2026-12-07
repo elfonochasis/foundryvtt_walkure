@@ -1,0 +1,62 @@
+{
+ "_id": "OYw3lIzcifpYpP3M",
+ "_key": "!items!OYw3lIzcifpYpP3M",
+ "name": "Smith & Wesson Model 10",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/arma.svg",
+ "system": {
+  "descripcion": "<p>Fabricación: 1899-1970. Utiliza munición de cartucho del calibre .38 Special.</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 184",
+  "categoria": "corta",
+  "habilidad": "",
+  "dano": "4",
+  "alcance": "4/80/160",
+  "cdf": "3DA",
+  "cargador": "6",
+  "fiabilidad": 2,
+  "acRecarga": "2",
+  "municion": {
+   "value": 6,
+   "max": 6
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 1.1,
+  "nacionalidad": "",
+  "nt": "5",
+  "coste": "26,5 $",
+  "notas": "Fabricación: 1899-1970. Utiliza munición de cartucho del calibre .38 Special.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "uX13zLBpUwUXEbMw",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

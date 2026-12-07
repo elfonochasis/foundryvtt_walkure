@@ -1,0 +1,35 @@
+{
+ "_id": "uX11rm1wgnG62npq",
+ "_key": "!items!uX11rm1wgnG62npq",
+ "name": "Engañar",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Capacidad de ocultar información, farolear, ser deshonesto, impostor, desleal, condescendiente o tratar de aprovecharse de una situación de algún modo similar. Si Persuadir implicar convencer a alguien para lograr que tome cierto curso de acción, Engañar implica mentir para lograrlo. Engañar se utiliza como acción opuesta contra la habilidad de Averiguar Intenciones de quien quiera percibir el engaño, que no necesariamente tiene por qué ser el objetivo del mismo.</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 89",
+  "clave": "enganar",
+  "especialidad": "",
+  "categoria": "social",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": false,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

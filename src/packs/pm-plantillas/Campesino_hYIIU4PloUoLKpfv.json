@@ -1,0 +1,123 @@
+{
+ "_id": "hYIIU4PloUoLKpfv",
+ "_key": "!items!hYIIU4PloUoLKpfv",
+ "name": "Campesino",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Personas que viven de cultivar la tierra y que también tienen unas cuantas reses de ganado u otros animales que no pretenden vender.</p><p><b>Habilidades:</b> Nadar 0, Armas Largas +1, Agilidad +2, Oficio (Agricultor) +3, Atención +2, Oficio (Ganadero) +2, Averiguar Intenciones +1, Pelea +2, Escalar +1, Supervivencia +1, Esquivar +1, Vigor +2, Montar 0, Etiqueta +1, Voluntad +2</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 65",
+  "epoca": "europeos",
+  "coste": 75,
+  "habilidades": [
+   {
+    "nombre": "Nadar",
+    "clave": "nadar",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Armas Largas",
+    "clave": "armasLargas",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Agilidad",
+    "clave": "agilidad",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Oficio (Agricultor)",
+    "clave": "oficio",
+    "especialidad": "Agricultor",
+    "nivel": 3
+   },
+   {
+    "nombre": "Atención",
+    "clave": "atencion",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Oficio (Ganadero)",
+    "clave": "oficio",
+    "especialidad": "Ganadero",
+    "nivel": 2
+   },
+   {
+    "nombre": "Averiguar Intenciones",
+    "clave": "averiguarIntenciones",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Pelea",
+    "clave": "pelea",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Escalar",
+    "clave": "escalar",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Supervivencia",
+    "clave": "supervivencia",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Esquivar",
+    "clave": "esquivar",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Vigor",
+    "clave": "vigor",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Montar",
+    "clave": "montar",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Etiqueta",
+    "clave": "etiqueta",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Voluntad",
+    "clave": "voluntad",
+    "especialidad": "",
+    "nivel": 2
+   }
+  ],
+  "talentos": "",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "8NVjtqz4XZBGHzsX",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

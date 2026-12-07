@@ -1,0 +1,42 @@
+{
+ "_id": "CWEAeVhvwxl0Y41c",
+ "_key": "!items!CWEAeVhvwxl0Y41c",
+ "name": "Herramientas de herrero",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Compuestas por tres martillos, tenazas, cuatro cinceles, tenazas, una lima y un yunque portátil. Estas herramientas son necesarias para usar la habilidad Oficio (Herrero) sin tener un –2. Un taller completo que contenga como mínimo cinco veces este material, aparte de un horno para herrería en condiciones, puede pro- Estorbo: 10 porcionar un +2 a las tiradas, a discreción del DJ. Coste: 20 $</p><p>Estas herramientas son necesarias para usar la habilidad Oficio (Herrero) sin tener un –2.</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 211",
+  "categoria": "herramientas",
+  "cantidad": 1,
+  "estorbo": 10.0,
+  "nt": "5",
+  "coste": "20 $",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "cr7nGRAyVpUMkOpT",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

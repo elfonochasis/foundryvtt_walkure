@@ -1,0 +1,42 @@
+{
+ "_id": "TM5sVdObxwRxb941",
+ "_key": "!items!TM5sVdObxwRxb941",
+ "name": "Kit de barbero",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/medicina.svg",
+ "system": {
+  "descripcion": "<p>Contiene un cuchillo, una navaja de afeitar, una piedra de afilar, una cuchara, una lima y un cuenco de madera, todo metido en una bolsa de piel. Requiere tener vendajes (o telas limpias que poder usar como vendajes) para poder usarse. Permite realizar tiradas de Ciencia (Medicina) para realizar operaciones quirúrgicas (necesarias para curar los estados Herida Grave, Incapacitado y Moribundo), que se consideran tiradas sin el equipo adecuado pero con equipo, por lo que la dificultad será 11. Permite tratar tantos PV Estorbo: 1,6 como vendajes se tengan. Coste: 12 $</p><p>Permite realizar tiradas de Ciencia (Medicina) para realizar operaciones quirúrgicas, que se consideran tiradas sin el equipo adecuado pero con equipo, por lo que la dificultad será 11.</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 213",
+  "categoria": "medicina",
+  "cantidad": 1,
+  "estorbo": 1.6,
+  "nt": "5",
+  "coste": "12 $",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "v4mt05zdeP891hjA",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

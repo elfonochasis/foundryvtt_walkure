@@ -1,0 +1,40 @@
+{
+ "_id": "e494sndH3Uu9vXvw",
+ "_key": "!items!e494sndH3Uu9vXvw",
+ "name": "Feo",
+ "type": "limitacion",
+ "img": "systems/cdb-engine/assets/icons/limitacion.svg",
+ "system": {
+  "descripcion": "<p>El personaje tiene alguna clase de deformidad, ha su-</p><p>frido un accidente con fuego o ácido que le ha dejado</p><p>en un estado horrendo o quizás tiene alguna clase de</p><p>enfermedad congénita que le ha deformado terrible-</p><p>mente. Tiene un –1 en las tiradas de Etiqueta y Per-</p><p>suadir y un –2 adicional a las tiradas de Persuadir</p><p>cuando intente seducir a alguien. Proporciona 6 PD.</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 106",
+  "pd": 6,
+  "nivel": 1,
+  "nivelMax": 1,
+  "efecto": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "_id": "83n6hvmckrmW6I65",
+ "_key": "!items!83n6hvmckrmW6I65",
+ "name": "Liderazgo",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Esta habilidad engloba no solo la capacidad de dirigir adecuadamente, sino también otros aspectos como el conocimiento de la escala de mando, del protocolo adecuado, de tácticas de combate, etcétera.</p><p>Liderazgo se utiliza para conseguir que un PNJ haga lo que quiere el jugador que utiliza la habilidad si este tiene autoridad sobre el PNJ o le convence de que la tiene (por medio de Disfraz o Engañar). Cuando se tiene éxito, la víctima reacciona de inmediato y hace lo que se le ordena. Un personaje con un Liderazgo alto puede hacerse cargo de una situación donde es necesario el orden y conseguir que otros personajes cooperen sin discutir ni preguntar. Además, en combate la habilidad de Liderazgo puede ser de gran uso, tal como se explica en el capítulo 9 (página 140).</p><p>La dificultad de las pruebas de Liderazgo depende de:</p><ul><li>Dificultad 3: los PNJ tienen todas las razones para obedecer (creen que quien da la orden es general o directamente lo es).</li><li>Dificultad 7: los PNJ tienen razones para obedecer (la orden proviene de alguien de una unidad distinta pero del mismo ejército). 89</li></ul><p>Dificultad 9: los PNJ no tienen ninguna razón para desobedecer (como civiles durante un accidente).</p><p>Dificultad 11: los PNJ son escépticos o sospechan (te llevan cautivo).</p><p>Dificultad 13: los PNJ tienen todas las razones del mundo para sospechar (enemigos).</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 89",
+  "clave": "liderazgo",
+  "especialidad": "",
+  "categoria": "social",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": false,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

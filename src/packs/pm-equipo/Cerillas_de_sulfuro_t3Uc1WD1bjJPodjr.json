@@ -1,0 +1,42 @@
+{
+ "_id": "t3Uc1WD1bjJPodjr",
+ "_key": "!items!t3Uc1WD1bjJPodjr",
+ "name": "Cerillas de sulfuro",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Realmente son una buena madera con una punta bañada en sulfuro que permite a la cerilla encenderse (y que prenda la madera) con la más mínima chispa. Su uso se da principalmente en casas, para encender lám- Estorbo: 0,01 paras de aceite sin riesgo de quemarse. Coste: 0,1 $ la caja de 10 cerillas</p><p>Permiten encender fuegos en 30 segundos</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 221",
+  "categoria": "viaje",
+  "cantidad": 1,
+  "estorbo": 0.08,
+  "nt": "5",
+  "coste": "",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "5AfQN15oh0gFuqmp",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

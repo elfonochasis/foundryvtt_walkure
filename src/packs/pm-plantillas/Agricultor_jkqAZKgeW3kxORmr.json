@@ -1,0 +1,123 @@
+{
+ "_id": "jkqAZKgeW3kxORmr",
+ "_key": "!items!jkqAZKgeW3kxORmr",
+ "name": "Agricultor",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>En la primera oleada de inmigrantes chinos que llegaron a California hubo muchos agricultores, que, aunque legalmente no podían poseer tierras, eran muy bien pagados por sus conocimientos y trabajaron las tierras de muchos americanos.</p><p><b>Habilidades:</b> Montar 0, Oficio (Agricultor) +3, Agilidad +2, Armas Arrojadizas +1, Atención +2, Oficio (Ganadero) +2, Averiguar Intenciones +1, Pelea +2, Escalar +1, Supervivencia +1, Esquivar +1, Vigor +2, Etiqueta +1, Voluntad +2, Lenguajes (Inglés) 0</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 75",
+  "epoca": "orientales",
+  "coste": 75,
+  "habilidades": [
+   {
+    "nombre": "Montar",
+    "clave": "montar",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Oficio (Agricultor)",
+    "clave": "oficio",
+    "especialidad": "Agricultor",
+    "nivel": 3
+   },
+   {
+    "nombre": "Agilidad",
+    "clave": "agilidad",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Armas Arrojadizas",
+    "clave": "armasArrojadizas",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Atención",
+    "clave": "atencion",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Oficio (Ganadero)",
+    "clave": "oficio",
+    "especialidad": "Ganadero",
+    "nivel": 2
+   },
+   {
+    "nombre": "Averiguar Intenciones",
+    "clave": "averiguarIntenciones",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Pelea",
+    "clave": "pelea",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Escalar",
+    "clave": "escalar",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Supervivencia",
+    "clave": "supervivencia",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Esquivar",
+    "clave": "esquivar",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Vigor",
+    "clave": "vigor",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Etiqueta",
+    "clave": "etiqueta",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Voluntad",
+    "clave": "voluntad",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Lenguajes (Inglés)",
+    "clave": "lenguaje",
+    "especialidad": "Inglés",
+    "nivel": 0
+   }
+  ],
+  "talentos": "",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "KCQx8AHJyxHuhVSk",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

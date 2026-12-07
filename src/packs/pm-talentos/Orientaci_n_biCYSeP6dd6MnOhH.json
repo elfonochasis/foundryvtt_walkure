@@ -1,0 +1,41 @@
+{
+ "_id": "biCYSeP6dd6MnOhH",
+ "_key": "!items!biCYSeP6dd6MnOhH",
+ "name": "Orientación",
+ "type": "talento",
+ "img": "systems/cdb-engine/assets/icons/talento.svg",
+ "system": {
+  "descripcion": "<p>El personaje tiene un talento natural para orientarse, por lo que sumará +1 por nivel (hasta un máximo de +2) a cualquier tirada de Navegación que haga para saber dónde se encuentra, aunque no tenga referencias claras.</p><h4>Orientación</h4><p>Requisito: habilidad Navegación entrenada</p><p>El personaje tiene un +1 a las tiradas de Navegación que haga para saber dónde se encuentra. Coste: 4 PD</p><h4>Guía Innato</h4><p>Requisito: talento Orientación. Habilidad Navegación a +3 o más</p><p>El personaje tiene un +1 adicional a las tiradas de Navegación bajo las mismas condiciones. Coste: 4 PD</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 98",
+  "coste": 4,
+  "nivel": 1,
+  "nivelMax": 2,
+  "efecto": "Requisito: habilidad Navegación entrenada El personaje tiene un +1 a las tiradas de Navegación que haga para saber dónde se encuentra.. Costes: 4, 4 PD.",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

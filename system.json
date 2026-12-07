@@ -413,6 +413,94 @@
         "PLAYER": "OBSERVER",
         "ASSISTANT": "OWNER"
       }
+    },
+    {
+      "name": "pm-reglas",
+      "label": "Peacemaker — Reglas y guía",
+      "path": "packs/pm-reglas",
+      "type": "JournalEntry",
+      "system": "cdb-engine",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "pm-habilidades",
+      "label": "Peacemaker — Habilidades",
+      "path": "packs/pm-habilidades",
+      "type": "Item",
+      "system": "cdb-engine",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "pm-talentos",
+      "label": "Peacemaker — Talentos",
+      "path": "packs/pm-talentos",
+      "type": "Item",
+      "system": "cdb-engine",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "pm-limitaciones",
+      "label": "Peacemaker — Limitaciones",
+      "path": "packs/pm-limitaciones",
+      "type": "Item",
+      "system": "cdb-engine",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "pm-plantillas",
+      "label": "Peacemaker — Plantillas",
+      "path": "packs/pm-plantillas",
+      "type": "Item",
+      "system": "cdb-engine",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "pm-armas",
+      "label": "Peacemaker — Armamento",
+      "path": "packs/pm-armas",
+      "type": "Item",
+      "system": "cdb-engine",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "pm-equipo",
+      "label": "Peacemaker — Otro equipo",
+      "path": "packs/pm-equipo",
+      "type": "Item",
+      "system": "cdb-engine",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "pm-bestiario",
+      "label": "Peacemaker — Personajes históricos y animales",
+      "path": "packs/pm-bestiario",
+      "type": "Actor",
+      "system": "cdb-engine",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
     }
   ],
   "packFolders": [
@@ -483,6 +571,21 @@
             "sud-vehiculos"
           ]
         }
+      ]
+    },
+    {
+      "name": "Peacemaker",
+      "sorting": "m",
+      "color": "#6b4423",
+      "packs": [
+        "pm-reglas",
+        "pm-habilidades",
+        "pm-talentos",
+        "pm-limitaciones",
+        "pm-plantillas",
+        "pm-armas",
+        "pm-equipo",
+        "pm-bestiario"
       ]
     },
     {

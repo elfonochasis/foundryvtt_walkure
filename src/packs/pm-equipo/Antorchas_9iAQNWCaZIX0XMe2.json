@@ -1,0 +1,42 @@
+{
+ "_id": "9iAQNWCaZIX0XMe2",
+ "_key": "!items!9iAQNWCaZIX0XMe2",
+ "name": "Antorchas",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Una antorcha hecha de telas empañadas en brea. Dura Alcance: 12 m dos horas e ilumina hasta doce metros. Estorbo: 0,5</p><p>Coste: 0,05 $</p><p>Dura 2 horas e ilumina hasta 12 metros.</p><p>Alcance: 12 m.</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 218",
+  "categoria": "viaje",
+  "cantidad": 1,
+  "estorbo": 0.5,
+  "nt": "5",
+  "coste": "0,05 $",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "5AfQN15oh0gFuqmp",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

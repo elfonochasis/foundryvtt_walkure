@@ -1,0 +1,35 @@
+{
+ "_id": "KSrheFXlV8bMMXvx",
+ "_key": "!items!KSrheFXlV8bMMXvx",
+ "name": "Atención",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Esta habilidad representa la capacidad de percepción general del personaje. Sirve para encontrar a alguien oculto, para revelar una puerta secreta o un cajón con doble fondo, para ver y oír lo que no se quiere que sea visto y escuchado, etcétera.</p><p>Habitualmente se usará para realizar acciones opuestas contra la habilidad de Sigilo del otro personaje o contra una dificultad impuesta por el DJ, que se puede basar en lo siguiente:</p><ul><li>Dificultad 3: cuando sabes dónde está lo que buscas.</li><li>Dificultad 7: cuando sabes su localización aproximada.</li><li>Dificultad 11: cuando sigues información vieja o buscas algo muy bien escondido.</li><li>Dificultad 13: cuando buscas algo muy bien oculto.</li><li>Dificultad 17 o más: ver lo invisible.</li></ul><p>Ciertas condiciones pueden modificar la dificultad:</p><ul><li>Ambiente muy silencioso o sin gente: –2 a la dificultad.</li><li>Ambiente medianamente ruidoso o lleno (en una calle bulliciosa, en una tormenta): +2 a la dificultad.</li><li>Ambiente muy ruidoso o lleno de gente (campo de batalla, el interior de una mina activa, durante una actuación en un concurrido saloon): +4 a la dificultad.</li></ul><p>Un uso especial de Atención es hacer un reconocimiento: dar un vistazo a una localización intentando detectar si hay algo fuera de lugar. No indica qué es, simplemente indica que hay algo que no cuadra. Su uso principal es en combate, y se trata de una acción opuesta de dificultad impuesta por el DJ o contra la habilidad de Sigilo del oponente.</p><p>La diferencia entre realizar una búsqueda normal y un reconocimiento es que la búsqueda cuesta 3 AC y el reconocimiento, solo 1 AC, pero proporciona también mucha menos información. Si en algún lugar del libro se habla de tiradas de Atención (reconocimiento) como si de una habilidad se tratase, se refieren a este uso específico de Atención. Se pueden realizar ambos usos de Atención en un mismo asalto, siendo lo habitual realizar primero un reconocimiento y, si es necesario después, fijarse en condiciones extrañas que se hayan visto con este. Atención también puede utilizarse para seguir rastros, aunque en condiciones climáticas extremas el DJ debería permitir usar también Supervivencia, incluso a una dificultad un nivel inferior. La dificultad de Atención dependerá de muchas variables, como terreno o el clima.</p><ul><li>Dificultad 3: rastro fácil de seguir (huellas recientes en la arena, seguir a alguien que está sangrando).</li><li>Dificultad 7: rastro normal (alguien con una espuela rota, un grupo numeroso por un bosque).</li><li>Dificultad 11: rastro difícil de seguir (dos o tres personas por un bosque, rastro en un terreno rocoso en el que no hay muchas huellas).</li><li>Dificultad 13: rastro muy difícil de seguir (una sola persona por el bosque que entra y sale de un río, un rastro de hace muchos días).</li><li>Dificultad 17 o más: rastro imposible de seguir (ha llovido o nevado desde que se dejó el rastro, hace años que se dejó).</li></ul><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 86",
+  "clave": "atencion",
+  "especialidad": "",
+  "categoria": "percepcion",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": false,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

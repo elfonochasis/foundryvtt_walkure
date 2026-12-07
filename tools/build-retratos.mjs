@@ -3,7 +3,7 @@
 import fs from "fs";
 import path from "path";
 import { createRequire } from "module";
-import { GENERICOS, BESTIARIO, TROPAS_SUD, iconoVehiculo } from "./retratos.config.mjs";
+import { GENERICOS, BESTIARIO, TROPAS_SUD, iconoVehiculo, retratoPM } from "./retratos.config.mjs";
 const require = createRequire(import.meta.url);
 const icons = require("@iconify-json/game-icons/icons.json").icons;
 const autores = JSON.parse(fs.readFileSync(new URL("./game-icons-autores.json", import.meta.url)));
@@ -70,6 +70,7 @@ actualizar("sud-bestiario", d => {
   if (!def) { console.warn("Sin retrato:", d.name); return null; }
   return escribir("sud-" + slug(d.name), def);
 });
+actualizar("pm-bestiario", d => escribir("pm-" + slug(d.name), retratoPM(d.name)));
 const vehiculos = new Set();
 const retratoVehiculo = d => {
   const id = iconoVehiculo(d.system.tipo, d.system.nt, d.name, d.system);

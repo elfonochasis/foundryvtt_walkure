@@ -1,0 +1,41 @@
+{
+ "_id": "nNnz9QWfwXGXYJjc",
+ "_key": "!items!nNnz9QWfwXGXYJjc",
+ "name": "Resistencia al Daño",
+ "type": "talento",
+ "img": "systems/cdb-engine/assets/icons/talento.svg",
+ "system": {
+  "descripcion": "<p>El personaje es especialmente resistente al daño, sea de manera natural o porque se ha sometido a un intenso entrenamiento. Obtiene +1 a la RD por nivel, hasta un máximo de dos niveles:</p><h4>Resistencia al Daño 1</h4><p>Requisito: habilidad Vigor entrenada</p><p>El personaje resiste el daño mejor que otras personas. Obtiene un +1 a RD. Coste: 7 PD</p><h4>Resistencia al Daño 2</h4><p>Requisito: talento Resistencia al Daño 1. Habilidad Vigor a +3 o más</p><p>El personaje ha aprendido a sacar un gran provecho de su resistencia. Obtiene un +1 a RD adicional. Coste: 7 PD</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 100",
+  "coste": 7,
+  "nivel": 1,
+  "nivelMax": 2,
+  "efecto": "Requisito: habilidad Vigor entrenada El personaje resiste el daño mejor que otras personas. Obtiene un +1 a RD.. Costes: 7, 7 PD.",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

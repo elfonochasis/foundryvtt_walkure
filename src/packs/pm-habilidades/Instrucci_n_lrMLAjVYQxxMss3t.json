@@ -1,0 +1,35 @@
+{
+ "_id": "lrMLAjVYQxxMss3t",
+ "_key": "!items!lrMLAjVYQxxMss3t",
+ "name": "Instrucción",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>La capacidad de transmitir conocimientos o habilidades a otros. Ver el capítulo 10 (página 154) para conocer el funcionamiento de esta habilidad. Tiene una única especialidad: Instrucción (Animales), que sirve para entrenar animales en tareas que un animal pueda desempeñar.</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 89",
+  "clave": "instruccion",
+  "especialidad": "",
+  "categoria": "social",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": false,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

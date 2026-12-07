@@ -1,0 +1,41 @@
+{
+ "_id": "JmCJco57ctBAXiqf",
+ "_key": "!items!JmCJco57ctBAXiqf",
+ "name": "Duelista",
+ "type": "talento",
+ "img": "systems/cdb-engine/assets/icons/talento.svg",
+ "system": {
+  "descripcion": "<p>Requisito: habilidades Averiguar Intenciones y Armas Cortas a +3 o más</p><p>El personaje es conocido por su capacidad para batirse en duelos y tiroteos. En un duelo singular, los que tengan este talento harán una tirada de Averiguar Intenciones a dificultad 9 y sumarán el grado de éxito de dicha tirada a la INI de su personaje para determinar el momento de iniciativa en el que empezarán a actuar. Aquellos que participen en un duelo sin tener este talento comenzarán a actuar en el momento de iniciativa correspondiente a su INI. Coste: 6 PD</p><p>Escala BD/RD Mod. impactar</p><ul><li>y Sigilo Masa (kg) Tam (m</li><li>–2 –2 1 &gt;44 1-1</li><li>–1 –1 0 45-67 1,30</li><li>0 0 0 68-99 1,60</li><li>1 +1 0 100-150 1,90</li><li>2 +2 –1 150-250 2,30 Tabla de</li></ul><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 96",
+  "coste": 6,
+  "nivel": 1,
+  "nivelMax": 1,
+  "efecto": "Requisito: habilidades Averiguar Intenciones y Armas Cortas a +3 o más El personaje es conocido por su capacidad para batirse en duelos y tiroteos. En un duelo singular, los que tengan este talento harán una tirada de Averiguar Intenciones a dificultad 9 y sumarán el grado de éxito de dicha tirada a la INI de su personaje para determinar el momento de iniciativa en el que empezarán a actuar. Aquellos que participen en un duelo sin tener este talento comenzarán a actuar en el momento de iniciativa correspondiente a su INI.. ",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

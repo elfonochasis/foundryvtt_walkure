@@ -1,0 +1,35 @@
+{
+ "_id": "d5iCRMfa27XS1IUk",
+ "_key": "!items!d5iCRMfa27XS1IUk",
+ "name": "Demoliciones",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Esta habilidad se utiliza para instalar, activar y desactivar explosivos. El usuario debe disponer de explosivos suficiente para la tarea y un detonador o alguna forma de lograr que explote.</p><p>Cuando un personaje planta un explosivo, la dificultad depende del tamaño del objeto que intenta volar:</p><ul><li>Dificultad 5: objetos muy ligeros (puerta de madera contrachapada).</li><li>Dificultad 7: objeto ligero (puerta de madera pesada, chabola de madera).</li><li>Dificultad 11: objeto de resistencia media (puerta de acero, casa de madera).</li><li>Dificultad 13: objeto ligeramente blindado (construcciones de piedra).</li></ul><p>Tener éxito en una tirada de Demoliciones significa que la explosión tiene lugar cuando y como se ha planeado. Fallar significa que la carga ha explotado, pero el lugar en el que se había colocado no era el más adecuado para volar el objeto o abrir una brecha. Solo con los peores resultados en la tirada no llegará a explotar la carga.</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 88",
+  "clave": "demoliciones",
+  "especialidad": "",
+  "categoria": "tecnica",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": false,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

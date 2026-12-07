@@ -1,0 +1,35 @@
+{
+ "_id": "AwIxXBc54l9PnPnG",
+ "_key": "!items!AwIxXBc54l9PnPnG",
+ "name": "Delito",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>La habilidad de llevar a cabo actos delictivos, como robar un bolso, planificar un atraco, atar a una persona para que no escape o falsificar un documento. Esta habilidad proporciona también conocimiento de métodos delictivos, por lo que es habitual entre los miembros de las fuerzas del orden. Para desmantelar cerraduras se utiliza la habilidad de Mecánica, aunque el DJ puede permitir usar Delito a un nivel de dificultad superior.</p><p>La dificultad de las acciones con esta habilidad depende de muchos factores que no se pueden resumir en una lista: lo efectivos que sean los representantes de la ley donde se encuentra el personaje, lo difícil que es lo que quiere hacer, lo vigilado que está el lugar, etcétera.</p><p>También sirve para ocultar cosas en el cuerpo, en cuyo caso la dificultad viene dada por el tamaño de lo que se desea ocultar. Por ejemplo, una pistola o un libro tienen una dificultad 9, un reloj de pulsera o un cuchillo pequeño tienen una dificultad 7. El DJ puede plantear también la situación como una acción opuesta contra la Atención del que busca el objeto.</p><p>Otro uso de la habilidad es encontrar contactos de índole criminal, comprar bienes o servicios ilegales o encontrar a alguien para que haga algo ilegal. Si se supera la tirada de 87 Delito, el personaje encuentra lo que busca, pero acabar el trabajo todavía requerirá negociar (o alguna otra manera de ganarse la cooperación). Cuando un personaje quiere hacer un contacto, la dificultad varía en función de lo comunes que sean los bienes o las habilidades que quiere el personaje:</p><ul><li>Dificultad 5: muy comunes (un abogado).</li><li>Dificultad 7: comunes (un ladronzuelo).</li><li>Dificultad 11: moderados (un buen carterista).</li><li>Dificultad 13: difíciles (un experto saqueador de cajas fuertes, armas pesadas).</li><li>Dificultad 17: muy difíciles (un conocido ladrón de joyas).</li></ul><p>Modifica la dificultad según lo siguiente:</p><ul><li>Encontrar el submundo es fácil: sin ajustes.</li><li>Encontrarlo en un lugar bajo ley marcial: +4 a la dificultad.</li><li>Si el personaje ya ha estado en el área anteriormente y ya tiene contactos: sin ajustes.</li><li>El personaje nunca ha estado en el lugar, no habla la lengua, no conoce a nadie: +4 a la dificultad.</li><li>Si el submundo local tiene aluna razón para confiar en el personaje: sin ajustes.</li><li>Si el submundo local tiene una razón particular para desconfiar del personaje, como, por ejemplo,</li></ul><p>si se conoce al personaje como informador de la policía: +4 a la dificultad.</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 87",
+  "clave": "delito",
+  "especialidad": "",
+  "categoria": "social",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": false,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "_id": "oieoT6WC9dS5wAaq",
+ "_key": "!items!oieoT6WC9dS5wAaq",
+ "name": "Averiguar Intenciones",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Esta habilidad indica lo perceptivo que es un personaje para con las intenciones de otras personas, y sirve para inferir si están ocultando información, faroleando, siendo deshonestos, impostores, desleales, condescendientes o tratando de aprovecharse de la situación de algún modo. Es decir, esta habilidad nos faculta con la capacidad de juzgar si alguien está mintiendo o cuáles son sus verdaderas intenciones.</p><p>Averiguar Intenciones habitualmente será una acción opuesta contra la habilidad de Engañar del oponente, aunque en algunas situaciones también puede usarse contra Persuadir o Etiqueta.</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 86",
+  "clave": "averiguarIntenciones",
+  "especialidad": "",
+  "categoria": "social",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": false,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

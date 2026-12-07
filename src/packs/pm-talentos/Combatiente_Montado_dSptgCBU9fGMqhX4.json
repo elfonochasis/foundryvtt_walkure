@@ -1,0 +1,41 @@
+{
+ "_id": "dSptgCBU9fGMqhX4",
+ "_key": "!items!dSptgCBU9fGMqhX4",
+ "name": "Combatiente Montado",
+ "type": "talento",
+ "img": "systems/cdb-engine/assets/icons/talento.svg",
+ "system": {
+  "descripcion": "<p>Requisito: habilidad Armas a Una Mano a +3 o más. Habilidad Montar entrenada</p><p>El personaje es un maestro en la lucha cuerpo a cuerpo mientas está montado a caballo, sea porque ha recibido un entrenamiento de oficial en un ejército o simplemente porque tiene una capacidad innata.</p><p>Este talento permite realizar las maniobras bloqueo, carga con montura y sentidos de combate. Además, la maniobra de atacar con armas de una mano cuando se está montado a caballo cuesta 1 AC menos sea el arma que sea. Además, si se combina con el talento Jinete Experto, dar órdenes al caballo para que se desplace su MOV solo cuesta 1 AC, lo que afecta a las maniobras dirigir montura y carga con montura. Consulta el capítulo 9 (páginas 126 y 131) para ver el uso de las maniobras. Coste: 10 PD</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 94",
+  "coste": 10,
+  "nivel": 1,
+  "nivelMax": 1,
+  "efecto": "Requisito: habilidad Armas a Una Mano a +3 o más. Habilidad Montar entrenada El personaje es un maestro en la lucha cuerpo a cuerpo mientas está montado a caballo, sea porque ha recibido un entrenamiento de oficial en un ejército o simplemente porque tiene una capacidad innata. Este talento permite realizar las maniobras bloqueo, carga con montura y sentidos de combate. Además, la maniobra de atacar con armas de una mano cuando se está montado a caballo cuesta 1 AC menos sea el arma que sea. Además, si se combina con el talento Jinete Experto, dar órdenes al caballo para que se desplace su MOV solo cuesta 1 AC, lo que afecta a las maniobras dirigir montura y carga con montura. Consulta el capítulo 9 (páginas 126 y 131) para ver el uso de las maniobras.. ",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

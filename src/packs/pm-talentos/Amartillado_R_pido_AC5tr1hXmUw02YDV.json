@@ -1,0 +1,41 @@
+{
+ "_id": "AC5tr1hXmUw02YDV",
+ "_key": "!items!AC5tr1hXmUw02YDV",
+ "name": "Amartillado Rápido",
+ "type": "talento",
+ "img": "systems/cdb-engine/assets/icons/talento.svg",
+ "system": {
+  "descripcion": "<p>Requisito: habilidad Armas Cortas a +3 o más</p><p>El personaje se ha entrenado tanto en armartillar percutores de revólveres y disparar lo antes posible que es capaz de realizar la maniobra de amartillar gastando solo 1 AC en lugar de 2. Coste: 3 PD</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 93",
+  "coste": 3,
+  "nivel": 1,
+  "nivelMax": 1,
+  "efecto": "Requisito: habilidad Armas Cortas a +3 o más El personaje se ha entrenado tanto en armartillar percutores de revólveres y disparar lo antes posible que es capaz de realizar la maniobra de amartillar gastando solo 1 AC en lugar de 2.. ",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

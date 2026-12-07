@@ -1,0 +1,41 @@
+{
+ "_id": "cc1DY9pZjWm0UM2W",
+ "_key": "!items!cc1DY9pZjWm0UM2W",
+ "name": "Atractivo",
+ "type": "talento",
+ "img": "systems/cdb-engine/assets/icons/talento.svg",
+ "system": {
+  "descripcion": "<p>El personaje tiene una apariencia que resulta muy atractiva a las personas que se sientan atraídas por su sexo. El DJ no debería permitir que un personaje tenga Atractivo y Carismático a la vez sin un buen motivo. Tiene dos niveles:</p><h4>Atractivo</h4><p>Requisito: habilidades Persuadir y Engañar entrenadas</p><p>El primer nivel de Atractivo proporciona un +1 a las tiradas de Persuadir y Engañar con personas que se sientan atraídas por las personas del sexo del personaje. Coste: 6 PD</p><h4>Extremadamente Atractivo</h4><p>Requisito: talento Atractivo. Habilidades Persuadir y Engañar a +3 o más</p><p>El personaje ha aprendido a sacar un gran provecho de sus atributos naturales. Obtiene un +1 adicional a las tiradas de Persuadir y Engañar bajo las mismas condiciones que con Atractivo. Coste: 6 PD</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 94",
+  "coste": 6,
+  "nivel": 1,
+  "nivelMax": 2,
+  "efecto": "Requisito: habilidades Persuadir y Engañar entrenadas El primer nivel de Atractivo proporciona un +1 a las tiradas de Persuadir y Engañar con personas que se sientan atraídas por las personas del sexo del personaje.. Costes: 6, 6 PD.",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

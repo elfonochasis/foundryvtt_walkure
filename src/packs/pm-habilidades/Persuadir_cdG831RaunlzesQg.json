@@ -1,0 +1,35 @@
+{
+ "_id": "cdG831RaunlzesQg",
+ "_key": "!items!cdG831RaunlzesQg",
+ "name": "Persuadir",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>La capacidad de convencer a un individuo de tu punto de vista, de hacer que haga algo que no va necesariamente en su interés, para regatear y negociar e incluso para interrogar a alguien por medio de argumentos, sobornar o seducir.</p><p>Esta habilidad se utilizará generalmente como una acción opuesta contra la habilidad de Voluntad del oponente.</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 90",
+  "clave": "persuadir",
+  "especialidad": "",
+  "categoria": "social",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": false,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "_id": "Wj1Y6Zpl8hdgDP6l",
+ "_key": "!items!Wj1Y6Zpl8hdgDP6l",
+ "name": "Disfraz",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Habilidad para lograr que un personaje se haga pasar por otros individuos o arquetipos sociales reconocibles, utilizando técnicas de maquillaje, vestuario, sentido teatral, etcétera. Es necesario tener vestuario y maquillaje para preparar el disfraz de manera adecuada.</p><p>Una acción de Disfraz es una acción opuesta contra la Atención de aquellas personas que puedan reconocer a la persona u objeto disfrazado. El DJ puede pedir también tiradas de Engañar para hacerse pasar alguna persona en concreto.</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 89",
+  "clave": "disfraz",
+  "especialidad": "",
+  "categoria": "social",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": false,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

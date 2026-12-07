@@ -1,0 +1,35 @@
+{
+ "_id": "1LmvYVlY2lAiLjAC",
+ "_key": "!items!1LmvYVlY2lAiLjAC",
+ "name": "Supervivencia",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Esta habilidad implica el conocimiento de técnicas de supervivencia en ambientes hostiles. Se puede utilizar para obtener información sobre el mundo natural, para tomar una decisión adecuada en medio de la naturaleza o para encontrar un buen refugio, comida, encender un fuego, etcétera.</p><p>También sirve para seguir rastros en situaciones climatológicamente hostiles, tal como se indica en la descripción de Atención. Esto solo es posible si a quien se sigue está usando Supervivencia para evitar perecer. El DJ puede incluso reducir la dificultad un nivel, pues el conocimiento de supervivencia del rastreador le permite deducir hacia dónde irá o que hará su presa.</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 91",
+  "clave": "supervivencia",
+  "especialidad": "",
+  "categoria": "fisica",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": false,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

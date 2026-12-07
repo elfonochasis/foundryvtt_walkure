@@ -1,0 +1,35 @@
+{
+ "_id": "gsXe2kqPGRpZxuFg",
+ "_key": "!items!gsXe2kqPGRpZxuFg",
+ "name": "Voluntad",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Esta habilidad representa la resolución y la fuerza de voluntad, lo lejos que alguien está dispuesto a llegar para conseguir algo y también lo testarudo que es y lo difícil que es convencerlo de cambiar un curso de acción cuando ha tomado una decisión.</p><p>Es la habilidad que se utiliza para resistir intentos de Persuadir e Intimidar. También se usa para soportar las tiradas de estrés (ver página 102). 91</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 91",
+  "clave": "voluntad",
+  "especialidad": "",
+  "categoria": "mental",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": false,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

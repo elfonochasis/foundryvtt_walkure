@@ -13,7 +13,10 @@ Iconos bajo licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); 
 - `battle-mech` — Delapouite
 - `battle-tank` — Lorc
 - `bayonet` — Skoll
+- `bear-head` — Delapouite
 - `billed-cap` — Delapouite
+- `bison` — Delapouite
+- `boar` — Caro Asercion
 - `bomber` — Lord Berandas
 - `bowie-knife` — Lorc / Skoll
 - `brain` — Lorc
@@ -23,22 +26,32 @@ Iconos bajo licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); 
 - `captain-hat-profile` — Delapouite
 - `cargo-crate` — Delapouite
 - `city-car` — Delapouite
+- `croc-jaws` — Lorc
+- `crossed-pistols` — Lorc
 - `crosshair` — badges / Delapouite
+- `crow-dive` — Lorc
 - `cyber-eye` — Delapouite
 - `cyborg-face` — Delapouite
 - `diving-helmet` — Delapouite
 - `dna2` — Lorc
 - `doctor-face` — Lorc
+- `donkey` — Skoll
 - `dragon-head` — Faithtoken / Lorc
+- `eagle-head` — Delapouite
+- `feather` — Lorc
 - `fedora` — Lorc
 - `fist` — Lorc / Skoll
 - `flying-flag` — Lorc
 - `full-motorcycle-helmet` — Delapouite
 - `gas-mask` — Lorc / Skoll
 - `grenade` — Lorc / Sbed
+- `gun-rose` — Delapouite
 - `hammer-sickle` — Delapouite
 - `handcuffs` — Lorc
+- `hawk-emblem` — Lorc
 - `helicopter` — Delapouite
+- `horse-head` — Delapouite / Lorc
+- `horseshoe` — Delapouite
 - `jeep` — Delapouite / Skoll
 - `jet-fighter` — Delapouite
 - `katana` — Delapouite
@@ -59,15 +72,20 @@ Iconos bajo licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); 
 - `police-badge` — Andy Meneely
 - `police-officer-head` — Delapouite
 - `race-car` — Skoll
+- `rattlesnake` — Delapouite
 - `rifle` — Sbed
 - `robber` — Delapouite
 - `robber-mask` — Delapouite
 - `robot-golem` — Lorc
 - `samurai-helmet` — Delapouite
 - `scales` — Lorc
+- `scorpion` — Lorc
+- `sitting-dog` — Delapouite
+- `snake` — Lorc
 - `space-shuttle` — Delapouite
 - `space-suit` — Lorc
 - `spaceship` — Delapouite
+- `spider-face` — Carl Olsen
 - `spy` — Delapouite
 - `stahlhelm` — Skoll
 - `starfighter` — Delapouite
@@ -82,4 +100,6 @@ Iconos bajo licencia [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); 
 - `visored-helm` — Lorc
 - `walking-scout` — Delapouite
 - `walking-turret` — Delapouite
+- `war-bonnet` — Delapouite
+- `western-hat` — Delapouite
 - `wolf-head` — Lorc

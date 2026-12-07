@@ -1,0 +1,123 @@
+{
+ "_id": "XBYphqEUqzyb1AMS",
+ "_key": "!items!XBYphqEUqzyb1AMS",
+ "name": "Matasanos",
+ "type": "plantilla",
+ "img": "systems/cdb-engine/assets/icons/plantilla.svg",
+ "system": {
+  "descripcion": "<p>Un médico con una efectividad tal que recibe el nombre de matasanos. Se puede hacer una versión más capaz de ese médico aumentando su nivel en Medicina y en Primeros Auxilios. La plantilla permite escoger entre el Oficio de médico y barbero porque en muchas poblaciones fronterizas estos últimos aún realizaban tareas como sajar inflamaciones o sacar muelas.</p><p><b>Habilidades:</b> Etiqueta +2, Armas a Una Mano +1, Oficio (Médico o Barbero) +2, Agilidad +2, Atención +2, Pelea +1, Ciencia (Biología) 0, Persuadir 0, Ciencia (Medicina) +2, Primeros Auxilios +2, Escalar 0, Vigor +2, Engañar +1, Voluntad +2, Esquivar +1</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 69",
+  "epoca": "europeos",
+  "coste": 75,
+  "habilidades": [
+   {
+    "nombre": "Etiqueta",
+    "clave": "etiqueta",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Armas a Una Mano",
+    "clave": "armas1M",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Oficio (Médico o Barbero)",
+    "clave": "oficio",
+    "especialidad": "Médico o Barbero",
+    "nivel": 2
+   },
+   {
+    "nombre": "Agilidad",
+    "clave": "agilidad",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Atención",
+    "clave": "atencion",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Pelea",
+    "clave": "pelea",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Ciencia (Biología)",
+    "clave": "ciencia",
+    "especialidad": "Biología",
+    "nivel": 0
+   },
+   {
+    "nombre": "Persuadir",
+    "clave": "persuadir",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Ciencia (Medicina)",
+    "clave": "ciencia",
+    "especialidad": "Medicina",
+    "nivel": 2
+   },
+   {
+    "nombre": "Primeros Auxilios",
+    "clave": "primerosAuxilios",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Escalar",
+    "clave": "escalar",
+    "especialidad": "",
+    "nivel": 0
+   },
+   {
+    "nombre": "Vigor",
+    "clave": "vigor",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Engañar",
+    "clave": "enganar",
+    "especialidad": "",
+    "nivel": 1
+   },
+   {
+    "nombre": "Voluntad",
+    "clave": "voluntad",
+    "especialidad": "",
+    "nivel": 2
+   },
+   {
+    "nombre": "Esquivar",
+    "clave": "esquivar",
+    "especialidad": "",
+    "nivel": 1
+   }
+  ],
+  "talentos": "",
+  "aspectos": "",
+  "requisitos": ""
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "8NVjtqz4XZBGHzsX",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

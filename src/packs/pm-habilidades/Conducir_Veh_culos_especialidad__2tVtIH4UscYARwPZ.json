@@ -1,0 +1,35 @@
+{
+ "_id": "2tVtIH4UscYARwPZ",
+ "_key": "!items!2tVtIH4UscYARwPZ",
+ "name": "Conducir Vehículos (especialidad)",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Conocimiento para conducir vehículos de tierra. Tiene dos especialidades y es obligatorio elegir una de ellas al comprar niveles en la habilidad:</p><ul><li>Conducir Vehículos (Ligeros): Desde carros y bicicletas hasta los primitivos automóviles de la época.</li><li>Conducir Vehículos (Pesados): Todo tipo de trenes y locomotoras.</li></ul><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 87",
+  "clave": "conducir",
+  "especialidad": "",
+  "categoria": "vehiculos",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": false,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

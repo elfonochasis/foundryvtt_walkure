@@ -1,0 +1,42 @@
+{
+ "_id": "MtxxoJ5lh3mzF2g3",
+ "_key": "!items!MtxxoJ5lh3mzF2g3",
+ "name": "Herramientas de mecánico",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Compuestas por un arco de perforación, una escuadra, varios martillos, tenazas, una vara de medir y una sierra. Estas herramientas son necesarias para usar la habilidad Mecánica sin tener un –2. Un taller mecánico completo contendrá como mínimo cinco veces este material y puede llegar a proporcionar un +2 a las tira- Estorbo: 6 das, a discreción del DJ. Coste: 10 $</p><ul><li>Notas</li></ul><p>son necesarias para usar las habilidades correspon- Oficio (Armero) y Mecánica, sin tener un –2 por no usar no para reparar los efectos de un fallo de Fiabilidad.</p><p>son necesarias para usar las habilidades Oficio (Car- (si se trabaja con madera) sin tener un –2.</p><p>son necesarias para usar la habilidad Oficio (Herrero)</p><ul><li>son necesarias para usar la habilidad Mecánica sin</li></ul><p>son necesarias para usar las habilidades Ciencia (Inge-</p><ul><li>para crear túneles sin tener un –2.</li></ul><p>son necesarias para usar la habilidad Oficio (Sastre)</p><p>Estas herramientas son necesarias para usar la habilidad Mecánica sin tener un –2.</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 211",
+  "categoria": "herramientas",
+  "cantidad": 1,
+  "estorbo": 6.0,
+  "nt": "5",
+  "coste": "10 $",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "cr7nGRAyVpUMkOpT",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

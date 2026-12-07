@@ -1,0 +1,35 @@
+{
+ "_id": "6rqnI0Aj5oSM5Cxf",
+ "_key": "!items!6rqnI0Aj5oSM5Cxf",
+ "name": "Lenguajes",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>La habilidad de Lenguajes se utiliza para determinar si un personaje puede entender lo que alguien dice cuando habla en una lengua que no conoce.</p><p>Cada jugador debe adquirir cada lenguaje por separado, como si fuesen habilidades distintas, salvo la lengua natal de su personaje, que tendrá a +2 sin entrenar ni pagar PD por ello. Salvo que vaya a subir dicha habilidad, no recomendamos ni anotarla, ya que todo el mundo habla su lengua natal a +2. El resto de idiomas y los niveles adicionales de su habilidad natal se adquieren de forma normal.</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 89",
+  "clave": "lenguaje",
+  "especialidad": "",
+  "categoria": "conocimiento",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": false,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

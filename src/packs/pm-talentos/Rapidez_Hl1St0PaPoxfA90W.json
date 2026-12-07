@@ -1,0 +1,41 @@
+{
+ "_id": "Hl1St0PaPoxfA90W",
+ "_key": "!items!Hl1St0PaPoxfA90W",
+ "name": "Rapidez",
+ "type": "talento",
+ "img": "systems/cdb-engine/assets/icons/talento.svg",
+ "system": {
+  "descripcion": "<p>El personaje es mucho más rápido en situaciones de estrés de lo que su Agilidad y Atención reflejan, sea por entrenamiento o de manera natural. Recibe 3 AC más por nivel, hasta un máximo de dos niveles.</p><h4>Rapidez</h4><p>Requisito: habilidades Agilidad y Atención entrenadas</p><p>El personaje es mucho más rápido de lo que parece. Obtiene +3 AC. Coste: 9 PD</p><h4>Extremadamente Rápido</h4><p>Requisito: talento Rapidez. Habilidades Agilidad y Atención a +3 o más</p><p>El personaje sabe sacar un gran provecho de sus capacidades. Obtiene +3 AC adicionales. Coste: 9 PD</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 100",
+  "coste": 9,
+  "nivel": 1,
+  "nivelMax": 2,
+  "efecto": "Requisito: habilidades Agilidad y Atención entrenadas El personaje es mucho más rápido de lo que parece. Obtiene +3 AC.. Costes: 9, 9 PD.",
+  "especial": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

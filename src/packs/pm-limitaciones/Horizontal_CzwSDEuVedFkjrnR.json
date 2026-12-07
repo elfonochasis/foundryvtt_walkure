@@ -1,0 +1,40 @@
+{
+ "_id": "CzwSDEuVedFkjrnR",
+ "_key": "!items!CzwSDEuVedFkjrnR",
+ "name": "Horizontal",
+ "type": "limitacion",
+ "img": "systems/cdb-engine/assets/icons/limitacion.svg",
+ "system": {
+  "descripcion": "<p>Esta limitación se incluye para su uso en animales y,</p><p>si es necesario, para bebés. Tener esta limitación im-</p><p>plica que se camina a cuatro patas, lo que no quiere</p><p>decir que no se pueda levantar, sino que su posición</p><p>habitual es horizontal. Proporciona 2 PD, 4 si ni siquiera puede erguirse.</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 106",
+  "pd": 2,
+  "nivel": 1,
+  "nivelMax": 1,
+  "efecto": "",
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

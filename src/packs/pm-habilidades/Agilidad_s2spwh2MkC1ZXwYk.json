@@ -1,0 +1,35 @@
+{
+ "_id": "s2spwh2MkC1ZXwYk",
+ "_key": "!items!s2spwh2MkC1ZXwYk",
+ "name": "Agilidad",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>La habilidad para realizar maniobras precisas y complejas con el cuerpo, como rodar, dar volteretas, saltar, caer de pie, mantener el equilibrio al cruzar un tronco sobre un río, etcétera. Todo ejercicio físico que implique precisión, velocidad, equilibrio o agilidad se realiza con esta habilidad, a diferencia de las actividades que requieran aguante o fuerza física, que se realizan con la habilidad de Vigor.</p><p>La dificultad dependerá de la superficie y de la situación. Por ejemplo:</p><ul><li>Dificultad 5: cruzar por un puente colgante en buen estado, bajar a saltos unas escaleras, saltar el MOV.</li><li>Dificultad 7: cruzar por un tronco, caer de pie tras caer cinco metros (otra cosa es el daño…), dar una voltereta, saltar el MOV+2.</li><li>Dificultad 9: cruzar corriendo por un tronco de un lado a otro de un abismo, equilibrarse y cruzar un río usando dos cuerdas paralelas a distinta altura, permanecer en el exterior de un tren en marcha, dar una voltereta mientras se corre, subirse a un caballo de un salto, saltar el MOV+3.</li><li>Dificultad 11: andar por la cuerda floja con algún elemento estabilizador, saltar el MOV+4.</li><li>Dificultad 13: andar por la cuerda floja o por el exterior de un tren a gran velocidad, luchar en el exterior de un tren sin perder el equilibrio, saltar el MOV+5.</li><li>Dificultad 19 o 21: correr por la cuerda floja.</li></ul><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 85",
+  "clave": "agilidad",
+  "especialidad": "",
+  "categoria": "fisica",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": false,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

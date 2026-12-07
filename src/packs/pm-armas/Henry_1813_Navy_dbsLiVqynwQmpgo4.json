@@ -1,0 +1,62 @@
+{
+ "_id": "dbsLiVqynwQmpgo4",
+ "_key": "!items!dbsLiVqynwQmpgo4",
+ "name": "Henry 1813 Navy",
+ "type": "arma",
+ "img": "systems/cdb-engine/assets/icons/arma.svg",
+ "system": {
+  "descripcion": "<p>Fabricación: 1813-1814. Utiliza munición de bola del calibre .54.</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 170",
+  "categoria": "corta",
+  "habilidad": "",
+  "dano": "2",
+  "alcance": "5/30/60",
+  "cdf": "1AS",
+  "cargador": "1",
+  "fiabilidad": 4,
+  "acRecarga": "16",
+  "municion": {
+   "value": 1,
+   "max": 1
+  },
+  "energia": "",
+  "area": 0,
+  "vigorMin": 0,
+  "penalizadorAC": 0,
+  "costeAC": 0,
+  "estorbo": 0.9,
+  "nacionalidad": "",
+  "nt": "5",
+  "coste": "15 $",
+  "notas": "Fabricación: 1813-1814. Utiliza munición de bola del calibre .54.",
+  "danoFatiga": false,
+  "dosManos": false,
+  "montada": false,
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "uX13zLBpUwUXEbMw",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

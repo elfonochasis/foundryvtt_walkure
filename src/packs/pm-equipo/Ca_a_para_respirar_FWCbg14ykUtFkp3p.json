@@ -1,0 +1,42 @@
+{
+ "_id": "FWCbg14ykUtFkp3p",
+ "_key": "!items!FWCbg14ykUtFkp3p",
+ "name": "Caña para respirar",
+ "type": "equipo",
+ "img": "systems/cdb-engine/assets/icons/equipo.svg",
+ "system": {
+  "descripcion": "<p>Los antiguos egipcios ya usaban cañas de papiro para poder respirar bajo el agua, y es probable que la humanidad haya usado ese truco desde mucho antes. Esos tubos se han tratado con materiales que aseguran que no entre agua en ellos y tienen tallado un agarre para los dientes, de tal forma que es difícil que entre agua en la boca. Permiten sumergirse bajo el agua hasta 40 cm, y se usaban principalmente para construir puentes sobre ríos y hacer reparaciones sencillas bajo el Alcance: 40 cm agua (en puertos y situaciones similares). Estorbo: 0,5</p><p>Coste: 0,1 $</p><p>Permiten sumergirse bajo el agua hasta 40 cm.</p><p>Alcance: 40 cm.</p><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 221",
+  "categoria": "viaje",
+  "cantidad": 1,
+  "estorbo": 0.5,
+  "nt": "5",
+  "coste": "0,1 $",
+  "equipada": false,
+  "mods": {
+   "ac": 0,
+   "ini": 0,
+   "mov": 0,
+   "rd": 0,
+   "rdFatiga": 0,
+   "dano": 0,
+   "danoPelea": 0,
+   "escala": 0
+  }
+ },
+ "effects": [],
+ "flags": {},
+ "folder": "5AfQN15oh0gFuqmp",
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

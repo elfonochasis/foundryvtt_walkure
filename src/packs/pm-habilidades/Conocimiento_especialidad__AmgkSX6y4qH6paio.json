@@ -1,0 +1,35 @@
+{
+ "_id": "AmgkSX6y4qH6paio",
+ "_key": "!items!AmgkSX6y4qH6paio",
+ "name": "Conocimiento (especialidad)",
+ "type": "habilidad",
+ "img": "systems/cdb-engine/assets/icons/habilidad.svg",
+ "system": {
+  "descripcion": "<p>Esta habilidad comprende los conocimientos de «humanidades»: arte, geografía, historia, leyes, lingüística, y teología. El uso de estas habilidades puede ser tanto teórico como práctico.</p><p>El DJ puede crear más especialidades de Conocimiento si lo cree conveniente, o incluso dividir una especialidad. Por ejemplo, en una partida en la que el conocimiento sobre diferentes religiones sea importante, se puede dividir Teología en religión católica, religión protestante, religiones indias, etcétera.</p><ul><li>Arte: Conocimiento de todo tipo de obras artísticas, así como de las técnicas para crear obras de arte.</li><li>Geografía: Conocimiento del mundo físico, sus accidentes geográficos y los límites políticos.</li><li>Historia: Conocimiento sobre el pasado de ciertas razas o sociedades.</li><li>Leyes: Conocimiento sobre la jurisprudencia de ciertas razas o sociedades.</li><li>Lingüística: Conocimiento sobre la naturaleza del lenguaje y las relaciones entre lenguas, pero más orientada al estudio del sistema que a su uso. No sirve para hablar un idioma (para eso está la habilidad Lenguajes), aunque sí se utiliza para descifrar una lengua desconocida.</li><li>Teología: Conocimiento sobre las religiones.</li></ul><p class=\"wk-hint\">Texto de Peacemaker (Pedro Gil, Cristóbal Sánchez y Zonk-PJ; Nosolorol Ediciones, 2019), licencia CC BY-SA 4.0.</p>",
+  "referencia": "Peacemaker, pág. 87",
+  "clave": "conocimiento",
+  "especialidad": "",
+  "categoria": "conocimiento",
+  "entrenada": false,
+  "nivel": 0,
+  "entrenadaGratis": false,
+  "nivelGratis": 0,
+  "usaNT": false,
+  "nt": 0
+ },
+ "effects": [],
+ "flags": {},
+ "folder": null,
+ "sort": 0,
+ "ownership": {
+  "default": 0
+ },
+ "_stats": {
+  "coreVersion": "13.351",
+  "systemId": "walkure",
+  "systemVersion": "1.0.0",
+  "createdTime": 1764800000000,
+  "modifiedTime": 1764800000000,
+  "lastModifiedBy": null
+ }
+}

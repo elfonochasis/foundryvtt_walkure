@@ -120,3 +120,21 @@ export function iconoVehiculo(tipo, nt, nombre, sys = {}) {
   if (n.includes("halftrack") || n.includes("transporte") || n.includes("semioruga") || /sdkfz\.? ?(2|6|7|8|9|10|11|25)\b|sd\.kfz\.11|carrier|lvt/.test(n) || sys.subtipo === "Semioruga") return "apc";
   return "battle-tank";
 }
+
+// Peacemaker: animales por nombre y personajes históricos por oficio
+export const ANIMALES_PM = {
+  "Araña": ["spider-face"], "Búfalo": ["bison"], "Burro": ["donkey"], "Caimán": ["croc-jaws"], "Cuervo": ["crow-dive"],
+  "Escorpión": ["scorpion"], "Halcón": ["hawk-emblem"], "Jabalí": ["boar"], "Lobo": ["wolf-head"], "Oso negro": ["bear-head"],
+  "Perro": ["sitting-dog"], "Serpiente de cascabel": ["rattlesnake"], "Víbora": ["snake"], "Águila": ["eagle-head"], "Poni": ["horse-head", "horseshoe"]
+};
+const NATIVOS_PM = ["Goyathlay", "Tasunka", "Sacagawea", "Nanyehi"];
+const LEY_PM = ["Masterson", "Earp", "Stoudenmire", "Siringo", "Baca", "Rockwell", "Chávez y Chávez", "Hicko", "Horn"];
+const MUJERES_PM = ["Abigail", "Alice", "Ellen", "Martha", "Mary Fields", "Myra", "Phoebe"];
+export function retratoPM(nombre) {
+  if (nombre.startsWith("Caballo")) return ["horse-head", "horseshoe"];
+  if (ANIMALES_PM[nombre]) return ANIMALES_PM[nombre];
+  if (NATIVOS_PM.some(n => nombre.includes(n))) return ["war-bonnet", "feather"];
+  if (LEY_PM.some(n => nombre.includes(n))) return ["western-hat", "police-badge"];
+  if (MUJERES_PM.some(n => nombre.includes(n))) return ["western-hat", "gun-rose"];
+  return ["western-hat", "crossed-pistols"];
+}
