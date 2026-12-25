@@ -48,3 +48,18 @@ export function distanciaTokens(a, b) {
 export function esGMPrincipal() {
   return game.user.isGM && (game.users.activeGM?.id ?? game.user.id) === game.user.id;
 }
+
+/** Los <a data-action> sin href no reciben foco: se les da rol de botón y se activan con Intro o Espacio. */
+export function accesibilizar(root) {
+  for (const el of root.querySelectorAll("a[data-action]:not([href]), span[data-action], .wk-box[data-action]")) {
+    if (el.hasAttribute("tabindex")) continue;
+    el.setAttribute("role", "button");
+    el.tabIndex = 0;
+    if (!el.getAttribute("aria-label") && el.dataset.tooltip && !el.textContent.trim()) el.setAttribute("aria-label", el.dataset.tooltip);
+    el.addEventListener("keydown", ev => {
+      if (ev.key !== "Enter" && ev.key !== " ") return;
+      ev.preventDefault();
+      el.click();
+    });
+  }
+}

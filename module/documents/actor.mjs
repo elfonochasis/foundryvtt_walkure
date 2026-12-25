@@ -165,7 +165,7 @@ export class WalkureActor extends Actor {
     const max = this.system.ac.max;
     await this.update({ "system.combate.acGastadas": Math.floor(max / 2) });
     await this.toggleStatusEffect?.("sorprendido", { active: true });
-    ChatMessage.create({ speaker: ChatMessage.getSpeaker({ actor: this }), content: `<div class="walkure-card nota"><header class="wk-card-head"><span class="wk-sello">SORPRESA</span></header><p>${this.name} es sorprendido: dispone de ${Math.ceil(max / 2)} AC este turno y debe hacer un reconocimiento para atacar.</p></div>` });
+    ChatMessage.create({ speaker: ChatMessage.getSpeaker({ actor: this }), content: `<div class="walkure-card nota"><header class="wk-card-head"><span class="wk-sello">SORPRESA</span></header><p>${foundry.utils.escapeHTML(this.name)} es sorprendido: dispone de ${Math.ceil(max / 2)} AC este turno y debe hacer un reconocimiento para atacar.</p></div>` });
   }
 
   /** 1 Destino: ignora los negativos por heridas durante este turno. */
@@ -308,7 +308,7 @@ export class WalkureActor extends Actor {
     await this.update({ "system.destino.value": cur - n });
     if (motivo) ChatMessage.create({
       speaker: ChatMessage.getSpeaker({ actor: this }),
-      content: `<div class="walkure-card nota"><header class="wk-card-head"><span class="wk-sello">DESTINO</span></header><p>${this.name} gasta <strong>${n}</strong> punto(s) de Destino: ${motivo}</p></div>`
+      content: `<div class="walkure-card nota"><header class="wk-card-head"><span class="wk-sello">DESTINO</span></header><p>${foundry.utils.escapeHTML(this.name)} gasta <strong>${n}</strong> punto(s) de Destino: ${foundry.utils.escapeHTML(String(motivo ?? ""))}</p></div>`
     });
     return true;
   }
@@ -317,7 +317,7 @@ export class WalkureActor extends Actor {
     await this.update({ "system.destino.value": (this.system.destino?.value ?? 0) + n });
     if (motivo) ChatMessage.create({
       speaker: ChatMessage.getSpeaker({ actor: this }),
-      content: `<div class="walkure-card nota"><header class="wk-card-head"><span class="wk-sello">DESTINO</span></header><p>${this.name} obtiene <strong>${n}</strong> punto(s) de Destino: ${motivo}</p></div>`
+      content: `<div class="walkure-card nota"><header class="wk-card-head"><span class="wk-sello">DESTINO</span></header><p>${foundry.utils.escapeHTML(this.name)} obtiene <strong>${n}</strong> punto(s) de Destino: ${foundry.utils.escapeHTML(String(motivo ?? ""))}</p></div>`
     });
   }
 

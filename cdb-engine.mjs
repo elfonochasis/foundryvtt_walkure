@@ -237,7 +237,7 @@ async function concederPD() {
   if (!game.user.isGM) return ui.notifications.warn("Solo el DJ puede conceder PD.");
   const pjs = game.actors.filter(a => a.type === "personaje" && a.hasPlayerOwner);
   if (!pjs.length) return ui.notifications.warn("No hay personajes de jugadores.");
-  const filas = pjs.map(a => `<div class="wk-row"><label>${a.name}</label><select name="${a.id}">${[0, 1, 2, 3].map(n => `<option value="${n}" ${n === 1 ? "selected" : ""}>${n} PD</option>`).join("")}</select></div>`).join("");
+  const filas = pjs.map(a => `<div class="wk-row"><label>${foundry.utils.escapeHTML(a.name)}</label><select name="${a.id}">${[0, 1, 2, 3].map(n => `<option value="${n}" ${n === 1 ? "selected" : ""}>${n} PD</option>`).join("")}</select></div>`).join("");
   const r = await foundry.applications.api.DialogV2.prompt({
     window: { title: "Puntos de desarrollo de la sesión" }, classes: ["walkure", "walkure-dialog"],
     content: `<div class="wk-dialog"><p class="wk-hint">De 0 a 3 PD por sesión según la interpretación (pág. 339).</p>${filas}</div>`,
@@ -250,7 +250,7 @@ async function concederPD() {
     const n = r[a.id] ?? 0;
     if (!n) continue;
     await a.update({ "system.pd.experiencia": a.system.pd.experiencia + n });
-    lineas.push(`<li>${a.name}: +${n} PD</li>`);
+    lineas.push(`<li>${foundry.utils.escapeHTML(a.name)}: +${n} PD</li>`);
   }
   if (lineas.length) ChatMessage.create({ content: `<div class="walkure-card nota"><header class="wk-card-head"><span class="wk-sello">EXPERIENCIA</span></header><ul>${lineas.join("")}</ul></div>` });
 }

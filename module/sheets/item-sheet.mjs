@@ -1,5 +1,5 @@
 import { WALKURE } from "../config.mjs";
-import { enrich } from "../helpers/utils.mjs";
+import { enrich, accesibilizar } from "../helpers/utils.mjs";
 
 const { HandlebarsApplicationMixin } = foundry.applications.api;
 const { ItemSheetV2 } = foundry.applications.sheets;
@@ -23,6 +23,11 @@ export class WalkureItemSheet extends HandlebarsApplicationMixin(ItemSheetV2) {
   static PARTS = {
     sheet: { template: "systems/cdb-engine/templates/item/item.hbs", scrollable: [".wk-item-body"] }
   };
+
+  _onRender(context, options) {
+    super._onRender?.(context, options);
+    accesibilizar(this.element);
+  }
 
   async _prepareContext(options) {
     const ctx = await super._prepareContext(options);

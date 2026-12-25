@@ -1,5 +1,5 @@
 import { WALKURE, costeNiveles } from "../config.mjs";
-import { enrich, signed } from "../helpers/utils.mjs";
+import { accesibilizar, enrich, signed } from "../helpers/utils.mjs";
 import { tiradaAtaqueVehiculo, tiradaHabilidad } from "../dice/rolls.mjs";
 
 const { HandlebarsApplicationMixin } = foundry.applications.api;
@@ -52,6 +52,7 @@ class WalkureBaseActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
   _onRender(context, options) {
     super._onRender?.(context, options);
     const html = this.element;
+    accesibilizar(html);
     // Edición en línea de campos de objetos incrustados
     html.querySelectorAll("[data-item-field]").forEach(el => {
       el.addEventListener("change", async ev => {
@@ -98,7 +99,7 @@ class WalkureBaseActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
     if (!item) return;
     const ok = await foundry.applications.api.DialogV2.confirm({
       window: { title: "Eliminar" },
-      content: `<p>¿Eliminar <strong>${item.name}</strong> del expediente?</p>`,
+      content: `<p>¿Eliminar <strong>${foundry.utils.escapeHTML(item.name)}</strong> del expediente?</p>`,
       rejectClose: false
     });
     if (ok) await item.delete();
