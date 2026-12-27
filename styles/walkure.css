@@ -45,7 +45,8 @@
   box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6);
 }
 .application.walkure .window-header {
-  background: linear-gradient(180deg, #4b4a3c 0%, #35352b 100%);
+  background: url("../assets/ui/texturas/stressed-linen.png"), linear-gradient(180deg, #4b4a3c 0%, #35352b 100%);
+  background-blend-mode: soft-light, normal;
   border-bottom: 2px solid #1d1b16;
   color: #e9dfc3;
   font-family: var(--wk-f-plantilla);
@@ -455,7 +456,8 @@ body.walkure-limpio .walkure .wk-papel { background: var(--wk-papel); }
 /* ---------------------------------------------------------------- */
 .walkure-dialog .window-content, .application.walkure-dialog .window-content {
   padding: 10px 12px;
-  background: var(--wk-papel) url("../assets/ui/grano.svg");
+  background: url("../assets/ui/texturas/natural-paper.png"), url("../assets/ui/grano.svg"), var(--wk-papel);
+  background-blend-mode: multiply, normal;
   color: var(--wk-tinta);
   font-family: var(--wk-f-courier);
 }
@@ -475,7 +477,8 @@ body.walkure-limpio .walkure .wk-papel { background: var(--wk-papel); }
   position: relative;
   font-family: var(--wk-f-courier);
   color: var(--wk-tinta);
-  background: url("../assets/ui/grano.svg"), linear-gradient(180deg, #f1e7cc 0%, #e4d5ae 100%);
+  background: url("../assets/ui/texturas/vintage-speckles.png"), url("../assets/ui/grano.svg"), linear-gradient(180deg, #f1e7cc 0%, #e4d5ae 100%);
+  background-blend-mode: multiply, normal;
   border: 1px solid #9c8b62;
   box-shadow: 0 1px 3px rgba(40, 28, 10, 0.35);
   padding: 6px 8px 8px;
@@ -595,3 +598,11 @@ body.walkure-limpio .walkure .wk-papel { background: var(--wk-papel); }
   .walkure *, .walkure-card * { transition: none !important; }
   .walkure .wk-btn:active, .walkure .wk-btn-mini:active, .walkure .wk-man:active, .walkure-card button:active { transform: none; }
 }
+
+/* Fibras de papel reales (Subtle Patterns) por encima de la tinta, como en un papel impreso */
+.walkure .wk-papel::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none; z-index: 1;
+  background: url("../assets/ui/texturas/natural-paper.png");
+  mix-blend-mode: multiply; opacity: 0.8;
+}
+body.wk-amb-peacemaker .walkure .wk-papel::after, body.wk-amb-cdb .walkure .wk-papel::after, body.walkure-limpio .walkure .wk-papel::after { display: none; }

@@ -12,6 +12,8 @@
 @font-face { font-family: "PM Imprenta"; src: url("../fonts/temas/im-fell-english-latin-400-italic.woff2") format("woff2"); font-style: italic; unicode-range: U+0000-002F, U+003A-02AF, U+2000-206F; font-display: swap; }
 @font-face { font-family: "PM Imprenta"; src: url("../fonts/temas/alegreya-latin-400-normal.woff2") format("woff2"); unicode-range: U+0030-0039; font-display: swap; }
 @font-face { font-family: "PM Imprenta"; src: url("../fonts/temas/alegreya-latin-400-italic.woff2") format("woff2"); font-style: italic; unicode-range: U+0030-0039; font-display: swap; }
+/* Florón (hedera), manecillas y cruz de los tipos Fell del s. XVII: subconjunto de IM FELL English (OFL) renombrado */
+@font-face { font-family: "WK Florones"; src: url("../fonts/temas/florones.woff2") format("woff2"); font-display: block; }
 @font-face { font-family: "PM Versalitas"; src: url("../fonts/temas/im-fell-english-sc-latin-400-normal.woff2") format("woff2"); font-display: swap; }
 @font-face { font-family: "CdB Titular"; src: url("../fonts/temas/cinzel-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: swap; }
 @font-face { font-family: "CdB Titular"; src: url("../fonts/temas/cinzel-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-display: swap; }
@@ -46,13 +48,16 @@ body.wk-amb-peacemaker {
 }
 body.wk-amb-peacemaker .application.walkure { background: #2a1d12; border-color: #140d07; }
 body.wk-amb-peacemaker .application.walkure .window-header {
-  background: linear-gradient(180deg, #5a3a22 0%, #3a2414 100%);
+  background: url("../assets/ui/texturas/dark-wood.png"), linear-gradient(180deg, #6a4428 0%, #3a2414 100%);
+  background-size: 240px auto, auto;
+  background-blend-mode: soft-light, normal;
   color: #f0dfb6;
   border-bottom: 2px solid #140d07;
 }
 body.wk-amb-peacemaker .walkure .wk-papel {
   font-size: 14px;
   background:
+    url("../assets/ui/texturas/grunge-wall.png"),
     url("../assets/ui/grano.svg"),
     radial-gradient(ellipse at 50% 40%, rgba(255, 244, 214, 0.55) 0%, rgba(255, 244, 214, 0) 60%),
     radial-gradient(ellipse at 0% 0%, rgba(110, 66, 24, 0.35) 0%, rgba(110, 66, 24, 0) 28%),
@@ -60,6 +65,7 @@ body.wk-amb-peacemaker .walkure .wk-papel {
     radial-gradient(ellipse at 100% 100%, rgba(90, 50, 16, 0.42) 0%, rgba(90, 50, 16, 0) 34%),
     radial-gradient(ellipse at 0% 100%, rgba(90, 50, 16, 0.36) 0%, rgba(90, 50, 16, 0) 30%),
     linear-gradient(180deg, var(--wk-papel) 0%, var(--wk-papel-2) 100%);
+  background-blend-mode: multiply, normal;
   box-shadow: inset 0 0 0 6px rgba(43, 29, 18, 0.08), inset 0 0 60px rgba(70, 40, 10, 0.35);
 }
 /* Clavos del cartel en lugar de agujeros de archivador */
@@ -118,17 +124,20 @@ body.wk-amb-cdb {
 }
 body.wk-amb-cdb .application.walkure { background: #1f2329; border-color: #0d0f12; }
 body.wk-amb-cdb .application.walkure .window-header {
-  background: linear-gradient(180deg, #2f3a44 0%, #1f262e 100%);
+  background: url("../assets/ui/texturas/low-contrast-linen.png"), linear-gradient(180deg, #2f3a44 0%, #1f262e 100%);
+  background-blend-mode: soft-light, normal;
   color: #e8dcc0; border-bottom: 2px solid #b08d4a;
 }
 body.wk-amb-cdb .walkure .wk-papel {
   font-size: 14px;
   background:
+    url("../assets/ui/texturas/textured-paper.png"),
     url("../assets/ui/fibras.svg"),
     radial-gradient(ellipse at 50% 30%, rgba(255, 250, 236, 0.8) 0%, rgba(255, 250, 236, 0) 60%),
     radial-gradient(ellipse at 0% 100%, rgba(120, 95, 50, 0.22) 0%, rgba(120, 95, 50, 0) 40%),
     radial-gradient(ellipse at 100% 0%, rgba(120, 95, 50, 0.18) 0%, rgba(120, 95, 50, 0) 40%),
     linear-gradient(180deg, var(--wk-papel) 0%, var(--wk-papel-2) 100%);
+  background-blend-mode: soft-light, normal;
   border: 1px solid #b08d4a;
   box-shadow: inset 0 0 0 3px rgba(176, 141, 74, 0.35), inset 0 0 0 5px rgba(241, 232, 210, 1), inset 0 0 0 6px rgba(176, 141, 74, 0.55);
 }
@@ -159,3 +168,21 @@ body.wk-amb-cdb .walkure .wk-sello,
 body.wk-amb-cdb .walkure-card .wk-sello { border-style: solid; border-width: 2px; border-radius: 50px; mix-blend-mode: normal; }
 body.wk-amb-cdb .walkure-card { font-family: "CdB Texto", Georgia, serif; }
 body.wk-amb-cdb .walkure-card h3 { font-family: "CdB Titular", serif; }
+
+/* ---------------------------------------------------------------- */
+/*  Ornamentos tipográficos (florón Fell) en CdB y Peacemaker       */
+/* ---------------------------------------------------------------- */
+body.wk-amb-peacemaker .walkure .wk-h3::before, body.wk-amb-cdb .walkure .wk-h3::before {
+  content: "\e047"; font-family: "WK Florones"; font-weight: 400; font-size: 1.05em;
+  display: inline-block; margin-right: 0.35em; color: var(--wk-rojo); transform: rotate(-90deg); vertical-align: 0.12em;
+  speak: never;
+}
+body.wk-amb-cdb .walkure .wk-h3::before { color: #9b7a3c; }
+/* Manecilla de imprenta delante de las notas del cartel */
+body.wk-amb-peacemaker .walkure .wk-pie:not(:empty)::before {
+  content: "\261e"; font-family: "WK Florones"; font-style: normal; margin-right: 0.4em; font-size: 1.15em; vertical-align: -0.1em;
+}
+/* Cabecera de la carta del chat: florón a cada lado del sello */
+body.wk-amb-peacemaker .walkure-card .wk-card-head, body.wk-amb-cdb .walkure-card .wk-card-head { border-bottom-style: double; border-bottom-width: 3px; }
+body.wk-amb-peacemaker .walkure-card, body.wk-amb-cdb .walkure-card { background-image: url("../assets/ui/texturas/vintage-speckles.png"), url("../assets/ui/grano.svg"), linear-gradient(180deg, var(--wk-papel) 0%, var(--wk-papel-2) 100%); }
+body.wk-amb-peacemaker .walkure-card { background-image: url("../assets/ui/texturas/grunge-wall.png"), url("../assets/ui/grano.svg"), linear-gradient(180deg, var(--wk-papel) 0%, var(--wk-papel-2) 100%); }
