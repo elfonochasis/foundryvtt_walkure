@@ -231,5 +231,7 @@ Dentro de Foundry, en **Configurar ajustes → CdB Engine · Walküre · Peacema
 - Los compendios se guardan como JSON en `src/packs` y se compilan con `npm install && npm run build` (genera `packs/`).
 - Si editas un compendio dentro de Foundry, vuélcalo de nuevo a JSON con `npm run extract`.
 - Los retratos se generan con `npm run retratos` a partir de `tools/retratos.config.mjs` (qué iconos usa cada actor) y actualizan los compendios.
-- Las capturas de `docs/img` se generan desde las plantillas reales de la hoja.
 - Cada commit en `main` publica automáticamente una release (`v1.1.N`, donde N es el número de ejecución) con `walkure.zip` y `system.json`. Para subir de versión menor o mayor, cambia `version` en `system.json`.
+
+Las capturas de `docs/img` se generan sin Foundry, con las plantillas reales y los datos de los compendios: `npm install --no-save handlebars jsdom playwright` y `node tools/capturas/capturar.mjs` (Chrome o Chromium; ruta en `CHROME` si no se encuentra). Qué se captura está en `tools/capturas/capturas.config.mjs`.
+
