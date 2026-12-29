@@ -1,7 +1,7 @@
 {
   "id": "cdb-engine",
   "title": "CdB Engine · Walküre · Peacemaker",
-  "description": "Sistema no oficial para jugar con el CdB Engine en Foundry VTT, con tres ambientaciones: el CdB Engine genérico (fantasía, ciencia ficción y cualquier nivel tecnológico, con magia, psiónica y criaturas), Walküre (con el suplemento Sturm und Drang) y Peacemaker (Salvaje Oeste). Tiradas 2D6, momentos de iniciativa y acciones de combate, heridas y fatiga, destino, humanidad y estrés, dones y maná, vehículos y compendios para cada ambientación.",
+  "description": "El motor 2D6 de CdB Engine con tres ambientaciones: fantasía y ciencia ficción genéricas, Walküre (con Sturm und Drang) y el Salvaje Oeste de Peacemaker. 45 compendios.",
   "version": "2.0.0",
   "compatibility": {
     "minimum": "13",
@@ -745,5 +745,40 @@
   "license": "LICENSE.txt",
   "readme": "README.md",
   "flags": {},
-  "bugs": "https://github.com/elfonochasis/foundryvtt_walkure/issues"
+  "bugs": "https://github.com/elfonochasis/foundryvtt_walkure/issues",
+  "media": [
+    {
+      "type": "setup",
+      "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_walkure/main/docs/img/expediente.webp"
+    },
+    {
+      "type": "cover",
+      "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_walkure/main/docs/img/expediente.webp"
+    },
+    {
+      "type": "screenshot",
+      "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_walkure/main/docs/img/expediente.webp",
+      "caption": "Hoja de personaje: expediente"
+    },
+    {
+      "type": "screenshot",
+      "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_walkure/main/docs/img/habilidades.webp",
+      "caption": "Pestaña Habilidades"
+    },
+    {
+      "type": "screenshot",
+      "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_walkure/main/docs/img/rasgos.webp",
+      "caption": "Pestaña Rasgos"
+    },
+    {
+      "type": "screenshot",
+      "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_walkure/main/docs/img/combate.webp",
+      "caption": "Pestaña Combate"
+    },
+    {
+      "type": "screenshot",
+      "url": "https://raw.githubusercontent.com/elfonochasis/foundryvtt_walkure/main/docs/img/psique.webp",
+      "caption": "Pestaña Psique"
+    }
+  ]
 }
