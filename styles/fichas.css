@@ -1,0 +1,324 @@
+/* ================================================================
+   Fichas temáticas: cada ambientación es un objeto de su mundo
+   - Walküre: dossier de la OSS (carpeta manila, hoja mecanografiada, clasificación arriba y abajo)
+   - Peacemaker: diario de cuero (tapa de cuero con correa, páginas pautadas, boceto a lápiz)
+   - CdB Engine: libro de reglas (formas propias de la hoja oficial: hexágonos, bandas con chaflán)
+   Arte: Poly Haven (CC0), Cleveland Museum of Art (CC0), SVG propio. Ver assets/ui/arte/CREDITOS.md
+   ================================================================ */
+
+@font-face { font-family: "PM Mano"; src: url("../fonts/temas/caveat-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "PM Mano"; src: url("../fonts/temas/caveat-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "PM Mano"; src: url("../fonts/temas/caveat-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "CdB Rótulo"; src: url("../fonts/temas/saira-condensed-latin-400-normal.woff2") format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "CdB Rótulo"; src: url("../fonts/temas/saira-condensed-latin-600-normal.woff2") format("woff2"); font-weight: 600; font-display: swap; }
+@font-face { font-family: "CdB Rótulo"; src: url("../fonts/temas/saira-condensed-latin-700-normal.woff2") format("woff2"); font-weight: 700; font-display: swap; }
+
+/* Piezas que solo usa una ambientación */
+.walkure .wk-clasif, .walkure .wk-boceto { display: none; }
+
+/* ================================================================
+   WALKÜRE · DOSSIER DE LA OSS
+   La hoja mecanografiada va dentro de una carpeta manila; detrás asoman otras hojas.
+   ================================================================ */
+body:not(.wk-amb-peacemaker):not(.wk-amb-cdb) .application.walkure.sheet .window-content {
+  padding: 14px 14px 12px 18px;
+  background:
+    url("../assets/ui/texturas/natural-paper.png"),
+    radial-gradient(ellipse at 20% 0%, rgba(255, 236, 180, 0.35), transparent 55%),
+    linear-gradient(160deg, #cfa961 0%, #b98f4b 60%, #a87f3f 100%);
+  background-blend-mode: multiply, normal, normal;
+}
+body:not(.wk-amb-peacemaker):not(.wk-amb-cdb) .walkure .wk-papel {
+  height: calc(100% - 4px);
+  /* hojas apiladas detrás y sombra sobre la carpeta (luz arriba a la izquierda) */
+  box-shadow:
+    4px 4px 0 -1px #efe6cc, 4px 4px 0 0 #b9a676,
+    8px 7px 0 -1px #e6dab9, 8px 7px 0 0 #ad9a69,
+    10px 12px 18px rgba(60, 38, 8, 0.45);
+}
+/* Clasificación en la cabecera, como en los documentos de la época */
+body:not(.wk-amb-peacemaker):not(.wk-amb-cdb) .walkure .wk-clasif {
+  display: block; position: relative; z-index: 2; flex: 0 0 auto;
+  align-self: center; margin: -8px 0 4px;
+  font-family: var(--wk-f-plantilla); font-size: 12px; letter-spacing: 0.55em; padding-left: 0.55em;
+  color: var(--wk-rojo); border-top: 1px solid currentColor; border-bottom: 1px solid currentColor;
+  line-height: 1.5; text-transform: uppercase; opacity: 0.85;
+}
+/* Membrete con casillas de formulario */
+body:not(.wk-amb-peacemaker):not(.wk-amb-cdb) .walkure .wk-membrete-izq {
+  border: 1px solid var(--wk-tinta); padding: 3px 8px 4px; align-self: stretch; justify-content: center;
+  background: rgba(255, 252, 238, 0.35);
+}
+/* Atributos de combate: círculos de doble aro, como los sellos de registro */
+body:not(.wk-amb-peacemaker):not(.wk-amb-cdb) .walkure .wk-atributos { gap: 8px 6px; }
+body:not(.wk-amb-peacemaker):not(.wk-amb-cdb) .walkure .wk-attr {
+  aspect-ratio: 1; max-width: 78px; justify-self: center; width: 100%;
+  border-radius: 50%; border: 1.5px solid var(--wk-tinta);
+  box-shadow: inset 0 0 0 3px rgba(255, 252, 238, 0.7), inset 0 0 0 4px var(--wk-tinta), 1px 2px 0 rgba(38, 35, 29, 0.2);
+  padding: 0;
+}
+body:not(.wk-amb-peacemaker):not(.wk-amb-cdb) .walkure .wk-attr span { font-size: 10px; letter-spacing: 0.06em; }
+body:not(.wk-amb-peacemaker):not(.wk-amb-cdb) .walkure .wk-attr b { font-size: 20px; }
+/* Destino: casilla de formulario con sello */
+body:not(.wk-amb-peacemaker):not(.wk-amb-cdb) .walkure .wk-destino { border-width: 1.5px; box-shadow: 3px 3px 0 rgba(38, 35, 29, 0.18); }
+/* Ventanas: cabecera como la lengüeta de la carpeta */
+body:not(.wk-amb-peacemaker):not(.wk-amb-cdb) .application.walkure .window-header {
+  background: url("../assets/ui/texturas/natural-paper.png"), linear-gradient(180deg, #8a6a33 0%, #6b5024 100%);
+  background-blend-mode: multiply, normal;
+  color: #f6ead0; border-bottom: 1px solid #4a3714;
+}
+/* Chat: hoja de teletipo con la clasificación encima */
+body:not(.wk-amb-peacemaker):not(.wk-amb-cdb) .walkure-card .wk-card-head { border-bottom-style: double; border-bottom-width: 3px; }
+
+/* ================================================================
+   PEACEMAKER · DIARIO DE CUERO
+   Tapa de cuero gastado con pespunte y correa; la ficha es una página pautada.
+   ================================================================ */
+body.wk-amb-peacemaker .application.walkure.sheet .window-content {
+  padding: 14px 40px 14px 14px;
+  background:
+    url("../assets/ui/arte/pm-hebilla.svg") right 5px center / 26px auto no-repeat,
+    linear-gradient(90deg, transparent 0 calc(100% - 30px), rgba(0, 0, 0, 0.35) calc(100% - 30px), #5b3517 calc(100% - 29px), #7a4a22 calc(100% - 22px), #5b3517 calc(100% - 9px), rgba(0, 0, 0, 0.35) calc(100% - 8px), transparent calc(100% - 7px)),
+    url("../assets/ui/arte/pm-cuero.webp") center / cover no-repeat,
+    #4a2c14;
+}
+body.wk-amb-peacemaker .walkure .wk-papel {
+  font-size: 14px;
+  background:
+    url("../assets/ui/texturas/natural-paper.png"),
+    linear-gradient(90deg, transparent 0 30px, rgba(170, 52, 40, 0.45) 30px 31px, transparent 31px 34px, rgba(170, 52, 40, 0.3) 34px 35px, transparent 35px),
+    repeating-linear-gradient(180deg, transparent 0 23px, rgba(92, 120, 140, 0.22) 23px 24px),
+    linear-gradient(90deg, rgba(90, 60, 20, 0.16) 0, transparent 22px),
+    linear-gradient(180deg, #f3ead2 0%, #ece0c2 100%);
+  background-blend-mode: multiply, normal, normal, normal, normal;
+  border-radius: 2px 4px 4px 2px;
+  box-shadow: 2px 0 0 #e2d4b2, 4px 0 0 #d6c6a0, 6px 1px 0 #cbb98f, 0 6px 18px rgba(20, 10, 2, 0.6);
+  outline: 2px dashed rgba(226, 196, 142, 0.55); outline-offset: 7px;
+  padding-left: 44px;
+}
+body.wk-amb-peacemaker .walkure .wk-papel::before { display: none; }
+/* Títulos a mano, con la tinta del diario */
+body.wk-amb-peacemaker .walkure .wk-h3 {
+  font-family: "PM Mano", cursive; font-weight: 700; font-size: 23px; letter-spacing: 0.01em; text-transform: none;
+  color: #3b2414; border-bottom: none; margin: 10px 0 2px; line-height: 1.05;
+  background: linear-gradient(transparent calc(100% - 3px), rgba(59, 36, 20, 0.55) calc(100% - 3px), rgba(59, 36, 20, 0.55) calc(100% - 1.5px), transparent calc(100% - 1.5px)) left bottom / 60% 100% no-repeat;
+}
+body.wk-amb-peacemaker .walkure .wk-h3::before { display: none; }
+body.wk-amb-peacemaker .walkure .wk-h3-nota { font-family: "PM Mano", cursive; font-size: 16px; color: #6b4a30; }
+body.wk-amb-peacemaker .walkure .wk-h4 { font-family: "PM Mano", cursive; font-size: 18px; text-transform: none; letter-spacing: 0; color: #4a2e1a; border-bottom: none; }
+/* Membrete: título como rótulo de portada, en tinta */
+body.wk-amb-peacemaker .walkure .wk-membrete { border-bottom: 1.5px solid rgba(59, 36, 20, 0.6); }
+body.wk-amb-peacemaker .walkure .wk-titulo h1 { color: #3b2414; text-shadow: none; }
+body.wk-amb-peacemaker .walkure .wk-subtitulo { font-family: "PM Mano", cursive; font-size: 17px; letter-spacing: 0.02em; text-transform: none; color: #6b4a30; }
+/* Retrato: daguerrotipo pegado con esquineros de papel negro */
+body.wk-amb-peacemaker .walkure .wk-foto {
+  background: #e9dcbd; border: none; padding: 8px 8px 22px;
+  transform: rotate(1.4deg);
+  box-shadow: 0 1px 2px rgba(40, 24, 8, 0.45);
+}
+body.wk-amb-peacemaker .walkure .wk-foto::before {
+  content: ""; position: absolute; inset: 2px; pointer-events: none; z-index: 2;
+  background:
+    linear-gradient(135deg, #1d140c 0 13px, transparent 13px) top left / 18px 18px no-repeat,
+    linear-gradient(225deg, #1d140c 0 13px, transparent 13px) top right / 18px 18px no-repeat,
+    linear-gradient(45deg, #1d140c 0 13px, transparent 13px) bottom left / 18px 18px no-repeat,
+    linear-gradient(315deg, #1d140c 0 13px, transparent 13px) bottom right / 18px 18px no-repeat;
+}
+body.wk-amb-peacemaker .walkure .wk-foto .wk-clip { display: none; }
+body.wk-amb-peacemaker .walkure .wk-foto img { filter: sepia(0.75) contrast(1.1) brightness(0.95); border: none; }
+body.wk-amb-peacemaker .walkure .wk-foto figcaption { font-family: "PM Mano", cursive; font-size: 15px; letter-spacing: 0; text-transform: none; color: #4a2e1a; }
+body.wk-amb-peacemaker .walkure .wk-sello-esquina { top: 176px; left: 64px; font-size: 12px; }
+/* Boceto a lápiz en el margen (Degas, c. 1890, CC0) */
+body.wk-amb-peacemaker .walkure .wk-identidad { padding-right: 96px; }
+body.wk-amb-peacemaker .walkure .wk-boceto {
+  display: block; position: absolute; right: -6px; bottom: -10px; width: 108px; height: 126px; pointer-events: none;
+  background: url("../assets/ui/arte/pm-boceto-jinete.webp") center / contain no-repeat;
+  opacity: 0.8; mix-blend-mode: multiply; transform: rotate(-3deg);
+}
+/* Casillas dibujadas a mano */
+body.wk-amb-peacemaker .walkure .wk-chip, body.wk-amb-peacemaker .walkure .wk-attr, body.wk-amb-peacemaker .walkure .wk-destino, body.wk-amb-peacemaker .walkure .wk-turno {
+  border: 1.5px solid #3b2414; background: rgba(255, 250, 232, 0.35); box-shadow: none;
+  border-radius: 255px 12px 225px 12px / 12px 225px 12px 255px;
+}
+body.wk-amb-peacemaker .walkure .wk-attr span, body.wk-amb-peacemaker .walkure .wk-chip span { font-family: "PM Mano", cursive; font-size: 15px; letter-spacing: 0; text-transform: none; color: #5a3a22; }
+body.wk-amb-peacemaker .walkure .wk-destino-lbl { font-family: "PM Mano", cursive; font-size: 22px; text-transform: none; letter-spacing: 0; }
+body.wk-amb-peacemaker .walkure .wk-destino { background: none; }
+body.wk-amb-peacemaker .walkure .wk-box { border-radius: 3px 1px 4px 2px; border-color: #4a2e1a; background: rgba(255, 250, 232, 0.4); }
+/* Pestañas: lengüetas de papel pegadas al canto de la página */
+body.wk-amb-peacemaker .walkure .wk-tabs { border-bottom: 1.5px solid rgba(59, 36, 20, 0.55); padding-left: 0; gap: 4px; }
+body.wk-amb-peacemaker .walkure .wk-tab-btn {
+  font-family: "PM Mano", cursive; font-weight: 600; font-size: 19px; letter-spacing: 0; text-transform: none;
+  padding: 1px 12px 0; color: #4a2e1a;
+  background: linear-gradient(180deg, #e3d3ab 0%, #d8c597 100%);
+  border: 1px solid rgba(59, 36, 20, 0.45); border-bottom: none; border-radius: 3px 10px 0 0;
+  box-shadow: none;
+}
+body.wk-amb-peacemaker .walkure .wk-tab-btn.active { background: #f1e7cc; color: #8a2a1c; padding-top: 3px; border-bottom: 2px solid #f1e7cc; }
+body.wk-amb-peacemaker .walkure .wk-tab { background: none; }
+/* Tablas: renglones del diario, sin cuadrícula */
+body.wk-amb-peacemaker .walkure .wk-tabla th { font-family: "PM Mano", cursive; font-size: 15px; font-weight: 600; text-transform: none; letter-spacing: 0; color: #5a3a22; }
+body.wk-amb-peacemaker .walkure .wk-pie::before { content: none; }
+/* Ventana: cabecera de cuero */
+body.wk-amb-peacemaker .application.walkure .window-header {
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.1), rgba(0, 0, 0, 0.45)), url("../assets/ui/arte/pm-cuero.webp") center / cover;
+  color: #f0dfb6; border-bottom: 1px solid #1a0f06;
+}
+body.wk-amb-peacemaker .application.walkure .window-header .window-title { font-family: "PM Mano", cursive; font-size: 1.35rem; font-weight: 600; letter-spacing: 0.01em; text-transform: none; }
+/* Chat: hoja arrancada del diario */
+body.wk-amb-peacemaker .walkure-card {
+  background-image:
+    repeating-linear-gradient(180deg, transparent 0 21px, rgba(92, 120, 140, 0.2) 21px 22px),
+    url("../assets/ui/texturas/natural-paper.png"),
+    linear-gradient(180deg, #f3ead2 0%, #ece0c2 100%);
+  background-blend-mode: normal, multiply, normal;
+  border: none; border-radius: 1px;
+  box-shadow: 0 1px 3px rgba(40, 24, 8, 0.45);
+  -webkit-mask: linear-gradient(#000 0 0) top / 100% calc(100% - 6px) no-repeat, conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) bottom / 10px 6px repeat-x;
+  mask: linear-gradient(#000 0 0) top / 100% calc(100% - 6px) no-repeat, conic-gradient(from -45deg at bottom, #0000, #000 1deg 89deg, #0000 90deg) bottom / 10px 6px repeat-x;
+  padding-bottom: 12px;
+}
+body.wk-amb-peacemaker .walkure-card::after { display: none; }
+body.wk-amb-peacemaker .walkure-card .wk-card-head { border-bottom: 1.5px solid rgba(59, 36, 20, 0.6); }
+body.wk-amb-peacemaker .walkure-card .wk-card-head h3 { font-family: "PM Mano", cursive; font-weight: 700; font-size: 22px; text-transform: none; letter-spacing: 0; color: #3b2414; }
+body.wk-amb-peacemaker .walkure-card .wk-card-tipo { font-family: "PM Mano", cursive; font-size: 14px; text-transform: none; letter-spacing: 0; color: #6b4a30; }
+
+/* ================================================================
+   CDB ENGINE · LIBRO DE REGLAS
+   Formas de la hoja oficial: hexágonos para lo entrenado y el destino,
+   bandas granate con chaflán para las secciones y esquinas de rejilla hexagonal.
+   ================================================================ */
+body.wk-amb-cdb {
+  --cdb-granate: #7d2b2b; --cdb-granate-osc: #5a1c1c; --cdb-rosa: #c98f8f; --cdb-rosa-claro: #f2e1df; --cdb-tinta: #2b2222;
+}
+body.wk-amb-cdb .application.walkure.sheet .window-content {
+  padding: 10px 12px 10px 14px;
+  background:
+    url("../assets/ui/arte/cdb-esquina-si.svg") left top / 300px 160px no-repeat,
+    url("../assets/ui/arte/cdb-esquina-id.svg") right bottom / 300px 160px no-repeat,
+    #f7f2ee;
+}
+body.wk-amb-cdb .walkure .wk-papel {
+  background: url("../assets/ui/texturas/textured-paper.png"), #fffdfb;
+  background-blend-mode: soft-light, normal;
+  border: 1px solid var(--cdb-rosa); box-shadow: 0 1px 4px rgba(60, 20, 20, 0.25);
+  color: var(--cdb-tinta);
+}
+body.wk-amb-cdb .walkure .wk-papel::before { display: none; }
+/* Rótulos en sans condensada, como la hoja oficial */
+body.wk-amb-cdb .walkure .wk-campo label, body.wk-amb-cdb .walkure .wk-mini-lbl, body.wk-amb-cdb .walkure .wk-membrete-der label,
+body.wk-amb-cdb .walkure .wk-attr span, body.wk-amb-cdb .walkure .wk-chip span, body.wk-amb-cdb .walkure .wk-tabla th,
+body.wk-amb-cdb .walkure .wk-pista-lbl, body.wk-amb-cdb .walkure .wk-subtitulo {
+  font-family: "CdB Rótulo", "Arial Narrow", sans-serif; font-weight: 600; letter-spacing: 0.06em;
+}
+body.wk-amb-cdb .walkure .wk-titulo h1 { color: var(--cdb-granate); letter-spacing: 0.08em; }
+body.wk-amb-cdb .walkure .wk-membrete { border-bottom: 2px solid var(--cdb-granate); }
+/* Secciones: banda granate con chaflán y hexágono al final */
+body.wk-amb-cdb .walkure .wk-h3 {
+  font-family: "CdB Rótulo", sans-serif; font-weight: 700; font-size: 15px; letter-spacing: 0.12em;
+  color: #fff; background: var(--cdb-granate); border: none;
+  padding: 2px 30px 1px 10px; margin: 12px 0 6px;
+  clip-path: polygon(0 0, calc(100% - 12px) 0, 100% 50%, calc(100% - 12px) 100%, 0 100%);
+}
+body.wk-amb-cdb .walkure .wk-h3::before { display: none; }
+body.wk-amb-cdb .walkure .wk-h3 a, body.wk-amb-cdb .walkure .wk-h3 .wk-h3-nota { color: #f6dede; }
+body.wk-amb-cdb .walkure .wk-h3-nota { font-family: "CdB Rótulo", sans-serif; font-size: 11px; font-weight: 400; }
+/* Campos: cápsulas rosadas */
+body.wk-amb-cdb .walkure .wk-campo input, body.wk-amb-cdb .walkure .wk-mods-grid input, body.wk-amb-cdb .walkure .wk-tabla input[type="number"], body.wk-amb-cdb .walkure .wk-tabla input[type="text"] {
+  background: var(--cdb-rosa-claro); border: 1px solid transparent; border-radius: 999px; padding-inline: 8px;
+}
+body.wk-amb-cdb .walkure .wk-campo input:focus, body.wk-amb-cdb .walkure .wk-tabla input:focus { border-color: var(--cdb-granate); background: #fff; }
+/* Lo entrenado: hexágono */
+body.wk-amb-cdb .walkure input[type="checkbox"] {
+  appearance: none; -webkit-appearance: none; width: 15px; height: 15px; margin: 0; cursor: pointer;
+  background: var(--cdb-granate); clip-path: polygon(25% 3%, 75% 3%, 100% 50%, 75% 97%, 25% 97%, 0 50%);
+  position: relative; border: none;
+}
+body.wk-amb-cdb .walkure input[type="checkbox"]::before {
+  content: ""; position: absolute; inset: 2px; background: #fff; clip-path: inherit;
+}
+body.wk-amb-cdb .walkure input[type="checkbox"]:checked::before { background: var(--cdb-rosa); inset: 3px; }
+body.wk-amb-cdb .walkure input[type="checkbox"]:focus-visible { outline: 2px solid var(--wk-azul); outline-offset: 2px; }
+/* Atributos y resumen: hexágonos apaisados */
+body.wk-amb-cdb .walkure .wk-attr, body.wk-amb-cdb .walkure .wk-chip {
+  border: none; box-shadow: none; background: var(--cdb-granate); padding: 2px;
+  clip-path: polygon(10px 0, calc(100% - 10px) 0, 100% 50%, calc(100% - 10px) 100%, 10px 100%, 0 50%);
+}
+body.wk-amb-cdb .walkure .wk-attr > *, body.wk-amb-cdb .walkure .wk-chip > * { position: relative; z-index: 1; }
+body.wk-amb-cdb .walkure .wk-attr::before, body.wk-amb-cdb .walkure .wk-chip::before {
+  content: ""; position: absolute; inset: 2px; background: #fff; clip-path: inherit;
+}
+body.wk-amb-cdb .walkure .wk-attr, body.wk-amb-cdb .walkure .wk-chip { position: relative; }
+body.wk-amb-cdb .walkure .wk-attr span, body.wk-amb-cdb .walkure .wk-chip span { color: var(--cdb-granate); }
+/* Destino: hexágono grande, como en la hoja oficial */
+body.wk-amb-cdb .walkure .wk-destino { border: none; background: none; box-shadow: none; padding: 4px 0; }
+body.wk-amb-cdb .walkure .wk-destino-lbl { font-family: "CdB Rótulo", sans-serif; font-weight: 700; color: var(--cdb-granate); }
+body.wk-amb-cdb .walkure .wk-destino-num {
+  display: inline-grid; place-items: center; width: 64px; height: 56px; color: #fff; font-size: 30px;
+  background: var(--cdb-granate); clip-path: polygon(25% 0, 75% 0, 100% 50%, 75% 100%, 25% 100%, 0 50%);
+}
+/* Pistas de daño: casillas con chaflán */
+body.wk-amb-cdb .walkure .wk-box { border-color: var(--cdb-granate); background: var(--cdb-rosa-claro); clip-path: polygon(3px 0, 100% 0, 100% calc(100% - 3px), calc(100% - 3px) 100%, 0 100%, 0 3px); }
+/* Pestañas con chaflán */
+body.wk-amb-cdb .walkure .wk-tabs { border-bottom: 2px solid var(--cdb-granate); gap: 3px; }
+body.wk-amb-cdb .walkure .wk-tab-btn {
+  font-family: "CdB Rótulo", sans-serif; font-weight: 600; font-size: 14px; letter-spacing: 0.1em;
+  background: var(--cdb-rosa-claro); color: var(--cdb-granate-osc); border: none; border-radius: 0;
+  clip-path: polygon(8px 0, calc(100% - 8px) 0, 100% 100%, 0 100%); padding: 3px 16px 1px; box-shadow: none;
+}
+body.wk-amb-cdb .walkure .wk-tab-btn.active { background: var(--cdb-granate); color: #fff; padding-top: 5px; margin-bottom: 0; border: none; }
+body.wk-amb-cdb .walkure .wk-tab { background: none; }
+/* Filas alternas rosadas en las tablas */
+body.wk-amb-cdb .walkure .wk-tabla tbody tr:nth-child(even) td { background: rgba(242, 225, 223, 0.55); }
+/* Retrato: hornacina con chaflán y marco granate */
+body.wk-amb-cdb .walkure .wk-foto { transform: none; border: 2px solid var(--cdb-granate); background: #fff; border-radius: 0; box-shadow: 3px 3px 0 var(--cdb-rosa); }
+body.wk-amb-cdb .walkure .wk-foto .wk-clip { display: none; }
+body.wk-amb-cdb .walkure .wk-foto img { filter: none; border: none; }
+/* Ventana: banda granate con rejilla hexagonal */
+body.wk-amb-cdb .application.walkure .window-header {
+  background: url("../assets/ui/arte/cdb-esquina-si.svg") left top / 300px 160px, var(--cdb-granate);
+  color: #fff; border-bottom: 2px solid var(--cdb-granate-osc);
+}
+body.wk-amb-cdb .application.walkure .window-header .window-title { font-family: "CdB Rótulo", sans-serif; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
+/* Chat: recuadro del manual con banda granate */
+body.wk-amb-cdb .walkure-card { background: #fffdfb; border: 1.5px solid var(--cdb-rosa); }
+body.wk-amb-cdb .walkure-card::after { background: var(--cdb-granate); opacity: 1; height: 5px; clip-path: polygon(0 0, 100% 0, calc(100% - 5px) 100%, 0 100%); }
+body.wk-amb-cdb .walkure-card .wk-card-head { border-bottom: 2px solid var(--cdb-granate); }
+body.wk-amb-cdb .walkure-card .wk-card-head h3 { color: var(--cdb-granate); font-family: "CdB Rótulo", sans-serif; font-weight: 700; letter-spacing: 0.08em; }
+body.wk-amb-cdb .walkure-card .wk-card-tipo { font-family: "CdB Rótulo", sans-serif; font-weight: 600; color: var(--cdb-granate-osc); }
+body.wk-amb-cdb .walkure-card .wk-dado { background: var(--cdb-granate); clip-path: polygon(25% 0, 75% 0, 100% 50%, 75% 100%, 25% 100%, 0 50%); border-radius: 0; width: 30px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .walkure .wk-boceto { transform: none; }
+}
+
+/* Ajustes tras la primera revisión */
+body.wk-amb-peacemaker .walkure .wk-pista-cat { grid-template-columns: 128px 1fr; }
+body.wk-amb-peacemaker .walkure .wk-box { width: 15px; height: 15px; }
+body.wk-amb-peacemaker .walkure .wk-btn, body.wk-amb-peacemaker .walkure .wk-btn-mini {
+  background: rgba(255, 250, 232, 0.5); border: 1.5px solid #3b2414; box-shadow: none;
+  border-radius: 255px 10px 225px 10px / 10px 225px 10px 255px; color: #3b2414;
+}
+body.wk-amb-peacemaker .walkure .wk-btn:hover, body.wk-amb-peacemaker .walkure .wk-btn-mini:hover { color: #8a2a1c; background: rgba(255, 250, 232, 0.85); }
+body.wk-amb-cdb .walkure .wk-datos { gap: 6px 16px; }
+body.wk-amb-cdb .walkure .wk-destino-lbl { white-space: nowrap; }
+body.wk-amb-cdb .walkure .wk-btn, body.wk-amb-cdb .walkure .wk-btn-mini {
+  background: #fff; border: 1.5px solid var(--cdb-granate); color: var(--cdb-granate-osc); box-shadow: none; border-radius: 0;
+  font-family: "CdB Rótulo", sans-serif; font-weight: 600; letter-spacing: 0.08em;
+  clip-path: polygon(6px 0, 100% 0, 100% calc(100% - 6px), calc(100% - 6px) 100%, 0 100%, 0 6px);
+}
+body.wk-amb-cdb .walkure .wk-btn:hover, body.wk-amb-cdb .walkure .wk-btn-mini:hover { background: var(--cdb-granate); color: #fff; }
+/* Botones del chat de cada ambientación */
+body.wk-amb-peacemaker .walkure-card .wk-card-botones button {
+  background: rgba(255, 250, 232, 0.55); border: 1.5px solid #3b2414; box-shadow: none; color: #3b2414;
+  border-radius: 255px 10px 225px 10px / 10px 225px 10px 255px;
+}
+body.wk-amb-peacemaker .walkure-card .wk-card-botones button:hover:not(:disabled) { color: #8a2a1c; background: rgba(255, 250, 232, 0.9); }
+body.wk-amb-cdb .walkure-card .wk-card-botones button {
+  background: #fff; border: 1.5px solid var(--cdb-granate); color: var(--cdb-granate-osc); box-shadow: none; border-radius: 0;
+  font-family: "CdB Rótulo", sans-serif; font-weight: 600; letter-spacing: 0.06em;
+  clip-path: polygon(6px 0, 100% 0, 100% calc(100% - 6px), calc(100% - 6px) 100%, 0 100%, 0 6px);
+}
+body.wk-amb-cdb .walkure-card .wk-card-botones button:hover:not(:disabled) { background: var(--cdb-granate); color: #fff; }
+/* Diálogos: el mismo papel que la ficha */
+body.wk-amb-peacemaker .walkure-dialog .window-content { background: url("../assets/ui/texturas/natural-paper.png"), linear-gradient(180deg, #f3ead2, #ece0c2); background-blend-mode: multiply, normal; }
+body.wk-amb-cdb .walkure-dialog .window-content { background: #fffdfb; }

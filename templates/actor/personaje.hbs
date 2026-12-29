@@ -1,6 +1,7 @@
 <div class="wk-sheet wk-papel {{actor.type}} {{#if system.secundario}}secundario{{/if}}">
   <div class="wk-mancha"></div>
   <div class="wk-sello wk-sello-esquina">{{sello}}</div>
+  <div class="wk-clasif" aria-hidden="true">{{sello}}</div>
 
   {{!-- ================= MEMBRETE ================= --}}
   <header class="wk-membrete">
@@ -43,6 +44,7 @@
         {{#if (wkEq actor.type "pnj")}}<label class="wk-chip wk-chip-check"><span>Secundario</span><input type="checkbox" name="system.secundario" {{checked system.secundario}}></label>{{/if}}
       </div>
     </div>
+    <div class="wk-boceto" aria-hidden="true"></div>
   </section>
 
   {{!-- ================= PESTAÑAS ================= --}}
