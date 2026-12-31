@@ -83,7 +83,7 @@ class WalkureBaseActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
 
   static #onItemEdit(event, target) {
     const id = target.closest("[data-item-id]")?.dataset.itemId;
-    this.document.items.get(id)?.sheet.render(true);
+    this.document.items.get(id)?.sheet.render({ force: true });
   }
 
   static #onEditImage() {
@@ -114,7 +114,7 @@ class WalkureBaseActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
       habilidad: "Nueva habilidad", plantilla: "Nueva plantilla", maniobra: "Nueva maniobra"
     };
     const [item] = await this.document.createEmbeddedDocuments("Item", [{ name: nombres[type] ?? "Nuevo", type, system: extra }]);
-    item?.sheet.render(true);
+    item?.sheet.render({ force: true });
   }
 
   static #onItemChat(event, target) {
