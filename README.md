@@ -2,11 +2,13 @@
 
 # CdB Engine para Foundry VTT · Walküre · Peacemaker
 
+> **Sistema oficial**, publicado con la autorización expresa de la editorial. *CdB Engine, Walküre y Peacemaker* y sus textos pertenecen a sus autores y editoriales; para jugar necesitas los manuales originales. El sistema lo recuerda al iniciar un mundo.
+
 [![Última versión](https://img.shields.io/github/v/release/elfonochasis/foundryvtt_walkure?label=versi%C3%B3n)](https://github.com/elfonochasis/foundryvtt_walkure/releases/latest)
 ![Foundry v13–v14](https://img.shields.io/badge/Foundry-v13%20%E2%80%93%20v14-orange)
 [![Descargas](https://img.shields.io/github/downloads/elfonochasis/foundryvtt_walkure/total?label=descargas)](https://github.com/elfonochasis/foundryvtt_walkure/releases)
 
-Sistema **no oficial** para jugar con el **CdB Engine** en Foundry Virtual Tabletop v13 y v14. Cada mundo elige su **ambientación** en los ajustes del sistema:
+Sistema **oficial** para jugar con el **CdB Engine** en Foundry Virtual Tabletop v13 y v14. Cada mundo elige su **ambientación** en los ajustes del sistema:
 
 | Ambientación | Qué cambia |
 |---|---|

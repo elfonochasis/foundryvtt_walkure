@@ -1,7 +1,7 @@
 /**
  * Walküre — Sistema para Foundry Virtual Tabletop (v13–v14)
  * Juego de rol de Pedro Gil, Cristóbal Sánchez y Pablo J. Conill (CdB Engine).
- * Sistema no oficial creado para jugar con el manual básico.
+ * Sistema oficial, publicado con la autorización expresa de la editorial; hace falta el manual básico.
  */
 import { WALKURE } from "./module/config.mjs";
 import * as models from "./module/data/models.mjs";
@@ -16,7 +16,7 @@ import { AMBIENTACIONES, aplicarAmbientacion, ambientacionDePack } from "./modul
 import { registrarImportador, importarPersonaje, dialogoImportar, convertirPersonaje } from "./module/importar.mjs";
 import { registrarSoporte } from "./module/soporte.mjs";
 
-registrarSoporte({ id: "cdb-engine", tipo: "system", titulo: "CdB Engine · Walküre · Peacemaker", repo: "https://github.com/elfonochasis/foundryvtt_walkure" });
+registrarSoporte({ id: "cdb-engine", tipo: "system", titulo: "CdB Engine · Walküre · Peacemaker", repo: "https://github.com/elfonochasis/foundryvtt_walkure", oficial: true });
 
 Hooks.once("init", () => {
   console.log("CdB Engine | Iniciando el sistema");
