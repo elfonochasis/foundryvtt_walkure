@@ -191,7 +191,7 @@ export class PersonajeSheet extends WalkureBaseActorSheet {
   };
 
   static PARTS = {
-    sheet: { template: "systems/cdb-engine/templates/actor/personaje.hbs", scrollable: [".wk-tab"] }
+    sheet: { template: "systems/cdb-engine/templates/actor/personaje.hbs", scrollable: [".wk-tab.active"] }
   };
 
   _verNoEntrenadas = true;
@@ -548,7 +548,7 @@ export class VehiculoSheet extends WalkureBaseActorSheet {
   };
   static TAB_INICIAL = "ficha";
   static PARTS = {
-    sheet: { template: "systems/cdb-engine/templates/actor/vehiculo.hbs", scrollable: [".wk-tab"] }
+    sheet: { template: "systems/cdb-engine/templates/actor/vehiculo.hbs", scrollable: [".wk-tab.active"] }
   };
 
   async _prepareContext(options) {

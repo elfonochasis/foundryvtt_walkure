@@ -42,7 +42,7 @@
     {{#each tabs as |t|}}<a class="wk-tab-btn" data-action="wkTab" data-tab="{{t.id}}">{{t.label}}</a>{{/each}}
   </nav>
 
-  <section class="wk-tab" data-tab="ficha">
+  <section class="wk-tab{{#if (wkEq @root.tab "ficha")}} active{{/if}}" data-tab="ficha">
     <div class="wk-columnas">
       <div class="wk-col">
         <h3 class="wk-h3">Habilidades del vehículo</h3>
@@ -107,7 +107,7 @@
     {{/if}}
   </section>
 
-  <section class="wk-tab" data-tab="notas">
+  <section class="wk-tab{{#if (wkEq @root.tab "notas")}} active{{/if}}" data-tab="notas">
     <h3 class="wk-h3">Notas técnicas</h3>
     <div class="wk-editor">{{formInput fields.notas name="system.notas" value=source.notas enriched=notasHTML toggled=true}}</div>
     <h3 class="wk-h3">Historial</h3>

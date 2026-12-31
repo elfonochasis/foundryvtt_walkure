@@ -53,7 +53,7 @@
   </nav>
 
   {{!-- ================= EXPEDIENTE ================= --}}
-  <section class="wk-tab" data-tab="expediente">
+  <section class="wk-tab{{#if (wkEq @root.tab "expediente")}} active{{/if}}" data-tab="expediente">
     <div class="wk-columnas">
       <div class="wk-col">
         <h3 class="wk-h3">Atributos de combate</h3>
@@ -136,7 +136,7 @@
   </section>
 
   {{!-- ================= HABILIDADES ================= --}}
-  <section class="wk-tab" data-tab="habilidades">
+  <section class="wk-tab{{#if (wkEq @root.tab "habilidades")}} active{{/if}}" data-tab="habilidades">
     <div class="wk-barra">
       <input type="search" class="wk-filtro" placeholder="Buscar habilidad…">
       <span class="wk-barra-info">{{numEntrenadas}} habilidades entrenadas · {{epocaInfo.opciones}}</span>
@@ -174,7 +174,7 @@
   </section>
 
   {{!-- ================= RASGOS ================= --}}
-  <section class="wk-tab" data-tab="rasgos">
+  <section class="wk-tab{{#if (wkEq @root.tab "rasgos")}} active{{/if}}" data-tab="rasgos">
     <div class="wk-bloque">
       <h3 class="wk-h3">Aspectos de personalidad {{#if editable}}<a class="wk-add" data-action="itemCreate" data-type="aspecto"><i class="fa-solid fa-plus"></i></a>{{/if}}</h3>
       <p class="wk-pie">Aplicar: gasta 1 Destino para +3 (o 2 para repetir). Invocar: obtienes 1 Destino a cambio de una complicación (pág. 152).</p>
@@ -203,7 +203,7 @@
   </section>
 
   {{!-- ================= COMBATE ================= --}}
-  <section class="wk-tab" data-tab="combate">
+  <section class="wk-tab{{#if (wkEq @root.tab "combate")}} active{{/if}}" data-tab="combate">
     <div class="wk-turno">
       <div class="wk-turno-ac">
         <span class="wk-mini-lbl">Acciones de combate este turno</span>
@@ -282,7 +282,7 @@
   </section>
 
   {{!-- ================= EQUIPO ================= --}}
-  <section class="wk-tab" data-tab="equipo">
+  <section class="wk-tab{{#if (wkEq @root.tab "equipo")}} active{{/if}}" data-tab="equipo">
     <div class="wk-barra">
       <label class="wk-campo-inline">Créditos <input type="number" name="system.dinero" value="{{system.dinero}}"></label>
       {{#if editable}}<a class="wk-btn-mini" data-action="dineroInicial" data-tooltip="2400 + 2D6×100 cr"><i class="fa-solid fa-coins"></i> Dinero inicial</a>{{/if}}
@@ -311,7 +311,7 @@
 
   {{!-- ================= PSIQUE ================= --}}
   {{#if mostrarPoderes}}
-  <section class="wk-tab" data-tab="poderes">
+  <section class="wk-tab{{#if (wkEq @root.tab "poderes")}} active{{/if}}" data-tab="poderes">
     <div class="wk-cols">
       <div class="wk-col">
         <h3 class="wk-h3">Maná</h3>
@@ -367,7 +367,7 @@
   </section>
   {{/if}}
 
-  <section class="wk-tab" data-tab="psique">
+  <section class="wk-tab{{#if (wkEq @root.tab "psique")}} active{{/if}}" data-tab="psique">
     <div class="wk-columnas">
       <div class="wk-col">
         <h3 class="wk-h3">Humanidad</h3>
@@ -419,7 +419,7 @@
   </section>
 
   {{!-- ================= NOTAS ================= --}}
-  <section class="wk-tab" data-tab="notas">
+  <section class="wk-tab{{#if (wkEq @root.tab "notas")}} active{{/if}}" data-tab="notas">
     <h3 class="wk-h3">Biografía e historial</h3>
     <div class="wk-editor">{{formInput fields.biografia name="system.biografia" value=source.biografia enriched=biografiaHTML toggled=true}}</div>
     <h3 class="wk-h3">Notas del agente</h3>
