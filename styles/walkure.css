@@ -168,7 +168,7 @@ body.walkure-limpio .walkure .wk-papel { background: var(--wk-papel); }
   text-shadow: 0 0 1px rgba(38, 35, 29, 0.4);
 }
 .walkure .wk-subtitulo { font-family: var(--wk-f-maquina); font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--wk-tinta-2); }
-.walkure .wk-mini-lbl { font-family: var(--wk-f-maquina); font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--wk-tinta-3); }
+.walkure .wk-mini-lbl { font-family: var(--wk-f-maquina); font-size: 11px; letter-spacing: 0.05em; text-transform: uppercase; color: var(--wk-tinta-3); }
 .walkure .wk-linea { font-family: var(--wk-f-maquina); font-size: 12px; text-transform: uppercase; display: flex; gap: 6px; align-items: baseline; }
 .walkure .wk-input-exp { width: 110px !important; font-family: var(--wk-f-courier) !important; font-weight: 700; color: var(--wk-rojo) !important; }
 
@@ -212,7 +212,7 @@ body.walkure-limpio .walkure .wk-papel { background: var(--wk-papel); }
   border: 1px solid #cdbf98;
 }
 .walkure .wk-foto img { width: 104px; height: 128px; object-fit: cover; border: 1px solid #8f8670; filter: grayscale(0.85) sepia(0.35) contrast(1.05); cursor: pointer; display: block; }
-.walkure .wk-foto figcaption { position: absolute; bottom: 2px; left: 0; right: 0; text-align: center; font-family: var(--wk-f-maquina); font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--wk-tinta-3); }
+.walkure .wk-foto figcaption { position: absolute; bottom: 2px; left: 0; right: 0; text-align: center; font-family: var(--wk-f-maquina); font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--wk-tinta-3); }
 .walkure .wk-clip {
   position: absolute; top: -9px; left: 18px; width: 14px; height: 38px;
   border: 2px solid #8c8c8c; border-radius: 8px; border-bottom-color: transparent;
@@ -224,12 +224,12 @@ body.walkure-limpio .walkure .wk-papel { background: var(--wk-papel); }
 .walkure .wk-campo > input, .walkure .wk-campo > select { width: 100%; min-width: 0; }
 .walkure .wk-campo.wk-c4 { grid-column: span 1; }
 .walkure .wk-campo-nombre { grid-column: span 4; }
-.walkure .wk-campo label { font-family: var(--wk-f-maquina); font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--wk-tinta-3); }
+.walkure .wk-campo label { font-family: var(--wk-f-maquina); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--wk-tinta-3); }
 .walkure .wk-campo-nombre input { font-size: 20px; font-weight: 700; font-family: var(--wk-f-courier); color: var(--wk-tinta); }
 .walkure .wk-campo.wk-check { flex-direction: row; align-items: center; gap: 8px; }
 .walkure .wk-resumen { grid-column: span 4; display: flex; gap: 6px; flex-wrap: wrap; margin-top: 4px; }
 .walkure .wk-chip { display: flex; flex-direction: column; align-items: center; border: 1px solid var(--wk-linea); padding: 1px 8px; background: rgba(255, 252, 238, 0.45); min-width: 70px; }
-.walkure .wk-chip span { font-family: var(--wk-f-maquina); font-size: 10px; text-transform: uppercase; letter-spacing: 0.12em; color: var(--wk-tinta-3); }
+.walkure .wk-chip span { font-family: var(--wk-f-maquina); font-size: 11px; text-transform: uppercase; letter-spacing: 0.12em; color: var(--wk-tinta-3); }
 .walkure .wk-chip b { font-family: var(--wk-f-courier); font-size: 13px; }
 .walkure .wk-chip-check { flex-direction: row; gap: 6px; }
 
@@ -288,7 +288,7 @@ body.walkure-limpio .walkure .wk-papel { background: var(--wk-papel); }
   display: flex; align-items: baseline; gap: 8px;
 }
 .walkure .wk-h3:first-child { margin-top: 2px; }
-.walkure .wk-h3-nota { font-family: var(--wk-f-maquina); font-size: 10px; letter-spacing: 0.06em; text-transform: none; color: var(--wk-tinta-3); margin-left: auto; font-weight: 400; }
+.walkure .wk-h3-nota { font-family: var(--wk-f-maquina); font-size: 11px; letter-spacing: 0.06em; text-transform: none; color: var(--wk-tinta-3); margin-left: auto; font-weight: 400; }
 .walkure .wk-h4 { font-family: var(--wk-f-maquina); font-size: 12px; text-transform: uppercase; letter-spacing: 0.14em; margin: 8px 0 3px; color: var(--wk-tinta-2); border: none; border-bottom: 1px dashed var(--wk-linea); }
 .walkure .wk-add { margin-left: 6px; font-size: 12px; }
 .walkure .wk-columnas { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
@@ -304,8 +304,9 @@ body.walkure-limpio .walkure .wk-papel { background: var(--wk-papel); }
   background: rgba(255, 252, 238, 0.5);
   box-shadow: 2px 2px 0 rgba(38, 35, 29, 0.25);
 }
-.walkure .wk-attr span { font-family: var(--wk-f-maquina); font-size: 10px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--wk-tinta-2); }
+.walkure .wk-attr span { font-family: var(--wk-f-maquina); font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--wk-tinta-2); }
 .walkure .wk-attr b { font-family: var(--wk-f-plantilla); font-size: 22px; line-height: 1.1; }
+:is(.walkure, .walkure-card) small { font-size: max(11px, 0.83em); } /* el <small> del navegador bajaba de 9 px */
 .walkure .wk-attr b small { font-size: 12px; color: var(--wk-tinta-3); }
 .walkure .wk-attr input { font-family: var(--wk-f-plantilla); font-size: 20px; width: 60px; color: var(--wk-tinta); }
 
@@ -321,14 +322,14 @@ body.walkure-limpio .walkure .wk-papel { background: var(--wk-papel); }
   transition: color 120ms ease-out, background-color 120ms ease-out;
 }
 .walkure .wk-btn { font-size: 11px; padding: 3px 9px; }
-.walkure .wk-btn-mini { font-size: 10.5px; padding: 1px 6px; }
+.walkure .wk-btn-mini { font-size: 11px; padding: 1px 6px; }
 .walkure .wk-btn:hover, .walkure .wk-btn-mini:hover, .walkure .wk-man:hover { background: #f8f1dd; color: var(--wk-rojo); }
 .walkure .wk-btn:active, .walkure .wk-btn-mini:active, .walkure .wk-man:active { transform: translate(1px, 1px); box-shadow: none; }
 
 /* Tablas de formulario */
 .walkure .wk-tabla { width: 100%; border-collapse: collapse; margin: 0; background: transparent; border: none; font-size: 12.5px; }
 .walkure .wk-tabla th {
-  font-family: var(--wk-f-maquina); font-weight: 400; font-size: 10px; text-transform: uppercase; letter-spacing: 0.08em;
+  font-family: var(--wk-f-maquina); font-weight: 400; font-size: 11px; text-transform: uppercase; letter-spacing: 0.08em;
   color: var(--wk-tinta-2); text-align: center; border-bottom: 1px solid var(--wk-tinta); padding: 2px 3px; background: transparent;
 }
 .walkure .wk-tabla td { border-bottom: 1px dotted var(--wk-linea-suave); padding: 2px 3px; text-align: center; vertical-align: middle; background: transparent; }
@@ -342,7 +343,7 @@ body.walkure-limpio .walkure .wk-papel { background: var(--wk-papel); }
 .walkure .wk-ico { width: 20px; height: 20px; border: none; vertical-align: middle; margin-right: 4px; filter: sepia(0.4); }
 .walkure .wk-tabla.wk-pd td, .walkure .wk-tabla.wk-pd th { font-size: 11px; }
 .walkure .wk-restantes b { font-family: var(--wk-f-plantilla); font-size: 18px; }
-.walkure .wk-nota-fila td { font-size: 10.5px; font-style: italic; color: var(--wk-tinta-3); text-align: left; padding-left: 26px; }
+.walkure .wk-nota-fila td { font-size: 11px; font-style: italic; color: var(--wk-tinta-3); text-align: left; padding-left: 26px; }
 .walkure .wk-equip { opacity: 0.3; }
 .walkure .wk-equip.on { opacity: 1; color: var(--wk-oliva); }
 .walkure .wk-tabla.wk-mov { margin-top: 6px; }
@@ -357,7 +358,7 @@ body.walkure-limpio .walkure .wk-papel { background: var(--wk-papel); }
 .walkure .wk-hab tr.no-entrenada td { color: var(--wk-tinta-3); }
 .walkure .wk-hab tr.no-entrenada .wk-tirar { font-style: italic; }
 .walkure .wk-hab .wk-tirada { font-family: var(--wk-f-plantilla); font-size: 14px; }
-.walkure .wk-hab .wk-coste { font-size: 10px; color: var(--wk-tinta-3); }
+.walkure .wk-hab .wk-coste { font-size: 11px; color: var(--wk-tinta-3); }
 .walkure .wk-tirar { cursor: pointer; }
 .walkure .wk-tirar i { font-size: 10px; opacity: 0.6; }
 .walkure .wk-campo-inline { display: inline-flex; gap: 6px; align-items: center; font-family: var(--wk-f-maquina); text-transform: uppercase; font-size: 11px; }
@@ -367,7 +368,7 @@ body.walkure-limpio .walkure .wk-papel { background: var(--wk-papel); }
 .walkure .wk-pista { display: flex; flex-direction: column; gap: 3px; margin-bottom: 4px; }
 .walkure .wk-pista-cat { display: grid; grid-template-columns: 150px 1fr; align-items: center; }
 .walkure .wk-pista-lbl { font-family: var(--wk-f-maquina); font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; }
-.walkure .wk-pista-lbl em { font-style: normal; color: var(--wk-tinta-3); font-size: 10px; text-transform: none; }
+.walkure .wk-pista-lbl em { font-style: normal; color: var(--wk-tinta-3); font-size: 11px; text-transform: none; }
 .walkure .wk-pista-cat.tocada .wk-pista-lbl { color: var(--wk-rojo); }
 .walkure .wk-pista-boxes { display: flex; flex-wrap: wrap; gap: 3px; }
 .walkure .wk-box {
@@ -403,7 +404,7 @@ body.walkure-limpio .walkure .wk-papel { background: var(--wk-papel); }
 .walkure .wk-ac-txt { font-size: 11px; color: var(--wk-tinta-2); }
 .walkure .wk-maniobras { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 6px 14px; }
 .walkure .wk-man-grupo { display: flex; flex-direction: column; gap: 2px; }
-.walkure .wk-man { justify-content: space-between; font-size: 10.5px; padding: 1px 6px; text-transform: none; letter-spacing: 0; font-family: var(--wk-f-courier); }
+.walkure .wk-man { justify-content: space-between; font-size: 11px; padding: 1px 6px; text-transform: none; letter-spacing: 0; font-family: var(--wk-f-courier); }
 .walkure .wk-man b { font-family: var(--wk-f-plantilla); font-size: 12px; min-width: 22px; text-align: right; }
 .walkure .wk-man.ataque { border-color: var(--wk-rojo); background: linear-gradient(180deg, #f3e3cc 0%, #e6cfae 100%); }
 .walkure .wk-man.defensa { border-color: var(--wk-azul); background: linear-gradient(180deg, #e9e7d6 0%, #d5d6c2 100%); }
@@ -425,10 +426,10 @@ body.walkure-limpio .walkure .wk-papel { background: var(--wk-papel); }
 
 /* Modificadores */
 .walkure .wk-mods { border: 1px dashed var(--wk-linea); padding: 4px 8px; margin: 8px 0; }
-.walkure .wk-mods legend { font-family: var(--wk-f-maquina); font-size: 10px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--wk-tinta-3); }
+.walkure .wk-mods legend { font-family: var(--wk-f-maquina); font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--wk-tinta-3); }
 .walkure .wk-mods-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px 10px; }
 .walkure .wk-mods-grid.wk-mods-actor { grid-template-columns: repeat(6, 1fr); }
-.walkure .wk-mods-grid label { display: flex; justify-content: space-between; align-items: center; font-family: var(--wk-f-maquina); font-size: 10px; text-transform: uppercase; gap: 4px; }
+.walkure .wk-mods-grid label { display: flex; justify-content: space-between; align-items: center; font-family: var(--wk-f-maquina); font-size: 11px; text-transform: uppercase; gap: 4px; }
 .walkure .wk-mods-grid input { width: 42px; }
 
 /* Editor ProseMirror */
@@ -488,7 +489,7 @@ body.walkure-limpio .walkure .wk-papel { background: var(--wk-papel); }
 .walkure-card .wk-card-head { display: flex; align-items: center; gap: 8px; border-bottom: 2px solid var(--wk-tinta); padding: 4px 0 3px; margin-bottom: 4px; }
 .walkure-card .wk-card-head img { width: 36px; height: 36px; border: 1px solid #8f8670; filter: grayscale(0.8) sepia(0.4); object-fit: cover; }
 .walkure-card .wk-card-head h3 { margin: 0; border: none; font-family: var(--wk-f-plantilla); font-weight: 700; font-size: 16px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--wk-tinta); }
-.walkure-card .wk-card-tipo { font-family: var(--wk-f-maquina); font-size: 9.5px; text-transform: uppercase; letter-spacing: 0.18em; color: #776f5d; }
+.walkure-card .wk-card-tipo { font-family: var(--wk-f-maquina); font-size: 11px; text-transform: uppercase; letter-spacing: 0.18em; color: #776f5d; }
 .walkure-card .wk-card-sub { font-size: 11px; color: #4b463a; display: block; }
 .walkure-card .wk-card-dados { display: flex; justify-content: center; gap: 6px; margin: 4px 0; }
 .walkure-card .wk-dado {
@@ -510,7 +511,7 @@ body.walkure-limpio .walkure .wk-papel { background: var(--wk-papel); }
 .walkure-card .wk-card-nota { font-size: 11px; font-style: italic; margin: 3px 0; color: #4b463a; }
 .walkure-card .wk-card-botones { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; }
 .walkure-card .wk-card-botones button {
-  flex: 1 1 auto; font-family: var(--wk-f-maquina); font-size: 10.5px; text-transform: uppercase; line-height: 20px;
+  flex: 1 1 auto; font-family: var(--wk-f-maquina); font-size: 11px; text-transform: uppercase; line-height: 20px;
   background: linear-gradient(180deg, #f4ecd4 0%, #e0d1a6 100%); color: var(--wk-tinta);
   border: 1px solid var(--wk-tinta); border-radius: 0; box-shadow: 1px 1px 0 rgba(38,35,29,0.45); padding: 0 6px;
 }
@@ -519,7 +520,7 @@ body.walkure-limpio .walkure .wk-papel { background: var(--wk-papel); }
 .walkure-card .wk-card-desc { font-size: 12px; }
 .walkure-card.nota { padding: 4px 8px; }
 .walkure-card.nota p { margin: 2px 0; font-size: 12px; }
-.walkure-card .wk-mini-lbl { font-family: var(--wk-f-maquina); font-size: 9.5px; letter-spacing: 0.14em; text-transform: uppercase; color: #776f5d; }
+.walkure-card .wk-mini-lbl { font-family: var(--wk-f-maquina); font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: #776f5d; }
 
 /* Elemento de chat que contiene la tarjeta: sin fondo propio */
 .chat-message:has(.walkure-card) .message-content { padding: 0; }
@@ -544,7 +545,7 @@ body.walkure-limpio .walkure .wk-papel { background: var(--wk-papel); }
   background: rgba(255, 252, 238, 0.55) !important; border: 1px dashed var(--wk-linea-suave); padding: 4px 8px 4px 26px;
 }
 .walkure .wk-desc-fila p { margin: 2px 0; }
-.walkure .wk-ref { color: var(--wk-tinta-3); font-size: 10px; }
+.walkure .wk-ref { color: var(--wk-tinta-3); font-size: 11px; }
 .walkure .wk-desplegar { margin-right: 4px; opacity: 0.55; font-size: 11px; }
 .walkure .wk-desplegar:hover { opacity: 1; }
 .walkure .wk-filtro {
@@ -555,7 +556,7 @@ body.walkure-limpio .walkure .wk-papel { background: var(--wk-papel); }
 .walkure .wk-btn.activo { background: #d7e0bb; color: var(--wk-oliva); border-color: var(--wk-oliva); }
 .walkure .wk-estados { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; margin: 6px 0 2px; }
 .walkure .wk-estado {
-  display: inline-flex; align-items: center; gap: 3px; font-size: 10.5px; padding: 1px 6px 1px 2px;
+  display: inline-flex; align-items: center; gap: 3px; font-size: 11px; padding: 1px 6px 1px 2px;
   border: 1px dashed var(--wk-linea); border-radius: 10px; opacity: 0.6; cursor: pointer;
 }
 .walkure .wk-estado img { width: 16px; height: 16px; border: none; filter: invert(0.85) sepia(0.6); }

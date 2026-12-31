@@ -1,5 +1,6 @@
 import { WALKURE, efectoEstres } from "../config.mjs";
 import { renderTpl, signed, distanciaTokens } from "../helpers/utils.mjs";
+import { aplicarModo } from "../compat.mjs";
 
 const DialogV2 = () => foundry.applications.api.DialogV2;
 const esc = s => foundry.utils.escapeHTML ? foundry.utils.escapeHTML(String(s ?? "")) : String(s ?? "");
@@ -73,7 +74,7 @@ async function enviar(actor, template, data, rolls, flags) {
     flags: { "cdb-engine": flags },
     sound: CONFIG.sounds.dice
   };
-  ChatMessage.applyRollMode(msgData, game.settings.get("core", "rollMode"));
+  aplicarModo(msgData);
   return ChatMessage.create(msgData);
 }
 
@@ -755,7 +756,7 @@ export async function tiradaEnfrentada() {
     <table class="wk-desglose">${fila(ra)}${fila(rb)}</table>
     <div class="wk-sello wk-sello-res ${ganador ? "exito" : "neutral"}">${ganador ? `GANA ${esc(ganador.act.name).toUpperCase()} · grado ${Math.abs(ra.total - rb.total)}` : "NADIE ALCANZA LA DIFICULTAD"}</div></div>`;
   const msg = { speaker: ChatMessage.getSpeaker(), content: content2, rolls: [ra.roll, rb.roll], sound: CONFIG.sounds.dice };
-  ChatMessage.applyRollMode(msg, game.settings.get("core", "rollMode"));
+  aplicarModo(msg);
   return ChatMessage.create(msg);
 }
 
