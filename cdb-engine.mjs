@@ -1,7 +1,7 @@
 /**
  * Walküre — Sistema para Foundry Virtual Tabletop (v13–v14)
  * Juego de rol de Pedro Gil, Cristóbal Sánchez y Pablo J. Conill (CdB Engine).
- * Sistema publicado con la autorización expresa de la editorial; hace falta el manual básico.
+ * Sistema oficial, publicado con la autorización expresa de la editorial; hace falta el manual básico.
  */
 import { WALKURE } from "./module/config.mjs";
 import * as models from "./module/data/models.mjs";
