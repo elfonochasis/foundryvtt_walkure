@@ -255,7 +255,7 @@ export class PersonajeSheet extends WalkureBaseActorSheet {
     ctx.cont = sys.contabilidad;
     ctx.enCombate = !!actor.combatiente;
     ctx.combatiente = actor.combatiente;
-    ctx.acCasillas = Array.from({ length: sys.ac.max }, (_, i) => ({ gastada: i < sys.combate.acGastadas }));
+    ctx.acCasillas = Array.from({ length: Math.min(200, sys.ac.max) }, (_, i) => ({ gastada: i < sys.combate.acGastadas }));
     ctx.estadoHeridas = sys.pistaHeridas.cats.filter(c => c.tocada).at(-1)?.label ?? trI18n("cdb-engine.UI.SinHeridas");
     ctx.estadoFatiga = sys.pistaFatiga.cats.filter(c => c.tocada).at(-1)?.label ?? "Descansado";
     ctx.biografiaHTML = await enrich(sys.biografia, { relativeTo: actor, secrets: actor.isOwner });
