@@ -4,7 +4,7 @@
  * las épocas/procedencias de creación, el estilo visual y los compendios.
  */
 import { WALKURE } from "./config.mjs";
-import { t, registraDatos } from "./i18n.mjs";
+import { D, registraDatos } from "./i18n.mjs";
 
 /* Habilidades que no existen en Walküre (se añaden siempre para que los objetos de cualquier ambientación resuelvan su clave). */
 const EXTRA_HABILIDADES = {
@@ -131,10 +131,10 @@ export function ambientacionDePack(nombre) {
 export function aplicarAmbientacion(id) {
   const amb = AMBIENTACIONES[id] ?? AMBIENTACIONES.walkure;
   for (const [k, v] of Object.entries(EXTRA_HABILIDADES)) WALKURE.habilidades[k] ??= foundry.utils.deepClone(v);
-  WALKURE.categoriasArma.unaMano ??= { label: t("cdb-engine.UI.ArmaA1Mano"), habilidad: "armas1M", ac: 3, distancia: false };
-  WALKURE.categoriasArma.dosManos ??= { label: t("cdb-engine.UI.ArmaA2Manos"), habilidad: "armas2M", ac: 3, distancia: false };
-  WALKURE.categoriasArma.polvora ??= { label: t("cdb-engine.UI.ArmaDePolvora"), habilidad: "armasPolvora", ac: 3, distancia: true, cerca: 1 };
-  WALKURE.categoriasArma.ballesta ??= { label: t("cdb-engine.UI.Ballesta"), habilidad: "ballestas", ac: 3, distancia: true, cerca: 2 };
+  WALKURE.categoriasArma.unaMano ??= { label: D("cdb-engine.UI.ArmaA1Mano", "Arma a 1 mano"), habilidad: "armas1M", ac: 3, distancia: false };
+  WALKURE.categoriasArma.dosManos ??= { label: D("cdb-engine.UI.ArmaA2Manos", "Arma a 2 manos"), habilidad: "armas2M", ac: 3, distancia: false };
+  WALKURE.categoriasArma.polvora ??= { label: D("cdb-engine.UI.ArmaDePolvora", "Arma de pólvora"), habilidad: "armasPolvora", ac: 3, distancia: true, cerca: 1 };
+  WALKURE.categoriasArma.ballesta ??= { label: D("cdb-engine.UI.Ballesta", "Ballesta"), habilidad: "ballestas", ac: 3, distancia: true, cerca: 2 };
   WALKURE.ambientacion = id in AMBIENTACIONES ? id : "walkure";
   WALKURE.amb = amb;
   if (amb.epocas) {
@@ -144,8 +144,8 @@ export function aplicarAmbientacion(id) {
   for (const [k, lista] of Object.entries(amb.especialidades ?? {})) if (WALKURE.habilidades[k]) WALKURE.habilidades[k].esp = lista;
   for (const [k, label] of Object.entries(amb.etiquetas ?? {})) if (WALKURE.habilidades[k]) WALKURE.habilidades[k].label = label;
   if (id === "peacemaker") {
-    WALKURE.categoriasArma.unaMano.label = t("cdb-engine.UI.ArmaAUnaMano");
-    WALKURE.categoriasArma.dosManos.label = t("cdb-engine.UI.ArmaADosManos");
+    WALKURE.categoriasArma.unaMano.label = D("cdb-engine.UI.ArmaAUnaMano", "Arma a una mano");
+    WALKURE.categoriasArma.dosManos.label = D("cdb-engine.UI.ArmaADosManos", "Arma a dos manos");
     WALKURE.categoriasArma.cac.habilidad = "armas1M";
   }
   if (id === "cdb") WALKURE.epocaPorDefecto = "nt6";
