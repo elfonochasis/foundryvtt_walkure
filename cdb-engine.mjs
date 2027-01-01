@@ -125,6 +125,14 @@ Hooks.once("init", () => {
 });
 
 /* Tema visual de la ambientación */
+/* Estados propios en la ficha de la escena. En i18nInit, con los nombres ya traducidos; «invisible» se conserva del núcleo. */
+Hooks.once("i18nInit", () => {
+  const nucleo = Object.entries(CONFIG.statusEffects ?? {}).map(([k, e]) => ({ id: k, ...e })).filter(e => e.id === "invisible");
+  const todos = [...WALKURE.estados, ...nucleo];
+  CONFIG.statusEffects = Array.isArray(CONFIG.statusEffects) ? todos : Object.fromEntries(todos.map(e => [e.id, e]));
+  Object.assign(CONFIG.specialStatusEffects ?? {}, { DEFEATED: "dead", BLIND: "cegado" });
+});
+
 Hooks.once("setup", () => document.body.classList.add(`wk-amb-${WALKURE.amb.tema}`));
 
 /* Oculta los compendios de otras ambientaciones */
