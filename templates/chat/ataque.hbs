@@ -12,7 +12,7 @@
     <tr><td>{{localize "cdb-engine.UI.DanoBaseGradoDeExito"}}</td><td>{{f.danoBase}}{{#if f.fatiga}} {{localize "cdb-engine.UI.Fatiga2"}}{{/if}}</td></tr>
     {{#if f.area}}<tr><td>{{localize "cdb-engine.UI.Area"}}</td><td>{{localize "cdb-engine.UI.AreaMElDanoSeDivide" area=f.area area2=f.area}}</td></tr>{{/if}}
     {{#if f.rdCobertura}}<tr><td>{{localize "cdb-engine.UI.CoberturaDelObjetivo"}}</td><td>{{localize "cdb-engine.UI.RdRdcobertura" rdCobertura=f.rdCobertura}}</td></tr>{{/if}}
-    <tr><td>{{localize "cdb-engine.UI.Coste"}}</td><td>{{localize "cdb-engine.UI.CosteacAc" costeAC=f.costeAC}}</td></tr>
+    {{#if f.costeAC includeZero=true}}<tr><td>{{localize "cdb-engine.UI.Coste"}}</td><td>{{localize "cdb-engine.UI.CosteacAc" costeAC=f.costeAC}}</td></tr>{{/if}}
   </table>
   {{#each f.notas as |n|}}<p class="wk-card-nota">{{n}}</p>{{/each}}
   {{#if capado}}<p class="wk-card-nota">{{localize "cdb-engine.UI.ModificadoresDeAccionLimitadosA3"}}</p>{{/if}}
