@@ -1,13 +1,13 @@
 <div class="walkure-card estres">
   <header class="wk-card-head">
     <img src="{{actor.img}}" alt="">
-    <div><span class="wk-card-tipo">Informe psiquiátrico</span><h3>Tirada de {{#if tipoLabel}}{{tipoLabel}}{{else}}estrés{{/if}}</h3><span class="wk-card-sub">Voluntad {{wkSigned nivel}}{{#if situ}} {{wkSigned situ}}{{/if}} · situación {{puntos}} puntos</span></div>
+    <div><span class="wk-card-tipo">{{localize "cdb-engine.UI.InformePsiquiatrico"}}</span><h3>{{localize "cdb-engine.UI.TiradaDe"}} {{#if tipoLabel}}{{tipoLabel}}{{else}}{{localize "cdb-engine.UI.Estres2"}}{{/if}}</h3><span class="wk-card-sub">{{localize "cdb-engine.UI.VoluntadWksigned" wkSigned=(wkSigned nivel)}}{{#if situ}} {{wkSigned situ}}{{/if}} {{localize "cdb-engine.UI.SituacionPuntosPuntos" puntos=puntos}}</span></div>
   </header>
   <div class="wk-card-dados">{{#each dados as |d|}}<span class="wk-dado d{{d}}">{{d}}</span>{{/each}}</div>
-  <div class="wk-card-total"><span class="wk-total">{{roll}}</span><span class="wk-vs">vs. {{dificultad}}</span></div>
-  <div class="wk-sello wk-sello-res {{res.clase}}">{{#if ganado}}+{{ganado}} {{wkUpper tipoLabel}}{{else}}SERENIDAD{{/if}}</div>
+  <div class="wk-card-total"><span class="wk-total">{{roll}}</span><span class="wk-vs">{{localize "cdb-engine.UI.VsDificultad" dificultad=dificultad}}</span></div>
+  <div class="wk-sello wk-sello-res {{res.clase}}">{{#if ganado}}+{{ganado}} {{wkUpper tipoLabel}}{{else}}{{localize "cdb-engine.UI.Serenidad"}}{{/if}}</div>
   {{#if ganado}}
   <p class="wk-card-nota"><b>{{columna}}:</b> {{efecto}}</p>
-  <p class="wk-card-nota">Total de {{tipoLabel}}: {{estres}} · Humanidad {{humanidad}}</p>
-  {{else}}<p class="wk-card-nota">El personaje mantiene la compostura.</p>{{/if}}
+  <p class="wk-card-nota">{{localize "cdb-engine.UI.TotalDeTipolabelEstresHumanidadHumanidad" tipoLabel=tipoLabel estres=estres humanidad=humanidad}}</p>
+  {{else}}<p class="wk-card-nota">{{localize "cdb-engine.UI.ElPersonajeMantieneLaCompostura"}}</p>{{/if}}
 </div>

@@ -1,6 +1,7 @@
 import { WALKURE, efectoEstres } from "../config.mjs";
 import { renderTpl, signed, distanciaTokens } from "../helpers/utils.mjs";
 import { aplicarModo } from "../compat.mjs";
+import { t as tr, registraDatos } from "../i18n.mjs";
 
 const DialogV2 = () => foundry.applications.api.DialogV2;
 const esc = s => foundry.utils.escapeHTML ? foundry.utils.escapeHTML(String(s ?? "")) : String(s ?? "");
@@ -15,14 +16,14 @@ export function capModAccion(n) {
 }
 
 function opcionesDificultad(sel = 9, opuesta = true) {
-  let html = opuesta ? `<option value="0" ${sel === 0 ? "selected" : ""}>Opuesta / sin dificultad fija</option>` : "";
+  let html = opuesta ? `<option value="0" ${sel === 0 ? "selected" : ""}>${tr("cdb-engine.UI.OpuestaSinDificultadFija")}</option>` : "";
   for (const [v, l] of Object.entries(WALKURE.dificultades)) html += `<option value="${v}" ${Number(v) === sel ? "selected" : ""}>${l}</option>`;
   return html;
 }
 
 function opcionesAspectos(actor) {
   const asp = actor.items.filter(i => i.type === "aspecto");
-  let html = `<option value="">— Ninguno —</option>`;
+  let html = `<option value="">${tr("cdb-engine.UI.Ninguno")}</option>`;
   for (const a of asp) html += `<option value="${a.id}">${esc(a.name)}</option>`;
   return html;
 }
@@ -42,7 +43,7 @@ async function pedir(title, content, okLabel = "Tirar") {
       content: `<div class="wk-dialog">${content}</div>`,
       buttons: [
         { action: "ok", label: okLabel, icon: "fa-solid fa-dice-six", default: true, callback: (event, button) => readForm(button) },
-        { action: "cancel", label: "Cancelar", icon: "fa-solid fa-xmark" }
+        { action: "cancel", label: tr("cdb-engine.UI.Cancelar"), icon: "fa-solid fa-xmark" }
       ],
       rejectClose: false
     });
@@ -54,10 +55,10 @@ async function pedir(title, content, okLabel = "Tirar") {
 
 /** Resultado textual de una tirada contra dificultad. */
 export function resultado(total, dificultad) {
-  if (!dificultad) return { clase: "neutral", texto: "Resultado", grado: null };
+  if (!dificultad) return { clase: "neutral", texto: tr("cdb-engine.UI.Resultado"), grado: null };
   const grado = total - dificultad;
-  if (grado > 0) return { clase: "exito", texto: grado >= 2 ? "ÉXITO EXCEPCIONAL" : "ÉXITO", grado };
-  if (grado === 0) return { clase: "exito", texto: "ÉXITO", grado };
+  if (grado > 0) return { clase: "exito", texto: grado >= 2 ? tr("cdb-engine.UI.ExitoExcepcional") : tr("cdb-engine.UI.Exito"), grado };
+  if (grado === 0) return { clase: "exito", texto: tr("cdb-engine.UI.Exito"), grado };
   return { clase: "fallo", texto: "FALLO", grado };
 }
 
@@ -83,7 +84,7 @@ async function enviar(actor, template, data, rolls, flags) {
 /* ============================================================ */
 
 export async function tiradaHabilidad(actor, skill, opts = {}) {
-  if (!skill) return ui.notifications.warn("No se encuentra la habilidad.");
+  if (!skill) return ui.notifications.warn(tr("cdb-engine.UI.NoSeEncuentraLaHabilidad"));
   const nivel = opts.nivel ?? actor.nivelTirada(skill);
   const pen = actor.penalizadorAcciones + (opts.penExtra ?? 0);
   const penEst = actor.system.penEstorbo ?? 0;
@@ -94,16 +95,16 @@ export async function tiradaHabilidad(actor, skill, opts = {}) {
   let datos = opts.rapida ? { dificultad: dif, situ: 0, rasgos: 0, aspecto: "", penal: true, estorbo: fisica } : null;
   if (!datos) {
     const content = `
-      <div class="wk-row"><label>Habilidad</label><span class="wk-val">${esc(opts.label ?? skill.name)} <b>${signed(nivel)}</b>${skill.system.entrenada ? "" : " (no entrenada)"}</span></div>
+      <div class="wk-row"><label>${tr("cdb-engine.UI.Habilidad")}</label><span class="wk-val">${esc(opts.label ?? skill.name)} <b>${signed(nivel)}</b>${skill.system.entrenada ? "" : tr("cdb-engine.UI.NoEntrenada")}</span></div>
       ${opts.nota ? `<p class="wk-hint">${opts.nota}</p>` : ""}
-      <div class="wk-row"><label>Dificultad</label><select name="dificultad">${opcionesDificultad(dif)}</select></div>
-      <div class="wk-row"><label>Bono de talentos/dones</label><input type="number" name="rasgos" value="${opts.rasgos ?? 0}"></div>
-      <div class="wk-row"><label>Modificador de acción</label><input type="number" name="situ" value="${opts.situ ?? 0}"></div>
-      <div class="wk-row"><label>Aplicar aspecto (+3, 1 Destino)</label><select name="aspecto">${opcionesAspectos(actor)}</select></div>
-      <div class="wk-row"><label>Heridas / fatiga (${signed(pen)})</label><input type="checkbox" name="penal" checked></div>
-      <div class="wk-row"><label>Estorbo (${signed(penEst)})</label><input type="checkbox" name="estorbo" ${fisica ? "checked" : ""}></div>
-      <p class="wk-hint">Los modificadores de acción positivos se limitan a +3 en total (pág. 212).</p>`;
-    datos = await pedir(`Tirada: ${opts.label ?? skill.name}`, content);
+      <div class="wk-row"><label>${tr("cdb-engine.UI.Dificultad2")}</label><select name="dificultad">${opcionesDificultad(dif)}</select></div>
+      <div class="wk-row"><label>${tr("cdb-engine.UI.BonoDeTalentosDones")}</label><input type="number" name="rasgos" value="${opts.rasgos ?? 0}"></div>
+      <div class="wk-row"><label>${tr("cdb-engine.UI.ModificadorDeAccion")}</label><input type="number" name="situ" value="${opts.situ ?? 0}"></div>
+      <div class="wk-row"><label>${tr("cdb-engine.UI.AplicarAspecto31Destino")}</label><select name="aspecto">${opcionesAspectos(actor)}</select></div>
+      <div class="wk-row"><label>${tr("cdb-engine.UI.HeridasFatigaPen", { pen: signed(pen) })}</label><input type="checkbox" name="penal" checked></div>
+      <div class="wk-row"><label>${tr("cdb-engine.UI.EstorboPenest", { penEst: signed(penEst) })}</label><input type="checkbox" name="estorbo" ${fisica ? "checked" : ""}></div>
+      <p class="wk-hint">${tr("cdb-engine.UI.LosModificadoresDeAccionPositivosSe")}</p>`;
+    datos = await pedir(tr("cdb-engine.UI.TiradaName", { name: opts.label ?? skill.name }), content);
     if (!datos) return null;
   }
 
@@ -140,9 +141,9 @@ export function tarjetaTirada(actor, f, capado = false) {
       { l: "2D6", v: (f.dados ?? []).join(" + ") },
       { l: "Habilidad", v: signed(f.nivel) },
       f.rasgos ? { l: "Talentos/Dones", v: signed(f.rasgos) } : null,
-      f.modAccion ? { l: "Mod. de acción", v: signed(f.modAccion) } : null,
-      f.aspecto ? { l: `Aspecto: ${f.aspectoNombre}`, v: "+3" } : null,
-      f.post?.bono ? { l: "Destino tras la tirada", v: signed(f.post.bono) } : null
+      f.modAccion ? { l: tr("cdb-engine.UI.ModDeAccion"), v: signed(f.modAccion) } : null,
+      f.aspecto ? { l: tr("cdb-engine.UI.AspectoAspectonombre", { aspectoNombre: f.aspectoNombre }), v: "+3" } : null,
+      f.post?.bono ? { l: tr("cdb-engine.UI.DestinoTrasLaTirada"), v: signed(f.post.bono) } : null
     ].filter(Boolean),
     puedeMas1: gastado < 3 && (!f.post?.uso || f.post.uso === "mas1"),
     puedeAspecto: gastado < 3 && (!f.post?.uso || f.post.uso === "aspecto"),
@@ -215,36 +216,36 @@ export async function tiradaAtaque(actor, arma, opts = {}) {
   const habPref = sys.habilidad || cat.habilidad;
 
   const coberturas = [
-    [0, "Sin cobertura"], [2, "Cristal (RD 2)"], [4, "Escayola, mueble, madera (RD 4)"], [6, "Metal, escritorio, ladrillo (RD 6)"],
-    [8, "Madera remachada / blindado (RD 8)"], [10, "Piedra, cristal antibalas, metal reforzado (RD 10)"]
+    [0, tr("cdb-engine.UI.SinCobertura")], [2, tr("cdb-engine.UI.CristalRd2")], [4, tr("cdb-engine.UI.EscayolaMuebleMaderaRd4")], [6, tr("cdb-engine.UI.MetalEscritorioLadrilloRd6")],
+    [8, tr("cdb-engine.UI.MaderaRemachadaBlindadoRd8")], [10, tr("cdb-engine.UI.PiedraCristalAntibalasMetalReforzadoRd")]
   ];
 
   const content = `
-    <div class="wk-row"><label>Arma</label><span class="wk-val">${esc(arma.name)} — daño ${esc(sys.dano)}${alc ? ` — alcance ${esc(sys.alcance)}` : ""}</span></div>
-    <div class="wk-row"><label>Habilidad</label><select name="habilidad">${opcionesHabilidadesCombate(actor, habPref)}</select></div>
-    <div class="wk-row"><label>Objetivo${objetivos.length > 1 ? "s" : ""}</label><span class="wk-val">${objetivos.length ? objetivos.map(t => esc(t.name)).join(", ") : "<em>ninguno (marca un objetivo con T)</em>"}</span></div>
-    ${objetivos.length > 1 ? `<p class="wk-hint">Varios objetivos: solo las ráfagas medias y largas pueden alcanzarlos en un mismo ataque si están a menos de 3 m entre sí; el daño (menos la RD más alta) se reparte (pág. 240).</p>` : ""}
+    <div class="wk-row"><label>${tr("cdb-engine.UI.Arma")}</label><span class="wk-val">${tr("cdb-engine.UI.NameDanoDanoP", { name: esc(arma.name), dano: esc(sys.dano), p: alc ? ` — alcance ${esc(sys.alcance)}` : "" })}</span></div>
+    <div class="wk-row"><label>${tr("cdb-engine.UI.Habilidad")}</label><select name="habilidad">${opcionesHabilidadesCombate(actor, habPref)}</select></div>
+    <div class="wk-row"><label>${tr("cdb-engine.UI.ObjetivoP", { p: objetivos.length > 1 ? "s" : "" })}</label><span class="wk-val">${objetivos.length ? objetivos.map(t => esc(t.name)).join(", ") : `<em>${tr("cdb-engine.UI.NingunoMarcaUnObjetivoConT")}</em>`}</span></div>
+    ${objetivos.length > 1 ? `<p class="wk-hint">${tr("cdb-engine.UI.VariosObjetivosSoloLasRafagasMedias")}</p>` : ""}
     ${distanciaArma ? `
-    <div class="wk-row"><label>Distancia (m)</label><input type="number" name="distancia" value="${dist ?? (alc?.efectivo ?? 10)}" step="0.5"></div>
-    <div class="wk-row"><label>Modo de disparo</label><select name="modo">${modos.map(m => `<option value="${m}">${WALKURE.modosDisparo[m].label}</option>`).join("")}</select></div>
-    <div class="wk-row"><label>Apuntado acumulado</label><input type="number" name="apuntado" value="${apuntado}" min="0" max="3"></div>
-    <div class="wk-row"><label>Mira telescópica (+1, &gt;20 m)</label><input type="checkbox" name="mira"></div>
-    <div class="wk-row"><label>Cobertura del objetivo</label><select name="cobertura">${coberturas.map(([v, l]) => `<option value="${v}">${l}</option>`).join("")}</select></div>
+    <div class="wk-row"><label>${tr("cdb-engine.UI.DistanciaM")}</label><input type="number" name="distancia" value="${dist ?? (alc?.efectivo ?? 10)}" step="0.5"></div>
+    <div class="wk-row"><label>${tr("cdb-engine.UI.ModoDeDisparo")}</label><select name="modo">${modos.map(m => `<option value="${m}">${WALKURE.modosDisparo[m].label}</option>`).join("")}</select></div>
+    <div class="wk-row"><label>${tr("cdb-engine.UI.ApuntadoAcumulado")}</label><input type="number" name="apuntado" value="${apuntado}" min="0" max="3"></div>
+    <div class="wk-row"><label>${tr("cdb-engine.UI.MiraTelescopica120M")}</label><input type="checkbox" name="mira"></div>
+    <div class="wk-row"><label>${tr("cdb-engine.UI.CoberturaDelObjetivo")}</label><select name="cobertura">${coberturas.map(([v, l]) => `<option value="${v}">${l}</option>`).join("")}</select></div>
     ` : `
-    <div class="wk-row"><label>Carga (+2 daño)</label><input type="checkbox" name="carga"></div>
-    <div class="wk-row"><label>Arma de 1 mano a 2 manos (+1 daño, +1 AC)</label><input type="checkbox" name="dosManos"></div>
+    <div class="wk-row"><label>${tr("cdb-engine.UI.Carga2Dano")}</label><input type="checkbox" name="carga"></div>
+    <div class="wk-row"><label>${tr("cdb-engine.UI.ArmaDe1ManoA2")}</label><input type="checkbox" name="dosManos"></div>
     `}
-    <div class="wk-row"><label>Apuntar a</label><select name="parte">${Object.entries(WALKURE.partesCuerpo).map(([k, p]) => `<option value="${k}">${p.label}${p.dif ? ` (+${p.dif} dif.)` : ""}</option>`).join("")}</select></div>
-    <div class="wk-row"><label>Postura del objetivo</label><select name="postura">${Object.entries(WALKURE.posturasObjetivo).map(([k, p]) => `<option value="${k}" ${k === posturaAuto ? "selected" : ""}>${p.label}</option>`).join("")}</select></div>
-    <div class="wk-row"><label>Objetivos adicionales este turno</label><input type="number" name="extra" value="${Math.max(0, objetivos.length - 1)}" min="0"></div>
-    <div class="wk-row"><label>Bono de talentos/dones</label><input type="number" name="rasgos" value="0"></div>
-    <div class="wk-row"><label>Modificador de acción</label><input type="number" name="situ" value="0"></div>
-    <div class="wk-row"><label>Aplicar aspecto (+3, 1 Destino)</label><select name="aspecto">${opcionesAspectos(actor)}</select></div>
-    <div class="wk-row"><label>Daño de fatiga (aturdir)</label><input type="checkbox" name="fatiga" ${sys.danoFatiga ? "checked" : ""}></div>
-    <div class="wk-row"><label>Gastar AC y retrasar iniciativa</label><input type="checkbox" name="gastar" ${enCombate ? "checked" : ""}></div>
-    <p class="wk-hint">Penalizadores automáticos: heridas/fatiga ${signed(actor.penalizadorAcciones)}, maniobras de ataque previas ${signed(actor.penalizadorManiobras("ataque"))}.</p>`;
+    <div class="wk-row"><label>${tr("cdb-engine.UI.ApuntarA")}</label><select name="parte">${Object.entries(WALKURE.partesCuerpo).map(([k, p]) => `<option value="${k}">${p.label}${p.dif ? ` (+${p.dif} dif.)` : ""}</option>`).join("")}</select></div>
+    <div class="wk-row"><label>${tr("cdb-engine.UI.PosturaDelObjetivo")}</label><select name="postura">${Object.entries(WALKURE.posturasObjetivo).map(([k, p]) => `<option value="${k}" ${k === posturaAuto ? "selected" : ""}>${p.label}</option>`).join("")}</select></div>
+    <div class="wk-row"><label>${tr("cdb-engine.UI.ObjetivosAdicionalesEsteTurno")}</label><input type="number" name="extra" value="${Math.max(0, objetivos.length - 1)}" min="0"></div>
+    <div class="wk-row"><label>${tr("cdb-engine.UI.BonoDeTalentosDones")}</label><input type="number" name="rasgos" value="0"></div>
+    <div class="wk-row"><label>${tr("cdb-engine.UI.ModificadorDeAccion")}</label><input type="number" name="situ" value="0"></div>
+    <div class="wk-row"><label>${tr("cdb-engine.UI.AplicarAspecto31Destino")}</label><select name="aspecto">${opcionesAspectos(actor)}</select></div>
+    <div class="wk-row"><label>${tr("cdb-engine.UI.DanoDeFatigaAturdir")}</label><input type="checkbox" name="fatiga" ${sys.danoFatiga ? "checked" : ""}></div>
+    <div class="wk-row"><label>${tr("cdb-engine.UI.GastarAcYRetrasarIniciativa")}</label><input type="checkbox" name="gastar" ${enCombate ? "checked" : ""}></div>
+    <p class="wk-hint">${tr("cdb-engine.UI.PenalizadoresAutomaticosHeridasFatigaPen", { penalizadorAcciones: signed(actor.penalizadorAcciones), p: signed(actor.penalizadorManiobras("ataque")) })}</p>`;
 
-  const datos = opts.datos ?? await pedir(`Ataque: ${arma.name}`, content, "Atacar");
+  const datos = opts.datos ?? await pedir(tr("cdb-engine.UI.AtaqueName", { name: arma.name }), content, "Atacar");
   if (!datos) return null;
 
   const skill = actor.getHabilidad(datos.habilidad);
@@ -259,13 +260,13 @@ export async function tiradaAtaque(actor, arma, opts = {}) {
   if (distanciaArma) {
     const d = Number(datos.distancia) || 0;
     if (!alc) { dificultad = 9; enRango = "alcance efectivo"; }
-    else if (d < alc.min) { dificultad = 9 + (cat.cerca ?? 0); enRango = "por debajo del alcance mínimo"; }
+    else if (d < alc.min) { dificultad = 9 + (cat.cerca ?? 0); enRango = tr("cdb-engine.UI.PorDebajoDelAlcanceMinimo"); }
     else if (d <= alc.efectivo) { dificultad = 9; enRango = "alcance efectivo"; }
-    else if (d <= alc.maximo) { dificultad = 15; enRango = "alcance máximo (−2 daño)"; alcancePen = 2; }
-    else { dificultad = 99; enRango = "fuera de alcance"; notas.push("El objetivo está fuera del alcance máximo del arma."); }
+    else if (d <= alc.maximo) { dificultad = 15; enRango = tr("cdb-engine.UI.AlcanceMaximo2Dano"); alcancePen = 2; }
+    else { dificultad = 99; enRango = tr("cdb-engine.UI.FueraDeAlcance"); notas.push(tr("cdb-engine.UI.ElObjetivoEstaFueraDelAlcance")); }
   }
   if (distanciaArma && targetActor?.system?.secundario && game.settings.get("cdb-engine", "dificultadSecundarios") && dificultad === 9) {
-    dificultad = 7; notas.push("Objetivo secundario: dificultad 7 en lugar de 9 (pág. 247).");
+    dificultad = 7; notas.push(tr("cdb-engine.UI.ObjetivoSecundarioDificultad7EnLugar"));
   }
   dificultad += parte.dif;
   // Escala (pág. 242)
@@ -274,13 +275,13 @@ export async function tiradaAtaque(actor, arma, opts = {}) {
   const dEsc = escA - escD;
   const modEsc = dEsc >= 0 ? Math.floor(dEsc / 2) : -Math.floor(-dEsc / 2);
   dificultad += modEsc;
-  if (modEsc) notas.push(`Escala: ${signed(modEsc)} a la dificultad.`);
+  if (modEsc) notas.push(tr("cdb-engine.UI.EscalaModescALaDificultad", { modEsc: signed(modEsc) }));
 
   // Modificadores de acción
   let mira = (datos.mira && (Number(datos.distancia) || 0) > 20 && (Number(datos.apuntado) || 0) > 0) ? 1 : 0;
   const apunt = distanciaArma ? Math.min(3, (Number(datos.apuntado) || 0) + mira) : 0;
   const vigorPen = sys.vigorMin && vigor < sys.vigorMin ? vigor - sys.vigorMin : 0;
-  if (vigorPen) notas.push(`Vigor insuficiente para el arma: ${vigorPen}.`);
+  if (vigorPen) notas.push(tr("cdb-engine.UI.VigorInsuficienteParaElArmaVigorpen", { vigorPen }));
   let modAccion = (distanciaArma ? modo.ataque : 0) + apunt + postura.mod + (Number(datos.situ) || 0)
     + actor.penalizadorAcciones + actor.penalizadorManiobras("ataque") - (Number(datos.extra) || 0) + vigorPen;
   const capado = modAccion > 3;
@@ -309,7 +310,7 @@ export async function tiradaAtaque(actor, arma, opts = {}) {
   // Fiabilidad (Peacemaker): si los dados sacan la fiabilidad o menos, fallo mecánico
   const sumaDados = dados(roll).reduce((a, b) => a + b, 0);
   if (distanciaArma && sys.fiabilidad > 0 && sumaDados <= sys.fiabilidad)
-    notas.unshift(`¡Fallo mecánico! Los dados (${sumaDados}) no superan la Fiabilidad ${sys.fiabilidad}: el disparo no sale y hay que arreglar el arma.`);
+    notas.unshift(tr("cdb-engine.UI.FalloMecanicoLosDadosSumadadosNo", { sumaDados, fiabilidad: sys.fiabilidad }));
 
   // Gasto de AC y munición
   let costeAC = modo.acFijo ?? ((arma.costeAtaque ?? 3) + (modo.ac ?? 0));
@@ -322,7 +323,7 @@ export async function tiradaAtaque(actor, arma, opts = {}) {
     const c = parseCdF(sys.cdf);
     const balas = { unico: 1, dobleTap: 2, corta: c.R || 3, media: Math.min(c.A, 15) || 10, larga: c.A || 20, cobertura: c.A || 10 }[datos.modo ?? "unico"] ?? 1;
     const quedan = Math.max(0, sys.municion.value - balas);
-    if (sys.municion.value < balas) notas.push("¡Munición insuficiente en el cargador!");
+    if (sys.municion.value < balas) notas.push(tr("cdb-engine.UI.MunicionInsuficienteEnElCargador"));
     await arma.update({ "system.municion.value": quedan });
   }
 
@@ -362,29 +363,29 @@ export async function tiradaDefensa(message, tipo) {
     const a = o.actorUuid ? await fromUuid(o.actorUuid) : null;
     if (a?.isOwner && (!game.user.isGM || elegido || lista.length === 1)) { defensor = a; break; }
   }
-  if (!defensor && lista.length > 1 && game.user.isGM) return ui.notifications.warn("Selecciona el token del objetivo que se defiende.");
+  if (!defensor && lista.length > 1 && game.user.isGM) return ui.notifications.warn(tr("cdb-engine.UI.SeleccionaElTokenDelObjetivoQue"));
   if (!defensor) defensor = canvas.tokens?.controlled?.[0]?.actor ?? game.user.character;
-  if (!defensor) return ui.notifications.warn("Selecciona el token que se defiende.");
-  if (!defensor.isOwner) return ui.notifications.warn("No controlas al defensor.");
+  if (!defensor) return ui.notifications.warn(tr("cdb-engine.UI.SeleccionaElTokenQueSeDefiende"));
+  if (!defensor.isOwner) return ui.notifications.warn(tr("cdb-engine.UI.NoControlasAlDefensor"));
 
   const conf = {
-    esquivar: { label: "Esquivar", hab: "esquivar", ac: 1 },
-    cubierto: { label: "Ponerse a cubierto", hab: "esquivar", ac: 1 },
-    parar: { label: "Parada con armas", hab: "armasCaC", ac: 2 },
-    pelea: { label: "Parar con las manos", hab: "pelea", ac: 2 },
-    bloqueo: { label: "Bloqueo (artista marcial)", hab: "esquivar", ac: 3 }
+    esquivar: { label: tr("cdb-engine.UI.Esquivar"), hab: "esquivar", ac: 1 },
+    cubierto: { label: tr("cdb-engine.Datos._.PonerseACubierto"), hab: "esquivar", ac: 1 },
+    parar: { label: tr("cdb-engine.Datos._.ParadaConArmas"), hab: "armasCaC", ac: 2 },
+    pelea: { label: tr("cdb-engine.UI.PararConLasManos"), hab: "pelea", ac: 2 },
+    bloqueo: { label: tr("cdb-engine.UI.BloqueoArtistaMarcial"), hab: "esquivar", ac: 3 }
   }[tipo];
   const skill = defensor.getHabilidad(conf.hab);
   const nivel = defensor.nivelTirada(skill);
   const enCombate = !!defensor.combatiente;
   const content = `
-    <div class="wk-row"><label>Defensa</label><span class="wk-val">${conf.label}: ${esc(skill?.name ?? conf.hab)} <b>${signed(nivel)}</b></span></div>
-    <div class="wk-row"><label>Ataque a superar</label><span class="wk-val">${f.total} (${esc(f.arma)})</span></div>
-    <div class="wk-row"><label>Bono de talentos/dones</label><input type="number" name="rasgos" value="0"></div>
-    <div class="wk-row"><label>Modificador de acción</label><input type="number" name="situ" value="0"></div>
-    <div class="wk-row"><label>Aplicar aspecto (+3, 1 Destino)</label><select name="aspecto">${opcionesAspectos(defensor)}</select></div>
-    <div class="wk-row"><label>Gastar ${conf.ac} AC</label><input type="checkbox" name="gastar" ${enCombate ? "checked" : ""}></div>
-    <p class="wk-hint">Penalizadores: heridas/fatiga ${signed(defensor.penalizadorAcciones)}, defensas previas ${signed(defensor.penalizadorManiobras("defensa"))}. En caso de empate gana el defensor.</p>`;
+    <div class="wk-row"><label>${tr("cdb-engine.UI.Defensa")}</label><span class="wk-val">${conf.label}: ${esc(skill?.name ?? conf.hab)} <b>${signed(nivel)}</b></span></div>
+    <div class="wk-row"><label>${tr("cdb-engine.UI.AtaqueASuperar")}</label><span class="wk-val">${f.total} (${esc(f.arma)})</span></div>
+    <div class="wk-row"><label>${tr("cdb-engine.UI.BonoDeTalentosDones")}</label><input type="number" name="rasgos" value="0"></div>
+    <div class="wk-row"><label>${tr("cdb-engine.UI.ModificadorDeAccion")}</label><input type="number" name="situ" value="0"></div>
+    <div class="wk-row"><label>${tr("cdb-engine.UI.AplicarAspecto31Destino")}</label><select name="aspecto">${opcionesAspectos(defensor)}</select></div>
+    <div class="wk-row"><label>${tr("cdb-engine.UI.GastarAcAc", { ac: conf.ac })}</label><input type="checkbox" name="gastar" ${enCombate ? "checked" : ""}></div>
+    <p class="wk-hint">${tr("cdb-engine.UI.PenalizadoresHeridasFatigaPenalizadoracc", { penalizadorAcciones: signed(defensor.penalizadorAcciones), p: signed(defensor.penalizadorManiobras("defensa")) })}</p>`;
   const datos = await pedir(`${conf.label}: ${defensor.name}`, content, "Defender");
   if (!datos) return;
 
@@ -406,7 +407,7 @@ export async function tiradaDefensa(message, tipo) {
   const data = {
     defensor, conf, f, total: roll.total, dados: dados(roll), nivel, modAccion, rasgos, aspecto,
     impacta, grado, dano, bloqueo: tipo === "bloqueo" && !impacta,
-    motivo: f.total < f.dificultad ? `El ataque (${f.total}) no alcanza la dificultad ${f.dificultad}.` : (impacta ? `El ataque supera la defensa por ${grado}.` : "La defensa iguala o supera el ataque.")
+    motivo: f.total < f.dificultad ? tr("cdb-engine.UI.ElAtaqueTotalNoAlcanzaLa", { total: f.total, dificultad: f.dificultad }) : (impacta ? tr("cdb-engine.UI.ElAtaqueSuperaLaDefensaPor", { grado }) : tr("cdb-engine.UI.LaDefensaIgualaOSuperaEl"))
   };
   return enviar(defensor, "systems/cdb-engine/templates/chat/defensa.hbs", data, [roll], flags);
 }
@@ -432,7 +433,7 @@ async function objetivosDano(flags) {
 /** Reparte el daño de una ráfaga entre varios objetivos tras restar la RD más alta (pág. 240). */
 export async function repartirDano(message) {
   const f = message.flags["cdb-engine"];
-  if (f.total < f.dificultad) return ui.notifications.info("El ataque no supera la dificultad.");
+  if (f.total < f.dificultad) return ui.notifications.info(tr("cdb-engine.UI.ElAtaqueNoSuperaLaDificultad"));
   const objs = [];
   for (const o of f.objetivos ?? []) { const a = await fromUuid(o.actorUuid); if (a) objs.push(a); }
   if (!objs.length) return;
@@ -440,12 +441,12 @@ export async function repartirDano(message) {
   const bolsa = Math.max(0, (f.total - f.dificultad) + f.danoBase - rdMax);
   const base = Math.floor(bolsa / objs.length);
   const filas = objs.map((a, i) => `<div class="wk-row"><label>${esc(a.name)}</label><input type="number" name="d${i}" value="${base + (i < bolsa % objs.length ? 1 : 0)}" min="0"></div>`).join("");
-  const r = await pedir("Repartir daño de la ráfaga", `<p class="wk-hint">Daño total ${bolsa} (ya descontada la RD más alta: ${rdMax}). Cada uno lo recibe sin restar RD de nuevo.</p>${filas}`, "Aplicar");
+  const r = await pedir(tr("cdb-engine.UI.RepartirDanoDeLaRafaga"), `<p class="wk-hint">${tr("cdb-engine.UI.DanoTotalBolsaYaDescontadaLa", { bolsa, rdMax })}</p>${filas}`, "Aplicar");
   if (!r) return;
   for (const [i, a] of objs.entries()) {
     const d = Number(r[`d${i}`]) || 0;
     if (d > 0 && a.isOwner) await a.aplicarDano(d, { ignorarRD: true, fatiga: f.fatiga });
-    else if (d > 0) ui.notifications.warn(`No tienes permiso para dañar a ${a.name}.`);
+    else if (d > 0) ui.notifications.warn(tr("cdb-engine.UI.NoTienesPermisoParaDanarA", { name: a.name }));
   }
 }
 
@@ -454,16 +455,16 @@ export async function aplicarDanoDesdeMensaje(message, { sinDefensa = false } = 
   let dano = f.dano;
   let src = f;
   if (sinDefensa) {
-    if (f.total < f.dificultad) return ui.notifications.info("El ataque no supera la dificultad: no impacta.");
+    if (f.total < f.dificultad) return ui.notifications.info(tr("cdb-engine.UI.ElAtaqueNoSuperaLaDificultad2"));
     dano = (f.total - f.dificultad) + f.danoBase;
   } else if (f.tipo === "defensa") {
     const atk = game.messages.get(f.ataqueId);
     src = atk?.flags?.["cdb-engine"] ?? f;
   }
   const targets = f.tipo === "defensa" ? [await fromUuid(f.actorUuid)] : await objetivosDano(f);
-  if (!targets.length) return ui.notifications.warn("No hay objetivo: marca o selecciona un token.");
+  if (!targets.length) return ui.notifications.warn(tr("cdb-engine.UI.NoHayObjetivoMarcaOSelecciona"));
   for (const t of targets) {
-    if (!t?.isOwner) { ui.notifications.warn(`No tienes permiso para dañar a ${t?.name}.`); continue; }
+    if (!t?.isOwner) { ui.notifications.warn(tr("cdb-engine.UI.NoTienesPermisoParaDanarA", { name: t?.name })); continue; }
     let d = dano;
     // Armas de área: el daño se reduce a la mitad por cada unidad de área de distancia (pág. 241)
     if (src.area && src.targetUuid && f.tipo !== "defensa") {
@@ -493,12 +494,12 @@ export async function tiradaEstres(actor, tipo = "estres") {
   const T = PSIQUE[tipo] ?? PSIQUE.estres;
   const opciones = tipo === "estres" ? WALKURE.estresEjemplos.map((e, i) => `<option value="${e.pts}">${e.pts} — ${esc(e.label)}</option>`).join("") : "";
   const content = `
-    ${opciones ? `<div class="wk-row"><label>Situación</label><select name="ejemplo"><option value="">— Personalizada —</option>${opciones}</select></div>` : ""}
-    <div class="wk-row"><label>Puntos de ${T.label}</label><input type="number" name="puntos" value="2" min="0"></div>
-    <div class="wk-row"><label>Dificultad</label><select name="dificultad">${opcionesDificultad(9, false)}</select></div>
-    <div class="wk-row"><label>Modificador (Sin Miedo +2…)</label><input type="number" name="situ" value="0"></div>
-    <p class="wk-hint">Humanidad ${actor.system.humanidadValor} · ${T.label[0].toUpperCase() + T.label.slice(1)} actual ${actor.system[T.campo] ?? 0}. Si se falla, se suman los puntos de la situación más el grado de fracaso (${T.pag}).</p>`;
-  const datos = await pedir(`Tirada de ${T.label}: ${actor.name}`, content);
+    ${opciones ? `<div class="wk-row"><label>${tr("cdb-engine.UI.Situacion")}</label><select name="ejemplo"><option value="">${tr("cdb-engine.UI.Personalizada")}</option>${opciones}</select></div>` : ""}
+    <div class="wk-row"><label>${tr("cdb-engine.UI.PuntosDeLabel", { label: T.label })}</label><input type="number" name="puntos" value="2" min="0"></div>
+    <div class="wk-row"><label>${tr("cdb-engine.UI.Dificultad2")}</label><select name="dificultad">${opcionesDificultad(9, false)}</select></div>
+    <div class="wk-row"><label>${tr("cdb-engine.UI.ModificadorSinMiedo2")}</label><input type="number" name="situ" value="0"></div>
+    <p class="wk-hint">${tr("cdb-engine.UI.HumanidadHumanidadvalorPActualP2Si", { humanidadValor: actor.system.humanidadValor, p: T.label[0].toUpperCase() + T.label.slice(1), p2: actor.system[T.campo] ?? 0, pag: T.pag })}</p>`;
+  const datos = await pedir(tr("cdb-engine.UI.TiradaDeLabelName", { label: T.label, name: actor.name }), content);
   if (!datos) return;
   const puntos = Number(datos.ejemplo || datos.puntos) || 0;
   const skill = actor.getHabilidad("voluntad");
@@ -514,14 +515,14 @@ export async function tiradaEstres(actor, tipo = "estres") {
     const estab = actor.system.humanidadValor - nuevo;
     if (tipo === "estres") {
       const row = efectoEstres(estab);
-      columna = ganado >= 8 ? "Efecto psicológico" : "Shock traumático";
+      columna = ganado >= 8 ? tr("cdb-engine.UI.EfectoPsicologico") : tr("cdb-engine.UI.ShockTraumatico");
       efecto = ganado >= 8 ? row.psico : row.shock;
     } else {
-      columna = tipo === "locura" ? "Locura" : "Corrupción";
-      efecto = `Humanidad − ${T.label}: ${estab}. Consulta la tabla de efectos de ${T.label} (${T.pag}).`;
+      columna = tipo === "locura" ? "Locura" : tr("cdb-engine.UI.Corrupcion");
+      efecto = tr("cdb-engine.UI.HumanidadLabelEstabConsultaLaTabla", { label: T.label, estab, label2: T.label, pag: T.pag });
     }
     await actor.update({ [`system.${T.campo}`]: nuevo });
-    if (nuevo > actor.system.humanidadValor) efecto += tipo === "corrupcion" ? " ¡La corrupción supera la Humanidad: el personaje queda transformado sin remedio!" : ` ¡La ${T.label === "estrés" ? "tensión" : T.label} supera la Humanidad: el personaje enloquece por completo!`;
+    if (nuevo > actor.system.humanidadValor) efecto += tipo === "corrupcion" ? tr("cdb-engine.UI.LaCorrupcionSuperaLaHumanidadEl") : tr("cdb-engine.UI.LaLabelSuperaLaHumanidadEl", { label: T.label === "estrés" ? tr("cdb-engine.UI.Tension") : T.label });
   }
   const flags = { tipo: "estres", actorUuid: actor.uuid };
   return enviar(actor, "systems/cdb-engine/templates/chat/estres.hbs", {
@@ -533,7 +534,7 @@ export async function tiradaEstres(actor, tipo = "estres") {
 export async function tiradaCuracionNatural(actor) {
   const cats = actor.system.pistaHeridas?.cats ?? [];
   const peor = [...cats].reverse().find(c => c.tocada);
-  if (!peor) return ui.notifications.info(`${actor.name} no tiene heridas.`);
+  if (!peor) return ui.notifications.info(tr("cdb-engine.UI.NameNoTieneHeridas", { name: actor.name }));
   const regla = WALKURE.curacionNatural[peor.key] ?? WALKURE.curacionNatural.herido;
   const skill = actor.getHabilidad("vigor");
   const nivel = actor.nivelTirada(skill);
@@ -560,10 +561,10 @@ export async function tiradaLiderazgo(actor) {
 export async function tiradaReaccion(mod = 0) {
   const roll = await new Roll(`2d6 + ${mod}`).evaluate();
   const t = roll.total;
-  const r = t <= 2 ? "Claramente hostil" : t === 3 ? "Posiblemente hostil" : t <= 5 ? "Indiferente, no ayudará"
-    : t <= 8 ? "Neutral, ayudará si no le cuesta nada" : t <= 10 ? "Sociable, ayudará si puede"
-    : t === 11 ? "Amistoso, ayudará siempre que no sea peligroso" : "Devoto, ayudará aunque le resulte peligroso";
-  return roll.toMessage({ flavor: `<div class="walkure-card nota"><header class="wk-card-head"><span class="wk-sello">REACCIÓN</span></header><p><strong>${r}</strong></p></div>` });
+  const r = t <= 2 ? tr("cdb-engine.UI.ClaramenteHostil") : t === 3 ? tr("cdb-engine.UI.PosiblementeHostil") : t <= 5 ? tr("cdb-engine.UI.IndiferenteNoAyudara")
+    : t <= 8 ? tr("cdb-engine.UI.NeutralAyudaraSiNoLeCuesta") : t <= 10 ? tr("cdb-engine.UI.SociableAyudaraSiPuede")
+    : t === 11 ? tr("cdb-engine.UI.AmistosoAyudaraSiempreQueNoSea") : tr("cdb-engine.UI.DevotoAyudaraAunqueLeResultePeligroso");
+  return roll.toMessage({ flavor: `<div class="walkure-card nota"><header class="wk-card-head"><span class="wk-sello">${tr("cdb-engine.UI.Reaccion")}</span></header><p><strong>${r}</strong></p></div>` });
 }
 
 /* ============================================================ */
@@ -584,22 +585,22 @@ export async function tiradaAtaqueVehiculo(vehiculo, arma) {
   const modos = modosDisponibles(arma.system.cdf);
 
   const content = `
-    <div class="wk-row"><label>Arma</label><span class="wk-val">${esc(arma.name)} — daño ${esc(arma.system.dano)} (+${vehiculo.system.modDano} EV)</span></div>
-    <div class="wk-row"><label>Tirador</label><span class="wk-val">${tirador ? esc(tirador.name) : "<em>ninguno seleccionado</em>"}</span></div>
-    <div class="wk-row"><label>Nivel de ${WALKURE.habilidades[clave].label}</label><input type="number" name="nivel" value="${nivelTirador}"></div>
-    <div class="wk-row"><label>Distancia (m)</label><input type="number" name="distancia" value="${dist ?? (alc?.efectivo ?? 100)}"></div>
-    <div class="wk-row"><label>Alcance (×${mult} por EV)</label><span class="wk-val">${alc ? `${alc.min} / ${alc.efectivo} / ${alc.maximo} m` : "—"}</span></div>
-    <div class="wk-row"><label>Modo de disparo</label><select name="modo">${modos.map(m => `<option value="${m}">${WALKURE.modosDisparo[m].label}</option>`).join("")}</select></div>
-    <div class="wk-row"><label>Bono de sensores / apuntar</label><input type="number" name="situ" value="0"></div>
-    <p class="wk-hint">Avería del vehículo: ${signed(vehiculo.system.penAveria)}. La EV modifica la dificultad (1 por cada 2 niveles de diferencia).</p>`;
-  const datos = await pedir(`Armamento: ${arma.name}`, content, "Disparar");
+    <div class="wk-row"><label>${tr("cdb-engine.UI.Arma")}</label><span class="wk-val">${tr("cdb-engine.UI.NameDanoDanoModdanoEv", { name: esc(arma.name), dano: esc(arma.system.dano), modDano: vehiculo.system.modDano })}</span></div>
+    <div class="wk-row"><label>${tr("cdb-engine.UI.Tirador")}</label><span class="wk-val">${tirador ? esc(tirador.name) : `<em>${tr("cdb-engine.UI.NingunoSeleccionado")}</em>`}</span></div>
+    <div class="wk-row"><label>${tr("cdb-engine.UI.NivelDeLabel", { label: WALKURE.habilidades[clave].label })}</label><input type="number" name="nivel" value="${nivelTirador}"></div>
+    <div class="wk-row"><label>${tr("cdb-engine.UI.DistanciaM")}</label><input type="number" name="distancia" value="${dist ?? (alc?.efectivo ?? 100)}"></div>
+    <div class="wk-row"><label>${tr("cdb-engine.UI.AlcanceMultPorEv", { mult })}</label><span class="wk-val">${alc ? `${alc.min} / ${alc.efectivo} / ${alc.maximo} m` : "—"}</span></div>
+    <div class="wk-row"><label>${tr("cdb-engine.UI.ModoDeDisparo")}</label><select name="modo">${modos.map(m => `<option value="${m}">${WALKURE.modosDisparo[m].label}</option>`).join("")}</select></div>
+    <div class="wk-row"><label>${tr("cdb-engine.UI.BonoDeSensoresApuntar")}</label><input type="number" name="situ" value="0"></div>
+    <p class="wk-hint">${tr("cdb-engine.UI.AveriaDelVehiculoPenaveriaLaEv", { penAveria: signed(vehiculo.system.penAveria) })}</p>`;
+  const datos = await pedir(tr("cdb-engine.UI.ArmamentoName", { name: arma.name }), content, "Disparar");
   if (!datos) return;
   const d = Number(datos.distancia) || 0;
   let dificultad = 9, pen = 0, enRango = "alcance efectivo";
   if (alc) {
-    if (d < alc.min) { dificultad = 11; enRango = "por debajo del alcance mínimo"; }
-    else if (d > alc.maximo) { dificultad = 99; enRango = "fuera de alcance"; }
-    else if (d > alc.efectivo) { dificultad = 15; pen = 2; enRango = "alcance máximo (−2 daño)"; }
+    if (d < alc.min) { dificultad = 11; enRango = tr("cdb-engine.UI.PorDebajoDelAlcanceMinimo"); }
+    else if (d > alc.maximo) { dificultad = 99; enRango = tr("cdb-engine.UI.FueraDeAlcance"); }
+    else if (d > alc.efectivo) { dificultad = 15; pen = 2; enRango = tr("cdb-engine.UI.AlcanceMaximo2Dano"); }
   }
   const escD = targetToken?.actor?.system?.escala ?? 0;
   const dEsc = (vehiculo.system.escala ?? 0) - escD;
@@ -649,7 +650,7 @@ async function accionChat(message, action, data) {
     await message.update({ content, "flags.cdb-engine": f });
   };
   const autor = () => {
-    if (!(message.isAuthor || game.user.isGM)) { ui.notifications.warn("Solo el autor de la tirada puede hacer esto."); return false; }
+    if (!(message.isAuthor || game.user.isGM)) { ui.notifications.warn(tr("cdb-engine.UI.SoloElAutorDeLaTirada")); return false; }
     return true;
   };
 
@@ -681,13 +682,13 @@ async function accionChat(message, action, data) {
       if (!autor()) return;
       if (f.pifiaCobrada) return;
       f.pifiaCobrada = true;
-      await actor.ganarDestino(1, "narra una pifia espectacular (doble 1)");
+      await actor.ganarDestino(1, tr("cdb-engine.UI.NarraUnaPifiaEspectacularDoble1"));
       return reRender();
     }
     case "curar": {
       const objetivo = [...game.user.targets][0]?.actor ?? canvas.tokens?.controlled?.[0]?.actor;
-      if (!objetivo) return ui.notifications.warn("Marca (T) o selecciona al paciente.");
-      if (!objetivo.isOwner) return ui.notifications.warn("No tienes permiso sobre el paciente.");
+      if (!objetivo) return ui.notifications.warn(tr("cdb-engine.UI.MarcaTOSeleccionaAlPaciente"));
+      if (!objetivo.isOwner) return ui.notifications.warn(tr("cdb-engine.UI.NoTienesPermisoSobreElPaciente"));
       const pv = Number(data.pv) || 1;
       await objetivo.curar(pv);
       return ChatMessage.create({ speaker: ChatMessage.getSpeaker({ actor }), content: `<div class="walkure-card nota"><p>${esc(objetivo.name)} recupera <strong>${pv}</strong> PV.</p></div>` });
@@ -703,7 +704,7 @@ async function accionChat(message, action, data) {
     case "ignorarDano": {
       const def = await fromUuid(f.actorUuid);
       if (!def?.isOwner) return;
-      if (await def.gastarDestino(2, "ignora todo el daño de un ataque")) await message.setFlag("cdb-engine", "aplicado", true);
+      if (await def.gastarDestino(2, tr("cdb-engine.UI.IgnoraTodoElDanoDeUn"))) await message.setFlag("cdb-engine", "aplicado", true);
       return;
     }
     case "curacion": {
@@ -730,16 +731,16 @@ export async function tiradaEnfrentada() {
   const tgt = [...game.user.targets].map(t => t.actor).filter(Boolean);
   const a = ctrl[0] ?? null;
   const b = ctrl[1] ?? tgt[0] ?? null;
-  if (!a || !b) return ui.notifications.warn("Selecciona dos tokens, o uno y marca el otro como objetivo (T).");
+  if (!a || !b) return ui.notifications.warn(tr("cdb-engine.UI.SeleccionaDosTokensOUnoY"));
   const opts = sel => Object.entries(WALKURE.habilidades).map(([k, d]) => `<option value="${k}" ${k === sel ? "selected" : ""}>${d.label}</option>`).join("");
   const content = `
     <div class="wk-row"><label>${esc(a.name)} (atacante)</label><select name="ha">${opts("atencion")}</select></div>
-    <div class="wk-row"><label>Modificador</label><input type="number" name="ma" value="0"></div>
+    <div class="wk-row"><label>${tr("cdb-engine.UI.Modificador")}</label><input type="number" name="ma" value="0"></div>
     <div class="wk-row"><label>${esc(b.name)} (defensor)</label><select name="hb">${opts("sigilo")}</select></div>
-    <div class="wk-row"><label>Modificador</label><input type="number" name="mb" value="0"></div>
-    <div class="wk-row"><label>Dificultad mínima (extendida)</label><select name="dif">${opcionesDificultad(0)}</select></div>
-    <p class="wk-hint">En caso de empate gana el defensor (pág. 213).</p>`;
-  const r = await pedir("Tirada enfrentada", content, "Tirar");
+    <div class="wk-row"><label>${tr("cdb-engine.UI.Modificador")}</label><input type="number" name="mb" value="0"></div>
+    <div class="wk-row"><label>${tr("cdb-engine.UI.DificultadMinimaExtendida")}</label><select name="dif">${opcionesDificultad(0)}</select></div>
+    <p class="wk-hint">${tr("cdb-engine.UI.EnCasoDeEmpateGanaEl")}</p>`;
+  const r = await pedir(tr("cdb-engine.UI.TiradaEnfrentada"), content, "Tirar");
   if (!r) return;
   const tira = async (act, clave, mod) => {
     const sk = act.getHabilidad(clave);
@@ -752,7 +753,7 @@ export async function tiradaEnfrentada() {
   let ganador = ra.total > rb.total ? ra : rb;
   if (dif && ganador.total < dif) ganador = null;
   const fila = x => `<tr><td><b>${esc(x.act.name)}</b><br><small>${esc(x.sk?.name ?? "")} ${signed(x.n)}</small></td><td>${x.dados.join(" + ")}</td><td class="wk-total-mini">${x.total}</td></tr>`;
-  const content2 = `<div class="walkure-card tirada"><header class="wk-card-head"><div><span class="wk-card-tipo">Acción opuesta</span><h3>Tirada enfrentada</h3></div></header>
+  const content2 = `<div class="walkure-card tirada"><header class="wk-card-head"><div><span class="wk-card-tipo">${tr("cdb-engine.UI.AccionOpuesta")}</span><h3>${tr("cdb-engine.UI.TiradaEnfrentada")}</h3></div></header>
     <table class="wk-desglose">${fila(ra)}${fila(rb)}</table>
     <div class="wk-sello wk-sello-res ${ganador ? "exito" : "neutral"}">${ganador ? `GANA ${esc(ganador.act.name).toUpperCase()} · grado ${Math.abs(ra.total - rb.total)}` : "NADIE ALCANZA LA DIFICULTAD"}</div></div>`;
   const msg = { speaker: ChatMessage.getSpeaker(), content: content2, rolls: [ra.roll, rb.roll], sound: CONFIG.sounds.dice };
@@ -781,11 +782,11 @@ export async function habilidadDeDon(actor, don, { crear = true } = {}) {
   if (!skill) skill = actor.items.find(i => i.type === "habilidad" && norm(i.name) === norm(don.system.requiereHabilidad));
   if (!skill && crear && actor.isOwner) {
     [skill] = await actor.createEmbeddedDocuments("Item", [{
-      name: `Poder (${esp})`, type: "habilidad", img: "systems/cdb-engine/assets/icons/habilidad.svg",
+      name: tr("cdb-engine.UI.PoderEsp", { esp }), type: "habilidad", img: "systems/cdb-engine/assets/icons/habilidad.svg",
       system: { clave: "poder", especialidad: esp, categoria: "poderes", entrenada: false, nivel: 0, usaNT: false,
-        descripcion: `<p>Habilidad para usar el don <b>${esc(don.name)}</b>. Se entrena y sube como cualquier otra habilidad.</p>` }
+        descripcion: `<p>${tr("cdb-engine.UI.HabilidadParaUsarElDon")} <b>${esc(don.name)}</b>${tr("cdb-engine.UI.SeEntrenaYSubeComoCualquier")}</p>` }
     }]);
-    ui.notifications.info(`Se ha añadido la habilidad «${esp}» (sin entrenar) para usar ${don.name}.`);
+    ui.notifications.info(tr("cdb-engine.UI.SeHaAnadidoLaHabilidadEsp", { esp, name: don.name }));
   }
   return skill ?? null;
 }
@@ -794,16 +795,16 @@ export async function habilidadDeDon(actor, don, { crear = true } = {}) {
 export async function tiradaDon(actor, don) {
   const sys = don.system;
   const vanciana = game.settings.get("cdb-engine", "magiaVanciana") && WALKURE.origenesPoder.includes(sys.origen);
-  if (vanciana && !sys.preparado) return ui.notifications.warn(`${don.name} no está preparado hoy (magia vanciana).`);
+  if (vanciana && !sys.preparado) return ui.notifications.warn(tr("cdb-engine.UI.NameNoEstaPreparadoHoyMagia", { name: don.name }));
   const consumo = sys.consumo?.tipo ?? "ninguno";
   const cantidad = Math.max(0, sys.consumo?.cantidad ?? 1);
   if (consumo === "mana" && actor.system.manaValor < cantidad)
-    return ui.notifications.warn(`${actor.name} no tiene maná suficiente (${actor.system.manaValor}/${cantidad}).`);
+    return ui.notifications.warn(tr("cdb-engine.UI.NameNoTieneManaSuficienteManavalor", { name: actor.name, manaValor: actor.system.manaValor, cantidad }));
 
   let sumaDados = null, mensaje = null;
   const skill = await habilidadDeDon(actor, don);
   if (skill) {
-    const costeTxt = consumo === "fatiga" ? `Cuesta ${cantidad} punto(s) de fatiga.` : consumo === "mana" ? `Gasta ${cantidad} punto(s) de maná.` : "";
+    const costeTxt = consumo === "fatiga" ? tr("cdb-engine.UI.CuestaCantidadPuntoSDeFatiga", { cantidad }) : consumo === "mana" ? tr("cdb-engine.UI.GastaCantidadPuntoSDeMana", { cantidad }) : "";
     mensaje = await tiradaHabilidad(actor, skill, { label: `${don.name}`, dificultad: sys.dificultad || 9, nota: [costeTxt, sys.efecto].filter(Boolean).join(" ") });
     if (!mensaje) return null;
     const d = mensaje.flags?.["cdb-engine"]?.dados ?? [];
@@ -816,19 +817,19 @@ export async function tiradaDon(actor, don) {
   const lineas = [];
   if (consumo === "fatiga" && cantidad > 0) {
     await actor.update({ "system.fatiga.marcadas": actor.system.fatiga.marcadas + cantidad });
-    lineas.push(`Sufre ${cantidad} punto(s) de fatiga (Causa Fatiga).`);
+    lineas.push(tr("cdb-engine.UI.SufreCantidadPuntoSDeFatiga", { cantidad }));
   } else if (consumo === "mana" && cantidad > 0) {
     await actor.update({ "system.mana.gastado": (actor.system.mana?.gastado ?? 0) + cantidad });
-    lineas.push(`Gasta ${cantidad} punto(s) de maná (quedan ${Math.max(0, actor.system.manaValor)}).`);
+    lineas.push(tr("cdb-engine.UI.GastaCantidadPuntoSDeMana2", { cantidad, manaValor: Math.max(0, actor.system.manaValor) }));
   }
   if (sys.inestable && sumaDados === 8)
-    lineas.push(`<b>¡Fenómeno inestable!</b> Los dados suman 8: tira en la tabla de Fenómenos Inestables (CdB Engine, cap. 6).`);
-  if (!skill) lineas.unshift(`Usa <b>${esc(don.name)}</b>.`);
+    lineas.push(`<b>${tr("cdb-engine.UI.FenomenoInestable")}</b> ${tr("cdb-engine.UI.LosDadosSuman8TiraEn")}`);
+  if (!skill) lineas.unshift(`${tr("cdb-engine.UI.Usa")} <b>${esc(don.name)}</b>.`);
   if (lineas.length || !skill) {
     const desc = skill ? "" : await foundry.applications.ux.TextEditor.implementation.enrichHTML(sys.descripcion ?? "", { relativeTo: don });
     await ChatMessage.create({
       speaker: ChatMessage.getSpeaker({ actor }),
-      content: `<div class="walkure-card nota"><header class="wk-card-head"><img src="${don.img}" alt=""><div><span class="wk-card-tipo">${esc(WALKURE.origenesDon[sys.origen] ?? "Don")}</span><h3>${esc(don.name)}</h3></div></header>${lineas.map(l => `<p class="wk-card-nota">${l}</p>`).join("")}${desc ? `<details class="wk-card-desc"><summary>Descripción</summary>${desc}</details>` : ""}</div>`
+      content: `<div class="walkure-card nota"><header class="wk-card-head"><img src="${don.img}" alt=""><div><span class="wk-card-tipo">${esc(WALKURE.origenesDon[sys.origen] ?? "Don")}</span><h3>${esc(don.name)}</h3></div></header>${lineas.map(l => `<p class="wk-card-nota">${l}</p>`).join("")}${desc ? `<details class="wk-card-desc"><summary>${tr("cdb-engine.UI.Descripcion")}</summary>${desc}</details>` : ""}</div>`
     });
   }
   return mensaje;
@@ -836,16 +837,18 @@ export async function tiradaDon(actor, don) {
 
 /** Recupera maná propio según las horas pasadas y la zona de maná (CdB Engine tabla 6.9). */
 export async function recuperarMana(actor) {
-  const zonas = Object.entries(WALKURE.zonasMana).map(([k, z]) => `<option value="${k}" ${k === "normal" ? "selected" : ""}>${z.label} (1 punto cada ${z.lanzador} h)</option>`).join("");
-  const datos = await pedir(`Recuperar maná: ${actor.name}`, `
-    <div class="wk-row"><label>Zona de maná</label><select name="zona">${zonas}</select></div>
-    <div class="wk-row"><label>Horas transcurridas</label><input type="number" name="horas" value="8" min="0"></div>
-    <p class="wk-hint">Maná actual ${actor.system.manaValor} / ${actor.system.manaMax}.</p>`);
+  const zonas = Object.entries(WALKURE.zonasMana).map(([k, z]) => `<option value="${k}" ${k === "normal" ? "selected" : ""}>${tr("cdb-engine.UI.Label1PuntoCadaLanzadorH", { label: z.label, lanzador: z.lanzador })}</option>`).join("");
+  const datos = await pedir(tr("cdb-engine.UI.RecuperarManaName", { name: actor.name }), `
+    <div class="wk-row"><label>${tr("cdb-engine.UI.ZonaDeMana")}</label><select name="zona">${zonas}</select></div>
+    <div class="wk-row"><label>${tr("cdb-engine.UI.HorasTranscurridas")}</label><input type="number" name="horas" value="8" min="0"></div>
+    <p class="wk-hint">${tr("cdb-engine.UI.ManaActualManavalorManamax", { manaValor: actor.system.manaValor, manaMax: actor.system.manaMax })}</p>`);
   if (!datos) return;
   const z = WALKURE.zonasMana[datos.zona] ?? WALKURE.zonasMana.normal;
   const puntos = Math.floor((Number(datos.horas) || 0) / z.lanzador);
   const gastado = Math.max(0, (actor.system.mana?.gastado ?? 0) - puntos);
   const rec = (actor.system.mana?.gastado ?? 0) - gastado;
   await actor.update({ "system.mana.gastado": gastado });
-  return ChatMessage.create({ speaker: ChatMessage.getSpeaker({ actor }), content: `<div class="walkure-card nota"><header class="wk-card-head"><span class="wk-sello">MANÁ</span></header><p>${esc(actor.name)} recupera <b>${rec}</b> punto(s) de maná en ${datos.horas} h (${z.label.toLowerCase()}).</p></div>` });
+  return ChatMessage.create({ speaker: ChatMessage.getSpeaker({ actor }), content: `<div class="walkure-card nota"><header class="wk-card-head"><span class="wk-sello">${tr("cdb-engine.UI.Mana2")}</span></header><p>${esc(actor.name)} recupera <b>${rec}</b> ${tr("cdb-engine.UI.PuntoSDeManaEnHoras", { horas: datos.horas, p: z.label.toLowerCase() })}</p></div>` });
 }
+
+registraDatos({ PSIQUE });

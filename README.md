@@ -45,6 +45,8 @@ Hasta la versión 1.3 el sistema se llamaba `walkure`. Para seguir usando un mun
 
 Haz una copia de seguridad del mundo antes. Los ajustes del mundo antiguo (no los datos) vuelven a sus valores por defecto.
 
+La [wiki](https://github.com/elfonochasis/foundryvtt_walkure/wiki) explica cómo se usa el sistema en Foundry: la hoja, las tiradas, las herramientas del director y los ajustes.
+
 ## Capturas
 
 ### Hoja de personaje
@@ -215,6 +217,10 @@ En la pestaña **Actores** hay un botón **Importar JSON** (para quien pueda cre
 - Los efectos de las partes del cuerpo se recuerdan en el chat, pero su aplicación (soltar el arma, caer…) la decide el DJ.
 - Las estadísticas de los personajes relevantes son una propuesta: el anexo del manual solo publica sus biografías.
 - Con Vigor 0, el límite de estorbo se calcula como si fuera 1.
+
+## Traducir
+
+Todo el texto del sistema está en `lang/es.json`. Para traducirlo, copia ese archivo como `lang/xx.json` (con el código del idioma), traduce los textos sin tocar las claves ni lo que va entre llaves, como `{nombre}`, y añádelo a `languages` en `system.json`. Los pasos y detalles están en la [wiki](https://github.com/elfonochasis/foundryvtt_walkure/wiki/Traducir). Las traducciones son bienvenidas como *pull request*.
 
 ## Licencia
 

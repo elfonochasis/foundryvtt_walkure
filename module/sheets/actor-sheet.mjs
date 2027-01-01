@@ -1,6 +1,7 @@
 import { WALKURE, costeNiveles } from "../config.mjs";
 import { accesibilizar, enrich, signed } from "../helpers/utils.mjs";
 import { tiradaAtaqueVehiculo, tiradaHabilidad } from "../dice/rolls.mjs";
+import { t as trI18n } from "../i18n.mjs";
 
 const { HandlebarsApplicationMixin } = foundry.applications.api;
 const { ActorSheetV2 } = foundry.applications.sheets;
@@ -98,8 +99,8 @@ class WalkureBaseActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
     const item = this.document.items.get(id);
     if (!item) return;
     const ok = await foundry.applications.api.DialogV2.confirm({
-      window: { title: "Eliminar" },
-      content: `<p>¿Eliminar <strong>${foundry.utils.escapeHTML(item.name)}</strong> del expediente?</p>`,
+      window: { title: trI18n("cdb-engine.UI.Eliminar") },
+      content: `<p>${trI18n("cdb-engine.UI.Eliminar2")} <strong>${foundry.utils.escapeHTML(item.name)}</strong> ${trI18n("cdb-engine.UI.DelExpediente")}</p>`,
       rejectClose: false
     });
     if (ok) await item.delete();
@@ -109,11 +110,11 @@ class WalkureBaseActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
     const type = target.dataset.type;
     const extra = target.dataset.categoria ? { categoria: target.dataset.categoria } : {};
     const nombres = {
-      talento: "Nuevo talento", don: "Nuevo don", limitacion: "Nueva limitación", aspecto: "Nuevo aspecto",
-      arma: "Nueva arma", armadura: "Nueva protección", equipo: "Nuevo equipo", implante: "Nuevo implante",
-      habilidad: "Nueva habilidad", plantilla: "Nueva plantilla", maniobra: "Nueva maniobra"
+      talento: trI18n("cdb-engine.UI.NuevoTalento"), don: trI18n("cdb-engine.UI.NuevoDon"), limitacion: trI18n("cdb-engine.UI.NuevaLimitacion"), aspecto: trI18n("cdb-engine.UI.NuevoAspecto"),
+      arma: trI18n("cdb-engine.UI.NuevaArma"), armadura: trI18n("cdb-engine.UI.NuevaProteccion"), equipo: trI18n("cdb-engine.UI.NuevoEquipo"), implante: trI18n("cdb-engine.UI.NuevoImplante"),
+      habilidad: "Nueva habilidad", plantilla: trI18n("cdb-engine.UI.NuevaPlantilla"), maniobra: trI18n("cdb-engine.UI.NuevaManiobra")
     };
-    const [item] = await this.document.createEmbeddedDocuments("Item", [{ name: nombres[type] ?? "Nuevo", type, system: extra }]);
+    const [item] = await this.document.createEmbeddedDocuments("Item", [{ name: nombres[type] ?? trI18n("cdb-engine.UI.Nuevo"), type, system: extra }]);
     item?.sheet.render({ force: true });
   }
 
@@ -245,14 +246,14 @@ export class PersonajeSheet extends WalkureBaseActorSheet {
     ctx.epocas = Object.fromEntries(Object.entries(WALKURE.epocas).map(([k, v]) => [k, v.label]));
     ctx.np = WALKURE.nivelesPoder[sys.nivelPoder] ?? WALKURE.nivelesPoder.normal;
     ctx.epocaInfo = WALKURE.epocas[sys.epoca];
-    ctx.epocasCortas = { "2gm": "II GM", guerraFria: "G. Fría", "2075": "2075", nt1_4: "NT 1-4", nt5: "NT 5", nt6: "NT 6", nt7_10: "NT 7-10",
+    ctx.epocasCortas = { "2gm": "II GM", guerraFria: trI18n("cdb-engine.UI.GFria"), "2075": "2075", nt1_4: "NT 1-4", nt5: "NT 5", nt6: "NT 6", nt7_10: "NT 7-10",
       africanos: "Afroam.", europeos: "Europeo", nativos: "Nativo", orientales: "Oriental",
       ...Object.fromEntries(Object.entries(WALKURE.epocas).map(([k, v]) => [k, v.corta ?? v.label])) };
     ctx.cont = sys.contabilidad;
     ctx.enCombate = !!actor.combatiente;
     ctx.combatiente = actor.combatiente;
     ctx.acCasillas = Array.from({ length: sys.ac.max }, (_, i) => ({ gastada: i < sys.combate.acGastadas }));
-    ctx.estadoHeridas = sys.pistaHeridas.cats.filter(c => c.tocada).at(-1)?.label ?? "Sin heridas";
+    ctx.estadoHeridas = sys.pistaHeridas.cats.filter(c => c.tocada).at(-1)?.label ?? trI18n("cdb-engine.UI.SinHeridas");
     ctx.estadoFatiga = sys.pistaFatiga.cats.filter(c => c.tocada).at(-1)?.label ?? "Descansado";
     ctx.biografiaHTML = await enrich(sys.biografia, { relativeTo: actor, secrets: actor.isOwner });
     ctx.notasHTML = await enrich(sys.notas, { relativeTo: actor, secrets: actor.isOwner });
@@ -263,13 +264,13 @@ export class PersonajeSheet extends WalkureBaseActorSheet {
     ctx.puedeIgnorarDano = !!actor.combatiente && sys.heridas.marcadas > (sys.combate.heridasInicio ?? 0);
     ctx.sello = sys.secundario ? "SECUNDARIO" : (actor.type === "pnj" ? "PNJ" : (WALKURE.amb?.textos?.selloPJ ?? "CLASIFICADO"));
     ctx.tabs = [
-      { id: "expediente", label: "Expediente" },
-      { id: "habilidades", label: "Habilidades" },
-      { id: "rasgos", label: "Rasgos" },
-      { id: "combate", label: "Combate" },
-      { id: "equipo", label: "Equipo" },
-      { id: "psique", label: "Psique" },
-      { id: "notas", label: "Biografía" }
+      { id: "expediente", label: trI18n("cdb-engine.UI.Expediente") },
+      { id: "habilidades", label: trI18n("cdb-engine.UI.Habilidades") },
+      { id: "rasgos", label: trI18n("cdb-engine.UI.Rasgos") },
+      { id: "combate", label: trI18n("cdb-engine.Datos._.Combate") },
+      { id: "equipo", label: trI18n("cdb-engine.UI.Equipo") },
+      { id: "psique", label: trI18n("cdb-engine.UI.Psique") },
+      { id: "notas", label: trI18n("cdb-engine.UI.Biografia") }
     ];
     // Poderes: magia, fe, psiónica y superpoderes (CdB Engine, cap. 6)
     const vanciana = game.settings.get("cdb-engine", "magiaVanciana");
@@ -277,11 +278,11 @@ export class PersonajeSheet extends WalkureBaseActorSheet {
     ctx.poderes = ctx.dones.filter(d => WALKURE.origenesPoder.includes(d.system.origen)).map(d => ({
       it: d, id: d.id, name: d.name, img: d.img, sys: d.system,
       origen: WALKURE.origenesDon[d.system.origen] ?? "",
-      consumo: d.system.consumo?.tipo === "ninguno" ? "—" : `${d.system.consumo?.cantidad ?? 1} ${d.system.consumo?.tipo === "mana" ? "maná" : "fatiga"}`,
+      consumo: d.system.consumo?.tipo === "ninguno" ? "—" : `${d.system.consumo?.cantidad ?? 1} ${d.system.consumo?.tipo === "mana" ? trI18n("cdb-engine.UI.Mana3") : "fatiga"}`,
       habilidad: d.system.requiereHabilidad ? (items.find(i => i.type === "habilidad" && i.system.clave === "poder" && i.system.especialidad.toLowerCase().startsWith(d.name.toLowerCase())) ?? null) : null
     })).map(p => ({ ...p, tirada: p.habilidad ? signed(actor.nivelTirada(p.habilidad)) : (p.sys.requiereHabilidad ? "−4" : "") }));
     ctx.mostrarPoderes = WALKURE.ambientacion === "cdb" || sys.tienePoderes;
-    if (ctx.mostrarPoderes) ctx.tabs.splice(5, 0, { id: "poderes", label: "Poderes" });
+    if (ctx.mostrarPoderes) ctx.tabs.splice(5, 0, { id: "poderes", label: trI18n("cdb-engine.Datos._.Poderes") });
     ctx.limiteDonesPoder = (sys.base?.voluntad ?? 0) * 2;
     return ctx;
   }
@@ -315,18 +316,18 @@ export class PersonajeSheet extends WalkureBaseActorSheet {
 
   static async #onAsistente() {
     const a = this.document;
-    const np = Object.entries(WALKURE.nivelesPoder).map(([k, v]) => `<option value="${k}" ${k === a.system.nivelPoder ? "selected" : ""}>${v.label} (${v.pd} PD)</option>`).join("");
+    const np = Object.entries(WALKURE.nivelesPoder).map(([k, v]) => `<option value="${k}" ${k === a.system.nivelPoder ? "selected" : ""}>${trI18n("cdb-engine.UI.LabelPdPd", { label: v.label, pd: v.pd })}</option>`).join("");
     const ep = Object.entries(WALKURE.epocas).map(([k, v]) => `<option value="${k}" ${k === a.system.epoca ? "selected" : ""}>${v.label}</option>`).join("");
     const r = await foundry.applications.api.DialogV2.prompt({
-      window: { title: "Asistente de creación" },
+      window: { title: trI18n("cdb-engine.UI.AsistenteDeCreacion") },
       classes: ["walkure", "walkure-dialog"],
       content: `<div class="wk-dialog">
-        <div class="wk-row"><label>Nivel de poder</label><select name="np">${np}</select></div>
-        <div class="wk-row"><label>Época</label><select name="ep">${ep}</select></div>
-        <div class="wk-row"><label>Destino inicial (3)</label><input type="checkbox" name="destino" checked></div>
-        <div class="wk-row"><label>Tirar dinero inicial (2400 + 2D6×100)</label><input type="checkbox" name="dinero" checked></div>
-        <p class="wk-hint">Fija los PD del nivel de poder y marca las habilidades entrenadas gratis de la época. Después arrastra una plantilla y elige tus aspectos.</p></div>`,
-      ok: { label: "Preparar expediente", callback: (ev, b) => { const e = b.form.elements; return { np: e.np.value, ep: e.ep.value, destino: e.destino.checked, dinero: e.dinero.checked }; } },
+        <div class="wk-row"><label>${trI18n("cdb-engine.UI.NivelDePoder")}</label><select name="np">${np}</select></div>
+        <div class="wk-row"><label>${trI18n("cdb-engine.UI.Epoca")}</label><select name="ep">${ep}</select></div>
+        <div class="wk-row"><label>${trI18n("cdb-engine.UI.DestinoInicial3")}</label><input type="checkbox" name="destino" checked></div>
+        <div class="wk-row"><label>${trI18n("cdb-engine.UI.TirarDineroInicial24002d6100")}</label><input type="checkbox" name="dinero" checked></div>
+        <p class="wk-hint">${trI18n("cdb-engine.UI.FijaLosPdDelNivelDe")}</p></div>`,
+      ok: { label: trI18n("cdb-engine.UI.PrepararExpediente"), callback: (ev, b) => { const e = b.form.elements; return { np: e.np.value, ep: e.ep.value, destino: e.destino.checked, dinero: e.dinero.checked }; } },
       rejectClose: false
     });
     if (!r) return;
@@ -340,7 +341,7 @@ export class PersonajeSheet extends WalkureBaseActorSheet {
   static async #tirarDinero(actor) {
     const roll = await new Roll("2400 + 2d6 * 100").evaluate();
     await actor.update({ "system.dinero": roll.total });
-    await roll.toMessage({ speaker: ChatMessage.getSpeaker({ actor }), flavor: "Dinero inicial (créditos)" });
+    await roll.toMessage({ speaker: ChatMessage.getSpeaker({ actor }), flavor: trI18n("cdb-engine.UI.DineroInicialCreditos") });
   }
 
   static #onDineroInicial() { return PersonajeSheet.#tirarDinero(this.document); }
@@ -384,8 +385,8 @@ export class PersonajeSheet extends WalkureBaseActorSheet {
     if (coste === null) {
       const r = await foundry.applications.api.DialogV2.prompt({
         window: { title: m.label },
-        content: `<div class="wk-dialog"><div class="wk-row"><label>AC a gastar</label><input type="number" name="ac" value="3" min="0"></div></div>`,
-        ok: { label: "Gastar", callback: (ev, button) => Number(button.form.elements.ac.value) || 0 },
+        content: `<div class="wk-dialog"><div class="wk-row"><label>${trI18n("cdb-engine.UI.AcAGastar")}</label><input type="number" name="ac" value="3" min="0"></div></div>`,
+        ok: { label: trI18n("cdb-engine.UI.Gastar"), callback: (ev, button) => Number(button.form.elements.ac.value) || 0 },
         rejectClose: false
       });
       if (r === null || r === undefined) return;
@@ -401,7 +402,7 @@ export class PersonajeSheet extends WalkureBaseActorSheet {
     }
     ChatMessage.create({
       speaker: ChatMessage.getSpeaker({ actor: this.document }),
-      content: `<div class="walkure-card nota"><header class="wk-card-head"><span class="wk-sello">MANIOBRA</span></header><p><strong>${m.label}</strong> — ${coste} AC. Quedan ${this.document.system.ac.value} AC.</p></div>`
+      content: `<div class="walkure-card nota"><header class="wk-card-head"><span class="wk-sello">MANIOBRA</span></header><p><strong>${m.label}</strong> ${trI18n("cdb-engine.UI.CosteAcQuedanValueAc", { coste, value: this.document.system.ac.value })}</p></div>`
     });
   }
 
@@ -427,7 +428,7 @@ export class PersonajeSheet extends WalkureBaseActorSheet {
     // Nuevo día: se olvidan los hechizos preparados para elegirlos de nuevo
     const ids = this.document.items.filter(i => i.type === "don" && i.system.preparado).map(i => ({ _id: i.id, "system.preparado": false }));
     if (ids.length) await this.document.updateEmbeddedDocuments("Item", ids);
-    ui.notifications.info("Hechizos olvidados: prepara los de hoy repartiendo tus Puntos de Poder.");
+    ui.notifications.info(trI18n("cdb-engine.UI.HechizosOlvidadosPreparaLosDeHoy"));
   }
 
   static #onEstres(event, target) { this.document.tirarEstres(target?.dataset?.tipo ?? "estres"); }
@@ -437,10 +438,10 @@ export class PersonajeSheet extends WalkureBaseActorSheet {
   static async #onEpoca() {
     const opts = Object.entries(WALKURE.epocas).map(([k, v]) => `<option value="${k}" ${k === this.document.system.epoca ? "selected" : ""}>${v.label}</option>`).join("");
     const r = await foundry.applications.api.DialogV2.prompt({
-      window: { title: "Época de juego" },
-      content: `<div class="wk-dialog"><div class="wk-row"><label>Época</label><select name="epoca">${opts}</select></div>
-        <p class="wk-hint">Marca como entrenadas sin coste las habilidades de la época (pág. 119). Después elige a mano las opcionales marcando la casilla «gratis».</p></div>`,
-      ok: { label: "Aplicar", callback: (ev, button) => button.form.elements.epoca.value },
+      window: { title: trI18n("cdb-engine.UI.EpocaDeJuego") },
+      content: `<div class="wk-dialog"><div class="wk-row"><label>${trI18n("cdb-engine.UI.Epoca")}</label><select name="epoca">${opts}</select></div>
+        <p class="wk-hint">${trI18n("cdb-engine.UI.MarcaComoEntrenadasSinCosteLas")}</p></div>`,
+      ok: { label: trI18n("cdb-engine.UI.Aplicar"), callback: (ev, button) => button.form.elements.epoca.value },
       rejectClose: false
     });
     if (r) await this.document.aplicarEpoca(r);
@@ -464,8 +465,8 @@ export class PersonajeSheet extends WalkureBaseActorSheet {
     const id = target.closest("[data-item-id]")?.dataset.itemId;
     const asp = this.document.items.get(id);
     if (!asp) return;
-    if (target.dataset.modo === "invocar") await this.document.ganarDestino(1, `invoca el aspecto «${asp.name}»`);
-    else await this.document.gastarDestino(1, `aplica el aspecto «${asp.name}» (+3)`);
+    if (target.dataset.modo === "invocar") await this.document.ganarDestino(1, trI18n("cdb-engine.UI.InvocaElAspectoName", { name: asp.name }));
+    else await this.document.gastarDestino(1, trI18n("cdb-engine.UI.AplicaElAspectoName3", { name: asp.name }));
   }
 
   static #onVerHabilidades() {
@@ -477,12 +478,12 @@ export class PersonajeSheet extends WalkureBaseActorSheet {
     const conEsp = Object.entries(WALKURE.habilidades).filter(([, d]) => d.esp);
     const opts = conEsp.map(([k, d]) => `<option value="${k}">${d.label}</option>`).join("");
     const r = await foundry.applications.api.DialogV2.prompt({
-      window: { title: "Nueva habilidad con especialidad" },
+      window: { title: trI18n("cdb-engine.UI.NuevaHabilidadConEspecialidad") },
       content: `<div class="wk-dialog">
-        <div class="wk-row"><label>Habilidad</label><select name="clave">${opts}</select></div>
-        <div class="wk-row"><label>Especialidad</label><input type="text" name="esp" placeholder="Medicina, Leyes, Aeronave, Inglés…"></div>
-        <p class="wk-hint">Ciencia: ${WALKURE.habilidades.ciencia.esp.join(", ")}.<br>Conocimiento: ${WALKURE.habilidades.conocimiento.esp.join(", ")}.<br>Pilotar: ${WALKURE.habilidades.pilotar.esp.join(", ")}. Conducir: ${WALKURE.habilidades.conducir.esp.join(", ")}.</p></div>`,
-      ok: { label: "Añadir", callback: (ev, button) => ({ clave: button.form.elements.clave.value, esp: button.form.elements.esp.value.trim() }) },
+        <div class="wk-row"><label>${trI18n("cdb-engine.UI.Habilidad")}</label><select name="clave">${opts}</select></div>
+        <div class="wk-row"><label>${trI18n("cdb-engine.UI.Especialidad")}</label><input type="text" name="esp" placeholder="${trI18n("cdb-engine.UI.MedicinaLeyesAeronaveIngles")}"></div>
+        <p class="wk-hint">${trI18n("cdb-engine.UI.CienciaP", { p: WALKURE.habilidades.ciencia.esp.join(", ") })}<br>${trI18n("cdb-engine.UI.ConocimientoP", { p: WALKURE.habilidades.conocimiento.esp.join(", ") })}<br>${trI18n("cdb-engine.UI.PilotarPConducirP2", { p: WALKURE.habilidades.pilotar.esp.join(", "), p2: WALKURE.habilidades.conducir.esp.join(", ") })}</p></div>`,
+      ok: { label: trI18n("cdb-engine.UI.Anadir"), callback: (ev, button) => ({ clave: button.form.elements.clave.value, esp: button.form.elements.esp.value.trim() }) },
       rejectClose: false
     });
     if (!r?.clave) return;
@@ -503,8 +504,8 @@ export class PersonajeSheet extends WalkureBaseActorSheet {
     if (doc.type === "plantilla") {
       const [creado] = await this.document.createEmbeddedDocuments("Item", [doc.toObject()]);
       const ok = await foundry.applications.api.DialogV2.confirm({
-        window: { title: "Aplicar plantilla" },
-        content: `<p>¿Aplicar ahora las habilidades de <strong>${doc.name}</strong> (${doc.system.coste} PD)?</p><p class="wk-hint">Los talentos a elegir se indican en la descripción de la plantilla.</p>`,
+        window: { title: trI18n("cdb-engine.UI.AplicarPlantilla") },
+        content: `<p>${trI18n("cdb-engine.UI.AplicarAhoraLasHabilidadesDe")} <strong>${doc.name}</strong> ${trI18n("cdb-engine.UI.CostePd2", { coste: doc.system.coste })}</p><p class="wk-hint">${trI18n("cdb-engine.UI.LosTalentosAElegirSeIndican")}</p>`,
         rejectClose: false
       });
       if (ok && creado) await this.document.aplicarPlantilla(creado);
@@ -518,9 +519,9 @@ export class PersonajeSheet extends WalkureBaseActorSheet {
       if (posibles.length > 1) {
         const opts = posibles.map(k => `<option value="${k}" ${k === doc.system.origen ? "selected" : ""}>${WALKURE.origenesDon[k]}</option>`).join("");
         const r = await foundry.applications.api.DialogV2.prompt({
-          window: { title: `Origen de ${doc.name}` }, classes: ["walkure", "walkure-dialog"],
-          content: `<div class="wk-dialog"><div class="wk-row"><label>Origen</label><select name="origen">${opts}</select></div><p class="wk-hint">El origen determina cómo funciona el don: los mágicos y biomods causan fatiga al usarse; los implantes requieren mantenimiento.</p></div>`,
-          ok: { label: "Añadir", callback: (ev, b) => b.form.elements.origen.value }, rejectClose: false
+          window: { title: trI18n("cdb-engine.UI.OrigenDeName", { name: doc.name }) }, classes: ["walkure", "walkure-dialog"],
+          content: `<div class="wk-dialog"><div class="wk-row"><label>${trI18n("cdb-engine.UI.Origen")}</label><select name="origen">${opts}</select></div><p class="wk-hint">${trI18n("cdb-engine.UI.ElOrigenDeterminaComoFuncionaEl")}</p></div>`,
+          ok: { label: trI18n("cdb-engine.UI.Anadir"), callback: (ev, b) => b.form.elements.origen.value }, rejectClose: false
         });
         if (!r) return false;
         const data = doc.toObject();
@@ -561,7 +562,7 @@ export class VehiculoSheet extends WalkureBaseActorSheet {
     ctx.descripcionHTML = await enrich(actor.system.descripcion, { relativeTo: actor });
     ctx.estado = actor.system.pistaIntegridad.cats.filter(c => c.tocada).at(-1)?.label ?? "Operativo";
     ctx.esAndador = actor.system.tipo === "andador";
-    ctx.tabs = [{ id: "ficha", label: "Ficha técnica" }, { id: "notas", label: "Notas" }];
+    ctx.tabs = [{ id: "ficha", label: trI18n("cdb-engine.UI.FichaTecnica") }, { id: "notas", label: trI18n("cdb-engine.UI.Notas") }];
     return ctx;
   }
 
@@ -575,20 +576,20 @@ export class VehiculoSheet extends WalkureBaseActorSheet {
     const v = this.document;
     const tipo = WALKURE.tiposVehiculo[v.system.tipo] ?? WALKURE.tiposVehiculo.ligero;
     const piloto = canvas.tokens?.controlled?.map(t => t.actor).find(a => a && a.type !== "vehiculo") ?? game.user.character;
-    if (!piloto) return ui.notifications.warn("Selecciona el token del piloto o asigna un personaje a tu usuario.");
+    if (!piloto) return ui.notifications.warn(trI18n("cdb-engine.UI.SeleccionaElTokenDelPilotoO"));
     const skill = piloto.getHabilidad(tipo.habilidad);
-    if (!skill) return ui.notifications.warn(`${piloto.name} no tiene la habilidad ${tipo.habilidad}.`);
+    if (!skill) return ui.notifications.warn(trI18n("cdb-engine.UI.NameNoTieneLaHabilidadHabilidad", { name: piloto.name, habilidad: tipo.habilidad }));
     const nivel = Math.min(piloto.nivelTirada(skill), v.system.maniobrabilidad);
     return tiradaHabilidad(piloto, skill, {
       nivel, penExtra: v.system.penAveria ?? 0, label: `${skill.name} (${v.name})`,
-      nota: `La habilidad no puede superar la Maniobrabilidad del vehículo (${v.system.maniobrabilidad}). Avería: ${signed(v.system.penAveria)}.`
+      nota: trI18n("cdb-engine.UI.LaHabilidadNoPuedeSuperarLa", { maniobrabilidad: v.system.maniobrabilidad, penAveria: signed(v.system.penAveria) })
     });
   }
 
   async _onDropItem(event, item) {
     const doc = item instanceof Item ? item : await Item.implementation.fromDropData(item);
     if (doc && !["arma", "equipo", "don", "limitacion"].includes(doc.type)) {
-      ui.notifications.warn("Un vehículo solo admite armas, equipo, dones y limitaciones.");
+      ui.notifications.warn(trI18n("cdb-engine.UI.UnVehiculoSoloAdmiteArmasEquipo"));
       return false;
     }
     return super._onDropItem?.(event, item);
