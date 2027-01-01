@@ -1,5 +1,6 @@
 import { WALKURE } from "../config.mjs";
 import { enrich, accesibilizar } from "../helpers/utils.mjs";
+import { t } from "../i18n.mjs";
 
 const { HandlebarsApplicationMixin } = foundry.applications.api;
 const { ItemSheetV2 } = foundry.applications.sheets;
@@ -48,14 +49,14 @@ export class WalkureItemSheet extends HandlebarsApplicationMixin(ItemSheetV2) {
     ctx.epocas = Object.fromEntries(Object.entries(WALKURE.epocas).map(([k, v]) => [k, v.label]));
     ctx.tiposManiobra = WALKURE.tiposManiobra;
     ctx.clasesManiobra = { "": "—", ataque: "Ataque", defensa: "Defensa" };
-    ctx.coberturas = { torso: "Torso", "torso-brazos": "Torso y brazos", "cuerpo": "Todo el cuerpo salvo cabeza", "completo": "Todo el cuerpo", cabeza: "Cabeza", vehiculo: "Vehículo" };
+    ctx.coberturas = { torso: t("cdb-engine.UI.Torso"), "torso-brazos": t("cdb-engine.UI.TorsoYBrazos"), "cuerpo": t("cdb-engine.UI.TodoElCuerpoSalvoCabeza"), "completo": t("cdb-engine.UI.TodoElCuerpo"), cabeza: t("cdb-engine.Datos._.Cabeza"), vehiculo: t("cdb-engine.UI.Vehiculo") };
     ctx.especiales = {
-      "": "—", artistaMarcial: "Artista marcial", gunKata: "Gun kata", gunFu: "Gun fu", maestroEsgrima: "Maestro de esgrima",
-      ambidiestro: "Ambidiestro", toleranciaDolor: "Tolerancia al dolor", infatigable: "Infatigable", veterano: "Veterano",
-      intoleranciaDolor: "Intolerancia al dolor", punteriaZen: "Puntería zen", sinMiedo: "Sin miedo"
+      "": "—", artistaMarcial: t("cdb-engine.Datos._.ArtistaMarcial"), gunKata: t("cdb-engine.Datos._.GunKata"), gunFu: t("cdb-engine.UI.GunFu"), maestroEsgrima: t("cdb-engine.Datos._.MaestroDeEsgrima"),
+      ambidiestro: t("cdb-engine.UI.Ambidiestro"), toleranciaDolor: t("cdb-engine.UI.ToleranciaAlDolor"), infatigable: t("cdb-engine.UI.Infatigable"), veterano: t("cdb-engine.UI.Veterano"),
+      intoleranciaDolor: t("cdb-engine.UI.IntoleranciaAlDolor"), punteriaZen: t("cdb-engine.UI.PunteriaZen"), sinMiedo: t("cdb-engine.UI.SinMiedo")
     };
     ctx.tieneMods = ["talento", "don", "limitacion", "armadura", "equipo", "arma"].includes(item.type);
-    ctx.sello = { arma: "MATERIAL", armadura: "MATERIAL", equipo: "INTENDENCIA", habilidad: "INSTRUCCIÓN", talento: "MÉRITO", don: "PROYECTO", limitacion: "INFORME MÉDICO", aspecto: "PERFIL PSICOLÓGICO", plantilla: "HOJA DE SERVICIO", implante: "LABORATORIO", maniobra: "MANUAL DE CAMPAÑA" }[item.type] ?? "DOCUMENTO";
+    ctx.sello = { arma: "MATERIAL", armadura: "MATERIAL", equipo: "INTENDENCIA", habilidad: "INSTRUCCIÓN", talento: t("cdb-engine.UI.Merito"), don: "PROYECTO", limitacion: t("cdb-engine.UI.InformeMedico"), aspecto: t("cdb-engine.UI.PerfilPsicologico"), plantilla: "HOJA DE SERVICIO", implante: "LABORATORIO", maniobra: t("cdb-engine.UI.ManualDeCampana") }[item.type] ?? "DOCUMENTO";
     return ctx;
   }
 

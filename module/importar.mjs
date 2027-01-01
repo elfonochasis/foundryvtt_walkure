@@ -7,6 +7,7 @@
 import { WALKURE } from "./config.mjs";
 import { AMBIENTACIONES } from "./ambientaciones.mjs";
 import { WalkureActor } from "./documents/actor.mjs";
+import { t as tr } from "./i18n.mjs";
 
 const SYS = "cdb-engine";
 const ICON = `systems/${SYS}/assets/icons/`;
@@ -133,7 +134,7 @@ function habilidades(d, epoca) {
     if (!h?.nombre) continue;
     const { clave: k, especialidad } = claveHabilidad(h.nombre);
     const nivel = numero(h.nivel, 0);
-    if (!k) { avisos.push(`Habilidad desconocida: ${h.nombre}`); continue; }
+    if (!k) { avisos.push(tr("cdb-engine.UI.HabilidadDesconocidaNombre", { nombre: h.nombre })); continue; }
     const esps = (h.especialidades ?? []).map(e => typeof e === "string" ? { nombre: e, nivel } : { nombre: texto(e), nivel: numero(e.nivel, nivel) }).filter(e => e.nombre);
     if (esps.length) for (const e of esps) poner(k, especialidadCanonica(k, e.nombre), e.nivel, h.nombre);
     else if (k === "lenguaje" && !especialidad) poner(k, "A elegir", nivel, h.nombre);
@@ -177,9 +178,9 @@ async function rasgos(d, cat) {
     const nivel = Math.max(veces, numero(String(x.nombre).match(/\s(\d+)$/)?.[1], 1));
     const o = await buscar(x.nombre, "talento") ?? {
       name: x.nombre, type: "talento", img: `${ICON}talento.svg`,
-      system: { descripcion: x.descripcion ?? "", coste: numero(x.costePD), nivelMax: numero(x.nivelMax, 1) || 1, referencia: "Importado (JSON)" }
+      system: { descripcion: x.descripcion ?? "", coste: numero(x.costePD), nivelMax: numero(x.nivelMax, 1) || 1, referencia: tr("cdb-engine.UI.ImportadoJson") }
     };
-    if (!o.flags?.core?.sourceId) avisos.push(`Talento sin equivalente en los compendios: ${x.nombre}`);
+    if (!o.flags?.core?.sourceId) avisos.push(tr("cdb-engine.UI.TalentoSinEquivalenteEnLosCompendios", { nombre: x.nombre }));
     o.system.nivel = Math.min(Math.max(nivel, 1), Math.max(o.system.nivelMax ?? 1, nivel));
     out.push(o);
   }
@@ -188,9 +189,9 @@ async function rasgos(d, cat) {
     const o = await buscar(nombre, "don") ?? await buscar(x.nombre, "don") ?? {
       name: nombre, type: "don", img: `${ICON}don.svg`,
       system: { descripcion: x.descripcion ?? "", coste: numero(x.pdVariable ?? x.costePD), nivelMax: numero(x.nivelMax, 1) || 1,
-        requiereHabilidad: texto(x.habilidadRequerida), referencia: "Importado (JSON)" }
+        requiereHabilidad: texto(x.habilidadRequerida), referencia: tr("cdb-engine.UI.ImportadoJson") }
     };
-    if (!o.flags?.core?.sourceId) avisos.push(`Don sin equivalente en los compendios: ${x.nombre}`);
+    if (!o.flags?.core?.sourceId) avisos.push(tr("cdb-engine.UI.DonSinEquivalenteEnLosCompendios", { nombre: x.nombre }));
     o.name = nombre;
     o.system.nivel = Math.max(1, numero(x.nivel, 1));
     const org = origenDon(x.origenDon);
@@ -198,14 +199,14 @@ async function rasgos(d, cat) {
     out.push(o);
   }
   const mods = (d.donesModificaciones ?? []).map(m => texto(m)).filter(Boolean);
-  if (mods.length) avisos.push(`Modificaciones de dones (revísalas a mano): ${mods.join(", ")}`);
+  if (mods.length) avisos.push(tr("cdb-engine.UI.ModificacionesDeDonesRevisalasAMano", { p: mods.join(", ") }));
   for (const { x } of grupo([...(d.limitaciones ?? []), ...(d.otrasLimitaciones ?? []), ...(d.limitacionesRaciales ?? [])])) {
     const nivel = Math.max(1, numero(x.nivel, 1));
     const o = await buscar(x.nombre, "limitacion") ?? {
       name: x.nombre, type: "limitacion", img: `${ICON}limitacion.svg`,
-      system: { descripcion: x.descripcion ?? "", pd: numero(x.pdFijos ?? x.pdNivel ?? x.pdDon), nivelMax: numero(x.nivelMax, 1) || 1, referencia: "Importado (JSON)" }
+      system: { descripcion: x.descripcion ?? "", pd: numero(x.pdFijos ?? x.pdNivel ?? x.pdDon), nivelMax: numero(x.nivelMax, 1) || 1, referencia: tr("cdb-engine.UI.ImportadoJson") }
     };
-    if (!o.flags?.core?.sourceId) avisos.push(`Limitación sin equivalente en los compendios: ${x.nombre}`);
+    if (!o.flags?.core?.sourceId) avisos.push(tr("cdb-engine.UI.LimitacionSinEquivalenteEnLosCompendios", { nombre: x.nombre }));
     o.system.nivel = nivel;
     out.push(o);
   }
@@ -214,7 +215,7 @@ async function rasgos(d, cat) {
     if (!nombre) continue;
     const o = await cat.buscar(nombre, ["aspecto"]) ?? {
       name: nombre, type: "aspecto", img: `${ICON}aspecto.svg`,
-      system: { descripcion: typeof a === "object" ? (a.descripcion ?? "") : "", referencia: "Importado (JSON)" }
+      system: { descripcion: typeof a === "object" ? (a.descripcion ?? "") : "", referencia: tr("cdb-engine.UI.ImportadoJson") }
     };
     out.push(o);
   }
@@ -245,7 +246,7 @@ function objetoDesdeJSON(e) {
     return {
       name: e.nombre, type: "arma", img: `${ICON}${{ arco: "arco", ballesta: "arco", arrojadiza: "granada", corta: "arma", larga: "fusil", polvora: "fusil", pesada: "ametralladora", montada: "ametralladora", explosivo: "explosivo" }[cat] ?? "cuchillo"}.svg`,
       system: {
-        descripcion: desc, referencia: "Importado (JSON)", categoria: cat, dano: String(e.dano), alcance, cdf: (e.cadenciaDeFuego ?? "1").toString().replace(/\s+/g, ""),
+        descripcion: desc, referencia: tr("cdb-engine.UI.ImportadoJson"), categoria: cat, dano: String(e.dano), alcance, cdf: (e.cadenciaDeFuego ?? "1").toString().replace(/\s+/g, ""),
         cargador, municion: { value: numero(cargador), max: numero(cargador) }, fiabilidad: numero(e.fiabilidad), acRecarga: (e.acRecargar ?? "").toString(),
         energia: (e.energia ?? "").toString().replace(/^-$/, ""), area: numero(e.area), vigorMin: numero(e.vigorMinimo), estorbo, nacionalidad: e.nacionalidad ?? "",
         nt, coste, notas, dosManos: ["dosManos", "larga", "arco", "ballesta", "polvora"].includes(cat)
@@ -257,7 +258,7 @@ function objetoDesdeJSON(e) {
     const cobertura = /solo cubre la cabeza|^casco|^yelmo|^sombrero/.test(low) ? "cabeza" : (/solo cubre el torso|^chaleco/.test(low) ? "torso" : "completo");
     return {
       name: e.nombre, type: "armadura", img: `${ICON}armadura.svg`,
-      system: { descripcion: desc, referencia: "Importado (JSON)", rd: numero(e.reduccionDano), ac: numero(e.ac), estorbo, autonomia: (e.energia ?? "").toString().replace(/^-$/, ""), cobertura, nt, coste, notas }
+      system: { descripcion: desc, referencia: tr("cdb-engine.UI.ImportadoJson"), rd: numero(e.reduccionDano), ac: numero(e.ac), estorbo, autonomia: (e.energia ?? "").toString().replace(/^-$/, ""), cobertura, nt, coste, notas }
     };
   }
   if (cod === "implante-biomod") {
@@ -265,7 +266,7 @@ function objetoDesdeJSON(e) {
   }
   return {
     name: e.nombre, type: "equipo", img: `${ICON}${IMG_EQUIPO[cod] ?? "equipo"}.svg`,
-    system: { descripcion: desc, referencia: "Importado (JSON)", categoria: (e.categoria?.texto ?? "general").toLowerCase(), estorbo, nt, coste }
+    system: { descripcion: desc, referencia: tr("cdb-engine.UI.ImportadoJson"), categoria: (e.categoria?.texto ?? "general").toLowerCase(), estorbo, nt, coste }
   };
 }
 
@@ -294,10 +295,10 @@ async function equipo(d, cat) {
 
 /** Convierte un personaje del JSON en datos de Actor. Devuelve { data, avisos }. */
 export async function convertirPersonaje(d, { tipo = "personaje" } = {}) {
-  if (!d || typeof d !== "object" || !("personaje" in d || "habilidades" in d)) throw new Error("El JSON no parece un personaje de CdB Engine.");
+  if (!d || typeof d !== "object" || !("personaje" in d || "habilidades" in d)) throw new Error(tr("cdb-engine.UI.ElJsonNoPareceUnPersonaje"));
   const avisos = [];
   const juego = d.juego ?? WALKURE.ambientacion;
-  if (juego !== WALKURE.ambientacion) avisos.push(`Personaje de ${AMBIENTACIONES[juego]?.label ?? juego} importado en la ambientación ${WALKURE.amb.label}.`);
+  if (juego !== WALKURE.ambientacion) avisos.push(tr("cdb-engine.UI.PersonajeDeJuegoImportadoEnLa", { juego: AMBIENTACIONES[juego]?.label ?? juego, label: WALKURE.amb.label }));
   const cat = new Catalogo(juego);
   const epoca = epocaPara(d);
   const hab = habilidades(d, epoca); avisos.push(...hab.avisos);
@@ -305,12 +306,12 @@ export async function convertirPersonaje(d, { tipo = "personaje" } = {}) {
   const eq = await equipo(d, cat);
 
   const prof = texto(d.plantillaProfesional), raza = texto(d.plantillaRacial);
-  const plantillas = [prof && `Profesional: ${prof}`, raza && `Racial: ${raza}`].filter(Boolean);
+  const plantillas = [prof && tr("cdb-engine.UI.ProfesionalProf", { prof }), raza && tr("cdb-engine.UI.RacialRaza", { raza })].filter(Boolean);
   const bio = [
-    d.descripcion ? `<h3>Descripción</h3>${String(d.descripcion).startsWith("<") ? d.descripcion : p(d.descripcion)}` : "",
-    d.historia ? `<h3>Historia</h3>${String(d.historia).startsWith("<") ? d.historia : p(d.historia)}` : "",
-    plantillas.length ? `<p><b>Plantillas:</b> ${foundry.utils.escapeHTML(plantillas.join(" · "))}</p>` : "",
-    d.jugador ? `<p><b>Jugador:</b> ${foundry.utils.escapeHTML(texto(d.jugador))}</p>` : ""
+    d.descripcion ? `<h3>${tr("cdb-engine.UI.Descripcion")}</h3>${String(d.descripcion).startsWith("<") ? d.descripcion : p(d.descripcion)}` : "",
+    d.historia ? `<h3>${tr("cdb-engine.Datos._.Historia")}</h3>${String(d.historia).startsWith("<") ? d.historia : p(d.historia)}` : "",
+    plantillas.length ? `<p><b>${tr("cdb-engine.UI.Plantillas2")}</b> ${foundry.utils.escapeHTML(plantillas.join(" · "))}</p>` : "",
+    d.jugador ? `<p><b>${tr("cdb-engine.UI.Jugador")}</b> ${foundry.utils.escapeHTML(texto(d.jugador))}</p>` : ""
   ].join("");
   const np = nivelPoderDe(d);
   const pdTotal = numero(d.nivelPoder?.pd, WALKURE.nivelesPoder[np]?.pd ?? 100) + numero(d.pdExtra, 0);
@@ -322,14 +323,14 @@ export async function convertirPersonaje(d, { tipo = "personaje" } = {}) {
   };
   if (d.destino !== null && d.destino !== undefined) sistema.destino = { value: numero(d.destino, 3) };
   for (const k of ["estres", "locura", "corrupcion"]) if (d[k] !== null && d[k] !== undefined) sistema[k] = Math.max(0, numero(d[k]));
-  if (d.humanidad !== null && d.humanidad !== undefined) avisos.push(`Humanidad en el JSON: ${texto(d.humanidad)} (revisa la Humanidad comprada/perdida).`);
+  if (d.humanidad !== null && d.humanidad !== undefined) avisos.push(tr("cdb-engine.UI.HumanidadEnElJsonHumanidadRevisa", { humanidad: texto(d.humanidad) }));
 
   const data = {
-    name: d.personaje || "Personaje importado", type: tipo, system: sistema,
+    name: d.personaje || tr("cdb-engine.UI.PersonajeImportado"), type: tipo, system: sistema,
     items: [...hab.items, ...ras.items, ...eq.items],
     flags: { [SYS]: { importado: { id: d.id ?? null, juego, formatoVersion: d.formatoVersion ?? null, fecha: d.creadoEn ?? null } } }
   };
-  if (eq.items.length > eq.encontrados) avisos.push(`Equipo: ${eq.items.length - eq.encontrados} de ${eq.items.length} objetos no están en los compendios y se han creado con los datos del JSON.`);
+  if (eq.items.length > eq.encontrados) avisos.push(tr("cdb-engine.UI.EquipoEncontradosDeLengthObjetosNo", { encontrados: eq.items.length - eq.encontrados, length: eq.items.length }));
   return { data, avisos };
 }
 
@@ -356,11 +357,11 @@ export async function importarPersonaje(json, { carpeta = null, tipo = "personaj
 
 function mostrarInforme(informe) {
   const ok = informe.filter(i => !i.error).length;
-  ui.notifications.info(`Importados ${ok} de ${informe.length} personajes.`);
+  ui.notifications.info(tr("cdb-engine.UI.ImportadosOkDeLengthPersonajes", { ok, length: informe.length }));
   const filas = informe.map(i => `<li><b>${foundry.utils.escapeHTML(i.nombre)}</b>${i.error ? ` — <span class="rojo">${foundry.utils.escapeHTML(i.error)}</span>` : ""}${i.avisos?.length ? `<ul>${i.avisos.map(a => `<li>${foundry.utils.escapeHTML(a)}</li>`).join("")}</ul>` : ""}</li>`).join("");
   ChatMessage.create({
-    whisper: [game.user.id], speaker: { alias: "Importación de personajes" },
-    content: `<div class="walkure wk-chat"><h3>Importación de personajes (JSON)</h3><ul>${filas}</ul></div>`
+    whisper: [game.user.id], speaker: { alias: tr("cdb-engine.UI.ImportacionDePersonajes") },
+    content: `<div class="walkure wk-chat"><h3>${tr("cdb-engine.UI.ImportacionDePersonajesJson")}</h3><ul>${filas}</ul></div>`
   });
 }
 
@@ -368,27 +369,27 @@ function mostrarInforme(informe) {
 export async function dialogoImportar() {
   const carpetas = game.folders.filter(f => f.type === "Actor").map(f => `<option value="${f.id}">${foundry.utils.escapeHTML(f.name)}</option>`).join("");
   const r = await foundry.applications.api.DialogV2.prompt({
-    window: { title: "Importar personajes (JSON)" },
+    window: { title: tr("cdb-engine.UI.ImportarPersonajesJson") },
     classes: ["walkure", "walkure-dialog"],
     content: `<div class="wk-dialog">
-      <div class="wk-row"><label>Ficheros</label><input type="file" name="ficheros" accept=".json,application/json" multiple></div>
-      <div class="wk-row"><label>Tipo de actor</label><select name="tipo"><option value="personaje">Personaje jugador</option><option value="pnj">PNJ</option></select></div>
-      <div class="wk-row"><label>Carpeta</label><select name="carpeta"><option value="">(sin carpeta)</option><option value="__nueva">Nueva carpeta «Importados»</option>${carpetas}</select></div>
-      <p class="wk-hint">Admite los JSON de los generadores de CdB Engine, Walküre y Peacemaker (un personaje o una lista por fichero). Talentos, dones, limitaciones y equipo se toman de los compendios de su ambientación cuando existen; las habilidades se ajustan a la época de la ambientación activa (${foundry.utils.escapeHTML(WALKURE.amb.label)}).</p>
+      <div class="wk-row"><label>${tr("cdb-engine.UI.Ficheros")}</label><input type="file" name="ficheros" accept=".json,application/json" multiple></div>
+      <div class="wk-row"><label>${tr("cdb-engine.UI.TipoDeActor")}</label><select name="tipo"><option value="personaje">${tr("cdb-engine.UI.PersonajeJugador")}</option><option value="pnj">PNJ</option></select></div>
+      <div class="wk-row"><label>${tr("cdb-engine.UI.Carpeta")}</label><select name="carpeta"><option value="">${tr("cdb-engine.UI.SinCarpeta")}</option><option value="__nueva">${tr("cdb-engine.UI.NuevaCarpetaImportados")}</option>${carpetas}</select></div>
+      <p class="wk-hint">${tr("cdb-engine.UI.AdmiteLosJsonDeLosGeneradores", { label: foundry.utils.escapeHTML(WALKURE.amb.label) })}</p>
     </div>`,
-    ok: { label: "Importar", callback: (ev, b) => { const e = b.form.elements; return { files: [...e.ficheros.files], tipo: e.tipo.value, carpeta: e.carpeta.value }; } },
+    ok: { label: tr("cdb-engine.UI.Importar"), callback: (ev, b) => { const e = b.form.elements; return { files: [...e.ficheros.files], tipo: e.tipo.value, carpeta: e.carpeta.value }; } },
     rejectClose: false
   });
   if (!r?.files?.length) return;
   let carpeta = r.carpeta || null;
-  if (carpeta === "__nueva") carpeta = (await Folder.create({ name: "Importados", type: "Actor" })).id;
+  if (carpeta === "__nueva") carpeta = (await Folder.create({ name: tr("cdb-engine.UI.Importados"), type: "Actor" })).id;
   const todos = [];
   for (const f of r.files) {
     try {
       const j = JSON.parse(await f.text());
       todos.push(...(Array.isArray(j) ? j : [j]));
     } catch (err) {
-      ui.notifications.error(`${f.name}: no es un JSON válido.`);
+      ui.notifications.error(tr("cdb-engine.UI.NameNoEsUnJsonValido", { name: f.name }));
     }
   }
   if (todos.length) return importarPersonaje(todos, { carpeta, tipo: r.tipo });
@@ -405,7 +406,7 @@ export function registrarImportador() {
     const b = document.createElement("button");
     b.type = "button";
     b.className = "wk-importar-json";
-    b.innerHTML = `<i class="fa-solid fa-file-import"></i> Importar JSON`;
+    b.innerHTML = `<i class="fa-solid fa-file-import"></i> ${tr("cdb-engine.UI.ImportarJson")}`;
     b.addEventListener("click", ev => { ev.preventDefault(); dialogoImportar(); });
     zona.append(b);
   });

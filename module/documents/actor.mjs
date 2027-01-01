@@ -1,5 +1,6 @@
 import { WALKURE } from "../config.mjs";
 import { tiradaHabilidad, tiradaEstres, tiradaCuracionNatural, tiradaLiderazgo, tiradaDon, recuperarMana } from "../dice/rolls.mjs";
+import { t } from "../i18n.mjs";
 
 export class WalkureActor extends Actor {
 
@@ -165,21 +166,21 @@ export class WalkureActor extends Actor {
     const max = this.system.ac.max;
     await this.update({ "system.combate.acGastadas": Math.floor(max / 2) });
     await this.toggleStatusEffect?.("sorprendido", { active: true });
-    ChatMessage.create({ speaker: ChatMessage.getSpeaker({ actor: this }), content: `<div class="walkure-card nota"><header class="wk-card-head"><span class="wk-sello">SORPRESA</span></header><p>${foundry.utils.escapeHTML(this.name)} es sorprendido: dispone de ${Math.ceil(max / 2)} AC este turno y debe hacer un reconocimiento para atacar.</p></div>` });
+    ChatMessage.create({ speaker: ChatMessage.getSpeaker({ actor: this }), content: `<div class="walkure-card nota"><header class="wk-card-head"><span class="wk-sello">SORPRESA</span></header><p>${t("cdb-engine.UI.NameEsSorprendidoDisponeDeP", { name: foundry.utils.escapeHTML(this.name), p: Math.ceil(max / 2) })}</p></div>` });
   }
 
   /** 1 Destino: ignora los negativos por heridas durante este turno. */
   async ignorarHeridasTurno() {
     if (this.system.combate.ignorarHeridas) return;
-    if (await this.gastarDestino(1, "ignora los negativos por heridas este turno")) await this.update({ "system.combate.ignorarHeridas": true });
+    if (await this.gastarDestino(1, t("cdb-engine.UI.IgnoraLosNegativosPorHeridasEste"))) await this.update({ "system.combate.ignorarHeridas": true });
   }
 
   /** 3 Destino: ignora todo el daño recibido en el turno en curso. */
   async ignorarDanoTurno() {
-    if (!this.combatiente) return ui.notifications.warn("Solo puede usarse durante un combate.");
+    if (!this.combatiente) return ui.notifications.warn(t("cdb-engine.UI.SoloPuedeUsarseDuranteUnCombate"));
     const ini = this.system.combate.heridasInicio ?? 0;
-    if (this.system.heridas.marcadas <= ini) return ui.notifications.info("No ha recibido daño este turno.");
-    if (await this.gastarDestino(3, "ignora todo el daño recibido este turno")) await this.update({ "system.heridas.marcadas": ini });
+    if (this.system.heridas.marcadas <= ini) return ui.notifications.info(t("cdb-engine.UI.NoHaRecibidoDanoEsteTurno"));
+    if (await this.gastarDestino(3, t("cdb-engine.UI.IgnoraTodoElDanoRecibidoEste"))) await this.update({ "system.heridas.marcadas": ini });
   }
 
   /** Atacar cuerpo a cuerpo produce 1 punto de fatiga por turno (pág. 247). */
@@ -243,22 +244,22 @@ export class WalkureActor extends Actor {
       const caidos = Math.max(0, Math.floor(dano / Math.max(1, s.horda.umbral)));
       const quedan = Math.max(0, s.horda.miembros - caidos);
       await this.update({ "system.horda.miembros": quedan });
-      return ChatMessage.create({ speaker: ChatMessage.getSpeaker({ actor: this }), content: `<div class="walkure-card dano"><header class="wk-card-head"><span class="wk-sello">HORDA</span></header><p>Daño ${dano}: <b>${caidos}</b> miembros neutralizados. Quedan <b>${quedan}</b>.</p></div>` });
+      return ChatMessage.create({ speaker: ChatMessage.getSpeaker({ actor: this }), content: `<div class="walkure-card dano"><header class="wk-card-head"><span class="wk-sello">HORDA</span></header><p>${t("cdb-engine.UI.DanoDano", { dano })} <b>${caidos}</b> ${t("cdb-engine.UI.MiembrosNeutralizadosQuedan")} <b>${quedan}</b>.</p></div>` });
     }
     if (this.type === "vehiculo") {
       const rd = ignorarRD ? 0 : (s.rd ?? 0);
       let total = dano - rd;
-      if (total < 0) return this._msgDano(dano, rd, 0, "Sin daño");
+      if (total < 0) return this._msgDano(dano, rd, 0, t("cdb-engine.UI.SinDano"));
       if (total === 0) total = 1;
       await this.update({ "system.integridad.marcadas": s.integridad.marcadas + total });
-      return this._msgDano(dano, rd, total, "Puntos de integridad");
+      return this._msgDano(dano, rd, total, t("cdb-engine.UI.PuntosDeIntegridad"));
     }
     let rd = ignorarRD ? 0 : (fatiga ? s.rdFatiga : (laser ? s.rdLaser : s.rd));
     rd += rdExtra;
     let bruto = dano - (rdCobertura || 0);
-    if (rdCobertura && bruto < 0) return this._msgDano(dano, rdCobertura, 0, "Detenido por la cobertura");
+    if (rdCobertura && bruto < 0) return this._msgDano(dano, rdCobertura, 0, t("cdb-engine.UI.DetenidoPorLaCobertura"));
     let total = bruto - rd;
-    if (total < 0) return this._msgDano(dano, rd, 0, "Sin daño");
+    if (total < 0) return this._msgDano(dano, rd, 0, t("cdb-engine.UI.SinDano"));
     if (total === 0) total = 1; // se apunta un rasguño
     if (parte && ["cabeza", "corazon"].includes(parte) && total >= 4) total += 3;
     if (parte === "ojo") total += 2;
@@ -281,7 +282,7 @@ export class WalkureActor extends Actor {
   async _msgDano(dano, rd, total, tipo, nota = "") {
     const estado = this.type === "vehiculo"
       ? (this.system.pistaIntegridad.cats.filter(c => c.tocada).at(-1)?.label ?? "Intacto")
-      : (this.system.pistaHeridas.cats.filter(c => c.tocada).at(-1)?.label ?? "Sin daño");
+      : (this.system.pistaHeridas.cats.filter(c => c.tocada).at(-1)?.label ?? t("cdb-engine.UI.SinDano"));
     const content = await foundry.applications.handlebars.renderTemplate("systems/cdb-engine/templates/chat/dano.hbs", {
       actor: this, dano, rd, total, tipo, estado, nota,
       pen: this.penalizadorAcciones, fatigaTxt: this.type !== "vehiculo" ? (this.system.pistaFatiga.cats.filter(c => c.tocada).at(-1)?.label ?? "") : ""
@@ -308,7 +309,7 @@ export class WalkureActor extends Actor {
     await this.update({ "system.destino.value": cur - n });
     if (motivo) ChatMessage.create({
       speaker: ChatMessage.getSpeaker({ actor: this }),
-      content: `<div class="walkure-card nota"><header class="wk-card-head"><span class="wk-sello">DESTINO</span></header><p>${foundry.utils.escapeHTML(this.name)} gasta <strong>${n}</strong> punto(s) de Destino: ${foundry.utils.escapeHTML(String(motivo ?? ""))}</p></div>`
+      content: `<div class="walkure-card nota"><header class="wk-card-head"><span class="wk-sello">DESTINO</span></header><p>${foundry.utils.escapeHTML(this.name)} gasta <strong>${n}</strong> ${t("cdb-engine.UI.PuntoSDeDestinoP", { p: foundry.utils.escapeHTML(String(motivo ?? "")) })}</p></div>`
     });
     return true;
   }
@@ -317,7 +318,7 @@ export class WalkureActor extends Actor {
     await this.update({ "system.destino.value": (this.system.destino?.value ?? 0) + n });
     if (motivo) ChatMessage.create({
       speaker: ChatMessage.getSpeaker({ actor: this }),
-      content: `<div class="walkure-card nota"><header class="wk-card-head"><span class="wk-sello">DESTINO</span></header><p>${foundry.utils.escapeHTML(this.name)} obtiene <strong>${n}</strong> punto(s) de Destino: ${foundry.utils.escapeHTML(String(motivo ?? ""))}</p></div>`
+      content: `<div class="walkure-card nota"><header class="wk-card-head"><span class="wk-sello">DESTINO</span></header><p>${foundry.utils.escapeHTML(this.name)} obtiene <strong>${n}</strong> ${t("cdb-engine.UI.PuntoSDeDestinoP", { p: foundry.utils.escapeHTML(String(motivo ?? "")) })}</p></div>`
     });
   }
 

@@ -1,36 +1,36 @@
 <div class="walkure-card ataque">
   <header class="wk-card-head">
     <img src="{{actor.img}}" alt="">
-    <div><span class="wk-card-tipo">Parte de combate</span><h3>{{f.arma}}</h3><span class="wk-card-sub">{{f.habilidad}} · {{f.modo}}{{#if f.targetName}} → <b>{{f.targetName}}</b>{{/if}}</span></div>
+    <div><span class="wk-card-tipo">{{localize "cdb-engine.UI.ParteDeCombate"}}</span><h3>{{f.arma}}</h3><span class="wk-card-sub">{{f.habilidad}} · {{f.modo}}{{#if f.targetName}} → <b>{{f.targetName}}</b>{{/if}}</span></div>
   </header>
   <div class="wk-card-dados">{{#each f.dados as |d|}}<span class="wk-dado d{{d}}">{{d}}</span>{{/each}}</div>
-  <div class="wk-card-total"><span class="wk-total">{{f.total}}</span><span class="wk-vs">dificultad {{#if (wkGt f.dificultad 50)}}—{{else}}{{f.dificultad}}{{/if}}</span></div>
-  <div class="wk-sello wk-sello-res {{#if supera}}exito{{else}}fallo{{/if}}">{{#if supera}}SUPERA LA DIFICULTAD{{else}}NO ALCANZA{{/if}}</div>
+  <div class="wk-card-total"><span class="wk-total">{{f.total}}</span><span class="wk-vs">{{localize "cdb-engine.UI.Dificultad"}} {{#if (wkGt f.dificultad 50)}}—{{else}}{{f.dificultad}}{{/if}}</span></div>
+  <div class="wk-sello wk-sello-res {{#if supera}}exito{{else}}fallo{{/if}}">{{#if supera}}{{localize "cdb-engine.UI.SuperaLaDificultad"}}{{else}}{{localize "cdb-engine.UI.NoAlcanza"}}{{/if}}</div>
   <table class="wk-desglose">
     {{#each desglose as |l|}}<tr><td>{{l.l}}</td><td>{{l.v}}</td></tr>{{/each}}
-    <tr><td>Rango</td><td>{{f.enRango}}</td></tr>
-    <tr><td>Daño base (+ grado de éxito)</td><td>{{f.danoBase}}{{#if f.fatiga}} fatiga{{/if}}</td></tr>
-    {{#if f.area}}<tr><td>Área</td><td>{{f.area}} m (el daño se divide a la mitad por cada {{f.area}} m)</td></tr>{{/if}}
-    {{#if f.rdCobertura}}<tr><td>Cobertura del objetivo</td><td>RD {{f.rdCobertura}}</td></tr>{{/if}}
-    <tr><td>Coste</td><td>{{f.costeAC}} AC</td></tr>
+    <tr><td>{{localize "cdb-engine.UI.Rango"}}</td><td>{{f.enRango}}</td></tr>
+    <tr><td>{{localize "cdb-engine.UI.DanoBaseGradoDeExito"}}</td><td>{{f.danoBase}}{{#if f.fatiga}} {{localize "cdb-engine.UI.Fatiga2"}}{{/if}}</td></tr>
+    {{#if f.area}}<tr><td>{{localize "cdb-engine.UI.Area"}}</td><td>{{localize "cdb-engine.UI.AreaMElDanoSeDivide" area=f.area area2=f.area}}</td></tr>{{/if}}
+    {{#if f.rdCobertura}}<tr><td>{{localize "cdb-engine.UI.CoberturaDelObjetivo"}}</td><td>{{localize "cdb-engine.UI.RdRdcobertura" rdCobertura=f.rdCobertura}}</td></tr>{{/if}}
+    <tr><td>{{localize "cdb-engine.UI.Coste"}}</td><td>{{localize "cdb-engine.UI.CosteacAc" costeAC=f.costeAC}}</td></tr>
   </table>
   {{#each f.notas as |n|}}<p class="wk-card-nota">{{n}}</p>{{/each}}
-  {{#if capado}}<p class="wk-card-nota">Modificadores de acción limitados a +3.</p>{{/if}}
+  {{#if capado}}<p class="wk-card-nota">{{localize "cdb-engine.UI.ModificadoresDeAccionLimitadosA3"}}</p>{{/if}}
   {{#if supera}}
   <div class="wk-card-defensa">
-    <span class="wk-mini-lbl">Defensa del objetivo</span>
+    <span class="wk-mini-lbl">{{localize "cdb-engine.UI.DefensaDelObjetivo"}}</span>
     <div class="wk-card-botones">
-      <button type="button" data-wk-action="defender" data-tipo="esquivar"><i class="fa-solid fa-person-running"></i> Esquivar</button>
-      {{#if f.distancia}}<button type="button" data-wk-action="defender" data-tipo="cubierto"><i class="fa-solid fa-shield-halved"></i> A cubierto</button>{{/if}}
-      {{#if meleeDef}}<button type="button" data-wk-action="defender" data-tipo="parar"><i class="fa-solid fa-khanda"></i> Parar</button><button type="button" data-wk-action="defender" data-tipo="pelea"><i class="fa-solid fa-hand"></i> Parar (pelea)</button><button type="button" data-wk-action="defender" data-tipo="bloqueo"><i class="fa-solid fa-hand-back-fist"></i> Bloqueo</button>{{/if}}
+      <button type="button" data-wk-action="defender" data-tipo="esquivar"><i class="fa-solid fa-person-running"></i> {{localize "cdb-engine.UI.Esquivar"}}</button>
+      {{#if f.distancia}}<button type="button" data-wk-action="defender" data-tipo="cubierto"><i class="fa-solid fa-shield-halved"></i> {{localize "cdb-engine.UI.ACubierto"}}</button>{{/if}}
+      {{#if meleeDef}}<button type="button" data-wk-action="defender" data-tipo="parar"><i class="fa-solid fa-khanda"></i> {{localize "cdb-engine.UI.Parar"}}</button><button type="button" data-wk-action="defender" data-tipo="pelea"><i class="fa-solid fa-hand"></i> {{localize "cdb-engine.UI.PararPelea"}}</button><button type="button" data-wk-action="defender" data-tipo="bloqueo"><i class="fa-solid fa-hand-back-fist"></i> {{localize "cdb-engine.UI.Bloqueo"}}</button>{{/if}}
     </div>
-    <div class="wk-card-botones"><button type="button" data-wk-action="sinDefensa"><i class="fa-solid fa-burst"></i> Sin defensa: aplicar {{danoSiImpacta}} de daño</button></div>
-    {{#if f.reparte}}<div class="wk-card-botones"><button type="button" data-wk-action="repartir"><i class="fa-solid fa-people-group"></i> Repartir el daño entre {{f.objetivos.length}} objetivos</button></div>{{/if}}
+    <div class="wk-card-botones"><button type="button" data-wk-action="sinDefensa"><i class="fa-solid fa-burst"></i> {{localize "cdb-engine.UI.SinDefensaAplicarDanosiimpactaDeDano" danoSiImpacta=danoSiImpacta}}</button></div>
+    {{#if f.reparte}}<div class="wk-card-botones"><button type="button" data-wk-action="repartir"><i class="fa-solid fa-people-group"></i> {{localize "cdb-engine.UI.RepartirElDanoEntreLengthObjetivos" length=f.objetivos.length}}</button></div>{{/if}}
   </div>
   {{/if}}
   <div class="wk-card-botones wk-autor">
-    {{#if puedeMas1}}<button type="button" data-wk-action="mas1">+1 <small>(1 Destino)</small></button>{{/if}}
-    {{#if puedeAspecto}}<button type="button" data-wk-action="aspectoPost">Aspecto +3 <small>(1)</small></button>{{/if}}
-    {{#if puedeRepetir}}<button type="button" data-wk-action="repetir">Repetir <small>(3)</small></button>{{/if}}
+    {{#if puedeMas1}}<button type="button" data-wk-action="mas1">+1 <small>{{localize "cdb-engine.UI.N1Destino"}}</small></button>{{/if}}
+    {{#if puedeAspecto}}<button type="button" data-wk-action="aspectoPost">{{localize "cdb-engine.UI.Aspecto3"}} <small>(1)</small></button>{{/if}}
+    {{#if puedeRepetir}}<button type="button" data-wk-action="repetir">{{localize "cdb-engine.UI.Repetir"}} <small>(3)</small></button>{{/if}}
   </div>
 </div>

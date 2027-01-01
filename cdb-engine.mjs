@@ -15,8 +15,9 @@ import { loadTpls, signed, esGMPrincipal } from "./module/helpers/utils.mjs";
 import { AMBIENTACIONES, aplicarAmbientacion, ambientacionDePack } from "./module/ambientaciones.mjs";
 import { registrarImportador, importarPersonaje, dialogoImportar, convertirPersonaje } from "./module/importar.mjs";
 import { registrarSoporte } from "./module/soporte.mjs";
+import { t as tr, D } from "./module/i18n.mjs";
 
-registrarSoporte({ id: "cdb-engine", tipo: "system", titulo: "CdB Engine · Walküre · Peacemaker", repo: "https://github.com/elfonochasis/foundryvtt_walkure", oficial: true });
+registrarSoporte({ id: "cdb-engine", tipo: "system", titulo: D("cdb-engine.Datos._.CdbEngineWalkurePeacemaker", "CdB Engine · Walküre · Peacemaker"), repo: "https://github.com/elfonochasis/foundryvtt_walkure", oficial: true });
 
 Hooks.once("init", () => {
   console.log("CdB Engine | Iniciando el sistema");
@@ -24,14 +25,14 @@ Hooks.once("init", () => {
 
   // Ambientación del mundo: Walküre, CdB Engine genérico o Peacemaker
   game.settings.register("cdb-engine", "ambientacion", {
-    name: "Ambientación",
-    hint: "Walküre, CdB Engine genérico (fantasía, ciencia ficción, cualquier NT) o Peacemaker (Salvaje Oeste). Cambia las habilidades, las épocas de creación, el aspecto de las hojas y los compendios visibles.",
+    name: tr("cdb-engine.UI.Ambientacion"),
+    hint: tr("cdb-engine.UI.WalkureCdbEngineGenericoFantasiaCiencia"),
     scope: "world", config: true, type: String, default: "cdb", requiresReload: true,
     choices: Object.fromEntries(Object.entries(AMBIENTACIONES).map(([k, v]) => [k, v.label]))
   });
   game.settings.register("cdb-engine", "todosCompendios", {
-    name: "Mostrar compendios de todas las ambientaciones",
-    hint: "Si está desactivado, solo se ven los compendios de la ambientación del mundo (y los comunes).",
+    name: tr("cdb-engine.UI.MostrarCompendiosDeTodasLasAmbientacione"),
+    hint: tr("cdb-engine.UI.SiEstaDesactivadoSoloSeVen"),
     scope: "world", config: true, type: Boolean, default: false, onChange: () => ui.compendium?.render()
   });
   aplicarAmbientacion(game.settings.get("cdb-engine", "ambientacion"));
@@ -74,40 +75,40 @@ Hooks.once("init", () => {
   // Hojas
   const Actors = foundry.documents.collections.Actors;
   const Items = foundry.documents.collections.Items;
-  Actors.registerSheet("cdb-engine", PersonajeSheet, { types: ["personaje", "pnj"], makeDefault: true, label: "Walküre — Expediente" });
-  Actors.registerSheet("cdb-engine", VehiculoSheet, { types: ["vehiculo"], makeDefault: true, label: "Walküre — Ficha de vehículo" });
-  Items.registerSheet("cdb-engine", WalkureItemSheet, { makeDefault: true, label: "Walküre — Documento" });
+  Actors.registerSheet("cdb-engine", PersonajeSheet, { types: ["personaje", "pnj"], makeDefault: true, label: tr("cdb-engine.UI.WalkureExpediente") });
+  Actors.registerSheet("cdb-engine", VehiculoSheet, { types: ["vehiculo"], makeDefault: true, label: tr("cdb-engine.UI.WalkureFichaDeVehiculo") });
+  Items.registerSheet("cdb-engine", WalkureItemSheet, { makeDefault: true, label: tr("cdb-engine.UI.WalkureDocumento") });
 
   // Ajustes
   game.settings.register("cdb-engine", "reiniciarTurno", {
-    name: "Reiniciar AC e iniciativa cada turno",
-    hint: "Al avanzar el turno de combate, cada combatiente vuelve a su momento de iniciativa inicial y recupera todas sus AC (pág. 226).",
+    name: tr("cdb-engine.UI.ReiniciarAcEIniciativaCadaTurno"),
+    hint: tr("cdb-engine.UI.AlAvanzarElTurnoDeCombate"),
     scope: "world", config: true, type: Boolean, default: true
   });
   game.settings.register("cdb-engine", "dificultadSecundarios", {
-    name: "Dificultad 7 contra secundarios",
-    hint: "Los disparos contra PNJ secundarios usan dificultad 7 en lugar de 9 (pág. 247).",
+    name: tr("cdb-engine.UI.Dificultad7ContraSecundarios"),
+    hint: tr("cdb-engine.UI.LosDisparosContraPnjSecundariosUsan"),
     scope: "world", config: true, type: Boolean, default: true
   });
   game.settings.register("cdb-engine", "fatigaCaC", {
-    name: "Fatiga por combate cuerpo a cuerpo",
-    hint: "Cada turno en que un personaje ataca cuerpo a cuerpo recibe 1 punto de fatiga (pág. 247).",
+    name: tr("cdb-engine.UI.FatigaPorCombateCuerpoACuerpo"),
+    hint: tr("cdb-engine.UI.CadaTurnoEnQueUnPersonaje"),
     scope: "world", config: true, type: Boolean, default: true
   });
   game.settings.register("cdb-engine", "estadosAuto", {
-    name: "Estados de token automáticos",
-    hint: "Muestra en el token si está herido, gravemente herido, incapacitado, moribundo, aturdido o inconsciente.",
+    name: tr("cdb-engine.UI.EstadosDeTokenAutomaticos"),
+    hint: tr("cdb-engine.UI.MuestraEnElTokenSiEsta"),
     scope: "world", config: true, type: Boolean, default: true
   });
   game.settings.register("cdb-engine", "magiaVanciana", {
-    name: "Magia vanciana",
-    hint: "Los dones de origen mágico (y demás poderes) se preparan cada día con Puntos de Poder (Voluntad × 10) y solo se pueden usar los preparados (CdB Engine, pág. 146).",
+    name: tr("cdb-engine.UI.MagiaVanciana"),
+    hint: tr("cdb-engine.UI.LosDonesDeOrigenMagicoY"),
     scope: "world", config: true, type: Boolean, default: false
   });
   game.settings.register("cdb-engine", "versionMigracion", { scope: "world", config: false, type: String, default: "" });
   game.settings.register("cdb-engine", "estetica", {
-    name: "Envejecer documentos",
-    hint: "Muestra manchas, sellos y textura de papel envejecido en las hojas.",
+    name: tr("cdb-engine.UI.EnvejecerDocumentos"),
+    hint: tr("cdb-engine.UI.MuestraManchasSellosYTexturaDe"),
     scope: "client", config: true, type: Boolean, default: true,
     onChange: v => document.body.classList.toggle("walkure-limpio", !v)
   });
@@ -180,7 +181,7 @@ async function migrar() {
     return upd;
   });
   if (cambios.length) await Actor.updateDocuments(cambios);
-  if (previa) ui.notifications.info(`CdB Engine actualizado de ${previa} a ${actual}.`);
+  if (previa) ui.notifications.info(tr("cdb-engine.UI.CdbEngineActualizadoDePreviaA", { previa, actual }));
   await game.settings.set("cdb-engine", "versionMigracion", actual);
 }
 
@@ -224,24 +225,24 @@ async function migrarDesdeWalkure({ silencioso = false } = {}) {
     await parche(s, ["background", "flags"]);
     for (const tk of s.tokens) await parche(tk, ["texture", "flags", "delta"]);
   }
-  if (!n) { if (!silencioso) ui.notifications.info("No hay nada que migrar desde Walküre."); return false; }
+  if (!n) { if (!silencioso) ui.notifications.info(tr("cdb-engine.UI.NoHayNadaQueMigrarDesde")); return false; }
   await game.settings.set("cdb-engine", "ambientacion", "walkure");
   await game.settings.set("cdb-engine", "versionMigracion", game.system.version);
-  ui.notifications.info(`Mundo de Walküre convertido a CdB Engine (${n} documentos actualizados). Recargando…`);
+  ui.notifications.info(tr("cdb-engine.UI.MundoDeWalkureConvertidoACdb", { n }));
   setTimeout(() => foundry.utils.debouncedReload?.() ?? window.location.reload(), 1500);
   return true;
 }
 
 /** Concede PD de experiencia a los personajes de los jugadores (pág. 339). */
 async function concederPD() {
-  if (!game.user.isGM) return ui.notifications.warn("Solo el DJ puede conceder PD.");
+  if (!game.user.isGM) return ui.notifications.warn(tr("cdb-engine.UI.SoloElDjPuedeConcederPd"));
   const pjs = game.actors.filter(a => a.type === "personaje" && a.hasPlayerOwner);
-  if (!pjs.length) return ui.notifications.warn("No hay personajes de jugadores.");
+  if (!pjs.length) return ui.notifications.warn(tr("cdb-engine.UI.NoHayPersonajesDeJugadores"));
   const filas = pjs.map(a => `<div class="wk-row"><label>${foundry.utils.escapeHTML(a.name)}</label><select name="${a.id}">${[0, 1, 2, 3].map(n => `<option value="${n}" ${n === 1 ? "selected" : ""}>${n} PD</option>`).join("")}</select></div>`).join("");
   const r = await foundry.applications.api.DialogV2.prompt({
-    window: { title: "Puntos de desarrollo de la sesión" }, classes: ["walkure", "walkure-dialog"],
-    content: `<div class="wk-dialog"><p class="wk-hint">De 0 a 3 PD por sesión según la interpretación (pág. 339).</p>${filas}</div>`,
-    ok: { label: "Conceder", callback: (ev, b) => Object.fromEntries(pjs.map(a => [a.id, Number(b.form.elements[a.id].value)])) },
+    window: { title: tr("cdb-engine.UI.PuntosDeDesarrolloDeLaSesion") }, classes: ["walkure", "walkure-dialog"],
+    content: `<div class="wk-dialog"><p class="wk-hint">${tr("cdb-engine.UI.De0A3PdPor")}</p>${filas}</div>`,
+    ok: { label: tr("cdb-engine.UI.Conceder"), callback: (ev, b) => Object.fromEntries(pjs.map(a => [a.id, Number(b.form.elements[a.id].value)])) },
     rejectClose: false
   });
   if (!r) return;
@@ -250,7 +251,7 @@ async function concederPD() {
     const n = r[a.id] ?? 0;
     if (!n) continue;
     await a.update({ "system.pd.experiencia": a.system.pd.experiencia + n });
-    lineas.push(`<li>${foundry.utils.escapeHTML(a.name)}: +${n} PD</li>`);
+    lineas.push(`<li>${tr("cdb-engine.UI.NameNPd", { name: foundry.utils.escapeHTML(a.name), n })}</li>`);
   }
   if (lineas.length) ChatMessage.create({ content: `<div class="walkure-card nota"><header class="wk-card-head"><span class="wk-sello">EXPERIENCIA</span></header><ul>${lineas.join("")}</ul></div>` });
 }
@@ -270,7 +271,7 @@ async function crearMacroObjeto(data, slot) {
 
 async function macroObjeto(uuid) {
   const item = await fromUuid(uuid);
-  if (!item) return ui.notifications.warn("No se encuentra el objeto de la macro.");
+  if (!item) return ui.notifications.warn(tr("cdb-engine.UI.NoSeEncuentraElObjetoDe"));
   return item.roll();
 }
 
