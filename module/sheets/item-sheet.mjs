@@ -2,6 +2,7 @@ import { WALKURE } from "../config.mjs";
 import { enrich, accesibilizar } from "../helpers/utils.mjs";
 import { t } from "../i18n.mjs";
 
+import { delFormulario, listaViva } from "../guardado.mjs";
 const { HandlebarsApplicationMixin } = foundry.applications.api;
 const { ItemSheetV2 } = foundry.applications.sheets;
 
@@ -62,7 +63,8 @@ export class WalkureItemSheet extends HandlebarsApplicationMixin(ItemSheetV2) {
 
   /** Convierte la lista de habilidades de la plantilla (objeto indexado) en array. */
   _processFormData(event, form, formData) {
-    const data = super._processFormData(event, form, formData);
+    // Lo que el esquema rechazaría se ajusta o se queda como estaba: un solo valor malo no puede dejar la hoja sin guardar.
+    const data = delFormulario(this, super._processFormData(event, form, formData));
     const h = data?.system?.habilidades;
     if (h && !Array.isArray(h)) {
       data.system.habilidades = Object.keys(h).sort((a, b) => Number(a) - Number(b)).map(k => ({
@@ -83,14 +85,14 @@ export class WalkureItemSheet extends HandlebarsApplicationMixin(ItemSheetV2) {
   static #onChat() { this.document.mostrarEnChat(); }
 
   static async #onAddHab() {
-    const habs = foundry.utils.deepClone(this.document.system.habilidades ?? []);
+    const habs = listaViva(this, "system.habilidades");
     habs.push({ nombre: "", clave: "", especialidad: "", nivel: 0 });
     await this.document.update({ "system.habilidades": habs });
   }
 
   static async #onDelHab(event, target) {
     const idx = Number(target.dataset.idx);
-    const habs = foundry.utils.deepClone(this.document.system.habilidades ?? []);
+    const habs = listaViva(this, "system.habilidades");
     habs.splice(idx, 1);
     await this.document.update({ "system.habilidades": habs });
   }

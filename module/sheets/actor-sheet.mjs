@@ -3,6 +3,7 @@ import { accesibilizar, enrich, signed } from "../helpers/utils.mjs";
 import { tiradaAtaqueVehiculo, tiradaHabilidad } from "../dice/rolls.mjs";
 import { t as trI18n } from "../i18n.mjs";
 
+import { delFormulario } from "../guardado.mjs";
 const { HandlebarsApplicationMixin } = foundry.applications.api;
 const { ActorSheetV2 } = foundry.applications.sheets;
 
@@ -11,6 +12,8 @@ const { ActorSheetV2 } = foundry.applications.sheets;
 /* ============================================================ */
 
 class WalkureBaseActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
+  /** Lo que el esquema rechazaría se ajusta o se queda como estaba: un solo valor malo no puede dejar la hoja sin guardar. */
+  _processFormData(ev, form, fd) { return delFormulario(this, super._processFormData(ev, form, fd)); }
 
   static DEFAULT_OPTIONS = {
     classes: ["walkure", "sheet", "actor"],

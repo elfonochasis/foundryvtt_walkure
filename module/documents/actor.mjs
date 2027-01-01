@@ -62,7 +62,8 @@ export class WalkureActor extends Actor {
   /* -------------------------------------------- */
 
   getRollData() {
-    const data = super.getRollData();
+    // Una copia: super.getRollData() es el propio system, y escribir en él deja los datos de las fórmulas dentro del actor.
+    const data = { ...super.getRollData() };
     if (["personaje", "pnj"].includes(this.type)) {
       data.ini = this.system.ini;
       Object.assign(data, this.system.base ?? {});
