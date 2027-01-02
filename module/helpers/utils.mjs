@@ -1,22 +1,22 @@
 /** Utilidades compatibles con Foundry VTT v13/v14. */
 
 export function renderTpl(path, data) {
-  const fn = foundry.applications?.handlebars?.renderTemplate ?? globalThis.renderTemplate;
+  const fn = foundry.applications.handlebars.renderTemplate;
   return fn(path, data);
 }
 
 export function loadTpls(paths) {
-  const fn = foundry.applications?.handlebars?.loadTemplates ?? globalThis.loadTemplates;
+  const fn = foundry.applications.handlebars.loadTemplates;
   return fn(paths);
 }
 
 export function enrich(html, opts = {}) {
-  const TE = foundry.applications?.ux?.TextEditor?.implementation ?? globalThis.TextEditor;
+  const TE = foundry.applications.ux.TextEditor.implementation;
   return TE.enrichHTML(html ?? "", opts);
 }
 
 export function getDragData(event) {
-  const TE = foundry.applications?.ux?.TextEditor?.implementation ?? globalThis.TextEditor;
+  const TE = foundry.applications.ux.TextEditor.implementation;
   return TE.getDragEventData(event);
 }
 

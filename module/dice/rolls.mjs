@@ -30,7 +30,7 @@ function opcionesAspectos(actor) {
 
 function readForm(button) {
   const form = button.form ?? button.closest?.("form");
-  const fd = new (foundry.applications.ux?.FormDataExtended ?? FormDataExtended)(form);
+  const fd = new foundry.applications.ux.FormDataExtended(form);
   return fd.object;
 }
 

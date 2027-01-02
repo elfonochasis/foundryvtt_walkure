@@ -92,9 +92,9 @@ class WalkureBaseActorSheet extends HandlebarsApplicationMixin(ActorSheetV2) {
 
   static #onEditImage() {
     if (!this.isEditable) return;
-    const FP = foundry.applications?.apps?.FilePicker?.implementation ?? globalThis.FilePicker;
+    const FP = foundry.applications.apps.FilePicker.implementation;
     const fp = new FP({ type: "image", current: this.document.img, callback: path => this.document.update({ img: path }) });
-    fp.browse?.() ?? fp.render?.(true);
+    return fp.browse();
   }
 
   static async #onItemDelete(event, target) {

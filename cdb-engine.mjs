@@ -206,7 +206,7 @@ async function migrarDesdeWalkure({ silencioso = false } = {}) {
     const o = JSON.parse(str.replaceAll(VIEJO, NUEVO));
     const mover = x => {
       if (!x || typeof x !== "object") return;
-      if (x.flags?.walkure) { x.flags["cdb-engine"] = { ...(x.flags.walkure), ...(x.flags["cdb-engine"] ?? {}) }; x.flags["-=walkure"] = null; delete x.flags.walkure; }
+      if (x.flags?.walkure) { x.flags["cdb-engine"] = { ...(x.flags.walkure), ...(x.flags["cdb-engine"] ?? {}) }; if (globalThis._del) x.flags.walkure = _del; else { x.flags["-=walkure"] = null; delete x.flags.walkure; } return Object.entries(x).forEach(([k, v]) => k !== "flags" && v && typeof v === "object" && mover(v)); } // v13:
       for (const v of Object.values(x)) if (v && typeof v === "object") mover(v);
     };
     mover(o);
@@ -230,7 +230,7 @@ async function migrarDesdeWalkure({ silencioso = false } = {}) {
   for (const j of game.journal) await parche(j, ["flags"]);
   for (const t of game.tables) await parche(t, ["img", "flags"]);
   for (const s of game.scenes) {
-    await parche(s, ["background", "flags"]);
+    await parche(s, ["background", "levels", "flags"]);
     for (const tk of s.tokens) await parche(tk, ["texture", "flags", "delta"]);
   }
   if (!n) { if (!silencioso) ui.notifications.info(tr("cdb-engine.UI.NoHayNadaQueMigrarDesde")); return false; }
